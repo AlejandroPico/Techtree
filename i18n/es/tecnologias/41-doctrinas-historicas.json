@@ -1,0 +1,230 @@
+{
+ "falange-sumeria": {
+  "nombre": "Falange sumeria",
+  "resumen": "La Estela de los Buitres de Lagash muestra lanceros con casco en formación cerrada tras grandes escudos rectangulares: la primera formación de infantería documentada."
+ },
+ "ejercito-permanente": {
+  "nombre": "Ejército permanente",
+  "resumen": "Sargón de Acad mantiene a sueldo unos 5.400 soldados que «comen pan cada día ante él»: tropas profesionales que no vuelven al campo tras la campaña."
+ },
+ "tactica-carros": {
+  "nombre": "Guerra de carros",
+  "resumen": "Carros ligeros de radios con un auriga y un arquero dominan el Próximo Oriente durante cinco siglos; en Qadesh (1274 a. C.) chocan miles de carros egipcios e hititas."
+ },
+ "armas-combinadas-asirias": {
+  "nombre": "Ejército asirio de armas combinadas",
+  "resumen": "Asiria combina infantería pesada y ligera, carros, caballería montada, zapadores y máquinas de asedio bajo un mismo mando y con depósitos de abastecimiento."
+ },
+ "arqueros-montados": {
+  "nombre": "Tácticas de arqueros a caballo",
+  "resumen": "Los escitas hostigan desde lejos y simulan retiradas para disparar de espaldas (el «tiro parto»): la táctica de los pueblos de la estepa durante dos milenios."
+ },
+ "falange-hoplita": {
+  "nombre": "Falange hoplita",
+  "resumen": "Ciudadanos con escudo redondo, lanza y coraza forman en 8 filas; el escudo de cada uno protege al compañero de la izquierda y la batalla se decide empujando."
+ },
+ "arte-guerra-sunzi": {
+  "nombre": "El arte de la guerra",
+  "resumen": "Tratado atribuido a Sun Tzu: el engaño, el conocimiento del enemigo y de uno mismo, y el ideal de vencer sin combatir."
+ },
+ "orden-oblicuo": {
+  "nombre": "Orden oblicuo",
+  "resumen": "En Leuctra, Epaminondas forma su ala izquierda con 50 filas y retrasa la derecha: concentra la fuerza en un punto y quiebra la falange espartana."
+ },
+ "falange-macedonica": {
+  "nombre": "Falange macedónica",
+  "resumen": "Filipo II arma a la infantería con picas de 5 a 6 m; la falange fija al enemigo como un yunque mientras la caballería de los compañeros golpea como un martillo."
+ },
+ "legion-manipular": {
+  "nombre": "Legión manipular",
+  "resumen": "Roma divide la legión en manípulos de 120 hombres en tres líneas escalonadas (hastati, principes, triarii) que pueden relevarse y maniobrar en terreno quebrado."
+ },
+ "catafractos": {
+  "nombre": "Caballería catafracta",
+  "resumen": "Jinetes y caballos cubiertos de escamas o láminas que cargan con lanza larga; seléucidas y partos los combinan con arqueros montados, como en Carras (53 a. C.)."
+ },
+ "campamento-romano": {
+  "nombre": "Campamento de marcha",
+  "resumen": "Cada noche la legión levanta un campamento cuadrado con foso, terraplén y empalizada según un plano fijo que describe Polibio."
+ },
+ "legion-cohortal": {
+  "nombre": "Legión de cohortes",
+  "resumen": "Las reformas de Mario reclutan proletarios a sueldo, unifican el equipo y organizan la legión en 10 cohortes de 480 hombres: nace el soldado profesional de carrera."
+ },
+ "limes": {
+  "nombre": "Limes",
+  "resumen": "Fronteras romanas con fuertes, torres de vigía, calzadas y en algunos tramos muralla continua (Muro de Adriano, 122) para vigilar y canalizar el tránsito."
+ },
+ "strategikon": {
+  "nombre": "Strategikon",
+  "resumen": "Manual del emperador Mauricio: caballería de arqueros-lanceros, estudio de cada enemigo, emboscadas y logística; base de la doctrina bizantina."
+ },
+ "caballeria-feudal": {
+  "nombre": "Carga de caballería pesada",
+  "resumen": "Caballeros con la lanza bajo el brazo cargan en formación cerrada; el impacto del caballo y el jinete se convierte en el arma decisiva del campo de batalla medieval."
+ },
+ "tumen": {
+  "nombre": "Organización decimal mongola",
+  "resumen": "Gengis Kan organiza el ejército en decenas, centenas, millares y tumen de 10.000, con remontas, postas (yam) y señales: la caballería más móvil de su tiempo."
+ },
+ "schiltron": {
+  "nombre": "Schiltron",
+  "resumen": "Erizos de lanceros escoceses que resisten la carga de caballería pesada; derrotados en Falkirk (1298) por los arqueros, vencen en Bannockburn (1314)."
+ },
+ "arqueros-desmontados": {
+  "nombre": "Arqueros y caballeros desmontados",
+  "resumen": "En Crécy y Azincourt los ingleses combinan caballeros a pie con alas de arqueros de arco largo que diezman las cargas francesas."
+ },
+ "compagnies-ordonnance": {
+  "nombre": "Compañías de ordenanza",
+  "resumen": "Carlos VII de Francia crea compañías permanentes pagadas con un impuesto fijo: el primer ejército permanente europeo desde Roma."
+ },
+ "cuadro-suizo": {
+  "nombre": "Cuadro de piqueros suizos",
+  "resumen": "Bloques compactos de miles de piqueros con alabarderos que avanzan al paso; en Grandson y Morat aplastan a la caballería borgoñona."
+ },
+ "coronelia": {
+  "nombre": "Coronelía",
+  "resumen": "Gonzalo Fernández de Córdoba combina picas, arcabuces y fortificación de campaña; en Ceriñola (1503) las armas de fuego deciden por primera vez una batalla."
+ },
+ "brigada-sueca": {
+  "nombre": "Brigada sueca",
+  "resumen": "Gustavo Adolfo despliega brigadas poco profundas con salvas de mosquetería, piezas regimentales y caballería que carga al arma blanca; vence en Breitenfeld."
+ },
+ "orden-lineal": {
+  "nombre": "Orden lineal",
+  "resumen": "La bayoneta de cubo suprime las picas: la infantería forma en líneas de tres filas y dispara por pelotones para maximizar el fuego."
+ },
+ "instruccion-prusiana": {
+  "nombre": "Instrucción prusiana",
+  "resumen": "Instrucción mecánica, paso a compás y fuego rápido; Federico II gana Leuthen (1757) con un orden oblicuo ejecutado por líneas que maniobran como una máquina."
+ },
+ "infanteria-ligera": {
+  "nombre": "Infantería ligera y orden abierto",
+  "resumen": "Cazadores y tiradores que combaten dispersos, aprovechan el terreno y apuntan a oficiales; se generalizan en la Guerra de los Siete Años y la independencia americana."
+ },
+ "ensayo-tactica": {
+  "nombre": "Ensayo general de táctica",
+  "resumen": "Guibert propone ejércitos de ciudadanos, divisiones autónomas y movilidad viviendo sobre el terreno: el programa que aplicarán los ejércitos revolucionarios."
+ },
+ "division-militar": {
+  "nombre": "División de armas combinadas",
+  "resumen": "Unidades permanentes de infantería, artillería y caballería capaces de combatir solas hasta que llegan las demás; marchan separadas y combaten unidas."
+ },
+ "columna-ataque": {
+  "nombre": "Columna de ataque y tiradores",
+  "resumen": "Los ejércitos revolucionarios atacan en columnas precedidas por una nube de tiradores: menos fuego, más empuje y soldados con poca instrucción."
+ },
+ "cuerpo-ejercito": {
+  "nombre": "Cuerpo de ejército",
+  "resumen": "Napoleón agrupa varias divisiones con su propia caballería y artillería: cada cuerpo puede resistir un día entero y la Grande Armée maniobra como una red."
+ },
+ "estado-mayor-general": {
+  "nombre": "Estado mayor general",
+  "resumen": "Scharnhorst y Gneisenau crean en Prusia un estado mayor de oficiales formados en una academia, que planifica la guerra en tiempo de paz."
+ },
+ "de-la-guerra": {
+  "nombre": "De la guerra",
+  "resumen": "Obra póstuma de Clausewitz: la guerra como continuación de la política, la fricción y la niebla de la guerra."
+ },
+ "precis-jomini": {
+  "nombre": "Compendio del arte de la guerra",
+  "resumen": "Jomini sistematiza la estrategia napoleónica en principios: líneas de operaciones, líneas interiores y concentración en el punto decisivo."
+ },
+ "fuego-rayado-tactica": {
+  "nombre": "Táctica de fuego de retaguardia",
+  "resumen": "En Königgrätz el fusil de aguja, que se recarga tumbado, y la maniobra dirigida por el estado mayor de Moltke deciden la guerra en semanas."
+ },
+ "mision-auftragstaktik": {
+  "nombre": "Mando por misión",
+  "resumen": "El reglamento alemán de 1888 da a cada jefe el objetivo y le deja decidir cómo cumplirlo: respuesta a la dispersión que impone el fuego moderno."
+ },
+ "cruce-alpes": {
+  "nombre": "Cruce de los Alpes",
+  "resumen": "Aníbal atraviesa los Alpes con unos 40.000 hombres y elefantes, y pierde casi la mitad: la primera gran operación militar en alta montaña."
+ },
+ "travesia-suvorov": {
+  "nombre": "Campaña de los Alpes de Suvórov",
+  "resumen": "El ejército ruso cruza el San Gotardo y el paso de Panix en otoño perseguido por los franceses: un hito de la marcha en montaña."
+ },
+ "guerra-desierto": {
+  "nombre": "Columnas en el desierto",
+  "resumen": "Columnas británicas en Egipto y Sudán con camellos, depósitos de agua y ferrocarril de campaña tendido al paso (Kitchener, 1896-1898)."
+ },
+ "alpini": {
+  "nombre": "Tropas de montaña",
+  "resumen": "Italia crea los Alpini, reclutados en los valles alpinos y especializados en esquí y montaña; Francia la imita con los cazadores alpinos (1888)."
+ },
+ "guerrilla": {
+  "nombre": "Guerra de guerrillas",
+  "resumen": "En la Guerra de la Independencia española partidas irregulares hostigan las comunicaciones francesas: la palabra «guerrilla» pasa a todos los idiomas."
+ },
+ "columnas-moviles": {
+  "nombre": "Columnas móviles",
+  "resumen": "Respuesta francesa a la guerrilla: guarniciones en los pueblos y columnas volantes que persiguen a las partidas."
+ },
+ "razzia": {
+  "nombre": "Razzia y ocupación de Argelia",
+  "resumen": "Bugeaud abandona los fuertes y lanza columnas ligeras que destruyen cosechas y ganado: una guerra contra los recursos de la población."
+ },
+ "mancha-aceite": {
+  "nombre": "Mancha de aceite",
+  "resumen": "Gallieni y Lyautey en Tonkín y Madagascar: ocupar una zona, administrarla y extenderla poco a poco con mercados, escuelas y puestos."
+ },
+ "reconcentracion": {
+  "nombre": "Reconcentración",
+  "resumen": "Weyler concentra a la población rural cubana en poblados vigilados y divide la isla con trochas fortificadas; miles de muertos por hambre y enfermedad."
+ },
+ "small-wars": {
+  "nombre": "Guerras pequeñas",
+  "resumen": "Callwell recopila la experiencia colonial: el adversario rehúye la batalla y hay que obligarle a combatir o quitarle sus bases."
+ },
+ "espolon-tactica": {
+  "nombre": "Táctica de espolón",
+  "resumen": "Diekplous y periplous: las trirremes atraviesan o rodean la línea enemiga para embestir de costado; Salamina (480 a. C.)."
+ },
+ "galeras-frente": {
+  "nombre": "Batalla de galeras en línea de frente",
+  "resumen": "En Lepanto más de 400 galeras combaten en frente con cañones a proa y galeazas venecianas por delante: la última gran batalla de remo."
+ },
+ "linea-batalla": {
+  "nombre": "Línea de batalla",
+  "resumen": "Las Instrucciones de combate inglesas ordenan a los navíos formar en fila uno tras otro para disparar todas sus andanadas sin estorbarse."
+ },
+ "flota-en-potencia": {
+  "nombre": "Flota en potencia",
+  "resumen": "Torrington evita la batalla tras Beachy Head: una flota que sigue existiendo obliga al enemigo a guardarse de ella aunque no combata."
+ },
+ "corso": {
+  "nombre": "Guerra de corso",
+  "resumen": "Francia renuncia a la batalla de escuadra y lanza corsarios contra el comercio británico (Jean Bart, Duguay-Trouin)."
+ },
+ "bloqueo-cercano": {
+  "nombre": "Bloqueo cercano",
+  "resumen": "La escuadra británica vigila Brest de forma permanente y lo aprovecha en Quiberon; base del dominio del mar británico durante un siglo."
+ },
+ "cortar-linea": {
+  "nombre": "Romper la línea",
+  "resumen": "En las Saintes y después en Trafalgar (1805) se atraviesa la línea enemiga para combatir buque contra buque."
+ },
+ "jeune-ecole": {
+  "nombre": "Jeune École",
+  "resumen": "Escuela francesa: torpederos baratos para atacar acorazados y cruceros para la guerra al comercio en lugar de flotas de batalla."
+ },
+ "poder-naval-mahan": {
+  "nombre": "Influencia del poder naval en la historia",
+  "resumen": "Mahan: el dominio del mar se gana con una flota de batalla concentrada, bases y marina mercante; inspira la carrera naval anterior a 1914."
+ },
+ "globo-observacion": {
+  "nombre": "Observación desde globo cautivo",
+  "resumen": "La Compañía de Aerosteros francesa observa al enemigo en Fleurus desde un globo de hidrógeno sujeto con cables."
+ },
+ "cuerpo-globos": {
+  "nombre": "Cuerpo de globos",
+  "resumen": "Lowe transmite por telégrafo desde un globo durante la guerra de Secesión y dirige el fuego de la artillería."
+ },
+ "globos-sitio-paris": {
+  "nombre": "Globos del sitio de París",
+  "resumen": "66 globos sacan de París sitiado cartas, palomas mensajeras y a Gambetta, que organiza la resistencia en provincias."
+ }
+}

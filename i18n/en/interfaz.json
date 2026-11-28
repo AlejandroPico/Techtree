@@ -78,5 +78,6 @@
   "aV030date": "16 November 2026",
   "aV040": "The Blue Marble Crisis tree arrives: land, naval and air warfare, rockets and satellites, nuclear power, CBRN defence, sensors, digital warfare, industry, economy, health, doctrine, intelligence and politics.",
   "aV050": "Each subject now has a single field, repeated advances have been merged and both trees are joined in both directions.",
-  "aV060": "The 777 lines, applications and measures from the game now have their own description with historical examples, and unrelated inherited requirements have been removed."
+  "aV060": "The 777 lines, applications and measures from the game now have their own description with historical examples, and unrelated inherited requirements have been removed.",
+  "aV070": "The game's lines no longer start in 1900: each one now grows from its historical forerunners, and new lanes show the types of warship, armoured vehicle, aircraft and military unit."
 }

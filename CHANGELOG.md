@@ -1,5 +1,13 @@
 # Historial
 
+## 0.7.0 · 28 de noviembre de 2026
+
+- F1a.4 · Antecedentes anteriores a 1900 de las familias de Blue Marble Crisis, en `tecnologias/41`–`45`: doctrina terrestre (de la falange sumeria y la guerra de carros a la legión de cohortes, el tercio, la división, el cuerpo de ejército, Clausewitz y el mando por misión), naval (espolón, línea de batalla, guerra de corso, Mahan, Jeune École), aérea (globos de Fleurus y del sitio de París), montaña y contrainsurgencia; inteligencia y cifra (escítala, César, Al-Kindi, nomenclátor, Alberti, Vigenère, gabinetes negros, Kasiski, Kerckhoffs, Walsingham, Fouché, Ojrana); política (burocracia egipcia, satrapías, provincias romanas, consejos, intendentes, prefecturas, parlamentos, constituciones, sufragio, policía, diplomacia de Amarna a La Haya, servicio militar, seguros sociales); economía, educación y sanidad militar (Larrey, triaje, Pirogov, Letterman).
+- Cada primera generación del juego pide ahora su antecedente histórico (`PRE1900` en `tools/importar_bmc.py`): ya no arrancan de un ancla genérica.
+- Revisado `game/data/units/unit_tree.json`: sus modelos históricos entran como avances en carriles nuevos (`tecnologias/46-tipos-unidades.tt`): tipos de buque de guerra (cañonero, monitor, crucero acorazado y protegido, torpedero, cazatorpedero de Villaamil, destructor, predreadnought, crucero de batalla, ligero y pesado, corbeta y fragata de escolta, portaaviones de escolta, nuclear y STOVL, Aegis…), vehículos blindados (autoametralladora, Renault FT, carro medio y pesado, cazacarros, carro de combate principal, blindaje compuesto, MRAP), aeronaves militares y unidades (infantería de marina, ingenieros, academia de artillería, paracaidistas). Se omiten sus variantes y mejoras de juego.
+- Corregido: el fusil antitanque ya no pide carga hueca.
+- 4.804 avances, 7.774 requisitos, 248 subámbitos.
+
 ## 0.6.0 · 28 de noviembre de 2026
 
 - F1a.3 · Resúmenes reales para los 777 nodos que vienen de Blue Marble Crisis (líneas, aplicaciones y medidas de gobierno), con ejemplos históricos concretos, en `tools/bmc_textos.txt` (`id del juego | resumen | año opcional`). El importador los lee y aplica el año si se indica (p. ej. Kriegsspiel, 1824).

@@ -1,7 +1,7 @@
 # Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
 @ sociedad | (existente) | #888888
 @@ soc-educacion | Educación
-bmc-soc-educacion-g0 | ~1900 | I | Alfabetización general | imprenta | Escuela primaria para la mayoría de la población. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-educacion-g0 | ~1900 | I | Alfabetización general | ley-educacion | Escuela primaria para la mayoría de la población. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-educacion-g1 | ~1920 | I | Escolarización obligatoria | bmc-soc-educacion-g0, radiodifusion | Escuela obligatoria hasta los 12-14 años en casi toda Europa. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-educacion-g2 | ~1940 | I | Enseñanza técnica | bmc-soc-educacion-g1 | Formación profesional técnica a gran escala para la industria. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-educacion-g3 | ~1960 | I | Universidad de masas | bmc-soc-educacion-g2 | Acceso masivo a la universidad tras la Segunda Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -15,20 +15,20 @@ bmc-eco-banca-g3 | ~1970 | I | Banca internacional | bmc-eco-banca-g2, computado
 bmc-eco-banca-g4 | ~1995 | I | Banca electrónica | bmc-eco-banca-g3, internet | Banca electrónica por teléfono e internet. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-banca-g5 | ~2015 | I | Pagos instantáneos | bmc-eco-banca-g4 | Pagos instantáneos entre cuentas en segundos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ eco-comercio | Comercio exterior
-bmc-eco-comercio-g0 | ~1900 | I | Comercio bilateral | bmc-eco-banca-g0 | Comercio exterior regulado por tratados bilaterales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-eco-comercio-g0 | ~1900 | I | Comercio bilateral | bmc-eco-banca-g0, cobden-chevalier | Comercio exterior regulado por tratados bilaterales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-comercio-g1 | ~1947 | I | Acuerdos arancelarios | bmc-eco-comercio-g0, bmc-eco-banca-g2 | Acuerdo General sobre Aranceles y Comercio (GATT). Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-comercio-g2 | ~1965 | I | Zona de libre comercio | bmc-eco-comercio-g1, bmc-eco-banca-g2, contenedor | Zonas de libre comercio y uniones aduaneras. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-comercio-g3 | ~1990 | I | Cadena de valor global | bmc-eco-comercio-g2, bmc-eco-banca-g3, internet | Producción repartida en cadenas de valor globales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-comercio-g4 | ~2010 | I | Comercio digital | bmc-eco-comercio-g3, bmc-eco-banca-g4 | Comercio digital transfronterizo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-comercio-g5 | ~2024 | I | Comercio resiliente | bmc-eco-comercio-g4, bmc-eco-banca-g5 | Diversificación de proveedores para resistir crisis. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ eco-capital | Mercados de capital
-bmc-eco-capital-g0 | ~1900 | I | Bolsa de valores | bmc-eco-banca-g0, sociedad-acciones | Bolsas de valores donde cotizan acciones y obligaciones. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-eco-capital-g0 | ~1900 | I | Bolsa de valores | bmc-eco-banca-g0, bolsa-londres | Bolsas de valores donde cotizan acciones y obligaciones. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-capital-g1 | ~1930 | I | Mercado de deuda pública | bmc-eco-capital-g0, bmc-eco-banca-g1 | Mercados de deuda pública. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-capital-g2 | ~1975 | I | Mercado de derivados | bmc-eco-capital-g1, bmc-eco-banca-g3, internet | Mercados organizados de futuros y opciones. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-capital-g3 | ~1995 | I | Mercado electrónico | bmc-eco-capital-g2, bmc-eco-banca-g4 | Bolsas electrónicas sin parqué. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-capital-g4 | ~2010 | I | Negociación algorítmica | bmc-eco-capital-g3, bmc-eco-banca-g4 | Negociación algorítmica de alta frecuencia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ eco-industrial | Política industrial
-bmc-eco-industrial-g0 | ~1900 | I | Fomento arancelario | riqueza-naciones | Aranceles que protegen la industria nacional naciente. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-eco-industrial-g0 | ~1900 | I | Fomento arancelario | arancel-proteccionista | Aranceles que protegen la industria nacional naciente. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-industrial-g1 | ~1938 | I | Complejo industrial dirigido | bmc-eco-industrial-g0, bmc-eco-fiscalidad-g1, cadena-montaje | Complejos industriales dirigidos por el Estado. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-industrial-g2 | ~1950 | I | Reconversión de posguerra | bmc-eco-industrial-g1, bmc-eco-fiscalidad-g1, bmc-ind-montaje-g2 | Reconversión de la industria tras la guerra. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-industrial-g3 | ~1970 | I | Campeones nacionales | bmc-eco-industrial-g2, bmc-eco-fiscalidad-g2, bmc-ind-montaje-g4 | Grandes empresas nacionales apoyadas por el Estado. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -42,11 +42,11 @@ bmc-soc-investigacion-g3 | ~1958 | I | Agencia de proyectos avanzados | bmc-soc-
 bmc-soc-investigacion-g4 | ~1985 | I | Investigación público-privada | bmc-soc-investigacion-g3, bmc-soc-educacion-g4 | Investigación conjunta de universidades, Estado y empresas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-investigacion-g5 | ~2010 | I | Red internacional de investigación | bmc-soc-investigacion-g4, bmc-soc-educacion-g5 | Grandes redes internacionales de investigación. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ eco-infraestructura | Infraestructura de transporte
-bmc-eco-infraestructura-g0 | ~1900 | I | Red ferroviaria | bmc-ind-siderurgia-g0, ferrocarril-publico | Red ferroviaria nacional como columna vertebral económica. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-eco-infraestructura-g0 | ~1900 | I | Red ferroviaria | bmc-ind-siderurgia-g0, plan-freycinet | Red ferroviaria nacional como columna vertebral económica. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-infraestructura-g1 | ~1930 | I | Red de carreteras | bmc-eco-infraestructura-g0, bmc-ind-siderurgia-g1, autopista | Redes de carreteras para el transporte motorizado. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-infraestructura-g5 | ~2010 | I | Corredores logísticos | alta-velocidad, bmc-ind-siderurgia-g7 | Corredores logísticos que combinan puertos, ferrocarril y carretera. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ eco-fiscalidad | Fiscalidad
-bmc-eco-fiscalidad-g0 | ~1913 | I | Impuesto sobre la renta | bmc-eco-banca-g0 | Impuesto sobre la renta personal: Estados Unidos lo aprueba en 1913. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-eco-fiscalidad-g0 | ~1913 | I | Impuesto sobre la renta | bmc-eco-banca-g0, impuesto-renta-pitt | Impuesto sobre la renta personal: Estados Unidos lo aprueba en 1913. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-fiscalidad-g1 | ~1935 | I | Recaudación centralizada | bmc-eco-fiscalidad-g0, bmc-eco-banca-g1, contabilidad-nacional | Recaudación centralizada de impuestos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-fiscalidad-g2 | ~1958 | I | Impuesto sobre el valor añadido | bmc-eco-fiscalidad-g1, bmc-eco-banca-g2, computador-transistores | Impuesto sobre el valor añadido, ideado en Francia (1954). Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-eco-fiscalidad-g3 | ~1980 | I | Administración tributaria informatizada | bmc-eco-fiscalidad-g2, bmc-eco-banca-g3 | Administración tributaria informatizada. Fecha orientativa; línea tomada de Blue Marble Crisis. |

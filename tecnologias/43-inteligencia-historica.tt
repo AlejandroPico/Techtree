@@ -1,0 +1,51 @@
+# F1a.4 · Inteligencia y contrainteligencia anteriores a 1900.
+@ inteligencia | Inteligencia y contrainteligencia | #7f7fa0
+@@ int-agentes | Red de informadores
+espias-sunzi | ~-500 | C | Los cinco tipos de espías | arte-guerra-sunzi | El último capítulo de Sun Tzu distingue espías locales, internos, convertidos, sacrificables y supervivientes: la primera teoría de las redes de agentes. | Sun Tzu
+ojos-del-rey | ~-520 | S | Ojos y oídos del rey | escritura-cuneiforme, ejercito-permanente, satrapias | Persia aqueménida envía inspectores que informan al rey sobre sátrapas y provincias, apoyados en el correo real del Camino Real. | Darío I
+frumentarios | ~100 | S | Frumentarios | intendencia-romana, legion-cohortal | Oficiales de abastecimiento romanos convertidos en correos y agentes secretos del emperador en todas las provincias; Diocleciano los sustituye por los agentes in rebus. | Adriano
+barid | ~700 | S | Barid | servicio-postal | Correo de postas del califato que también informa al califa de lo que hacen gobernadores y jueces. | Muawiya
+red-walsingham | 1573 | S | Red de Walsingham | espias-sunzi, imprenta | El secretario de Isabel I mantiene agentes en las cortes europeas, intercepta correo y desarticula la conspiración de Babington (1586). | Francis Walsingham
+culper-ring | 1778 | S | Red Culper | red-walsingham | Red de espías de Washington en Nueva York ocupada: tinta invisible, códigos numéricos y señales con ropa tendida. | George Washington, Benjamin Tallmadge
+policia-fouche | 1799 | S | Red de informadores de Fouché | culper-ring, periodico | El ministro de Policía napoleónico extiende informadores por cafés, imprentas y salones de toda Francia. | Joseph Fouché
+@@ int-criptoanalisis | Criptoanálisis
+analisis-frecuencias | ~850 | C | Análisis de frecuencias | cifrado-cesar, aritmetica-indoarabiga | Al-Kindi descifra textos sustituyendo cada letra según lo frecuente que es en la lengua: el fin de los cifrados de sustitución simple. | Al-Kindi
+secretarios-cifra | 1506 | S | Secretarios de cifra | analisis-frecuencias, nomenclator | Venecia y el Vaticano emplean descifradores profesionales; Giovanni Soro rompe cifras francesas, españolas e imperiales. | Giovanni Soro
+cabinet-noir | 1628 | S | Gabinete negro | secretarios-cifra, servicio-postal | Rossignol descifra para Richelieu los despachos de los hugonotes en La Rochelle; el gabinete negro abre y copia el correo diplomático. | Antoine Rossignol
+geheime-kabinettskanzlei | 1716 | S | Cancillería secreta de Viena | cabinet-noir | La oficina vienesa abre, copia, descifra y vuelve a sellar en horas el correo de las embajadas que pasa por Viena. |
+metodo-kasiski | 1863 | C | Método de Kasiski | vigenere, analisis-frecuencias | Kasiski publica cómo romper el cifrado de Vigenère midiendo la distancia entre repeticiones (Babbage lo había hecho en secreto hacia 1854). | Friedrich Kasiski, Charles Babbage
+criptografia-militar-kerckhoffs | 1883 | C | La criptografía militar | metodo-kasiski | Kerckhoffs: un sistema de cifra debe seguir siendo seguro aunque el enemigo lo conozca; solo la clave debe ser secreta. | Auguste Kerckhoffs
+@@ int-escucha | Escucha de comunicaciones
+interceptacion-correo | 1590 | T | Apertura del correo | servicio-postal, sello-cilindrico | Despegar y volver a pegar lacres, copiar y reenviar: la técnica de los gabinetes negros para leer la correspondencia sin que se note. |
+pinchazo-telegrafico | 1862 | T | Pinchazo del telégrafo | telegrafo-electrico, interceptacion-correo | Durante la guerra de Secesión ambos bandos conectan operadores a las líneas del enemigo para leer sus mensajes. |
+@@ int-tapadera | Identidades tapadera
+salvoconducto | ~1414 | S | Salvoconducto y pasaporte | servicio-postal, codigo-leyes | Documentos reales que identifican al viajero y le permiten pasar fronteras; el pasaporte se generaliza en Europa durante el siglo XIX. |
+tinta-invisible | ~-225 | T | Tinta invisible | tinta | Zumo de limón o leche que aparece al calentar el papel, descrita por Filón de Bizancio; en el siglo XVIII se usan tintas químicas que necesitan un reactivo. | Filón de Bizancio
+@@ int-fotografia | Fotografía y sensores de espionaje
+foto-aerea-globo | 1858 | I | Fotografía aérea | colodion, globo | Nadar fotografía París desde un globo cautivo; en 1862 el ejército de la Unión fotografía posiciones enemigas desde el aire. | Nadar
+palomas-fotografas | 1907 | I | Cámara de paloma | foto-aerea-globo, obturador-rapido | Julius Neubronner patenta una cámara automática que se ata al pecho de una paloma mensajera y toma fotos en vuelo. | Julius Neubronner
+@@ int-analisis | Análisis de inteligencia
+deposito-guerra | 1688 | S | Depósito de la Guerra | almacenes-louvois, atlas-moderno | Louvois crea un archivo de mapas, planos y memorias para preparar campañas: germen de las oficinas de estudios de los ejércitos. | Louvois
+intelligence-branch | 1873 | S | Oficina de inteligencia militar | deposito-guerra, estado-mayor-general | El Intelligence Branch británico reúne mapas y datos de ejércitos extranjeros; le siguen la Office of Naval Intelligence (1882) y el Deuxième Bureau francés (1871). |
+@@ int-fuentes-abiertas | Inteligencia de fuentes abiertas
+relazioni | ~1500 | T | Relaciones de los embajadores | embajada-permanente | Los embajadores venecianos leen al Senado al volver un informe detallado del país donde han servido: economía, corte, ejército y opinión. |
+gacetas-extranjeras | 1631 | T | Lectura de gacetas extranjeras | periodico, relazioni | Las cancillerías se suscriben a las gacetas de otros países y extraen de ellas noticias militares y políticas. |
+@@ cin-cifrado | Cifrado de las comunicaciones propias
+escitala | ~-475 | I | Escítala | tinta | Los espartanos enrollan una tira de cuero en un bastón y escriben a lo largo; solo quien tiene un bastón del mismo grosor puede leerla. |
+cifrado-cesar | ~-58 | T | Cifrado César | alfabeto-latino | César sustituye cada letra por la que está tres posiciones más allá en el alfabeto. | Julio César
+nomenclator | 1379 | T | Nomenclátor | cifrado-cesar | Cifras con sustitución de letras más un repertorio de códigos para nombres y palabras frecuentes: el sistema diplomático europeo durante 400 años. | Gabriele de Lavinde
+disco-alberti | 1467 | I | Disco de Alberti | nomenclator | Dos discos concéntricos con alfabetos que se giran durante el mensaje: el primer cifrado polialfabético. | Leon Battista Alberti
+vigenere | 1553 | T | Cifrado de Vigenère | disco-alberti | Cifrado polialfabético con palabra clave que se repite, considerado indescifrable durante 300 años. | Giovan Battista Bellaso, Blaise de Vigenère
+gran-cifra | ~1650 | T | Gran Cifra de Luis XIV | nomenclator, cabinet-noir | Los Rossignol cifran por sílabas con unos 600 números; no se descifra hasta 1893, cuando Bazeries la rompe. | Antoine y Bonaventure Rossignol
+rueda-jefferson | 1795 | I | Rueda de Jefferson | disco-alberti | 26 discos con alfabetos desordenados montados en un eje; reinventada como cifrador M-94 del ejército estadounidense (1922). | Thomas Jefferson
+playfair | 1854 | T | Cifrado Playfair | vigenere | Cifra parejas de letras en un cuadrado de 5×5; los británicos la usan en campaña desde la guerra de los Bóeres. | Charles Wheatstone, Lyon Playfair
+codigo-telegrafico | 1880 | T | Códigos telegráficos comerciales | telegrafo-electrico, nomenclator | Libros de códigos que sustituyen frases enteras por una palabra para abaratar los telegramas; los gobiernos los superponen a sus cifras. |
+@@ cin-personal | Seguridad de personal
+secreto-oficial | 1889 | S | Ley de secretos oficiales | codigo-leyes, intelligence-branch | El Reino Unido castiga la revelación de información oficial; se endurece en 1911 ante el temor al espionaje alemán. |
+@@ cin-deteccion | Detección de intrusos y vigilancia interna
+tercera-seccion | 1826 | S | Policía política | policia-fouche | Nicolás I crea la Tercera Sección y el cuerpo de gendarmes para vigilar a la oposición; en 1881 le sucede la Ojrana. | Nicolás I
+pinkerton | 1850 | S | Agencia de detectives | policia-metropolitana | Pinkerton crea una agencia privada que protege trenes y en 1861 dirige el servicio secreto de la Unión. | Allan Pinkerton
+ojrana | 1881 | S | Ojrana | tercera-seccion, pinchazo-telegrafico | Policía secreta zarista: agentes infiltrados en partidos revolucionarios, apertura de correo y oficina en París para vigilar exiliados. |
+@@ cin-engano | Desinformación y engaño
+estratagemas-frontino | ~85 | C | Estratagemas | arte-guerra-sunzi, legion-cohortal | Frontino reúne cientos de engaños de la historia militar griega y romana: falsas retiradas, fuegos simulados, mensajes falsos. | Sexto Julio Frontino
+canones-cuaqueros | 1861 | T | Cañones cuáqueros | estratagemas-frontino | Troncos pintados de negro que imitan cañones para aparentar fuerza en las defensas confederadas. |

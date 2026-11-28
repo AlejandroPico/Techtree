@@ -1,0 +1,22 @@
+{
+ "intendencia-romana": {
+  "nombre": "Intendencia romana",
+  "resumen": "Graneros fijos, convoyes y calzadas permiten a Roma abastecer legiones en campaña lejos de casa; cada soldado lleva comida para varios días."
+ },
+ "almacenes-louvois": {
+  "nombre": "Sistema de almacenes",
+  "resumen": "Louvois crea depósitos permanentes de víveres y forraje a lo largo de las fronteras francesas: los ejércitos dejan de depender del saqueo."
+ },
+ "requisa-napoleonica": {
+  "nombre": "Vivir sobre el terreno",
+  "resumen": "Los ejércitos franceses marchan sin trenes de bagajes pesados y requisan a su paso: más velocidad a costa de la población."
+ },
+ "ferrocarril-movilizacion": {
+  "nombre": "Movilización por ferrocarril",
+  "resumen": "Francia lleva 120.000 hombres a Italia en tren en 1859; Prusia planifica desde 1866 la movilización con horarios ferroviarios del estado mayor."
+ },
+ "conservas-militares": {
+  "nombre": "Raciones en conserva",
+  "resumen": "Appert gana el premio del gobierno napoleónico por conservar alimentos en tarros hervidos; la lata de hojalata de Durand (1810) se convierte en ración de campaña."
+ }
+}

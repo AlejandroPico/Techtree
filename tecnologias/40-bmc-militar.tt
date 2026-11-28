@@ -126,7 +126,7 @@ bmc-tie-canon-g4 | ~1975 | I | Munición de energía cinética | bmc-tie-canon-g
 bmc-tie-canon-g5 | ~1990 | I | Munición guiada de artillería | bmc-tie-canon-g4, bmc-ind-siderurgia-g5 | Proyectiles de artillería con guiado láser o GPS: Copperhead, Excalibur. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-tie-canon-g6 | ~2010 | I | Cañón de largo alcance | bmc-tie-canon-g5, bmc-ind-siderurgia-g7, gps | Tubos largos y proyectiles asistidos que superan los 70 km. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ tie-atgm | Armas contracarro
-bmc-tie-atgm-g0 | ~1918 | I | Fusil antitanque | bmc-ind-quimica-g0, carga-hueca | Fusil antitanque de gran calibre: Mauser T-Gewehr. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-tie-atgm-g0 | ~1918 | I | Fusil antitanque | bmc-ind-quimica-g0, fusil-cerrojo | Fusil antitanque de gran calibre: Mauser T-Gewehr. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-tie-atgm-g3 | ~1970 | I | Guía semiautomática | misil-anticarro, bmc-ind-quimica-g3 | Misiles guiados por hilo en los que el tirador solo mantiene la mira sobre el blanco: TOW, MILAN. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-tie-atgm-g4 | ~1988 | I | Dispara y olvida | bmc-tie-atgm-g3, bmc-ind-quimica-g4 | Misiles que se guían solos tras el disparo: Javelin. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-tie-atgm-g5 | ~2000 | I | Ataque por el techo | bmc-tie-atgm-g4, bmc-ind-quimica-g5 | Misiles que atacan el carro por el techo, su punto más débil. Fecha orientativa; línea tomada de Blue Marble Crisis. |

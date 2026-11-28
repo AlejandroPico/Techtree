@@ -1,7 +1,7 @@
 # Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
 @ inteligencia | Inteligencia y contrainteligencia | #7f7fa0
 @@ int-agentes | Red de informadores
-bmc-int-agentes-g0 | ~1900 | I | Informadores locales | telegrafo-electrico | Informadores locales pagados en territorios de interés. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-int-agentes-g0 | ~1900 | I | Informadores locales | policia-fouche | Informadores locales pagados en territorios de interés. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-agentes-g1 | ~1914 | I | Agentes de enlace | bmc-int-agentes-g0, bmc-soc-educacion-g0, radio-voz | Agentes de enlace tras las líneas enemigas en la Primera Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-agentes-g2 | ~1939 | I | Red clandestina de guerra | bmc-int-agentes-g1, bmc-soc-educacion-g1 | Redes clandestinas de guerra, como las del SOE británico o la Orquesta Roja. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-agentes-g3 | ~1950 | I | Red permanente en el exterior | bmc-int-agentes-g2, bmc-soc-educacion-g2 | Redes permanentes de agentes en el extranjero durante la Guerra Fría. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -10,7 +10,7 @@ bmc-int-agentes-g5 | ~1985 | I | Agentes de perfil discreto | bmc-int-agentes-g4
 bmc-int-agentes-g6 | ~2003 | I | Red de colaboradores civiles | bmc-int-agentes-g5, bmc-soc-educacion-g4 | Colaboradores civiles en empresas y organizaciones. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-agentes-g7 | ~2020 | I | Red de contactos digitales | bmc-int-agentes-g6, bmc-soc-educacion-g5 | Contacto y captación de fuentes mediante redes digitales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ cin-cifrado | Cifrado de las comunicaciones propias
-bmc-cin-cifrado-g0 | ~1900 | I | Cifrado manual de libreta | telegrafo-electrico | Libretas de un solo uso y códigos manuales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-cin-cifrado-g0 | ~1900 | I | Cifrado manual de libreta | codigo-telegrafico | Libretas de un solo uso y códigos manuales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-cin-cifrado-g2 | ~1944 | I | Cifrado de red de campaña | maquina-enigma, bombe | Máquinas de cifra para redes de campaña: SIGABA, Typex. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-cin-cifrado-g3 | ~1962 | I | Cifrado electrónico de línea | bmc-cin-cifrado-g2, bombe | Cifradores electrónicos de líneas telefónicas y de datos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-app-seguridad-comunicaciones | ~1962 | S | Seguridad integral de las comunicaciones | bmc-cin-cifrado-g3, radioenlace-microondas | Protección conjunta de cifrado, emisiones y transmisiones del Estado. |
@@ -25,7 +25,7 @@ bmc-cin-personal-g4 | ~1972 | I | Control de acceso a instalaciones | bmc-cin-pe
 bmc-cin-personal-g5 | ~1995 | I | Revisión periódica de habilitaciones | bmc-cin-personal-g4, bmc-pol-administracion-g5 | Revisión periódica de las habilitaciones de seguridad. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-cin-personal-g6 | ~2015 | I | Acceso de mínimo privilegio | bmc-cin-personal-g5, bmc-pol-administracion-g6 | Cada persona accede solo a lo imprescindible para su trabajo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ int-criptoanalisis | Criptoanálisis
-bmc-int-criptoanalisis-g0 | ~1902 | I | Descifrado manual de claves | telegrafo-electrico | Romper a mano cifrados diplomáticos y militares con análisis de frecuencias y diccionarios de claves. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-int-criptoanalisis-g0 | ~1902 | I | Descifrado manual de claves | criptografia-militar-kerckhoffs | Romper a mano cifrados diplomáticos y militares con análisis de frecuencias y diccionarios de claves. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-criptoanalisis-g1 | ~1917 | I | Análisis de claves de campaña | bmc-int-criptoanalisis-g0 | Ruptura sistemática de las claves de campaña: el telegrama Zimmermann, descifrado por la Sala 40 británica (1917). Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-criptoanalisis-g4 | ~1961 | I | Descifrado por computador | colossus, computador-transistores, bombe | Ordenadores dedicados al criptoanálisis en las agencias de señales: los primeros superordenadores de la NSA. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-criptoanalisis-g5 | ~1979 | I | Análisis criptográfico masivo | bmc-int-criptoanalisis-g4, microprocesador, des | Análisis criptográfico a gran escala con centros de cálculo especializados. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -66,7 +66,7 @@ bmc-int-analisis-g6 | ~2010 | I | Análisis de datos masivos | bmc-int-analisis-
 bmc-app-deteccion-submarina-orbital | ~2012 | S | Detección de sumergibles desde órbita | bmc-esp-observacion-g4, bmc-mar-sonar-g5, bmc-int-analisis-g6 | Detección de submarinos desde satélites por estelas y anomalías de superficie. |
 bmc-int-analisis-g7 | ~2026 | I | Análisis asistido por modelos | bmc-int-analisis-g6, bmc-ele-computacion-g8, bmc-inf-datos-g5, modelo-lenguaje | Análisis de inteligencia asistido por modelos de lenguaje. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ cin-engano | Desinformación y engaño
-bmc-cin-engano-g0 | ~1907 | I | Rumor dirigido | bmc-pol-propaganda-g0, rotativa | Rumores difundidos para confundir al enemigo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-cin-engano-g0 | ~1907 | I | Rumor dirigido | bmc-pol-propaganda-g0, canones-cuaqueros | Rumores difundidos para confundir al enemigo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-cin-engano-g1 | ~1917 | I | Engaño operativo | bmc-cin-engano-g0, bmc-soc-informacion-g0, bmc-pol-propaganda-g0 | Engaño operativo sobre el lugar del próximo ataque. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-cin-engano-g2 | ~1943 | I | Plan de engaño estratégico | bmc-cin-engano-g1, bmc-soc-informacion-g1, bmc-pol-propaganda-g2, radiodifusion | Planes de engaño estratégico como la operación Fortitude (1944). Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-cin-engano-g3 | ~1957 | I | Desinformación de posguerra | bmc-cin-engano-g2, bmc-soc-informacion-g2, bmc-pol-propaganda-g3 | Desinformación en la posguerra y la Guerra Fría. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -75,7 +75,7 @@ bmc-cin-engano-g5 | ~1995 | I | Desinformación en medios electrónicos | bmc-ci
 bmc-cin-engano-g6 | ~2012 | I | Desinformación en red | bmc-cin-engano-g5, bmc-soc-informacion-g4, bmc-pol-propaganda-g6, redes-sociales | Desinformación en redes sociales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-cin-engano-g7 | ~2026 | I | Desinformación automatizada | bmc-cin-engano-g6, bmc-soc-informacion-g5, bmc-pol-propaganda-g7 | Desinformación generada automáticamente con inteligencia artificial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ int-fotografia | Fotografía y sensores de espionaje
-bmc-int-fotografia-g0 | ~1909 | I | Cámara de reconocimiento | avion | Cámaras fotográficas adaptadas al reconocimiento militar. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-int-fotografia-g0 | ~1909 | I | Cámara de reconocimiento | palomas-fotografas | Cámaras fotográficas adaptadas al reconocimiento militar. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-fotografia-g1 | ~1918 | I | Fotografía aérea sistemática | bmc-int-fotografia-g0, bmc-ele-sensores-g0 | Fotografía aérea sistemática del frente con cartografía de trincheras. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-fotografia-g2 | ~1944 | I | Cámara de gran altitud | bmc-int-fotografia-g1, bmc-ele-sensores-g0, camara-35mm | Cámaras de gran altitud con objetivos de focal larga. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-int-fotografia-g3 | ~1957 | I | Cámara de alta resolución | bmc-int-fotografia-g2, bmc-ele-sensores-g1 | Cámaras de alta resolución en aviones espía como el U-2. Fecha orientativa; línea tomada de Blue Marble Crisis. |

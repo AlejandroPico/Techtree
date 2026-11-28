@@ -1,0 +1,154 @@
+{
+ "espias-sunzi": {
+  "nombre": "Los cinco tipos de espías",
+  "resumen": "El último capítulo de Sun Tzu distingue espías locales, internos, convertidos, sacrificables y supervivientes: la primera teoría de las redes de agentes."
+ },
+ "ojos-del-rey": {
+  "nombre": "Ojos y oídos del rey",
+  "resumen": "Persia aqueménida envía inspectores que informan al rey sobre sátrapas y provincias, apoyados en el correo real del Camino Real."
+ },
+ "frumentarios": {
+  "nombre": "Frumentarios",
+  "resumen": "Oficiales de abastecimiento romanos convertidos en correos y agentes secretos del emperador en todas las provincias; Diocleciano los sustituye por los agentes in rebus."
+ },
+ "barid": {
+  "nombre": "Barid",
+  "resumen": "Correo de postas del califato que también informa al califa de lo que hacen gobernadores y jueces."
+ },
+ "red-walsingham": {
+  "nombre": "Red de Walsingham",
+  "resumen": "El secretario de Isabel I mantiene agentes en las cortes europeas, intercepta correo y desarticula la conspiración de Babington (1586)."
+ },
+ "culper-ring": {
+  "nombre": "Red Culper",
+  "resumen": "Red de espías de Washington en Nueva York ocupada: tinta invisible, códigos numéricos y señales con ropa tendida."
+ },
+ "policia-fouche": {
+  "nombre": "Red de informadores de Fouché",
+  "resumen": "El ministro de Policía napoleónico extiende informadores por cafés, imprentas y salones de toda Francia."
+ },
+ "analisis-frecuencias": {
+  "nombre": "Análisis de frecuencias",
+  "resumen": "Al-Kindi descifra textos sustituyendo cada letra según lo frecuente que es en la lengua: el fin de los cifrados de sustitución simple."
+ },
+ "secretarios-cifra": {
+  "nombre": "Secretarios de cifra",
+  "resumen": "Venecia y el Vaticano emplean descifradores profesionales; Giovanni Soro rompe cifras francesas, españolas e imperiales."
+ },
+ "cabinet-noir": {
+  "nombre": "Gabinete negro",
+  "resumen": "Rossignol descifra para Richelieu los despachos de los hugonotes en La Rochelle; el gabinete negro abre y copia el correo diplomático."
+ },
+ "geheime-kabinettskanzlei": {
+  "nombre": "Cancillería secreta de Viena",
+  "resumen": "La oficina vienesa abre, copia, descifra y vuelve a sellar en horas el correo de las embajadas que pasa por Viena."
+ },
+ "metodo-kasiski": {
+  "nombre": "Método de Kasiski",
+  "resumen": "Kasiski publica cómo romper el cifrado de Vigenère midiendo la distancia entre repeticiones (Babbage lo había hecho en secreto hacia 1854)."
+ },
+ "criptografia-militar-kerckhoffs": {
+  "nombre": "La criptografía militar",
+  "resumen": "Kerckhoffs: un sistema de cifra debe seguir siendo seguro aunque el enemigo lo conozca; solo la clave debe ser secreta."
+ },
+ "interceptacion-correo": {
+  "nombre": "Apertura del correo",
+  "resumen": "Despegar y volver a pegar lacres, copiar y reenviar: la técnica de los gabinetes negros para leer la correspondencia sin que se note."
+ },
+ "pinchazo-telegrafico": {
+  "nombre": "Pinchazo del telégrafo",
+  "resumen": "Durante la guerra de Secesión ambos bandos conectan operadores a las líneas del enemigo para leer sus mensajes."
+ },
+ "salvoconducto": {
+  "nombre": "Salvoconducto y pasaporte",
+  "resumen": "Documentos reales que identifican al viajero y le permiten pasar fronteras; el pasaporte se generaliza en Europa durante el siglo XIX."
+ },
+ "tinta-invisible": {
+  "nombre": "Tinta invisible",
+  "resumen": "Zumo de limón o leche que aparece al calentar el papel, descrita por Filón de Bizancio; en el siglo XVIII se usan tintas químicas que necesitan un reactivo."
+ },
+ "foto-aerea-globo": {
+  "nombre": "Fotografía aérea",
+  "resumen": "Nadar fotografía París desde un globo cautivo; en 1862 el ejército de la Unión fotografía posiciones enemigas desde el aire."
+ },
+ "palomas-fotografas": {
+  "nombre": "Cámara de paloma",
+  "resumen": "Julius Neubronner patenta una cámara automática que se ata al pecho de una paloma mensajera y toma fotos en vuelo."
+ },
+ "deposito-guerra": {
+  "nombre": "Depósito de la Guerra",
+  "resumen": "Louvois crea un archivo de mapas, planos y memorias para preparar campañas: germen de las oficinas de estudios de los ejércitos."
+ },
+ "intelligence-branch": {
+  "nombre": "Oficina de inteligencia militar",
+  "resumen": "El Intelligence Branch británico reúne mapas y datos de ejércitos extranjeros; le siguen la Office of Naval Intelligence (1882) y el Deuxième Bureau francés (1871)."
+ },
+ "relazioni": {
+  "nombre": "Relaciones de los embajadores",
+  "resumen": "Los embajadores venecianos leen al Senado al volver un informe detallado del país donde han servido: economía, corte, ejército y opinión."
+ },
+ "gacetas-extranjeras": {
+  "nombre": "Lectura de gacetas extranjeras",
+  "resumen": "Las cancillerías se suscriben a las gacetas de otros países y extraen de ellas noticias militares y políticas."
+ },
+ "escitala": {
+  "nombre": "Escítala",
+  "resumen": "Los espartanos enrollan una tira de cuero en un bastón y escriben a lo largo; solo quien tiene un bastón del mismo grosor puede leerla."
+ },
+ "cifrado-cesar": {
+  "nombre": "Cifrado César",
+  "resumen": "César sustituye cada letra por la que está tres posiciones más allá en el alfabeto."
+ },
+ "nomenclator": {
+  "nombre": "Nomenclátor",
+  "resumen": "Cifras con sustitución de letras más un repertorio de códigos para nombres y palabras frecuentes: el sistema diplomático europeo durante 400 años."
+ },
+ "disco-alberti": {
+  "nombre": "Disco de Alberti",
+  "resumen": "Dos discos concéntricos con alfabetos que se giran durante el mensaje: el primer cifrado polialfabético."
+ },
+ "vigenere": {
+  "nombre": "Cifrado de Vigenère",
+  "resumen": "Cifrado polialfabético con palabra clave que se repite, considerado indescifrable durante 300 años."
+ },
+ "gran-cifra": {
+  "nombre": "Gran Cifra de Luis XIV",
+  "resumen": "Los Rossignol cifran por sílabas con unos 600 números; no se descifra hasta 1893, cuando Bazeries la rompe."
+ },
+ "rueda-jefferson": {
+  "nombre": "Rueda de Jefferson",
+  "resumen": "26 discos con alfabetos desordenados montados en un eje; reinventada como cifrador M-94 del ejército estadounidense (1922)."
+ },
+ "playfair": {
+  "nombre": "Cifrado Playfair",
+  "resumen": "Cifra parejas de letras en un cuadrado de 5×5; los británicos la usan en campaña desde la guerra de los Bóeres."
+ },
+ "codigo-telegrafico": {
+  "nombre": "Códigos telegráficos comerciales",
+  "resumen": "Libros de códigos que sustituyen frases enteras por una palabra para abaratar los telegramas; los gobiernos los superponen a sus cifras."
+ },
+ "secreto-oficial": {
+  "nombre": "Ley de secretos oficiales",
+  "resumen": "El Reino Unido castiga la revelación de información oficial; se endurece en 1911 ante el temor al espionaje alemán."
+ },
+ "tercera-seccion": {
+  "nombre": "Policía política",
+  "resumen": "Nicolás I crea la Tercera Sección y el cuerpo de gendarmes para vigilar a la oposición; en 1881 le sucede la Ojrana."
+ },
+ "pinkerton": {
+  "nombre": "Agencia de detectives",
+  "resumen": "Pinkerton crea una agencia privada que protege trenes y en 1861 dirige el servicio secreto de la Unión."
+ },
+ "ojrana": {
+  "nombre": "Ojrana",
+  "resumen": "Policía secreta zarista: agentes infiltrados en partidos revolucionarios, apertura de correo y oficina en París para vigilar exiliados."
+ },
+ "estratagemas-frontino": {
+  "nombre": "Estratagemas",
+  "resumen": "Frontino reúne cientos de engaños de la historia militar griega y romana: falsas retiradas, fuegos simulados, mensajes falsos."
+ },
+ "canones-cuaqueros": {
+  "nombre": "Cañones cuáqueros",
+  "resumen": "Troncos pintados de negro que imitan cañones para aparentar fuerza en las defensas confederadas."
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "infanteria-marina": {
+  "nombre": "Infantería de marina",
+  "resumen": "Carlos I asigna tercios a las galeras de Nápoles (Compañías Viejas del Mar), la infantería de marina más antigua; Inglaterra crea la suya en 1664."
+ },
+ "cuerpo-ingenieros": {
+  "nombre": "Cuerpo de ingenieros militares",
+  "resumen": "España crea el Real Cuerpo de Ingenieros con Verboom para fortificar, cartografiar y construir; los zapadores se organizan como tropa a lo largo del siglo XVIII."
+ },
+ "colegio-artilleria": {
+  "nombre": "Academia de artillería",
+  "resumen": "El Real Colegio de Artillería de Segovia forma oficiales en matemáticas, química y balística: la artillería pasa a ser un arma científica."
+ },
+ "legion-extranjera": {
+  "nombre": "Legión Extranjera",
+  "resumen": "Francia recluta voluntarios extranjeros para sus guerras coloniales; España crea su Legión en 1920."
+ },
+ "paracaidistas": {
+  "nombre": "Tropas paracaidistas",
+  "resumen": "La URSS lanza un pelotón en paracaídas en unas maniobras cerca de Vorónezh; Alemania los usa en masa en 1940 (Eben-Emael, Creta)."
+ },
+ "canonero-vapor": {
+  "nombre": "Cañonero de vapor",
+  "resumen": "Buques pequeños de hélice con uno o dos cañones pesados para operar en aguas poco profundas; el Reino Unido construye cientos para la guerra de Crimea."
+ },
+ "monitor": {
+  "nombre": "Monitor",
+  "resumen": "El USS Monitor de Ericsson lleva dos cañones en una torre giratoria sobre un casco casi a ras del agua; su duelo con el Virginia inaugura el combate entre acorazados."
+ },
+ "crucero-acorazado": {
+  "nombre": "Crucero acorazado",
+  "resumen": "Buques rápidos con faja blindada en el costado para proteger el comercio y explorar para la flota: el ruso General-Admiral es el primero."
+ },
+ "torpedero": {
+  "nombre": "Torpedero",
+  "resumen": "Pequeños buques rápidos armados con torpedos, como el HMS Lightning (1877), que amenazan a los acorazados."
+ },
+ "crucero-protegido": {
+  "nombre": "Crucero protegido",
+  "resumen": "En lugar de faja blindada llevan una cubierta curva acorazada sobre las máquinas: el Esmeralda chileno de Armstrong fija el modelo."
+ },
+ "cazatorpedero": {
+  "nombre": "Cazatorpedero",
+  "resumen": "El Destructor de Fernando Villaamil, más grande, rápido y armado que los torpederos, se considera el antecedente del destructor."
+ },
+ "predreadnought": {
+  "nombre": "Acorazado predreadnought",
+  "resumen": "La clase Royal Sovereign fija el acorazado de finales de siglo: cuatro cañones pesados en barbetas, artillería secundaria y unas 14.000 t."
+ },
+ "destructor": {
+  "nombre": "Destructor",
+  "resumen": "Los británicos HMS Havock y Hornet («destructores de torpederos») sustituyen a los torpederos y acaban siendo los escoltas de la flota."
+ },
+ "buque-minador": {
+  "nombre": "Buque minador",
+  "resumen": "Buques que fondean campos de minas; en la guerra ruso-japonesa el Amur hunde con sus minas dos acorazados japoneses."
+ },
+ "crucero-batalla": {
+  "nombre": "Crucero de batalla",
+  "resumen": "El Invincible tiene cañones de acorazado y velocidad de crucero a costa del blindaje; tres de ellos estallan en Jutlandia (1916)."
+ },
+ "crucero-ligero": {
+  "nombre": "Crucero ligero",
+  "resumen": "Cruceros rápidos de unas 3.500 t con turbinas y combustible líquido para explorar y dirigir destructores: clase Arethusa."
+ },
+ "dragaminas": {
+  "nombre": "Dragaminas",
+  "resumen": "Pesqueros de arrastre y buques construidos a propósito arrastran cables que cortan los orinques de las minas fondeadas."
+ },
+ "crucero-pesado": {
+  "nombre": "Crucero pesado",
+  "resumen": "Cruceros de 10.000 t y cañones de 203 mm, el máximo que permite el tratado de Washington."
+ },
+ "corbeta-escolta": {
+  "nombre": "Corbeta de escolta",
+  "resumen": "La clase Flower, basada en un ballenero, se construye en masa para escoltar convoyes en el Atlántico."
+ },
+ "acorazado-rapido": {
+  "nombre": "Acorazado rápido",
+  "resumen": "Acorazados de más de 28 nudos que pueden acompañar a los portaaviones: Richelieu, North Carolina, Iowa."
+ },
+ "portaaviones-escolta": {
+  "nombre": "Portaaviones de escolta",
+  "resumen": "Mercantes con cubierta de vuelo, como el HMS Audacity o la clase Casablanca, que cierran el hueco aéreo del Atlántico."
+ },
+ "fragata-escolta": {
+  "nombre": "Fragata de escolta",
+  "resumen": "La clase River, más grande y oceánica que las corbetas, recupera el nombre de fragata para los escoltas antisubmarinos."
+ },
+ "lst": {
+  "nombre": "Buque de desembarco de carros",
+  "resumen": "El LST varado en la playa abre la proa y desembarca carros por una rampa; se construyen más de 1.000."
+ },
+ "crucero-lanzamisiles": {
+  "nombre": "Crucero lanzamisiles",
+  "resumen": "El USS Boston sustituye una torre por lanzadores de misiles Terrier: el misil empieza a desplazar al cañón."
+ },
+ "superportaaviones": {
+  "nombre": "Superportaaviones",
+  "resumen": "La clase Forrestal, de 60.000 t, se diseña con cubierta en ángulo, catapultas de vapor y espejo de aterrizaje para aviones a reacción."
+ },
+ "lancha-misilera": {
+  "nombre": "Lancha lanzamisiles",
+  "resumen": "Las lanchas soviéticas Komar llevan dos misiles antibuque; en 1967 una egipcia hunde el destructor israelí Eilat."
+ },
+ "portaaviones-nuclear": {
+  "nombre": "Portaaviones nuclear",
+  "resumen": "El USS Enterprise, con ocho reactores, puede navegar años sin repostar."
+ },
+ "portahelicopteros-asalto": {
+  "nombre": "Portahelicópteros de asalto",
+  "resumen": "La clase Iwo Jima desembarca a los marines en helicóptero; le siguen los buques de asalto anfibio con dique (Tarawa, 1976)."
+ },
+ "portaaviones-stovl": {
+  "nombre": "Portaaviones ligero de despegue corto",
+  "resumen": "El HMS Invincible lleva Harrier de despegue vertical y una rampa de salto; España lo imita con el Príncipe de Asturias (1988)."
+ },
+ "crucero-aegis": {
+  "nombre": "Buque de defensa aérea en red",
+  "resumen": "El USS Ticonderoga integra el radar de antenas fijas SPY-1 y el sistema Aegis, que sigue cientos de blancos a la vez."
+ },
+ "fragata-furtiva": {
+  "nombre": "Fragata furtiva",
+  "resumen": "La clase La Fayette inclina sus superficies y oculta sus equipos para reducir la firma radar."
+ },
+ "submarino-xxi": {
+  "nombre": "Submarino Tipo XXI",
+  "resumen": "Submarino alemán de casco hidrodinámico, baterías triples y snorkel, diseñado para navegar sumergido: modelo de los submarinos de posguerra."
+ },
+ "submarino-lanzamisiles-nuclear": {
+  "nombre": "Submarino nuclear lanzamisiles",
+  "resumen": "El USS George Washington lleva 16 misiles Polaris y patrulla oculto durante meses: base de la disuasión nuclear."
+ },
+ "autoametralladora": {
+  "nombre": "Autoametralladora",
+  "resumen": "El Motor War Car de Simms lleva blindaje y dos ametralladoras; en 1914 los Rolls-Royce blindados se usan en Flandes y Oriente Próximo."
+ },
+ "carro-ligero-torreta": {
+  "nombre": "Carro con torreta giratoria",
+  "resumen": "El Renault FT, con motor atrás, conductor delante y torreta que gira 360°, fija la disposición de casi todos los carros posteriores."
+ },
+ "tanqueta": {
+  "nombre": "Tanqueta",
+  "resumen": "Vehículos de cadenas de una o dos plazas para exploración: Carden-Loyd británica, copiada en media Europa."
+ },
+ "carro-medio": {
+  "nombre": "Carro medio",
+  "resumen": "El T-34 combina blindaje inclinado, cañón de 76 mm, motor diésel y cadenas anchas; el Sherman y el Panzer IV completan la generación."
+ },
+ "carro-pesado": {
+  "nombre": "Carro pesado",
+  "resumen": "Carros de 50 a 70 t con blindaje grueso y cañón de alta velocidad: Tiger, IS-2."
+ },
+ "cazacarros": {
+  "nombre": "Cazacarros",
+  "resumen": "Vehículos con un cañón contracarro potente en casemata o torreta abierta: StuG III, Jagdpanther, M10."
+ },
+ "vehiculo-anfibio": {
+  "nombre": "Vehículo anfibio de desembarco",
+  "resumen": "El LVT, derivado de un vehículo de rescate para pantanos, lleva a los marines sobre los arrecifes del Pacífico."
+ },
+ "carro-combate-principal": {
+  "nombre": "Carro de combate principal",
+  "resumen": "Un solo tipo sustituye a los carros medios y pesados: M60, T-62, Leopard 1."
+ },
+ "obus-autopropulsado": {
+  "nombre": "Obús autopropulsado",
+  "resumen": "El M109 monta un obús de 155 mm en torre cerrada sobre cadenas: la artillería acompaña a las unidades acorazadas."
+ },
+ "carro-blindaje-compuesto": {
+  "nombre": "Carro con blindaje compuesto",
+  "resumen": "Leopard 2 y M1 Abrams llevan blindaje de capas cerámicas y metálicas, dirección de tiro digital y estabilización completa."
+ },
+ "mrap": {
+  "nombre": "Vehículo resistente a minas",
+  "resumen": "Casco en V que desvía la explosión de minas y artefactos improvisados; EE. UU. compra más de 20.000 para Irak y Afganistán."
+ },
+ "bombardeo-aereo": {
+  "nombre": "Primer bombardeo aéreo",
+  "resumen": "Giulio Gavotti lanza a mano cuatro granadas sobre un oasis libio desde un monoplano Etrich Taube."
+ },
+ "bombardero-cuatrimotor": {
+  "nombre": "Bombardero cuatrimotor",
+  "resumen": "El Ilia Muromets de Sikorsky, nacido como avión de pasajeros, es el primer bombardero pesado."
+ },
+ "avion-torpedero": {
+  "nombre": "Avión torpedero",
+  "resumen": "Un hidroavión británico Short 184 hunde un buque turco con un torpedo lanzado desde el aire en los Dardanelos."
+ },
+ "bombardero-picado": {
+  "nombre": "Bombardero en picado",
+  "resumen": "El Junkers Ju 87 lanza la bomba al final de un picado casi vertical con frenos de aire: precisión sin miras complejas."
+ },
+ "avion-asalto-blindado": {
+  "nombre": "Avión de asalto blindado",
+  "resumen": "El Il-2 Shturmovik, con la cabina y el motor dentro de una bañera blindada, es el avión militar más fabricado de la historia."
+ },
+ "caza-nocturno": {
+  "nombre": "Caza nocturno con radar",
+  "resumen": "El Bristol Beaufighter lleva un radar de interceptación que permite derribar bombarderos de noche."
+ },
+ "avion-alerta-temprana": {
+  "nombre": "Avión de alerta temprana",
+  "resumen": "El TBM-3W lleva un radar en una góndola bajo el fuselaje para detectar aviones kamikaze más allá del horizonte del buque."
+ },
+ "caza-polivalente-phantom": {
+  "nombre": "Cazabombardero polivalente",
+  "resumen": "El F-4 Phantom II, armado solo con misiles en sus primeras versiones, hace interceptación, ataque y reconocimiento."
+ },
+ "helicoptero-antisubmarino": {
+  "nombre": "Helicóptero antisubmarino",
+  "resumen": "El Sea King lleva sonar calable, torpedos y turbinas; puede buscar submarinos de forma autónoma desde un buque."
+ },
+ "awacs": {
+  "nombre": "Avión de alerta y control",
+  "resumen": "El E-3 Sentry, con su radar en un plato giratorio sobre el fuselaje, vigila cientos de kilómetros y dirige a los cazas."
+ },
+ "avion-apoyo-cercano": {
+  "nombre": "Avión de apoyo cercano",
+  "resumen": "El A-10 Thunderbolt II se construye alrededor de un cañón de 30 mm contra carros, con la cabina en una bañera de titanio."
+ },
+ "tratado-naval-washington": {
+  "nombre": "Tratado naval de Washington",
+  "resumen": "EE. UU., Reino Unido, Japón, Francia e Italia limitan sus acorazados en la proporción 5:5:3 y fijan el tamaño máximo de los cruceros."
+ }
+}

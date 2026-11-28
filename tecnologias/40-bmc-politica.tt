@@ -27,7 +27,7 @@ bmc-pol-propaganda-g5 | ~1978 | I | Sondeo de opinión pública | bmc-pol-propag
 bmc-pol-propaganda-g6 | ~2000 | I | Comunicación política segmentada | bmc-pol-propaganda-g5, bmc-soc-medios-g4 | Comunicación política segmentada por grupos de votantes. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-propaganda-g7 | ~2020 | I | Comunicación política automatizada | bmc-pol-propaganda-g6, bmc-soc-medios-g5, redes-sociales | Comunicación política automatizada. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ pol-partidos | Partidos y representación
-bmc-pol-partidos-g0 | ~1900 | I | Notables y clientelas | rotativa | Política de notables y clientelas locales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-partidos-g0 | ~1900 | I | Notables y clientelas | partido-masas | Política de notables y clientelas locales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-partidos-g1 | ~1918 | I | Partido de masas | bmc-pol-partidos-g0, bmc-pol-administracion-g0 | Partidos de masas con afiliados y prensa propia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-partidos-g2 | ~1935 | I | Partido único | bmc-pol-partidos-g1, bmc-pol-administracion-g1 | Régimen de partido único. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-partidos-g3 | ~1950 | I | Sistema de partidos estable | bmc-pol-partidos-g2, bmc-pol-administracion-g2 | Sistema de partidos estable. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -35,7 +35,7 @@ bmc-pol-partidos-g4 | ~1970 | I | Representación proporcional consolidada | bmc
 bmc-pol-partidos-g5 | ~1990 | I | Financiación regulada de partidos | bmc-pol-partidos-g4, bmc-pol-administracion-g4 | Financiación pública y regulada de partidos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-partidos-g6 | ~2015 | I | Participación digital | bmc-pol-partidos-g5, bmc-pol-administracion-g6 | Participación política por medios digitales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ pol-orden | Control interno y orden público
-bmc-pol-orden-g0 | ~1900 | I | Policía gubernativa | bmc-pol-administracion-g0, telefono | Policía gubernativa al servicio del gobierno. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-orden-g0 | ~1900 | I | Policía gubernativa | bmc-pol-administracion-g0, identificacion-criminal | Policía gubernativa al servicio del gobierno. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-orden-g1 | ~1917 | I | Orden público de emergencia | bmc-pol-orden-g0, bmc-pol-administracion-g0, radio-voz | Medidas de orden público de emergencia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-orden-g2 | ~1936 | I | Policía política | bmc-pol-orden-g1, bmc-pol-administracion-g1 | Policía política que persigue a la oposición. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-orden-g3 | ~1950 | I | Orden público de posguerra | bmc-pol-orden-g2, bmc-pol-administracion-g2 | Reorganización del orden público tras la guerra. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -44,7 +44,7 @@ bmc-pol-orden-g5 | ~1990 | I | Gestión de concentraciones masivas | bmc-pol-ord
 bmc-pol-orden-g6 | ~2008 | I | Orden público con medios técnicos | bmc-pol-orden-g5, bmc-pol-administracion-g6 | Orden público con cámaras y medios técnicos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-orden-g7 | ~2026 | I | Gestión de crisis internas | bmc-pol-orden-g6, bmc-pol-administracion-g7 | Gestión de crisis internas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ pol-diplomacia | Diplomacia pública e influencia exterior
-bmc-pol-diplomacia-g0 | ~1900 | I | Legaciones y cancillerías | telegrafo-electrico | Legaciones y cancillerías tradicionales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-diplomacia-g0 | ~1900 | I | Legaciones y cancillerías | conferencia-haya | Legaciones y cancillerías tradicionales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-diplomacia-g1 | ~1925 | I | Servicio exterior profesional | bmc-pol-diplomacia-g0, bmc-pol-administracion-g1, bmc-soc-informacion-g0, radiodifusion | Servicio exterior profesional por oposición. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-diplomacia-g2 | ~1948 | I | Diplomacia cultural | bmc-pol-diplomacia-g1, bmc-pol-administracion-g2, bmc-soc-informacion-g1 | Diplomacia cultural: institutos y becas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-pol-diplomacia-g3 | ~1968 | I | Diplomacia pública | bmc-pol-diplomacia-g2, bmc-pol-administracion-g3, bmc-soc-informacion-g2 | Diplomacia dirigida a la opinión pública extranjera. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -121,7 +121,7 @@ bmc-act-operaciones-digitales | ~2003 | S | Autorizar operaciones digitales encu
 bmc-act-vigilancia-masiva | ~2008 | S | Implantar la vigilancia masiva | bmc-inf-datos-g4 | Implantar la vigilancia masiva de las comunicaciones. |
 bmc-act-influencia-redes | ~2010 | S | Operación de influencia en red | bmc-soc-informacion-g4 | Lanzar operaciones de influencia en redes sociales. |
 @@ soc-servicios | Servicios sociales
-bmc-soc-servicios-g0 | ~1905 | I | Seguro obrero | cooperativa | Seguros obligatorios de accidente y enfermedad para obreros. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-servicios-g0 | ~1905 | I | Seguro obrero | seguro-enfermedad | Seguros obligatorios de accidente y enfermedad para obreros. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-servicios-g1 | ~1935 | I | Pensiones públicas | bmc-soc-servicios-g0, bmc-eco-fiscalidad-g1 | Pensiones públicas de jubilación como la Social Security estadounidense (1935). Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-servicios-g2 | ~1948 | I | Estado de bienestar | bmc-soc-servicios-g1, bmc-eco-fiscalidad-g1 | Estado de bienestar: sanidad, pensiones y desempleo para todos, según el informe Beveridge. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-servicios-g3 | ~1970 | I | Servicios universales | bmc-soc-servicios-g2, bmc-eco-fiscalidad-g2, computador-transistores | Servicios públicos universales de educación, sanidad y protección social. Fecha orientativa; línea tomada de Blue Marble Crisis. |
@@ -134,7 +134,7 @@ bmc-soc-informacion-g2 | ~1950 | I | Guerra psicológica | bmc-soc-informacion-g
 bmc-soc-informacion-g4 | ~2010 | I | Influencia en redes | bmc-pol-diplomacia-g3, bmc-soc-medios-g4, redes-sociales | Operaciones de influencia en redes sociales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-informacion-g5 | ~2022 | I | Influencia automatizada | bmc-soc-informacion-g4, bmc-soc-medios-g5 | Influencia automatizada con cuentas falsas e inteligencia artificial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ soc-derechos | Derechos civiles
-bmc-soc-derechos-g0 | ~1918 | I | Sufragio ampliado | bmc-soc-educacion-g0, imprenta | Sufragio universal masculino y extensión del voto a las mujeres tras la Primera Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-derechos-g0 | ~1918 | I | Sufragio ampliado | bmc-soc-educacion-g0, sufragio-femenino | Sufragio universal masculino y extensión del voto a las mujeres tras la Primera Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-derechos-g1 | ~1936 | I | Derechos laborales | bmc-soc-derechos-g0, bmc-soc-educacion-g1, radiodifusion | Reconocimiento de sindicatos, jornada y negociación colectiva. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-derechos-g2 | ~1960 | I | Igualdad ante la ley | bmc-soc-derechos-g1, bmc-soc-educacion-g3 | Igualdad formal ante la ley y fin de la segregación legal. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 bmc-soc-derechos-g3 | ~1975 | I | Derechos de minorías | bmc-soc-derechos-g2, bmc-soc-educacion-g3, internet | Protección legal de minorías étnicas, religiosas y sexuales. Fecha orientativa; línea tomada de Blue Marble Crisis. |

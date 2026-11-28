@@ -1,0 +1,158 @@
+{
+ "actas-navegacion": {
+  "nombre": "Actas de Navegación",
+  "resumen": "Inglaterra reserva su comercio colonial a buques ingleses: el mercantilismo convertido en ley y causa de tres guerras con Holanda."
+ },
+ "zollverein": {
+  "nombre": "Unión aduanera",
+  "resumen": "18 Estados alemanes suprimen las aduanas interiores y fijan un arancel común: base económica de la unificación alemana."
+ },
+ "cobden-chevalier": {
+  "nombre": "Tratado de libre comercio",
+  "resumen": "El tratado franco-británico rebaja aranceles e introduce la cláusula de nación más favorecida, que extiende el librecambio por Europa."
+ },
+ "bolsa-amberes": {
+  "nombre": "Bolsa de Amberes",
+  "resumen": "Primer edificio construido como bolsa, donde mercaderes de toda Europa negocian letras, deuda y mercancías a diario."
+ },
+ "bolsa-londres": {
+  "nombre": "Bolsa de Londres",
+  "resumen": "Los corredores de los cafés de Londres se constituyen en una bolsa con reglas y socios; Wall Street se organiza en 1792 bajo un sicomoro."
+ },
+ "manufacturas-reales": {
+  "nombre": "Manufacturas reales",
+  "resumen": "Colbert crea y protege manufacturas de tapices, espejos y paños con monopolios, subvenciones y aranceles; España funda las suyas en el siglo XVIII."
+ },
+ "informe-manufacturas": {
+  "nombre": "Informe sobre las manufacturas",
+  "resumen": "Hamilton defiende proteger la industria naciente de EE. UU. con aranceles y primas."
+ },
+ "sistema-nacional-list": {
+  "nombre": "Sistema nacional de economía política",
+  "resumen": "List sostiene que un país debe proteger su industria hasta que pueda competir: inspira a Alemania, EE. UU. y Japón."
+ },
+ "arancel-proteccionista": {
+  "nombre": "Arancel proteccionista",
+  "resumen": "Bismarck protege el hierro y el cereal alemanes; le siguen el arancel McKinley (1890) y el francés de Méline (1892)."
+ },
+ "caminos-reales": {
+  "nombre": "Plan de caminos reales",
+  "resumen": "Carlos III ordena una red radial de carreteras desde Madrid; Francia crea antes su cuerpo de Puentes y Calzadas (1716)."
+ },
+ "ley-ferrocarriles": {
+  "nombre": "Ley de ferrocarriles",
+  "resumen": "Francia planifica una red radial desde París con vía del Estado y explotación privada; España aprueba su ley general en 1855."
+ },
+ "plan-freycinet": {
+  "nombre": "Plan Freycinet",
+  "resumen": "Francia invierte en miles de kilómetros de vías locales, canales y puertos para llegar a cada subprefectura."
+ },
+ "catastro-ensenada": {
+  "nombre": "Catastro de Ensenada",
+  "resumen": "Averiguación de todas las rentas de la Corona de Castilla para sustituir los tributos por una única contribución."
+ },
+ "presupuesto-publico": {
+  "nombre": "Cuentas públicas",
+  "resumen": "Necker publica el estado de las finanzas francesas; en el siglo XIX los parlamentos votan presupuestos anuales."
+ },
+ "impuesto-renta-pitt": {
+  "nombre": "Impuesto sobre la renta",
+  "resumen": "Pitt grava los ingresos para pagar la guerra contra Francia; Peel lo restablece de forma permanente en 1842."
+ },
+ "escuela-obligatoria": {
+  "nombre": "Escuela obligatoria",
+  "resumen": "Prusia obliga a escolarizar a niños de 5 a 13 años; Austria la sigue en 1774."
+ },
+ "ley-educacion": {
+  "nombre": "Ley de instrucción pública",
+  "resumen": "Ley Moyano (1857) en España, Education Act (1870) en Inglaterra y leyes Ferry (1882) en Francia: escuela primaria pública, gratuita y obligatoria."
+ },
+ "arsenal-venecia": {
+  "nombre": "Arsenal de Venecia",
+  "resumen": "Astillero del Estado con miles de trabajadores que arman galeras en cadena a lo largo de un canal; en 1574 se termina una en un día."
+ },
+ "sistema-fabril": {
+  "nombre": "Sistema fabril",
+  "resumen": "Arkwright reúne en Cromford cientos de obreros con horario y maquinaria movida por agua: nace la fábrica moderna."
+ },
+ "block-mills": {
+  "nombre": "Fábrica de motones de Portsmouth",
+  "resumen": "45 máquinas de Maudslay y Brunel fabrican en serie 130.000 motones al año para la Armada con 10 hombres en vez de 110."
+ },
+ "sistema-americano": {
+  "nombre": "Sistema americano de manufactura",
+  "resumen": "Arsenales como Springfield y fábricas como Colt producen armas con piezas intercambiables mediante máquinas especializadas y calibres."
+ },
+ "valetudinario": {
+  "nombre": "Hospital militar romano",
+  "resumen": "Edificios con salas en torno a un patio en los campamentos legionarios, con médicos y enfermeros militares."
+ },
+ "cirugia-campana-pirogov": {
+  "nombre": "Anestesia en campaña",
+  "resumen": "Pirogov opera con éter y escayola en Sebastopol y clasifica a los heridos según la urgencia."
+ },
+ "cirugia-antiseptica-guerra": {
+  "nombre": "Cirugía antiséptica de guerra",
+  "resumen": "En la guerra franco-prusiana se empiezan a usar vendajes antisépticos; la mortalidad de las amputaciones sigue rondando la mitad."
+ },
+ "ambulancias-volantes": {
+  "nombre": "Ambulancias volantes",
+  "resumen": "Larrey diseña carruajes ligeros con suspensión para recoger heridos en pleno combate y llevarlos a operar."
+ },
+ "tren-hospital": {
+  "nombre": "Tren hospital",
+  "resumen": "Vagones adaptados para trasladar heridos a la retaguardia en Italia (1859) y en la guerra de Secesión."
+ },
+ "sistema-letterman": {
+  "nombre": "Sistema de evacuación escalonada",
+  "resumen": "Letterman organiza un cuerpo de ambulancias, puestos de socorro, hospitales de campaña y hospitales generales en cadena."
+ },
+ "torniquete-tornillo": {
+  "nombre": "Torniquete de tornillo",
+  "resumen": "Petit inventa un torniquete con tornillo que comprime la arteria y permite operar sin desangrar al herido."
+ },
+ "triaje": {
+  "nombre": "Triaje",
+  "resumen": "Larrey atiende primero al herido más grave, sin distinguir rango ni nacionalidad."
+ },
+ "primeros-auxilios": {
+  "nombre": "Primeros auxilios",
+  "resumen": "Esmarch reparte a los soldados vendas triangulares y enseña a los civiles a socorrer heridos (Samaritanos, 1882)."
+ },
+ "higiene-militar": {
+  "nombre": "Higiene militar",
+  "resumen": "Pringle relaciona las fiebres de los ejércitos con letrinas, ventilación y agua; los ejércitos empiezan a cuidar sus campamentos."
+ },
+ "limon-armada": {
+  "nombre": "Zumo de limón en la Armada",
+  "resumen": "La Armada británica reparte zumo de limón a sus marineros y el escorbuto casi desaparece."
+ },
+ "invalidos": {
+  "nombre": "Hospital de inválidos",
+  "resumen": "Luis XIV funda los Inválidos de París para alojar a soldados heridos y veteranos; Londres abre el de Chelsea en 1682."
+ },
+ "nostalgia": {
+  "nombre": "Nostalgia",
+  "resumen": "Hofer da nombre a la tristeza mortal de los mercenarios suizos lejos de casa: la primera enfermedad del soldado descrita."
+ },
+ "corazon-soldado": {
+  "nombre": "Corazón de soldado",
+  "resumen": "Da Costa describe palpitaciones, agotamiento y ansiedad en veteranos de la guerra de Secesión."
+ },
+ "ley-salud-publica": {
+  "nombre": "Ley de salud pública",
+  "resumen": "El Reino Unido crea juntas de sanidad que pueden hacer alcantarillas y traer agua; Londres endurece las normas tras la «gran peste» de 1858."
+ },
+ "agencia-noticias": {
+  "nombre": "Agencia de noticias",
+  "resumen": "Havas vende noticias a los periódicos; Reuters (1851) y Associated Press (1846) se apoyan en el telégrafo."
+ },
+ "prensa-popular": {
+  "nombre": "Prensa barata",
+  "resumen": "El New York Sun se vende a un centavo con sucesos y anuncios: el periódico pasa a ser un producto de masas."
+ },
+ "ensanche": {
+  "nombre": "Ensanche planificado",
+  "resumen": "Haussmann reforma París (1853) con bulevares y alcantarillas; el Plan Cerdà ordena la expansión de Barcelona en manzanas con chaflán."
+ }
+}

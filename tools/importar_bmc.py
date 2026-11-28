@@ -139,7 +139,7 @@ FAMILY_TECH = {
  'doc_mar': 'dreadnought submarino-electrico portaaviones submarino-nuclear', 'doc_air': 'avion caza b-29 bomba-laser', 'doc_esp': 'satelite-espia gps',
  'doc_disuasion': 'bomba-termonuclear misil-intercontinental misil-submarino', 'doc_ciber': 'maquina-enigma internet', 'ele_optica': 'vidrio-optico prismaticos laser ccd',
  'ele_inteligencia': 'radiotelegrafia computador-transistores', 'inf_datos': 'tabuladora base-relacional mapreduce', 'inf_simulacion': 'computador-transistores sketchpad',
- 'tie_especiales': 'avion paracaidas radio-voz gps', 'tie_atgm': 'carga-hueca bazuca misil-anticarro', 'mar_logistica': 'barco-vapor buque-diesel contenedor',
+ 'tie_especiales': 'avion paracaidas radio-voz gps', 'tie_atgm': 'fusil-cerrojo bazuca misil-anticarro', 'mar_logistica': 'barco-vapor buque-diesel contenedor',
  'mar_patrulla': 'hidroavion radar sonar', 'air_bombardero': 'avion-metalico b-29 turborreactor avion-furtivo', 'air_caza': 'caza spitfire-merlin me-262 turbofan mandos-electricos',
  'air_hipersonico': 'x-15 motor-cohete-liquido', 'esp_lanzador': 'r7 saturno-v transbordador cohete-reutilizable', 'esp_logistica': 'acoplamiento-orbital capsula-comercial',
  'nuc_verificacion': 'sismografo tratado-prohibicion-parcial teledeteccion', 'bio_biotecnologia': 'penicilina-industrial adn-recombinante secuenciacion crispr celula-sintetica',
@@ -164,6 +164,23 @@ FAMILY_USE = {
  'inf_ciberdefensa': 'https-generalizado', 'mar_propulsion': 'superpetrolero', 'mar_casco': 'portacontenedores-celular', 'coh_solido': 'transbordador',
  'esp_reentrada': 'alunizaje capsula-comercial', 'med_investigacion': 'alphafold', 'eco_comercio': 'comercio-electronico'}
 
+
+# F1a.4 · Antecedente anterior a 1900 (tecnologias/41-46) del que arranca cada familia del juego.
+PRE1900 = {
+ 'doc_tie': 'mision-auftragstaktik', 'doc_mar': 'poder-naval-mahan jeune-ecole', 'doc_air': 'globos-sitio-paris', 'doc_montania': 'alpini',
+ 'doc_contrainsurgencia': 'small-wars', 'tie_logistica': 'ferrocarril-movilizacion', 'int_agentes': 'policia-fouche',
+ 'int_criptoanalisis': 'criptografia-militar-kerckhoffs', 'int_escucha': 'pinchazo-telegrafico', 'int_tapadera': 'salvoconducto',
+ 'int_fotografia': 'foto-aerea-globo palomas-fotografas', 'int_analisis': 'intelligence-branch', 'int_fuentes_abiertas': 'gacetas-extranjeras',
+ 'cin_cifrado': 'codigo-telegrafico', 'cin_personal': 'secreto-oficial', 'cin_deteccion': 'ojrana', 'cin_engano': 'canones-cuaqueros',
+ 'pol_administracion': 'funcion-publica-merito', 'pol_propaganda': 'oficina-prensa', 'pol_partidos': 'partido-masas',
+ 'pol_orden': 'identificacion-criminal', 'pol_diplomacia': 'conferencia-haya', 'soc_movilizacion': 'servicio-militar-obligatorio',
+ 'soc_servicios': 'seguro-enfermedad', 'soc_derechos': 'sufragio-femenino', 'soc_educacion': 'ley-educacion', 'soc_sanidad': 'ley-salud-publica',
+ 'soc_medios': 'agencia-noticias', 'soc_urbanismo': 'ensanche', 'eco_comercio': 'cobden-chevalier', 'eco_capital': 'bolsa-londres',
+ 'eco_industrial': 'arancel-proteccionista', 'eco_infraestructura': 'plan-freycinet', 'eco_fiscalidad': 'impuesto-renta-pitt',
+ 'ind_montaje': 'sistema-americano', 'med_cirugia': 'cirugia-antiseptica-guerra', 'med_evacuacion': 'sistema-letterman',
+ 'med_trauma': 'primeros-auxilios', 'med_epidemias': 'limon-armada', 'med_rehabilitacion': 'invalidos', 'med_psiquiatria': 'corazon-soldado',
+}
+for _f, _v in PRE1900.items(): FAMILY_TECH[_f] = (_v + ' ' + FAMILY_TECH.get(_f, '')).strip()
 
 def own_tree():
     year, reqs = {}, {}

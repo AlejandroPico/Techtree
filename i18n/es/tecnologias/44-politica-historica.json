@@ -1,0 +1,222 @@
+{
+ "burocracia-egipcia": {
+  "nombre": "Administración de escribas",
+  "resumen": "Egipto gobierna con un visir y miles de escribas que registran cosechas, impuestos y obras; los nomos son las primeras provincias administrativas."
+ },
+ "satrapias": {
+  "nombre": "Satrapías",
+  "resumen": "Darío I divide el Imperio persa en unas 20 provincias con un sátrapa, un tributo fijo, un recaudador y un jefe militar separados."
+ },
+ "provincias-romanas": {
+  "nombre": "Provincias romanas",
+  "resumen": "Roma gobierna Sicilia y Cerdeña con un magistrado anual; el sistema se extiende a todo el imperio con gobernadores, procuradores y censos."
+ },
+ "burocracia-qin": {
+  "nombre": "Burocracia imperial china",
+  "resumen": "Qin Shi Huang sustituye a los señores feudales por 36 comandancias con funcionarios nombrados y unifica escritura, pesas, medidas y moneda."
+ },
+ "missi-dominici": {
+  "nombre": "Enviados del señor",
+  "resumen": "Carlomagno envía parejas de un conde y un obispo a inspectar los condados y transmitir las capitulares."
+ },
+ "polisinodia": {
+  "nombre": "Sistema de consejos",
+  "resumen": "Los Reyes Católicos reorganizan el Consejo de Castilla con letrados; la monarquía hispánica gobierna con consejos temáticos y territoriales."
+ },
+ "intendentes": {
+  "nombre": "Intendentes",
+  "resumen": "Richelieu envía intendentes de justicia, policía y finanzas, revocables a voluntad, que sustituyen a los oficiales hereditarios en las provincias."
+ },
+ "cameralismo": {
+  "nombre": "Cameralismo",
+  "resumen": "Prusia crea cátedras de ciencias de gobierno en Halle y Fráncfort del Óder para formar funcionarios en economía, policía y finanzas."
+ },
+ "estadistica-oficial": {
+  "nombre": "Censo moderno y estadística oficial",
+  "resumen": "Censos periódicos por persona (EE. UU. 1790, Reino Unido y Francia 1801) y oficinas estadísticas permanentes."
+ },
+ "prefecturas": {
+  "nombre": "Prefecturas",
+  "resumen": "Napoleón pone al frente de cada departamento un prefecto nombrado por París: el modelo de administración centralizada que imitan medio mundo."
+ },
+ "funcion-publica-merito": {
+  "nombre": "Función pública por mérito",
+  "resumen": "El informe Northcote-Trevelyan propone ingresar en la administración británica por examen y no por patronazgo; EE. UU. lo adopta en 1883."
+ },
+ "behistun": {
+  "nombre": "Inscripción de Behistún",
+  "resumen": "Darío I graba en un acantilado, en tres lenguas, su versión de cómo llegó al trono; se envían copias a todo el imperio."
+ },
+ "res-gestae": {
+  "nombre": "Res gestae",
+  "resumen": "Autobiografía de Augusto grabada en bronce ante su mausoleo y copiada en templos de las provincias."
+ },
+ "panfletos-reforma": {
+  "nombre": "Panfletos impresos",
+  "resumen": "Lutero y sus adversarios imprimen cientos de miles de panfletos y grabados satíricos: la primera guerra de propaganda de masas."
+ },
+ "propaganda-fide": {
+  "nombre": "Congregación para la Propagación de la Fe",
+  "resumen": "El Papado crea un organismo para difundir el catolicismo; de su nombre viene la palabra «propaganda»."
+ },
+ "gaceta-oficial": {
+  "nombre": "Gaceta oficial",
+  "resumen": "La Gazette de Renaudot, protegida por Richelieu, publica las noticias que interesan a la Corona; la Gaceta de Madrid nace en 1661."
+ },
+ "oficina-prensa": {
+  "nombre": "Oficina de prensa del gobierno",
+  "resumen": "Prusia crea una oficina literaria que inspira artículos en la prensa; Bismarck financia periódicos afines con fondos secretos."
+ },
+ "republica-romana": {
+  "nombre": "República romana",
+  "resumen": "Magistrados electivos anuales, colegiados, con un Senado y asambleas: el modelo de gobierno mixto que admirarán los modernos."
+ },
+ "democracia-ateniense": {
+  "nombre": "Democracia ateniense",
+  "resumen": "Clístenes da a la asamblea de ciudadanos el poder de decidir, con cargos por sorteo y ostracismo."
+ },
+ "althing": {
+  "nombre": "Althing",
+  "resumen": "Asamblea anual de los hombres libres de Islandia: legisla y juzga; considerada el parlamento más antiguo que sigue existiendo."
+ },
+ "cortes-leon": {
+  "nombre": "Cortes de León",
+  "resumen": "Alfonso IX convoca a nobles, clero y representantes de las ciudades: el primer parlamento europeo con el tercer estado."
+ },
+ "carta-magna": {
+  "nombre": "Carta Magna",
+  "resumen": "Los barones ingleses obligan a Juan sin Tierra a aceptar que el rey está sometido a la ley y no puede imponer tributos sin consejo."
+ },
+ "parlamento-ingles": {
+  "nombre": "Parlamento modelo",
+  "resumen": "Eduardo I convoca dos caballeros por condado y dos burgueses por ciudad junto a la nobleza y el clero."
+ },
+ "partidos-whig-tory": {
+  "nombre": "Primeros partidos",
+  "resumen": "La crisis de exclusión divide a los parlamentarios ingleses en whigs y tories: facciones permanentes con prensa y clubes propios."
+ },
+ "bill-of-rights": {
+  "nombre": "Declaración de derechos inglesa",
+  "resumen": "Tras la Revolución Gloriosa el Parlamento fija sus elecciones libres, su control de impuestos y del ejército permanente."
+ },
+ "constitucion-escrita": {
+  "nombre": "Constitución escrita",
+  "resumen": "La Constitución de EE. UU. separa poderes, crea una república federal y prevé su reforma; la siguen Polonia y Francia (1791) y Cádiz (1812)."
+ },
+ "sufragio-masculino": {
+  "nombre": "Sufragio universal masculino",
+  "resumen": "La Segunda República francesa da el voto a todos los hombres adultos: de 250.000 a 9 millones de electores."
+ },
+ "voto-secreto": {
+  "nombre": "Voto secreto",
+  "resumen": "Victoria (Australia) introduce papeletas impresas por el Estado y cabinas: el «voto australiano» acaba con la compra y la coacción del voto."
+ },
+ "partido-masas": {
+  "nombre": "Partido de masas",
+  "resumen": "El Partido Socialdemócrata alemán se organiza con afiliados que pagan cuota, sindicatos, prensa y escuelas propias."
+ },
+ "vigiles": {
+  "nombre": "Vigiles",
+  "resumen": "Augusto crea en Roma 7 cohortes de libertos que apagan incendios y patrullan de noche."
+ },
+ "santa-hermandad": {
+  "nombre": "Santa Hermandad",
+  "resumen": "Milicia de los Reyes Católicos pagada por los concejos para perseguir el bandolerismo en los caminos de Castilla."
+ },
+ "teniente-policia": {
+  "nombre": "Teniente general de policía",
+  "resumen": "Luis XIV crea en París un magistrado que dirige comisarios, inspectores y alumbrado: la primera policía urbana moderna."
+ },
+ "bow-street": {
+  "nombre": "Bow Street Runners",
+  "resumen": "Henry Fielding organiza en Londres una pequeña fuerza de agentes pagados que persiguen delincuentes por encargo del juez."
+ },
+ "policia-metropolitana": {
+  "nombre": "Policía metropolitana",
+  "resumen": "Peel crea en Londres una policía uniformada, profesional y civil que patrulla a pie; los «bobbies» se copian en todo el mundo."
+ },
+ "guardia-civil": {
+  "nombre": "Guardia Civil",
+  "resumen": "Cuerpo militar de seguridad pública que vigila el campo y los caminos de España desde casas cuartel."
+ },
+ "identificacion-criminal": {
+  "nombre": "Identificación de delincuentes",
+  "resumen": "Bertillon mide y fotografía a los detenidos; Vucetich (1891) y Henry (1897) clasifican huellas dactilares, que acaban sustituyéndolo."
+ },
+ "cartas-amarna": {
+  "nombre": "Cartas de Amarna",
+  "resumen": "Correspondencia en acadio entre el faraón y los reyes de Babilonia, Mitanni, Hatti y Chipre: la primera red diplomática internacional."
+ },
+ "tratado-qadesh": {
+  "nombre": "Tratado de Qadesh",
+  "resumen": "Ramsés II y Hattusili III firman el primer tratado de paz conocido, con alianza mutua y extradición."
+ },
+ "embajada-permanente": {
+  "nombre": "Embajada permanente",
+  "resumen": "Milán, Florencia y Venecia mantienen embajadores residentes unos en otros; en el siglo XVI se extienden por Europa."
+ },
+ "westfalia": {
+  "nombre": "Paz de Westfalia",
+  "resumen": "Congresos de Münster y Osnabrück: los Estados soberanos e iguales negocian la paz en un sistema de equilibrio."
+ },
+ "congreso-viena": {
+  "nombre": "Congreso de Viena",
+  "resumen": "Reorganiza Europa tras Napoleón, fija el rango de los diplomáticos y abre el Concierto europeo de congresos periódicos."
+ },
+ "convencion-ginebra": {
+  "nombre": "Convención de Ginebra",
+  "resumen": "Doce Estados acuerdan proteger a los heridos en campaña y al personal sanitario bajo el emblema de la cruz roja."
+ },
+ "conferencia-haya": {
+  "nombre": "Conferencia de La Haya",
+  "resumen": "26 Estados codifican leyes de la guerra y crean el Tribunal Permanente de Arbitraje."
+ },
+ "levas-feudales": {
+  "nombre": "Levas feudales",
+  "resumen": "Los vasallos deben a su señor un servicio armado de unos 40 días al año; los campesinos acuden a las milicias locales en caso de invasión."
+ },
+ "levee-masse": {
+  "nombre": "Leva en masa",
+  "resumen": "La Convención declara a todos los franceses en requisición permanente: más de un millón de hombres en armas."
+ },
+ "landwehr": {
+  "nombre": "Landwehr",
+  "resumen": "Prusia arma una milicia territorial de todos los hombres que no sirven en el ejército regular."
+ },
+ "servicio-militar-obligatorio": {
+  "nombre": "Servicio militar obligatorio",
+  "resumen": "La ley de Boyen obliga a todos los prusianos a servir en el ejército y luego en la reserva; tras 1870 lo copian Francia (1872), Japón (1873) y Rusia (1874)."
+ },
+ "ley-pobres": {
+  "nombre": "Ley de pobres",
+  "resumen": "Cada parroquia inglesa debe mantener a sus pobres con un impuesto local; sustituida por la workhouse en 1834."
+ },
+ "montepio": {
+  "nombre": "Montepío",
+  "resumen": "Cajas de pensiones para viudas y huérfanos de militares y funcionarios (Montepío Militar español, 1761)."
+ },
+ "socorros-mutuos": {
+  "nombre": "Sociedades de socorros mutuos",
+  "resumen": "Los obreros cotizan a cajas propias que les pagan en caso de enfermedad o entierro; el Reino Unido las regula en 1793."
+ },
+ "seguro-enfermedad": {
+  "nombre": "Seguro obligatorio de enfermedad",
+  "resumen": "Bismarck crea el seguro de enfermedad (1883), de accidentes (1884) y de vejez e invalidez (1889): el primer sistema de seguridad social."
+ },
+ "habeas-corpus": {
+  "nombre": "Hábeas corpus",
+  "resumen": "Ley inglesa que obliga a presentar a todo detenido ante un juez para que decida si su detención es legal."
+ },
+ "declaracion-derechos": {
+  "nombre": "Declaración de los derechos del hombre",
+  "resumen": "La Asamblea francesa proclama libertad, igualdad ante la ley y soberanía nacional; EE. UU. añade su carta de derechos en 1791."
+ },
+ "abolicion-esclavitud": {
+  "nombre": "Abolición de la esclavitud",
+  "resumen": "El Reino Unido abole la esclavitud en sus colonias; EE. UU. en 1865 tras la guerra de Secesión y Brasil, último en América, en 1888."
+ },
+ "sufragio-femenino": {
+  "nombre": "Sufragio femenino",
+  "resumen": "Nueva Zelanda es el primer Estado que da el voto a las mujeres en elecciones nacionales."
+ }
+}
