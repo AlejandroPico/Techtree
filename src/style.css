@@ -11,6 +11,13 @@ button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{o
 .tree canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 #gl{touch-action:none;cursor:grab}#gl.dragging{cursor:grabbing}#gl.pointing{cursor:pointer}
 #labels{pointer-events:none}
+#alt{touch-action:none;cursor:default;z-index:1}#alt.pannable{cursor:grab}#alt.dragging{cursor:grabbing}#alt.pointing{cursor:pointer}
+.views-popover{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:6px;width:min(400px,calc(100vw - 32px))}
+.views-popover button{display:flex;align-items:center;gap:9px;min-height:36px;padding:6px 9px;border-radius:2px;text-align:left;font-size:12px;color:var(--text)}
+.views-popover button svg{width:16px;height:16px;flex:none;color:var(--muted)}
+.views-popover button:hover{background:color-mix(in srgb,var(--gold) 8%,transparent)}
+.views-popover button[aria-pressed=true],.views-popover button[aria-pressed=true] svg{color:var(--gold)}.views-popover button[aria-pressed=true]{background:color-mix(in srgb,var(--gold) 11%,transparent)}
+@media (max-width:460px){.views-popover{grid-template-columns:1fr;width:min(260px,calc(100vw - 32px))}}
 .icon-button{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:2px}
 .icon-button svg{width:18px;height:18px}
 .toolbar{position:absolute;top:max(16px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));display:flex;background:var(--panel);z-index:8;border:1px solid var(--line);border-radius:3px;backdrop-filter:blur(12px)}

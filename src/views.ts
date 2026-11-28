@@ -1,0 +1,454 @@
+import type { Tree } from './model';
+import { type Layout, CARD_H } from './layout';
+import { periods, NOW } from './periods';
+import { t, num, formatYear } from './i18n';
+
+/**
+ * Visualizaciones alternativas del árbol. El cronograma (WebGL) sigue en main.ts; aquí viven las demás,
+ * dibujadas en un lienzo 2D propio que se superpone cuando están activas.
+ */
+export const VIEWS = [
+  { id: 'cronograma', icon: 'chart-gantt' }, { id: 'radial', icon: 'orbit' }, { id: 'cadena', icon: 'workflow' },
+  { id: 'flujo', icon: 'chart-area' }, { id: 'mapa', icon: 'chart-pie' }, { id: 'matriz', icon: 'grid-3x3' },
+] as const;
+export type ViewId = typeof VIEWS[number]['id'];
+export const isView = (v: string | null): v is ViewId => VIEWS.some(x => x.id === v);
+
+export interface Host {
+  tree: Tree; layout: Layout;
+  visible(i: number): boolean; selected(): number; highlight(): Set<number> | null; showLinks(): boolean;
+  /** abre la ficha del avance sin cambiar de vista */ select(i: number): void;
+  /** vuelve al cronograma centrado en un avance, un subámbito o un ámbito (con una fecha opcional) */
+  openTimeline(target: { node?: number; sub?: number; domain?: number; year?: number }): void;
+}
+interface Colors { text: string; muted: string; gold: string; background: string; panel: string; line: string; light: boolean }
+type Hit = { kind: 'node'; i: number } | { kind: 'domain'; d: number; year?: number } | { kind: 'sub'; s: number } | { kind: 'cell'; a: number; b: number }
+  | { kind: 'button'; id: string } | { kind: 'center' } | null;
+interface View {
+  pannable: boolean; reset(): void; draw(c: CanvasRenderingContext2D, w: number, h: number): void;
+  pick(x: number, y: number): Hit; tip(hit: Hit): string[]; click(hit: Hit): void; focus?(i: number): void;
+}
+const FONT = '"DM Sans",system-ui,sans-serif';
+const alpha = (hex: string, a: number) => { const n = parseInt(hex.slice(1, 7), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
+const ellipsis = (c: CanvasRenderingContext2D, s: string, max: number) => { if (c.measureText(s).width <= max) return s; let lo = 0, hi = s.length; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (c.measureText(s.slice(0, m) + '…').width <= max) lo = m; else hi = m - 1; } return lo > 1 ? s.slice(0, lo) + '…' : ''; };
+
+/** Índice espacial de puntos en coordenadas del mundo: búsqueda del más cercano sin recorrerlos todos. */
+class Points {
+  private cells = new Map<number, number[]>();
+  constructor(public x: Float32Array, public y: Float32Array, private size: number) {
+    for (let i = 0; i < x.length; i++) { const k = this.key(Math.floor(x[i] / size), Math.floor(y[i] / size)); let a = this.cells.get(k); if (!a) this.cells.set(k, a = []); a.push(i); }
+  }
+  private key(cx: number, cy: number) { return (cx + 50000) * 100003 + cy + 50000; }
+  nearest(wx: number, wy: number, radius: number, ok: (i: number) => boolean) {
+    let best = -1, bd = radius * radius; const r = Math.ceil(radius / this.size), cx = Math.floor(wx / this.size), cy = Math.floor(wy / this.size);
+    for (let i = cx - r; i <= cx + r; i++) for (let j = cy - r; j <= cy + r; j++) for (const p of this.cells.get(this.key(i, j)) ?? []) {
+      const d = (this.x[p] - wx) ** 2 + (this.y[p] - wy) ** 2; if (d < bd && ok(p)) { bd = d; best = p; }
+    }
+    return best;
+  }
+}
+
+export class AltViews {
+  view: ViewId = 'cronograma';
+  private c: CanvasRenderingContext2D; private views: Partial<Record<ViewId, View>> = {};
+  private cam = { k: 1, x: 0, y: 0 }; private w = 0; private h = 0; private dpr = 1; private dirty = true;
+  private hover: Hit = null; private mouse = { x: -1, y: -1 }; private colors!: Colors;
+  constructor(private canvas: HTMLCanvasElement, private host: Host) {
+    this.c = canvas.getContext('2d')!; this.bind();
+    const loop = () => { if (this.dirty && this.view !== 'cronograma') { this.dirty = false; this.render(); } requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  }
+  invalidate() { this.dirty = true; }
+  resize(w: number, h: number, dpr: number) { this.w = w; this.h = h; this.dpr = dpr; this.canvas.width = Math.round(w * dpr); this.canvas.height = Math.round(h * dpr); this.invalidate(); }
+  set(view: ViewId) {
+    if (view === this.view) return; this.view = view; this.hover = null;
+    if (view !== 'cronograma') { this.current().reset(); this.canvas.classList.toggle('pannable', this.current().pannable); }
+    this.invalidate();
+  }
+  /** «Ver en el árbol» desde la ficha: cada vista centra el avance a su manera. */
+  focus(i: number) { const v = this.current(); if (v.focus) v.focus(i); this.invalidate(); }
+  private current(): View {
+    const id = this.view as Exclude<ViewId, 'cronograma'>;
+    return this.views[id] ??= ({ radial: () => this.radial(), cadena: () => this.cadena(), flujo: () => this.flujo(), mapa: () => this.mapa(), matriz: () => this.matriz() })[id]();
+  }
+  private readColors() {
+    const css = getComputedStyle(document.documentElement), v = (n: string) => css.getPropertyValue(n).trim();
+    this.colors = { text: v('--text'), muted: v('--muted'), gold: v('--gold'), background: v('--background'), panel: v('--panel'), line: v('--line'), light: document.documentElement.dataset.appearance === 'morning' };
+  }
+  private render() {
+    const c = this.c; this.readColors(); c.setTransform(this.dpr, 0, 0, this.dpr, 0, 0); c.clearRect(0, 0, this.w, this.h);
+    const v = this.current(); v.draw(c, this.w, this.h);
+    const lines = this.hover ? v.tip(this.hover) : [];
+    if (lines.length && this.mouse.x >= 0) this.tooltip(lines);
+  }
+  private tooltip(lines: string[]) {
+    const c = this.c, pad = 9, lh = 16; c.font = `12px ${FONT}`;
+    const w = Math.min(340, Math.max(...lines.map((l, k) => (k ? c.measureText(l).width : c.measureText(l).width * 1.08))) + pad * 2), h = lines.length * lh + pad * 2 - 2;
+    let x = this.mouse.x + 16, y = this.mouse.y + 14; if (x + w > this.w - 8) x = this.mouse.x - w - 12; if (y + h > this.h - 8) y = this.h - h - 8;
+    c.fillStyle = this.colors.panel; c.strokeStyle = this.colors.line; c.beginPath(); c.roundRect(x, y, w, h, 4); c.fill(); c.stroke();
+    c.textBaseline = 'top'; c.textAlign = 'left';
+    lines.forEach((l, k) => { c.fillStyle = k ? this.colors.muted : this.colors.text; c.font = k ? `11.5px ${FONT}` : `600 12.5px ${FONT}`; c.fillText(ellipsis(c, l, w - pad * 2), x + pad, y + pad + k * lh); });
+  }
+  // ───────── Cámara e interacción comunes ─────────
+  private toWorld(x: number, y: number) { return { x: (x - this.cam.x) / this.cam.k, y: (y - this.cam.y) / this.cam.k }; }
+  private zoom(px: number, py: number, f: number, min = .15, max = 40) {
+    const w = this.toWorld(px, py); this.cam.k = Math.max(min, Math.min(max, this.cam.k * f)); this.cam.x = px - w.x * this.cam.k; this.cam.y = py - w.y * this.cam.k; this.invalidate();
+  }
+  private center(wx: number, wy: number, k = this.cam.k) { this.cam.k = k; this.cam.x = this.w / 2 - wx * k; this.cam.y = this.h / 2 - wy * k; }
+  private bind() {
+    const cv = this.canvas, pointers = new Map<number, { x: number; y: number }>(); let moved = 0, pinch = 0, lastRight = 0;
+    cv.addEventListener('pointerdown', e => { if (e.button !== 0) return; cv.setPointerCapture(e.pointerId); pointers.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = 0; if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = Math.hypot(a.x - b.x, a.y - b.y); } });
+    cv.addEventListener('pointermove', e => {
+      this.mouse = { x: e.clientX, y: e.clientY }; const p = pointers.get(e.pointerId), v = this.current();
+      if (p && v.pannable) {
+        const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY; moved += Math.abs(dx) + Math.abs(dy);
+        if (pointers.size === 2) { const [a, b] = [...pointers.values()], d = Math.hypot(a.x - b.x, a.y - b.y); if (pinch) this.zoom((a.x + b.x) / 2, (a.y + b.y) / 2, d / pinch); pinch = d; }
+        else { cv.classList.add('dragging'); this.cam.x += dx; this.cam.y += dy; }
+        this.hover = null; this.invalidate(); return;
+      }
+      if (p) { moved += Math.abs(e.clientX - p.x) + Math.abs(e.clientY - p.y); p.x = e.clientX; p.y = e.clientY; }
+      const hit = v.pick(e.clientX, e.clientY); cv.classList.toggle('pointing', hit !== null);
+      if (JSON.stringify(hit) !== JSON.stringify(this.hover) || hit) { this.hover = hit; this.invalidate(); }
+    });
+    const end = (e: PointerEvent) => { if (!pointers.delete(e.pointerId)) return; cv.classList.remove('dragging'); if (moved < 5 && e.type === 'pointerup') { this.current().click(this.current().pick(e.clientX, e.clientY)); this.invalidate(); } };
+    cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+    cv.addEventListener('pointerleave', () => { this.hover = null; this.mouse = { x: -1, y: -1 }; this.invalidate(); });
+    cv.addEventListener('wheel', e => { e.preventDefault(); if (this.current().pannable) this.zoom(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0016))); }, { passive: false });
+    // Doble clic derecho: vuelve a la vista inicial, como en el cronograma.
+    cv.addEventListener('contextmenu', e => { e.preventDefault(); const now = performance.now(); if (now - lastRight < 450) { this.current().reset(); this.invalidate(); } lastRight = now; });
+    addEventListener('keydown', e => {
+      if (this.view === 'cronograma' || (e.target as HTMLElement).matches('input') || document.querySelector('dialog[open]') || !this.current().pannable) return;
+      const s = 90; if (e.key === '+' || e.key === '=') this.zoom(this.w / 2, this.h / 2, 1.3); else if (e.key === '-') this.zoom(this.w / 2, this.h / 2, 1 / 1.3);
+      else if (e.key === 'ArrowLeft') this.cam.x += s; else if (e.key === 'ArrowRight') this.cam.x -= s; else if (e.key === 'ArrowUp') this.cam.y += s; else if (e.key === 'ArrowDown') this.cam.y -= s; else return;
+      this.invalidate();
+    });
+  }
+  private nodeTip(i: number) {
+    const { tree } = this.host, n = tree.nodes[i];
+    return [n.name, `${formatYear(n.year, n.approx)} · ${t('k.' + n.kind)}`, `${tree.domains[n.domainIndex].name} › ${tree.subs[n.subIndex].name}`, `${t('requires')} ${n.req.length} · ${t('enables')} ${n.enables.length}`];
+  }
+  private hint(c: CanvasRenderingContext2D, text: string) {
+    c.font = `11.5px ${FONT}`; const s = ellipsis(c, text, this.w - 52), tw = c.measureText(s).width;
+    c.fillStyle = this.colors.panel; c.beginPath(); c.roundRect(10, this.h - 36, tw + 18, 26, 3); c.fill();
+    c.fillStyle = this.colors.muted; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(s, 19, this.h - 23);
+  }
+
+  // ───────── Vista radial: el cronograma enrollado. El tiempo crece hacia fuera; los ámbitos se reparten en sectores. ─────────
+  private radial(): View {
+    const { tree, layout } = this.host, N = tree.nodes.length, R = 1000, R0 = 70, GAP = .055, W = layout.xs[layout.xs.length - 1], H = layout.height;
+    const radius = (year: number) => R0 + layout.yearToX(year) / W * (R - R0), angle = (y: number) => -Math.PI / 2 + Math.PI * GAP + (y / H) * Math.PI * 2 * (1 - GAP);
+    const px = new Float32Array(N), py = new Float32Array(N);
+    for (const n of tree.nodes) { const r = R0 + layout.x[n.i] / W * (R - R0), a = angle(layout.y[n.i] + CARD_H / 2); px[n.i] = Math.cos(a) * r; py[n.i] = Math.sin(a) * r; }
+    const index = new Points(px, py, 14), edges: number[][] = tree.domains.map(() => []);
+    for (const n of tree.nodes) for (const r of n.req) edges[tree.nodes[r].domainIndex].push(r, n.i);
+    const rings = periods.filter(p => p.row === 1).map(p => ({ ...p, r0: radius(p.from), r1: radius(p.to === NOW ? tree.presentYear : p.to) }));
+    const pr = new Float32Array(N), pa = new Float32Array(N); for (let i = 0; i < N; i++) { pr[i] = Math.hypot(px[i], py[i]); pa[i] = Math.atan2(py[i], px[i]); }
+    /** Enlace curvado en coordenadas polares: sigue los anillos y se hunde hacia el centro cuanto más lejos están los sectores. */
+    const curve = (c: CanvasRenderingContext2D, a: number, b: number) => {
+      let d = pa[b] - pa[a]; if (d > Math.PI) d -= Math.PI * 2; else if (d < -Math.PI) d += Math.PI * 2;
+      const am = pa[a] + d / 2, rm = Math.min(pr[a], pr[b]) * (1 - .6 * Math.abs(d) / Math.PI);
+      c.moveTo(px[a], py[a]); c.quadraticCurveTo(Math.cos(am) * rm, Math.sin(am) * rm, px[b], py[b]);
+    };
+    return {
+      pannable: true,
+      reset: () => { this.center(0, 10, Math.min(this.w - 40, this.h - 60) / (2 * R + 720)); },
+      focus: i => { this.center(px[i], py[i], Math.max(this.cam.k, 2.5)); },
+      draw: (c, w, h) => {
+        const k = this.cam.k, col = this.colors, hi = this.host.highlight(), sel = this.host.selected();
+        c.save(); c.translate(this.cam.x, this.cam.y); c.scale(k, k);
+        // Anillos de periodos y sectores de ámbitos
+        rings.forEach((p, n) => { c.beginPath(); c.arc(0, 0, p.r1, 0, Math.PI * 2); c.arc(0, 0, p.r0, 0, Math.PI * 2, true); c.fillStyle = alpha(p.color, n % 2 ? .06 : .11); c.fill(); });
+        for (const b of layout.bands) {
+          const a0 = angle(b.y), a1 = angle(b.y + b.h), color = tree.domains[b.domain].color;
+          c.beginPath(); c.arc(0, 0, R + 6, a0, a1); c.arc(0, 0, R0, a1, a0, true); c.closePath(); c.fillStyle = alpha(color, .045); c.fill();
+          c.beginPath(); c.arc(0, 0, R + 4, a0 + .002, a1 - .002); c.lineWidth = 7; c.strokeStyle = alpha(color, .85); c.stroke();
+        }
+        c.lineWidth = 1 / k; c.strokeStyle = alpha(col.muted, .25);
+        for (const p of periods.filter(q => q.row === 0)) { c.beginPath(); c.arc(0, 0, radius(p.from), 0, Math.PI * 2); c.stroke(); }
+        // Enlaces
+        if (this.host.showLinks()) {
+          c.lineWidth = Math.max(.35, .7 / Math.sqrt(k)) / k * 1.4;
+          edges.forEach((list, d) => {
+            c.beginPath(); for (let e = 0; e < list.length; e += 2) if (this.host.visible(list[e]) && this.host.visible(list[e + 1])) curve(c, list[e], list[e + 1]);
+            c.strokeStyle = alpha(tree.domains[d].color, hi ? .04 : Math.min(.3, .09 + .03 * k)); c.stroke();
+          });
+        }
+        if (hi && sel >= 0) {
+          c.lineWidth = 1.6 / k; c.beginPath(); for (const i of hi) if (i !== sel && !tree.nodes[sel].enables.includes(i)) for (const r of tree.nodes[i].req) if (hi.has(r)) curve(c, r, i);
+          for (const r of tree.nodes[sel].req) curve(c, r, sel); c.strokeStyle = col.gold; c.globalAlpha = .75; c.stroke();
+          c.beginPath(); for (const d of tree.nodes[sel].enables) curve(c, sel, d); c.strokeStyle = col.text; c.stroke(); c.globalAlpha = 1;
+        }
+        // Avances
+        const s = Math.max(1.8, 3 * Math.sqrt(k)) / k, inv = 1 / k;
+        const x0 = -this.cam.x * inv - 10, y0 = -this.cam.y * inv - 10, x1 = (w - this.cam.x) * inv + 10, y1 = (h - this.cam.y) * inv + 10;
+        const byDomain: number[][] = tree.domains.map(() => []);
+        for (let i = 0; i < N; i++) if (px[i] > x0 && px[i] < x1 && py[i] > y0 && py[i] < y1 && this.host.visible(i)) byDomain[tree.nodes[i].domainIndex].push(i);
+        byDomain.forEach((list, d) => {
+          c.fillStyle = tree.domains[d].color; c.globalAlpha = hi ? .22 : 1; c.beginPath();
+          for (const i of list) c.rect(px[i] - s / 2, py[i] - s / 2, s, s); c.fill();
+        });
+        c.globalAlpha = 1;
+        if (hi) for (const i of hi) { if (!this.host.visible(i)) continue; c.fillStyle = tree.domains[tree.nodes[i].domainIndex].color; c.fillRect(px[i] - s * .75, py[i] - s * .75, s * 1.5, s * 1.5); }
+        if (sel >= 0) { c.beginPath(); c.arc(px[sel], py[sel], 6 * inv, 0, Math.PI * 2); c.lineWidth = 2 * inv; c.strokeStyle = col.gold; c.stroke(); }
+        const hov = this.hover?.kind === 'node' ? this.hover.i : -1;
+        if (hov >= 0) { c.beginPath(); c.arc(px[hov], py[hov], 5 * inv, 0, Math.PI * 2); c.lineWidth = 1.5 * inv; c.strokeStyle = col.text; c.stroke(); }
+        c.restore();
+        // Rótulos en pantalla (tamaño constante)
+        const sp = (x: number, y: number) => [x * k + this.cam.x, y * k + this.cam.y];
+        c.textBaseline = 'middle';
+        // Periodos, escritos en el hueco superior
+        c.font = `500 10px ${FONT}`; c.textAlign = 'center';
+        for (const p of rings) { const th = (p.r1 - p.r0) * k; if (th < 12) continue; const [x, y] = sp(0, -(p.r0 + p.r1) / 2); c.fillStyle = col.muted; c.fillText(ellipsis(c, p.name, Math.max(60, R * k * Math.PI * GAP * 1.6)), x, y); }
+        // Ámbitos alrededor
+        c.font = `600 10.5px ${FONT}`;
+        for (const b of layout.bands) {
+          const a = angle(b.y + b.h / 2), arc = (angle(b.y + b.h) - angle(b.y)) * (R + 30) * k, name = tree.domains[b.domain].name.toUpperCase();
+          if (arc < 18) continue; const [x, y] = sp(Math.cos(a) * (R + 22), Math.sin(a) * (R + 22));
+          c.save(); c.translate(x, y); let rot = a; const flip = Math.cos(a) < 0; if (flip) rot += Math.PI; c.rotate(rot);
+          c.textAlign = flip ? 'right' : 'left'; c.fillStyle = col.text; c.fillText(ellipsis(c, name, 170), 0, 0); c.restore();
+        }
+        // Nombres de los avances al acercarse
+        if (k > .95) {
+          c.font = `${Math.min(13, 9 + k)}px ${FONT}`; const taken = new Set<number>(); let drawn = 0;
+          const list = (hi ? [...hi] : byDomain.flat()).sort((a, b) => tree.nodes[b].enables.length - tree.nodes[a].enables.length);
+          for (const i of list) {
+            if (drawn > 700) break; const [x, y] = sp(px[i], py[i]); if (x < -50 || x > w + 50 || y < 0 || y > h) continue;
+            const right = px[i] >= 0, label = ellipsis(c, tree.nodes[i].name, 150), tw = c.measureText(label).width + 8, lx = right ? x + 4 : x - 4 - tw;
+            const cells: number[] = []; let free = true;
+            for (let cx = Math.floor(lx / 24); cx <= Math.floor((lx + tw) / 24) && free; cx++) for (let cy = Math.floor((y - 7) / 8); cy <= Math.floor((y + 7) / 8); cy++) { const key = cx * 100000 + cy; if (taken.has(key)) { free = false; break; } cells.push(key); }
+            if (!free) continue; for (const key of cells) taken.add(key); drawn++;
+            c.textAlign = right ? 'left' : 'right';
+            c.fillStyle = col.background; c.globalAlpha = .7; c.fillRect(lx + 2, y - 7, tw - 4, 14); c.globalAlpha = 1;
+            c.fillStyle = hi && !hi.has(i) ? col.muted : col.text; c.fillText(label, right ? x + 6 : x - 6, y);
+          }
+        }
+        // Centro y borde: principio y presente
+        c.font = `11px Georgia,serif`; c.fillStyle = col.gold; c.textAlign = 'center';
+        { const [x, y] = sp(0, 0); c.fillText(formatYear(-3300000), x, y); }
+        this.hint(c, t('radialHint'));
+      },
+      pick: (x, y) => { const w = this.toWorld(x, y), i = index.nearest(w.x, w.y, 9 / this.cam.k, this.host.visible); return i >= 0 ? { kind: 'node', i } : null; },
+      tip: hit => hit?.kind === 'node' ? this.nodeTip(hit.i) : [],
+      click: hit => { this.host.select(hit?.kind === 'node' ? hit.i : -1); },
+    };
+  }
+
+  // ───────── Cadena: un avance en el centro, sus precedentes a la izquierda por pasos y lo que hizo posible a la derecha. ─────────
+  private cadena(): View {
+    const { tree } = this.host, COL = 250, ROW = 24, CW = 206, CH = 19, MAX = 600;
+    let focus = -1, pos = new Map<number, { x: number; y: number }>(), cols: { x: number; top: number; label: string; more: number }[] = [];
+    const fallback = () => { let best = 0; for (const n of tree.nodes) if (n.req.length + n.enables.length > tree.nodes[best].req.length + tree.nodes[best].enables.length) best = n.i; return tree.byId.get('microprocesador')?.i ?? best; };
+    const build = (c: number) => {
+      focus = c; pos = new Map(); cols = [];
+      const layer = (start: number, next: (i: number) => number[], maxDepth: number) => {
+        const depth = new Map<number, number>([[start, 0]]), queue = [start], out: number[][] = [];
+        while (queue.length) { const i = queue.shift()!, d = depth.get(i)!; if (d >= maxDepth) continue; for (const j of next(i)) if (!depth.has(j) && this.host.visible(j)) { depth.set(j, d + 1); queue.push(j); (out[d] ??= []).push(j); } }
+        return out;
+      };
+      const place = (list: number[], x: number, label: string) => {
+        list.sort((a, b) => tree.nodes[a].domainIndex - tree.nodes[b].domainIndex || tree.nodes[a].t - tree.nodes[b].t);
+        const shown = list.slice(0, MAX), top = -(shown.length - 1) / 2 * ROW; shown.forEach((i, k) => pos.set(i, { x, y: top + k * ROW }));
+        cols.push({ x, top, label, more: list.length - shown.length });
+      };
+      place([c], 0, ''); layer(c, i => tree.nodes[i].req, 1e9).forEach((l, d) => place(l, -(d + 1) * COL, t('stepsBack', { n: d + 1 })));
+      layer(c, i => tree.nodes[i].enables, 2).forEach((l, d) => place(l, (d + 1) * COL, t('stepsForward', { n: d + 1 })));
+    };
+    const at = (x: number, y: number) => { const w = this.toWorld(x, y); for (const [i, p] of pos) if (w.x >= p.x - CW / 2 && w.x <= p.x + CW / 2 && w.y >= p.y - CH / 2 && w.y <= p.y + CH / 2) return i; return -1; };
+    return {
+      pannable: true,
+      reset: () => { build(this.host.selected() >= 0 ? this.host.selected() : focus >= 0 ? focus : fallback()); this.center(-COL * .6, 0, 1); },
+      focus: i => { build(i); this.center(-COL * .6, 0); },
+      draw: (c, w, h) => {
+        if (this.host.selected() >= 0 && this.host.selected() !== focus) build(this.host.selected());
+        const k = this.cam.k, col = this.colors, hov = this.hover?.kind === 'node' ? this.hover.i : -1;
+        c.save(); c.translate(this.cam.x, this.cam.y); c.scale(k, k);
+        // Enlaces entre los avances mostrados
+        const link = (a: number, b: number) => { const p = pos.get(a)!, q = pos.get(b)!, x0 = p.x + CW / 2, x1 = q.x - CW / 2, m = Math.max(30, (x1 - x0) / 2); c.moveTo(x0, p.y); c.bezierCurveTo(x0 + m, p.y, x1 - m, q.y, x1, q.y); };
+        c.lineWidth = 1 / k; c.beginPath();
+        for (const [i] of pos) for (const r of tree.nodes[i].req) if (pos.has(r) && pos.get(r)!.x < pos.get(i)!.x) link(r, i);
+        c.strokeStyle = alpha(col.muted, .22); c.stroke();
+        if (hov >= 0) {
+          c.lineWidth = 1.8 / k; c.beginPath(); for (const r of tree.nodes[hov].req) if (pos.has(r) && pos.get(r)!.x < pos.get(hov)!.x) link(r, hov); c.strokeStyle = col.gold; c.stroke();
+          c.beginPath(); for (const d of tree.nodes[hov].enables) if (pos.has(d) && pos.get(d)!.x > pos.get(hov)!.x) link(hov, d); c.strokeStyle = col.text; c.stroke();
+        }
+        c.restore();
+        // Tarjetas (en pantalla, con texto nítido)
+        const fs = Math.max(8, Math.min(12.5, 11 * k)), cw = CW * k, ch = CH * k; c.textBaseline = 'middle';
+        for (const [i, p] of pos) {
+          const x = (p.x - CW / 2) * k + this.cam.x, y = (p.y - CH / 2) * k + this.cam.y; if (x > w || x + cw < 0 || y > h || y + ch < 0) continue;
+          const n = tree.nodes[i], color = tree.domains[n.domainIndex].color, main = i === focus;
+          c.fillStyle = main ? alpha(col.gold, .22) : i === hov ? alpha(color, .32) : alpha(color, col.light ? .16 : .2); c.beginPath(); c.roundRect(x, y, cw, ch, 3 * k); c.fill();
+          c.fillStyle = color; c.fillRect(x, y, Math.max(2, 3 * k), ch);
+          if (main) { c.strokeStyle = col.gold; c.lineWidth = 1.5; c.stroke(); }
+          if (ch >= 9) {
+            c.font = `${main ? 600 : 500} ${fs}px ${FONT}`; c.fillStyle = col.text; c.textAlign = 'left';
+            const year = formatYear(n.year, n.approx); c.font = `${fs * .85}px ${FONT}`; const yw = c.measureText(year).width;
+            c.fillStyle = col.muted; c.textAlign = 'right'; c.fillText(year, x + cw - 6 * k, y + ch / 2);
+            c.font = `${main ? 600 : 500} ${fs}px ${FONT}`; c.fillStyle = col.text; c.textAlign = 'left'; c.fillText(ellipsis(c, n.name, cw - yw - 18 * k), x + 8 * k, y + ch / 2);
+          }
+        }
+        c.font = `500 ${Math.max(9, 10.5 * Math.min(1, k))}px ${FONT}`; c.textAlign = 'center';
+        for (const cl of cols) {
+          if (!cl.label) continue; const x = cl.x * k + this.cam.x, y = (cl.top - 26) * k + this.cam.y; c.fillStyle = col.gold; c.fillText(cl.label.toUpperCase(), x, y);
+          if (cl.more > 0) { c.fillStyle = col.muted; c.fillText(t('more', { n: num(cl.more) }), x, (cl.top + MAX * ROW + 4) * k + this.cam.y); }
+        }
+        this.hint(c, t('chainHint', { name: focus >= 0 ? tree.nodes[focus].name : '' }));
+      },
+      pick: (x, y) => { const i = at(x, y); return i >= 0 ? { kind: 'node', i } : null; },
+      tip: hit => hit?.kind === 'node' ? this.nodeTip(hit.i) : [],
+      click: hit => { if (hit?.kind !== 'node') return; this.host.select(hit.i); build(hit.i); this.center(-COL * .6, 0); },
+    };
+  }
+
+  // ───────── Flujo: cuántos avances aporta cada ámbito en cada época, apilados como corrientes. ─────────
+  private flujo(): View {
+    const { tree, layout } = this.host, B = layout.years.length - 1, D = tree.domains.length, W = layout.xs[B];
+    const binOf = (y: number) => { let lo = 0, hi = B - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (layout.years[m] <= y) lo = m; else hi = m - 1; } return lo; };
+    const fresh = Array.from({ length: B }, () => new Float64Array(D));
+    for (const n of tree.nodes) fresh[binOf(Math.max(layout.years[0], Math.min(tree.presentYear, n.t)))][n.domainIndex]++;
+    const smooth = fresh.map((_, b) => { const o = new Float64Array(D); for (let d = 0; d < D; d++) { let s = 0, wsum = 0; for (let j = -2; j <= 2; j++) { const q = b + j; if (q < 0 || q >= B) continue; const wt = 3 - Math.abs(j); s += fresh[q][d] * wt; wsum += wt; } o[d] = s / wsum; } return o; });
+    const total = fresh.map(() => new Float64Array(D)); for (let b = 0; b < B; b++) for (let d = 0; d < D; d++) total[b][d] = (b ? total[b - 1][d] : 0) + fresh[b][d];
+    let mode: 'fresh' | 'total' = 'fresh', geo = { x0: 0, x1: 0, y0: 0, y1: 0, mid: 0, sy: 1 };
+    const series = () => mode === 'fresh' ? smooth : total;
+    const X = (b: number) => geo.x0 + (layout.xs[b] + (layout.xs[b + 1] - layout.xs[b]) / 2) / W * (geo.x1 - geo.x0);
+    const binAt = (x: number) => { const wx = (x - geo.x0) / (geo.x1 - geo.x0) * W; let best = 0; for (let b = 0; b < B; b++) if (layout.xs[b] <= wx) best = b; return best; };
+    const buttons: { id: 'fresh' | 'total'; x: number; w: number }[] = [];
+    return {
+      pannable: false, reset: () => { mode = 'fresh'; },
+      draw: (c, w, h) => {
+        const col = this.colors, data = series(); geo = { x0: 70, x1: w - 40, y0: 90, y1: h - 110, mid: 0, sy: 1 };
+        let max = 0; for (const row of data) { let s = 0; for (const v of row) s += v; max = Math.max(max, s); }
+        geo.sy = (geo.y1 - geo.y0) / max; geo.mid = mode === 'fresh' ? (geo.y0 + geo.y1) / 2 : geo.y1;
+        const hov = this.hover?.kind === 'domain' ? this.hover.d : -1;
+        const base = (b: number) => { let s = 0; for (const v of data[b]) s += v; return mode === 'fresh' ? geo.mid - s * geo.sy / 2 : geo.mid - s * geo.sy; };
+        const acc = new Float64Array(B); for (let b = 0; b < B; b++) acc[b] = base(b);
+        for (let d = 0; d < D; d++) {
+          c.beginPath(); for (let b = 0; b < B; b++) c.lineTo(X(b), acc[b]);
+          for (let b = B - 1; b >= 0; b--) c.lineTo(X(b), acc[b] + data[b][d] * geo.sy);
+          c.closePath(); c.fillStyle = alpha(tree.domains[d].color, hov < 0 || hov === d ? .88 : .25); c.fill();
+          for (let b = 0; b < B; b++) acc[b] += data[b][d] * geo.sy;
+        }
+        // Eje: etapas y fechas como en la regla
+        const yAxis = geo.y1 + 22; c.textBaseline = 'middle'; c.font = `500 9.5px ${FONT}`;
+        for (const p of periods.filter(q => q.row !== 2)) {
+          const xa = X(binOf(p.from)) , xb = X(binOf(Math.min(tree.presentYear, p.to === NOW ? tree.presentYear : p.to))), y = yAxis + p.row * 16; if (xb - xa < 2) continue;
+          c.fillStyle = alpha(p.color, .9); c.fillRect(xa, y, xb - xa - 1, 13); if (xb - xa > c.measureText(p.name).width + 10) { c.fillStyle = '#fff'; c.textAlign = 'center'; c.fillText(p.name, (xa + xb) / 2, y + 7); }
+        }
+        c.font = `11px Georgia,serif`; c.fillStyle = col.muted; c.textAlign = 'center'; let last = -1e9;
+        for (const y of [-3000000, -1000000, -300000, -50000, -10000, -3000, -1000, 0, 500, 1000, 1500, 1750, 1800, 1850, 1900, 1950, 2000]) { const x = X(binOf(y)); if (x - last < 56) continue; last = x; c.fillText(formatYear(y), x, yAxis + 46); }
+        // Línea de lectura
+        if (this.mouse.x > geo.x0 && this.mouse.x < geo.x1 && this.mouse.y < geo.y1 + 10) { c.strokeStyle = alpha(col.text, .4); c.beginPath(); c.moveTo(this.mouse.x, geo.y0 - 10); c.lineTo(this.mouse.x, geo.y1 + 8); c.stroke(); }
+        // Selector de modo
+        c.font = `500 12px ${FONT}`; c.textAlign = 'left'; buttons.length = 0; let bx = 18;
+        for (const id of ['fresh', 'total'] as const) { const label = t(id === 'fresh' ? 'flowFresh' : 'flowTotal'), tw = c.measureText(label).width + 20; c.fillStyle = mode === id ? alpha(col.gold, .18) : 'transparent'; c.beginPath(); c.roundRect(bx, 44, tw, 26, 3); c.fill(); c.fillStyle = mode === id ? col.gold : col.muted; c.fillText(label, bx + 10, 57); buttons.push({ id, x: bx, w: tw }); bx += tw + 6; }
+        this.hint(c, t('flowHint'));
+      },
+      pick: (x, y) => {
+        for (const b of buttons) if (x >= b.x && x <= b.x + b.w && y >= 44 && y <= 70) return { kind: 'button', id: b.id };
+        if (x < geo.x0 || x > geo.x1 || y < geo.y0 - 20 || y > geo.y1 + 4) return null;
+        const b = binAt(x), data = series()[b]; let s = 0; for (const v of data) s += v; let yy = mode === 'fresh' ? geo.mid - s * geo.sy / 2 : geo.mid - s * geo.sy;
+        for (let d = 0; d < D; d++) { const nx = yy + data[d] * geo.sy; if (y >= yy && y <= nx) return { kind: 'domain', d, year: (layout.years[b] + layout.years[b + 1]) / 2 }; yy = nx; }
+        return null;
+      },
+      tip: hit => {
+        if (hit?.kind !== 'domain') return []; const b = binOf(hit.year!), f = fresh[b], tot = total[b];
+        const range = `${formatYear(layout.years[b])} – ${formatYear(Math.min(tree.presentYear, layout.years[b + 1]))}`;
+        const top = [...f.keys()].filter(d => f[d] > 0).sort((a, z) => f[z] - f[a]).slice(0, 5).map(d => `${tree.domains[d].name}: ${num(f[d])}`);
+        return [tree.domains[hit.d].name, range, t('flowTip', { n: num(f[hit.d]), total: num(tot[hit.d]) }), ...top];
+      },
+      click: hit => { if (hit?.kind === 'button') mode = hit.id as 'fresh' | 'total'; else if (hit?.kind === 'domain') this.host.openTimeline({ domain: hit.d, year: hit.year }); },
+    };
+  }
+
+  // ───────── Mapa de ámbitos: anillos de ámbitos, subámbitos y edades, con el tamaño de cada uno. ─────────
+  private mapa(): View {
+    const { tree } = this.host, ages = periods.filter(p => p.row === 0);
+    const subCount = new Float64Array(tree.subs.length), subAge = tree.subs.map(() => new Float64Array(ages.length)), span = tree.subs.map(() => [Infinity, -Infinity]);
+    const ageOf = (y: number) => Math.max(0, ages.findIndex(p => y >= p.from && y < (p.to === NOW ? 1e9 : p.to)));
+    for (const n of tree.nodes) { subCount[n.subIndex]++; subAge[n.subIndex][ageOf(n.year)]++; const s = span[n.subIndex]; s[0] = Math.min(s[0], n.year); s[1] = Math.max(s[1], n.year); }
+    const domCount = tree.domains.map((d) => tree.subs.reduce((a, s, i) => a + (s.domain === d.id ? subCount[i] : 0), 0));
+    let zoom = -1, arcs: { kind: 'domain' | 'sub'; id: number; a0: number; a1: number; r0: number; r1: number }[] = [], geo = { cx: 0, cy: 0, R: 1 };
+    return {
+      pannable: false, reset: () => { zoom = -1; },
+      draw: (c, w, h) => {
+        const col = this.colors; geo = { cx: w / 2, cy: h / 2 + 10, R: Math.max(120, Math.min(w, h - 60) / 2 - 70) }; const { cx, cy, R } = geo;
+        const r0 = R * .26, r1 = R * .52, r2 = R * .86, r3 = R; arcs = [];
+        const doms = zoom >= 0 ? [zoom] : tree.domains.map((_, i) => i), sum = doms.reduce((a, d) => a + domCount[d], 0); let a = -Math.PI / 2;
+        const hov = this.hover;
+        for (const d of doms) {
+          const da = domCount[d] / sum * Math.PI * 2, color = tree.domains[d].color; arcs.push({ kind: 'domain', id: d, a0: a, a1: a + da, r0, r1 });
+          const lit = !hov || (hov.kind === 'domain' && hov.d === d) || (hov.kind === 'sub' && tree.subs[hov.s].domain === tree.domains[d].id);
+          c.beginPath(); c.arc(cx, cy, r1, a, a + da); c.arc(cx, cy, r0, a + da, a, true); c.closePath(); c.fillStyle = alpha(color, lit ? .9 : .4); c.fill(); c.strokeStyle = col.background; c.lineWidth = 1.5; c.stroke();
+          let sa = a;
+          tree.subs.forEach((s, si) => {
+            if (s.domain !== tree.domains[d].id || !subCount[si]) return; const ea = subCount[si] / domCount[d] * da; arcs.push({ kind: 'sub', id: si, a0: sa, a1: sa + ea, r0: r1, r1: r2 });
+            const on = !hov || (hov.kind === 'sub' && hov.s === si) || (hov.kind === 'domain' && hov.d === d);
+            c.beginPath(); c.arc(cx, cy, r2, sa, sa + ea); c.arc(cx, cy, r1, sa + ea, sa, true); c.closePath(); c.fillStyle = alpha(color, on ? .55 : .2); c.fill(); c.strokeStyle = col.background; c.lineWidth = 1; c.stroke();
+            let ga = sa; ages.forEach((p, ai) => { const g = subAge[si][ai] / subCount[si] * ea; if (g <= 0) return; c.beginPath(); c.arc(cx, cy, r3, ga, ga + g); c.arc(cx, cy, r2 + 3, ga + g, ga, true); c.closePath(); c.fillStyle = alpha(p.color, on ? .95 : .35); c.fill(); ga += g; });
+            const mid = sa + ea / 2, arcLen = ea * (r1 + r2) / 2;
+            if (arcLen > 11) { c.save(); c.translate(cx + Math.cos(mid) * (r1 + 6), cy + Math.sin(mid) * (r1 + 6)); const flip = Math.cos(mid) < 0; c.rotate(flip ? mid + Math.PI : mid); c.font = `${Math.min(11.5, arcLen * .8)}px ${FONT}`; c.textBaseline = 'middle'; c.textAlign = flip ? 'right' : 'left'; c.fillStyle = col.text; c.fillText(ellipsis(c, s.name, r2 - r1 - 14), 0, 0); c.restore(); }
+            sa += ea;
+          });
+          const mid = a + da / 2, arcLen = da * (r0 + r1) / 2;
+          if (arcLen > 14) { c.save(); c.translate(cx + Math.cos(mid) * (r0 + r1) / 2, cy + Math.sin(mid) * (r0 + r1) / 2); const flip = Math.cos(mid) < 0; c.rotate(flip ? mid + Math.PI : mid); c.font = `600 ${Math.min(11, arcLen * .7)}px ${FONT}`; c.textBaseline = 'middle'; c.textAlign = 'center'; c.fillStyle = '#fff'; c.fillText(ellipsis(c, tree.domains[d].name, r1 - r0 - 10), 0, 0); c.restore(); }
+          a += da;
+        }
+        c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = col.gold; c.font = `26px "Libre Caslon Display",Georgia,serif`;
+        c.fillText(num(zoom >= 0 ? domCount[zoom] : tree.nodes.length), cx, cy - 8); c.font = `11px ${FONT}`; c.fillStyle = col.muted;
+        c.fillText(ellipsis(c, zoom >= 0 ? tree.domains[zoom].name : t('advances'), r0 * 1.8), cx, cy + 16); if (zoom >= 0) c.fillText('↩', cx, cy + 34);
+        // Leyenda de edades
+        c.font = `11px ${FONT}`; c.textAlign = 'left'; ages.forEach((p, n) => { c.fillStyle = p.color; c.fillRect(18, 26 + n * 20, 10, 10); c.fillStyle = col.muted; c.fillText(p.name, 34, 31 + n * 20); });
+        this.hint(c, t('mapHint'));
+      },
+      pick: (x, y) => {
+        const dx = x - geo.cx, dy = y - geo.cy, r = Math.hypot(dx, dy); if (r < geo.R * .26) return zoom >= 0 ? { kind: 'center' } : null;
+        let a = Math.atan2(dy, dx); if (a < -Math.PI / 2) a += Math.PI * 2;
+        for (const s of arcs) if (r >= s.r0 && r <= (s.kind === 'sub' ? geo.R : s.r1) && a >= s.a0 && a <= s.a1) return s.kind === 'domain' ? { kind: 'domain', d: s.id } : { kind: 'sub', s: s.id };
+        return null;
+      },
+      tip: hit => {
+        if (hit?.kind === 'domain') return [tree.domains[hit.d].name, t('countAdvances', { n: num(domCount[hit.d]) }), zoom < 0 ? t('mapZoom') : ''].filter(Boolean);
+        if (hit?.kind === 'sub') { const s = span[hit.s]; return [tree.subs[hit.s].name, tree.domains[tree.domains.findIndex(d => d.id === tree.subs[hit.s].domain)].name, t('countAdvances', { n: num(subCount[hit.s]) }), `${formatYear(s[0])} – ${formatYear(s[1])}`, t('mapOpen')]; }
+        if (hit?.kind === 'center') return [t('mapBack')];
+        return [];
+      },
+      click: hit => { if (hit?.kind === 'domain') zoom = zoom === hit.d ? -1 : hit.d; else if (hit?.kind === 'center') zoom = -1; else if (hit?.kind === 'sub') this.host.openTimeline({ sub: hit.s }); },
+    };
+  }
+
+  // ───────── Matriz: qué ámbitos se apoyan en cuáles (filas: el avance; columnas: lo que requiere). ─────────
+  private matriz(): View {
+    const { tree } = this.host, D = tree.domains.length, M = Array.from({ length: D }, () => new Float64Array(D)), ex: number[][][] = Array.from({ length: D }, () => Array.from({ length: D }, () => [] as number[]));
+    for (const n of tree.nodes) for (const r of n.req) { const a = n.domainIndex, b = tree.nodes[r].domainIndex; M[a][b]++; if (ex[a][b].length < 400) ex[a][b].push(n.i, r); }
+    let max = 0; for (let a = 0; a < D; a++) for (let b = 0; b < D; b++) if (a !== b) max = Math.max(max, M[a][b]);
+    const outOf = (a: number) => M[a].reduce((s, v) => s + v, 0), inTo = (b: number) => M.reduce((s, row) => s + row[b], 0);
+    let geo = { x: 0, y: 0, s: 1 };
+    return {
+      pannable: false, reset: () => {},
+      draw: (c, w, h) => {
+        const col = this.colors, labels = Math.min(220, w * .28), top = 190, s = Math.max(6, Math.min((w - labels - 40) / D, (h - top - 44) / D)), left = Math.max(labels, (w - D * s) / 2); geo = { x: left, y: top, s };
+        const hov = this.hover?.kind === 'cell' ? this.hover : null;
+        for (let a = 0; a < D; a++) for (let b = 0; b < D; b++) {
+          const v = M[a][b]; if (!v) continue; const k = Math.log(1 + v) / Math.log(1 + max);
+          c.fillStyle = a === b ? alpha(col.muted, .12 + .25 * Math.min(1, k)) : alpha(tree.domains[b].color, .12 + .85 * Math.min(1, k)); c.fillRect(left + b * s + .5, top + a * s + .5, s - 1, s - 1);
+        }
+        if (hov) { c.strokeStyle = col.gold; c.lineWidth = 1; c.strokeRect(left, top + hov.a * s, D * s, s); c.strokeRect(left + hov.b * s, top, s, D * s); }
+        c.font = `${Math.min(11.5, s * .75)}px ${FONT}`; c.textBaseline = 'middle';
+        tree.domains.forEach((d, i) => {
+          const lit = !hov || hov.a === i || hov.b === i; c.fillStyle = lit ? col.text : col.muted;
+          c.textAlign = 'right'; c.fillText(ellipsis(c, d.name, labels - 22), left - 8, top + i * s + s / 2);
+          c.fillStyle = d.color; c.fillRect(left - 5, top + i * s + 2, 3, s - 4);
+          c.save(); c.translate(left + i * s + s / 2, top - 8); c.rotate(-Math.PI / 3); c.textAlign = 'left'; c.fillStyle = lit ? col.text : col.muted; c.fillText(ellipsis(c, d.name, 200), 0, 0); c.restore();
+        });
+        this.hint(c, t('matrixHint'));
+      },
+      pick: (x, y) => { const b = Math.floor((x - geo.x) / geo.s), a = Math.floor((y - geo.y) / geo.s); return a >= 0 && b >= 0 && a < D && b < D && M[a][b] ? { kind: 'cell', a, b } : null; },
+      tip: hit => {
+        if (hit?.kind !== 'cell') return []; const { a, b } = hit, list = ex[a][b], out: string[] = [];
+        for (let k = 0; k < list.length && out.length < 5; k += 2 * Math.max(1, Math.floor(list.length / 10))) out.push(`${tree.nodes[list[k]].name} ← ${tree.nodes[list[k + 1]].name}`);
+        return [`${tree.domains[a].name} ← ${tree.domains[b].name}`, t('matrixTip', { n: num(M[a][b]), pa: Math.round(M[a][b] / outOf(a) * 100), pb: Math.round(M[a][b] / inTo(b) * 100) }), ...out];
+      },
+      click: hit => { if (hit?.kind === 'cell') { const list = ex[hit.a][hit.b]; if (list.length) this.host.select(list[0]); } },
+    };
+  }
+}

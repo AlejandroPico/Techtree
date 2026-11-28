@@ -1,5 +1,16 @@
 # Historial
 
+## 0.8.0 · 28 de noviembre de 2026
+
+- Visualizaciones: botón con forma de ojo entre la lupa y la enciclopedia, con un desplegable para elegir la vista (se recuerda entre visitas y admite `#v=<vista>` en el enlace). Inspirado en el selector de vistas de Relitree, pero dentro de la barra de la esquina superior derecha.
+  - Cronograma por ámbitos: la vista de siempre.
+  - Vista radial: el mismo árbol enrollado; el tiempo crece del centro (hace 3,3 Ma) hacia fuera con el mismo eje elástico de la regla, cada sector es un ámbito, anillos con los periodos, enlaces curvados en coordenadas polares y nombres sin solaparse al acercarse.
+  - Cadena de requisitos: un avance en el centro, a la izquierda todos sus precedentes por niveles y a la derecha lo que hizo posible (dos niveles). Pulsar una tarjeta la centra.
+  - Corrientes por época: cuántos avances aporta cada ámbito en cada tramo, en modo «nuevos» o «acumulado», sobre la regla de etapas; pulsar una corriente lleva a esa época del cronograma.
+  - Mapa de ámbitos: anillos de ámbitos, subámbitos y edad de nacimiento de cada avance; un ámbito se amplía al pulsarlo y un subámbito abre su carril en el cronograma.
+  - Matriz de dependencias: qué ámbitos se apoyan en cuáles, con porcentajes y ejemplos.
+- Todas comparten la ficha flotante, los filtros, la capa de enlaces, los temas y el doble clic derecho para volver a la vista inicial.
+
 ## 0.7.0 · 28 de noviembre de 2026
 
 - F1a.4 · Antecedentes anteriores a 1900 de las familias de Blue Marble Crisis, en `tecnologias/41`–`45`: doctrina terrestre (de la falange sumeria y la guerra de carros a la legión de cohortes, el tercio, la división, el cuerpo de ejército, Clausewitz y el mando por misión), naval (espolón, línea de batalla, guerra de corso, Mahan, Jeune École), aérea (globos de Fleurus y del sitio de París), montaña y contrainsurgencia; inteligencia y cifra (escítala, César, Al-Kindi, nomenclátor, Alberti, Vigenère, gabinetes negros, Kasiski, Kerckhoffs, Walsingham, Fouché, Ojrana); política (burocracia egipcia, satrapías, provincias romanas, consejos, intendentes, prefecturas, parlamentos, constituciones, sufragio, policía, diplomacia de Amarna a La Haya, servicio militar, seguros sociales); economía, educación y sanidad militar (Larrey, triaje, Pirogov, Letterman).

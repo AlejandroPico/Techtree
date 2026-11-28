@@ -1,14 +1,15 @@
 import './style.css';
-import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download } from 'lucide';
+import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3 } from 'lucide';
 import { loadTree, stressTree, ancestors, KINDS, DAYS, type Tree, type Tech, type Kind } from './model';
 import { computeLayout, Grid, CARD_W, CARD_H } from './layout';
 import { Renderer, type RectSet, type EdgeSet, type View } from './renderer';
 import { periods, NOW } from './periods';
 import { t, lang, num, formatYear, monthName } from './i18n';
 import { aboutContent } from './about';
+import { AltViews, VIEWS, isView, type ViewId } from './views';
 
 declare const __VERSION__: string;
-const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download };
+const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3 };
 const icon = (name: string) => `<i data-lucide="${name}"></i>`;
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -36,15 +37,16 @@ const popover = (id: string, title: string, body: string) => `<section id="${id}
 const toggle = (id: string, lead: string, title: string, help: string, on = true) => `<button id="${id}" class="layer-button" aria-pressed="${on}">${lead}<span><strong>${title}</strong>${help ? `<small>${help}</small>` : ''}</span><span class="layer-indicator"></span></button>`;
 $('#app').innerHTML = `
 <main class="tree">
-  <canvas id="gl" aria-label="Techtree"></canvas><canvas id="labels"></canvas>
+  <canvas id="gl" aria-label="Techtree"></canvas><canvas id="labels"></canvas><canvas id="alt" hidden></canvas>
   <nav class="toolbar">
-    ${tool('search-button', 'search', t('search'), 'aria-expanded="false"')}${tool('encyclopedia-button', 'book-open', t('encyclopedia'))}
+    ${tool('search-button', 'search', t('search'), 'aria-expanded="false"')}${tool('views-button', 'eye', t('views'), 'aria-expanded="false"')}${tool('encyclopedia-button', 'book-open', t('encyclopedia'))}
     ${tool('filters-button', 'funnel', t('filters'), 'aria-expanded="false"')}${tool('layers-button', 'layers', t('layers'), 'aria-expanded="false"')}
     ${tool('fullscreen-button', 'maximize', t('fullscreen'))}${tool('appearance-button', 'contrast', t('theme'), 'aria-expanded="false"')}${tool('about-button', 'info', t('about'))}
   </nav>
   ${popover('search-panel', t('search'), `<input id="search-input" type="search" placeholder="${t('searchPlaceholder')}" autocomplete="off"><div id="search-results" class="results"></div>`)}
   ${popover('filters-panel', t('kindsTitle'), KINDS.map(k => toggle('kind-' + k, `<span class="swatch" style="background:var(--muted);opacity:${k === 'via-muerta' ? .45 : .9}"></span>`, t('k.' + k), '')).join(''))}
   ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive))}
+  <section id="views-panel" class="popover views-popover" role="group" aria-label="${t('views')}" hidden>${VIEWS.map(v => `<button data-view="${v.id}" aria-pressed="false">${icon(v.icon)}<span>${t('v.' + v.id)}</span></button>`).join('')}</section>
   <section id="appearance-panel" class="popover appearance-popover" hidden>${appearances.map(a => `<button class="icon-button" data-appearance="${a}" title="${t(a)}" aria-label="${t(a)}">${icon(appearanceIcons[a])}</button>`).join('')}</section>
   <aside id="card" class="tech-card" hidden></aside>
   <section class="time-dock"><canvas id="ruler"></canvas><div class="fixed-cursor"><div class="cursor-line"></div></div><div id="year" class="time-focus"></div></section>
@@ -98,7 +100,8 @@ let hiNodes: RectSet | undefined, hiEdges: EdgeSet | undefined, ring: RectSet | 
 
 // ───────── Cámara ─────────
 let fitScale = 1, dirty = true;
-const invalidate = () => { dirty = true; };
+let alt: AltViews | undefined;
+const invalidate = () => { dirty = true; alt?.invalidate(); };
 const hx = () => view.scale * view.stretch, MAX_STRETCH = 64;
 function fitView() { const s = Math.min((view.width - 40) / layout.width, (view.height - DOCK - 70) / layout.height); return { scale: s, stretch: 1, x: (view.width - layout.width * s) / 2, y: 58 + Math.max(0, (view.height - DOCK - 70 - layout.height * s) / 2) }; }
 /** Vista inicial: todos los ámbitos a lo alto de la pantalla, empezando por el principio del tiempo. */
@@ -136,7 +139,7 @@ const targetFor = (i: number, scale: number, wx = 0) => i >= 0 ? { scale, x: vie
 function resize() {
   view.width = innerWidth; view.height = innerHeight; view.dpr = Math.min(2, devicePixelRatio || 1);
   for (const c of [labelCanvas, rulerCanvas]) { const h = c === rulerCanvas ? DOCK : view.height; c.width = Math.round(view.width * view.dpr); c.height = Math.round(h * view.dpr); }
-  fitScale = fitView().scale; clampView(); invalidate();
+  fitScale = fitView().scale; clampView(); alt?.resize(view.width, view.height, view.dpr); invalidate();
 }
 
 // ───────── Selección ─────────
@@ -294,7 +297,7 @@ async function openCard(n: Tech) {
 }
 document.addEventListener('click', e => {
   const el = e.target as HTMLElement, go = el.closest<HTMLElement>('[data-go]'), enc = el.closest<HTMLElement>('[data-enc]');
-  if (go) { $<HTMLDialogElement>('#encyclopedia').close(); closePopovers(); select(Number(go.dataset.go), true); }
+  if (go) { $<HTMLDialogElement>('#encyclopedia').close(); closePopovers(); const i = Number(go.dataset.go); if (alt!.view === 'radial' || alt!.view === 'cadena') { select(i); alt!.focus(i); } else { setView('cronograma'); select(i, true); } }
   else if (enc) openEncyclopedia(Number(enc.dataset.enc));
   else if (el.closest('[data-close-card]')) select(-1);
   else if (el.closest('[data-close]')) closePopovers();
@@ -335,7 +338,7 @@ document.addEventListener('click', e => {
 }
 
 // ───────── Menú ─────────
-const panels = ['search', 'filters', 'layers', 'appearance'];
+const panels = ['search', 'views', 'filters', 'layers', 'appearance'];
 function closePopovers() { for (const p of panels) { $('#' + p + '-panel').hidden = true; $('#' + p + '-button').setAttribute('aria-expanded', 'false'); } }
 function openPopover(name: string) { const was = !$('#' + name + '-panel').hidden; closePopovers(); if (was) return; $('#' + name + '-panel').hidden = false; $('#' + name + '-button').setAttribute('aria-expanded', 'true'); if (name === 'search') $<HTMLInputElement>('#search-input').focus(); }
 for (const p of panels) $('#' + p + '-button').addEventListener('click', () => openPopover(p));
@@ -360,6 +363,27 @@ function syncAppearance() {
   refreshIcons(); if (selected >= 0) select(selected); invalidate();
 }
 $('#appearance-panel').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('button[data-appearance]'); if (!b) return; appearance = b.dataset.appearance as Appearance; try { localStorage.setItem('techtree-appearance', appearance); } catch { /* sin almacenamiento */ } closePopovers(); syncAppearance(); });
+// ───────── Visualizaciones ─────────
+alt = new AltViews($<HTMLCanvasElement>('#alt'), {
+  tree, layout, visible, selected: () => selected, highlight: () => highlight, showLinks: () => showLinks, select: i => select(i),
+  openTimeline: ({ node, sub, domain, year }) => {
+    setView('cronograma'); if (node !== undefined) { select(node, true); return; }
+    const lane = sub !== undefined ? layout.lanes.find(l => l.sub === sub) : undefined, band = domain !== undefined ? layout.bands.find(b => b.domain === domain) : undefined, box = lane ?? band; if (!box) return;
+    let wx = year !== undefined ? layout.yearToX(year) : -1;
+    if (wx < 0) { let first = Infinity; for (const n of tree.nodes) if ((lane && n.subIndex === sub) || (band && n.domainIndex === domain)) first = Math.min(first, layout.x[n.i]); wx = first + view.width * .3 / Math.max(view.scale, .5); }
+    const scale = Math.max(view.scale, Math.min(1, (view.height - DOCK - 120) / box.h));
+    flyTo({ scale, x: view.width / 2 - wx * scale * view.stretch, y: (view.height - DOCK) / 2 - (box.y + box.h / 2) * scale });
+  },
+});
+function setView(v: ViewId) {
+  alt!.set(v); const timeline = v === 'cronograma';
+  for (const el of [glCanvas, labelCanvas, $('.time-dock')]) el.hidden = !timeline; $('#alt').hidden = timeline;
+  document.querySelectorAll<HTMLElement>('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+  $('#views-button').innerHTML = icon(VIEWS.find(x => x.id === v)!.icon); $('#views-button').title = `${t('views')}: ${t('v.' + v)}`; refreshIcons();
+  try { localStorage.setItem('techtree-view', v); } catch { /* sin almacenamiento */ }
+  invalidate();
+}
+$('#views-panel').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-view]'); if (!b || !isView(b.dataset.view!)) return; closePopovers(); setView(b.dataset.view as ViewId); });
 setInterval(() => { if (appearance === 'auto' && document.documentElement.dataset.appearance !== resolveAppearance()) syncAppearance(); }, 60000);
 
 // ───────── Acerca de e instalación ─────────
@@ -420,6 +444,7 @@ function fromHash(animate: boolean) {
 }
 addEventListener('resize', resize); addEventListener('hashchange', () => fromHash(true));
 resize(); Object.assign(view, homeView()); clampView(); syncAppearance(); fromHash(false);
+{ const h = new URLSearchParams(location.hash.slice(1)).get('v'); let saved: string | null = null; try { saved = localStorage.getItem('techtree-view'); } catch { /* sin almacenamiento */ } const v = isView(h) ? h : isView(saved) ? saved : 'cronograma'; setView(v); }
 if (stress) { toast.textContent = t('stress', { n: num(N) }); console.info(`techtree: ${N} elementos preparados en ${Math.round(performance.now())} ms`); } else toast.hidden = true;
 void document.fonts?.ready.then(() => { fitCache.clear(); invalidate(); });
 requestAnimationFrame(loop);

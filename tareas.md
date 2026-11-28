@@ -6,7 +6,15 @@ Pizarra de trabajo. Las fases terminadas se eliminan de aquí y quedan en [CHANG
 
 Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 4.804 (×5,4). Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
 
-- **F1 · Densificación del corpus (repetible por ámbito).** Subir cada ámbito a miles de avances con cadenas completas paso a paso. Orden propuesto: metalurgia y electricidad (cadena cobre → hilo → bombilla con todos sus pasos intermedios: tostación, mata, ánodos, hileras, recocidos, aislantes) · materiales (cadena completa del lápiz: madera, sierras, colas, lacas, virola) · química industrial · medicina · informática · transporte · resto.
+- **F1 · Densificación por épocas.** Cada tanda se pide por separado; en cada una se densifican todos los ámbitos de esa época con cadenas completas paso a paso.
+  - F1.1 · Prehistoria (hasta 10.000 a. C.)
+  - F1.2 · Neolítico y Calcolítico (10.000–3.300 a. C.)
+  - F1.3 · Edad del Bronce (3.300–1.200 a. C.)
+  - F1.4 · Edad del Hierro y Antigüedad clásica (1.200 a. C.–500)
+  - F1.5 · Edad Media (500–1450)
+  - F1.6 · Edad Moderna (1450–1760)
+  - F1.7 · Revoluciones industriales (1760–1914)
+  - F1.8 · Siglos XX y XXI (1914–2026)
 - **F1b · Capa importada de Wikidata (opcional, pendiente de decisión).** Sondeo del 15-11-2026: 3.097 elementos con descubridor/inventor y fecha (sin cuerpos celestes), 8.079 exoplanetas fechados y unos 38.000 objetos de la clase «herramienta» con fecha de creación. Entrarían sin requisitos y marcados «sin revisar».
 - **F2 · Fichas completas.** Imagen por avance (Wikimedia Commons, con licencia y autor), referencias por avance, rango de incertidumbre de las fechas, lugar, e invenciones independientes en varias regiones (hoy cada avance tiene una sola fecha).
 - **F3 · Enciclopedia.** Artículos largos por avance, con diagramas interactivos y animaciones; páginas de ámbito, de periodo y de persona; lectura en voz alta ya disponible.
@@ -17,6 +25,7 @@ Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1
 
 ## Comprobaciones pendientes
 
+- Vistas alternativas: probarlas en móvil y con `?stress=` (están pensadas para el corpus real; con millones de elementos la radial dibuja en 2D y puede ir lenta).
 - Ampliar los resúmenes demasiado breves (unos 730 de menos de 24 caracteres).
 
 - Medir fotogramas por segundo en una GPU real con `?stress=1000000` (en el entorno de desarrollo solo había WebGL por software).
