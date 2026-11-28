@@ -80,7 +80,7 @@
   "aV050": "Cada matéria tem agora um só âmbito, os avanços repetidos fundiram-se e as duas árvores estão unidas nos dois sentidos.",
   "aV060": "As 777 linhas, aplicações e medidas do jogo têm agora descrição própria com exemplos históricos, e foram retirados requisitos herdados sem relação.",
   "aV070": "As linhas do jogo já não começam em 1900: cada uma parte dos seus antecedentes históricos, e há novas faixas com os tipos de navio, blindado, aeronave e unidade militar.",
-  "aV080": "Novo botão em forma de olho para mudar de vista: além do cronograma, uma vista radial, a cadeia de requisitos, correntes por época, um mapa de âmbitos em anéis e uma matriz de dependências.",
+  "aV080": "Novo botão em forma de olho para mudar de vista: além do cronograma, uma vista radial, a cadeia de requisitos, correntes por época, um mapa de âmbitos em anéis e uma matriz de dependências. Corte numa data: escolha um ano e veja o que existia em cada âmbito.",
   "views": "Visualização",
   "v.cronograma": "Cronograma por âmbitos",
   "v.radial": "Vista radial",
@@ -97,12 +97,17 @@
   "flowTotal": "Acumulado",
   "flowHint": "Espessura de cada âmbito ao longo do tempo, no mesmo eixo elástico da régua. Clique numa corrente para ir a essa época.",
   "flowTip": "{n} novos neste troço · {total} acumulados",
-  "mapHint": "Âmbitos, subâmbitos e, na borda, a idade em que surgiu cada avanço. Clique num âmbito para ampliar.",
+  "mapHint": "Roda ou pinça para aproximar e ver os âmbitos pequenos; arraste para mover. Clique num âmbito para o ampliar e num subâmbito para abrir a sua faixa.",
   "countAdvances": "{n} avanços",
   "mapZoom": "Clique para ampliar",
   "mapOpen": "Clique para ver no cronograma",
   "mapBack": "Voltar a todos os âmbitos",
   "advances": "avanços",
   "matrixHint": "Cada linha é um âmbito e cada coluna aquilo de que depende: quanto mais intensa a cor, mais requisitos entre eles.",
-  "matrixTip": "{n} requisitos · {pa} % do que a linha pede · {pb} % do que a coluna fornece"
+  "matrixTip": "{n} requisitos · {pa} % do que a linha pede · {pb} % do que a coluna fornece",
+  "v.corte": "Corte numa data",
+  "sliceSummary": "{n} avanços conhecidos · {f} chegados nos últimos {y} anos",
+  "sliceEmpty": "Nada ainda",
+  "sliceHint": "Arraste o marcador em baixo para escolher a data. A dourado, o que acabava de chegar. Clique num avanço para ver a ficha.",
+  "sliceOpen": "Clique para ver esta época do âmbito no cronograma"
 }

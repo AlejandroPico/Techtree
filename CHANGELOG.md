@@ -2,12 +2,13 @@
 
 ## 0.8.0 · 28 de noviembre de 2026
 
-- Visualizaciones: botón con forma de ojo entre la lupa y la enciclopedia, con un desplegable para elegir la vista (se recuerda entre visitas y admite `#v=<vista>` en el enlace). Inspirado en el selector de vistas de Relitree, pero dentro de la barra de la esquina superior derecha.
+- Visualizaciones: botón con forma de ojo (fijo, sea cual sea la vista) entre la lupa y la enciclopedia, con un desplegable para elegir la vista (se recuerda entre visitas y admite `#v=<vista>` en el enlace). Inspirado en el selector de vistas de Relitree, pero dentro de la barra de la esquina superior derecha.
   - Cronograma por ámbitos: la vista de siempre.
-  - Vista radial: el mismo árbol enrollado; el tiempo crece del centro (hace 3,3 Ma) hacia fuera con el mismo eje elástico de la regla, cada sector es un ámbito, anillos con los periodos, enlaces curvados en coordenadas polares y nombres sin solaparse al acercarse.
+  - Vista radial: el mismo árbol enrollado; el tiempo crece del centro (hace 3,3 Ma) hacia fuera con el mismo eje elástico de la regla, cada sector es un ámbito, anillos con los periodos; el anillo, el sector y el subámbito bajo el puntero se resaltan y un rótulo indica periodo, fecha, ámbito y subámbito; enlaces curvados en coordenadas polares y nombres sin solaparse al acercarse.
   - Cadena de requisitos: un avance en el centro, a la izquierda todos sus precedentes por niveles y a la derecha lo que hizo posible (dos niveles). Pulsar una tarjeta la centra.
   - Corrientes por época: cuántos avances aporta cada ámbito en cada tramo, en modo «nuevos» o «acumulado», sobre la regla de etapas; pulsar una corriente lleva a esa época del cronograma.
-  - Mapa de ámbitos: anillos de ámbitos, subámbitos y edad de nacimiento de cada avance; un ámbito se amplía al pulsarlo y un subámbito abre su carril en el cronograma.
+  - Corte en una fecha: se elige un año con un marcador sobre las edades y se ve, ámbito por ámbito, cuántos avances existían y los últimos en llegar (en dorado, los recientes).
+  - Mapa de ámbitos: anillos de ámbitos, subámbitos y edad de nacimiento de cada avance, con zoom y desplazamiento para ver los pequeños; un ámbito se amplía al pulsarlo y un subámbito abre su carril en el cronograma.
   - Matriz de dependencias: qué ámbitos se apoyan en cuáles, con porcentajes y ejemplos.
 - Todas comparten la ficha flotante, los filtros, la capa de enlaces, los temas y el doble clic derecho para volver a la vista inicial.
 

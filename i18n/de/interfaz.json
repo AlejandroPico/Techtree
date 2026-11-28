@@ -80,7 +80,7 @@
   "aV050": "Jedes Fachgebiet hat nun einen einzigen Bereich, Doppelungen wurden zusammengeführt und beide Bäume sind in beide Richtungen verbunden.",
   "aV060": "Die 777 Linien, Anwendungen und Maßnahmen aus dem Spiel haben nun eine eigene Beschreibung mit historischen Beispielen; unpassende geerbte Voraussetzungen wurden entfernt.",
   "aV070": "Die Linien aus dem Spiel beginnen nicht mehr 1900: Jede wächst aus ihren historischen Vorläufern, und neue Spuren zeigen Kriegsschiff-, Panzer-, Flugzeug- und Einheitentypen.",
-  "aV080": "Neue Schaltfläche mit Augensymbol zum Wechseln der Ansicht: neben der Zeitleiste eine Radialansicht, die Voraussetzungskette, Ströme nach Epochen, eine Ringkarte der Bereiche und eine Abhängigkeitsmatrix.",
+  "aV080": "Neue Schaltfläche mit Augensymbol zum Wechseln der Ansicht: neben der Zeitleiste eine Radialansicht, die Voraussetzungskette, Ströme nach Epochen, eine Ringkarte der Bereiche und eine Abhängigkeitsmatrix. Schnitt zu einem Datum: Jahr wählen und sehen, was es in jedem Bereich gab.",
   "views": "Ansicht",
   "v.cronograma": "Zeitleiste nach Bereichen",
   "v.radial": "Radialansicht",
@@ -97,12 +97,17 @@
   "flowTotal": "Kumuliert",
   "flowHint": "Breite jedes Bereichs über die Zeit, auf derselben elastischen Achse wie das Lineal. Strom anklicken, um zu dieser Epoche zu springen.",
   "flowTip": "{n} neu in diesem Abschnitt · {total} insgesamt",
-  "mapHint": "Bereiche, Unterbereiche und am Rand das Zeitalter jedes Fortschritts. Bereich anklicken zum Vergrößern.",
+  "mapHint": "Mausrad oder Zwei-Finger-Geste zum Vergrößern kleiner Bereiche; ziehen zum Verschieben. Bereich anklicken zum Vergrößern, Unterbereich für seine Spur.",
   "countAdvances": "{n} Fortschritte",
   "mapZoom": "Zum Vergrößern klicken",
   "mapOpen": "In der Zeitleiste ansehen",
   "mapBack": "Zurück zu allen Bereichen",
   "advances": "Fortschritte",
   "matrixHint": "Jede Zeile ist ein Bereich, jede Spalte das, wovon er abhängt: je kräftiger die Farbe, desto mehr Voraussetzungen.",
-  "matrixTip": "{n} Voraussetzungen · {pa} % des Bedarfs der Zeile · {pb} % des Beitrags der Spalte"
+  "matrixTip": "{n} Voraussetzungen · {pa} % des Bedarfs der Zeile · {pb} % des Beitrags der Spalte",
+  "v.corte": "Schnitt zu einem Datum",
+  "sliceSummary": "{n} bekannte Fortschritte · {f} in den letzten {y} Jahren hinzugekommen",
+  "sliceEmpty": "Noch nichts",
+  "sliceHint": "Ziehe die Markierung unten, um das Datum zu wählen. Golden: was gerade neu war. Fortschritt anklicken für seine Karte.",
+  "sliceOpen": "Klicken, um diese Epoche des Bereichs in der Zeitleiste zu sehen"
 }

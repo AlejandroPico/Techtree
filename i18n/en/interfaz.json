@@ -80,7 +80,7 @@
   "aV050": "Each subject now has a single field, repeated advances have been merged and both trees are joined in both directions.",
   "aV060": "The 777 lines, applications and measures from the game now have their own description with historical examples, and unrelated inherited requirements have been removed.",
   "aV070": "The game's lines no longer start in 1900: each one now grows from its historical forerunners, and new lanes show the types of warship, armoured vehicle, aircraft and military unit.",
-  "aV080": "New eye-shaped button to switch views: besides the timeline, a radial view, the requirement chain of any advance, streams by era, a ring map of fields and a dependency matrix.",
+  "aV080": "New eye-shaped button to switch views: besides the timeline, a radial view, the requirement chain of any advance, streams by era, a ring map of fields and a dependency matrix. Slice in time: pick a year and see what existed in each field.",
   "views": "View",
   "v.cronograma": "Timeline by field",
   "v.radial": "Radial view",
@@ -97,12 +97,17 @@
   "flowTotal": "Cumulative",
   "flowHint": "Width of each field over time, on the same elastic axis as the ruler. Click a stream to jump to that era in the timeline.",
   "flowTip": "{n} new in this span · {total} in total",
-  "mapHint": "Fields, subfields and, on the rim, the age in which each advance appeared. Click a field to zoom in.",
+  "mapHint": "Scroll or pinch to zoom into the small fields; drag to move. Click a field to expand it and a subfield to open its lane.",
   "countAdvances": "{n} advances",
   "mapZoom": "Click to zoom in",
   "mapOpen": "Click to see it in the timeline",
   "mapBack": "Back to all fields",
   "advances": "advances",
   "matrixHint": "Each row is a field and each column what it depends on: the stronger the colour, the more requirements cross between them.",
-  "matrixTip": "{n} requirements · {pa} % of what the row needs · {pb} % of what the column provides"
+  "matrixTip": "{n} requirements · {pa} % of what the row needs · {pb} % of what the column provides",
+  "v.corte": "Slice in time",
+  "sliceSummary": "{n} known advances · {f} arrived in the last {y} years",
+  "sliceEmpty": "Nothing yet",
+  "sliceHint": "Drag the marker below to choose the date. In gold, what had just arrived. Click an advance to open its card.",
+  "sliceOpen": "Click to see this era of the field in the timeline"
 }

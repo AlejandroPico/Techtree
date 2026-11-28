@@ -1,5 +1,5 @@
 import './style.css';
-import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3 } from 'lucide';
+import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch } from 'lucide';
 import { loadTree, stressTree, ancestors, KINDS, DAYS, type Tree, type Tech, type Kind } from './model';
 import { computeLayout, Grid, CARD_W, CARD_H } from './layout';
 import { Renderer, type RectSet, type EdgeSet, type View } from './renderer';
@@ -9,7 +9,7 @@ import { aboutContent } from './about';
 import { AltViews, VIEWS, isView, type ViewId } from './views';
 
 declare const __VERSION__: string;
-const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3 };
+const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch };
 const icon = (name: string) => `<i data-lucide="${name}"></i>`;
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -379,7 +379,7 @@ function setView(v: ViewId) {
   alt!.set(v); const timeline = v === 'cronograma';
   for (const el of [glCanvas, labelCanvas, $('.time-dock')]) el.hidden = !timeline; $('#alt').hidden = timeline;
   document.querySelectorAll<HTMLElement>('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
-  $('#views-button').innerHTML = icon(VIEWS.find(x => x.id === v)!.icon); $('#views-button').title = `${t('views')}: ${t('v.' + v)}`; refreshIcons();
+  $('#views-button').title = `${t('views')}: ${t('v.' + v)}`;
   try { localStorage.setItem('techtree-view', v); } catch { /* sin almacenamiento */ }
   invalidate();
 }

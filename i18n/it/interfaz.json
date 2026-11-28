@@ -80,7 +80,7 @@
   "aV050": "Ogni materia ha ora un solo ambito, i doppioni sono stati fusi e i due alberi sono collegati in entrambe le direzioni.",
   "aV060": "Le 777 linee, applicazioni e misure del gioco hanno ora una descrizione propria con esempi storici e sono stati tolti i requisiti ereditati non pertinenti.",
   "aV070": "Le linee del gioco non iniziano più nel 1900: ognuna parte dai suoi antecedenti storici, e nuove corsie mostrano i tipi di nave, blindato, aereo e unità militare.",
-  "aV080": "Nuovo pulsante a forma di occhio per cambiare vista: oltre alla cronologia, una vista radiale, la catena dei requisiti, le correnti per epoca, una mappa degli ambiti ad anelli e una matrice delle dipendenze.",
+  "aV080": "Nuovo pulsante a forma di occhio per cambiare vista: oltre alla cronologia, una vista radiale, la catena dei requisiti, le correnti per epoca, una mappa degli ambiti ad anelli e una matrice delle dipendenze. Sezione in una data: scegli un anno e vedi cosa esisteva in ogni ambito.",
   "views": "Visualizzazione",
   "v.cronograma": "Cronologia per ambiti",
   "v.radial": "Vista radiale",
@@ -97,12 +97,17 @@
   "flowTotal": "Cumulativo",
   "flowHint": "Spessore di ogni ambito nel tempo, sullo stesso asse elastico del righello. Clic su una corrente per andare a quell’epoca.",
   "flowTip": "{n} nuovi in questo tratto · {total} in totale",
-  "mapHint": "Ambiti, sottoambiti e, sul bordo, l’età di ogni progresso. Clic su un ambito per ingrandirlo.",
+  "mapHint": "Rotellina o pizzico per ingrandire gli ambiti piccoli; trascina per muoverti. Clic su un ambito per ingrandirlo e su un sottoambito per aprire la sua corsia.",
   "countAdvances": "{n} progressi",
   "mapZoom": "Clic per ingrandire",
   "mapOpen": "Clic per vederlo nella cronologia",
   "mapBack": "Torna a tutti gli ambiti",
   "advances": "progressi",
   "matrixHint": "Ogni riga è un ambito e ogni colonna ciò da cui dipende: più intenso il colore, più requisiti tra i due.",
-  "matrixTip": "{n} requisiti · {pa} % di ciò che chiede la riga · {pb} % di ciò che fornisce la colonna"
+  "matrixTip": "{n} requisiti · {pa} % di ciò che chiede la riga · {pb} % di ciò che fornisce la colonna",
+  "v.corte": "Sezione in una data",
+  "sliceSummary": "{n} progressi noti · {f} arrivati negli ultimi {y} anni",
+  "sliceEmpty": "Ancora nulla",
+  "sliceHint": "Trascina il segnaposto in basso per scegliere la data. In oro, ciò che era appena arrivato. Clic su un progresso per la scheda.",
+  "sliceOpen": "Clic per vedere questa epoca dell’ambito nella cronologia"
 }
