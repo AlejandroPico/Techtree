@@ -1,0 +1,15 @@
+# Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
+@ electricidad | (existente) | #888888
+@@ ele-radio | Radio y enlace
+bmc-ele-radio-g1 | ~1920 | I | Radio de válvulas | radiotelegrafia, superheterodino | Generación 2 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radio-g2 | ~1938 | I | Radio de campaña | bmc-ele-radio-g1, frecuencia-modulada | Generación 3 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radio-g4 | ~1966 | I | Enlace de datos táctico | radioenlace-microondas, ofdm | Generación 5 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radio-g5 | ~1980 | I | Salto de frecuencia | bmc-ele-radio-g4 | Generación 6 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radio-g6 | ~1996 | I | Enlace de banda ancha | bmc-ele-radio-g5, radio-definida-software | Generación 7 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radio-g7 | ~2012 | I | Malla resistente | bmc-ele-radio-g6 | Generación 8 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ ind-energia | Energía eléctrica
+bmc-ind-energia-g2 | ~1946 | I | Térmica de gran escala | red-interconectada, bmc-ind-siderurgia-g2, presa-hoover | Generación 3 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ind-energia-g3 | ~1958 | I | Hidroeléctrica de embalse | bmc-ind-energia-g2, bmc-ind-siderurgia-g3, central-nuclear | Generación 4 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ind-energia-g4 | ~1970 | I | Nuclear civil | bmc-ind-energia-g3, superaleaciones, ciclo-combinado | Generación 5 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ind-energia-g6 | ~2004 | I | Renovable a escala | ciclo-combinado, bmc-ind-siderurgia-g6 | Generación 7 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ind-energia-g7 | ~2018 | I | Red inteligente | bmc-ind-energia-g6, bmc-ind-siderurgia-g7, bateria-red | Generación 8 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis. |

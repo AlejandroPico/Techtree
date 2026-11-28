@@ -47,7 +47,7 @@
   "aProject": "Das Projekt",
   "aVersion": "Version",
   "aUpdated": "Aktualisiert",
-  "aUpdatedOn": "16. November 2026",
+  "aUpdatedOn": "28. November 2026",
   "aContent": "Inhalt",
   "aContentValue": "{n} Fortschritte · {e} Verbindungen · {d} Bereiche",
   "aSpan": "Zeitraum",
@@ -74,5 +74,8 @@
   "progressive": "Schrittweises Laden",
   "progressiveHelp": "Kartentexte werden beim Öffnen geladen; ausgeschaltet wird alles zu Beginn geladen",
   "aV030": "Der Baum wächst auf 3.779 Fortschritte. Texte werden bei Bedarf geladen; das lässt sich unter Ebenen abschalten.",
-  "aV020date": "15. November 2026"
+  "aV020date": "15. November 2026",
+  "aV030date": "16. November 2026",
+  "aV040": "Der Baum von Blue Marble Crisis kommt hinzu: Kriegführung, Raumfahrt, Kernenergie, ABC-Abwehr, Sensoren, digitale Kriegführung, Industrie, Wirtschaft, Sanitätswesen, Doktrinen, Nachrichtendienste und Politik.",
+  "aV050": "Jedes Fachgebiet hat nun einen einzigen Bereich, Doppelungen wurden zusammengeführt und beide Bäume sind in beide Richtungen verbunden."
 }

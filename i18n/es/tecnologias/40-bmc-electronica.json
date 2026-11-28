@@ -1,0 +1,334 @@
+{
+ "bmc-inf-simulacion-g0": {
+  "nombre": "Juego de mesa de estado mayor",
+  "resumen": "Generación 1 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-simulacion-g1": {
+  "nombre": "Simulación analógica",
+  "resumen": "Generación 2 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-simulacion-g2": {
+  "nombre": "Simulación por computador",
+  "resumen": "Generación 3 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-simulacion-g3": {
+  "nombre": "Adiestramiento sintético",
+  "resumen": "Generación 4 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-simulacion-g4": {
+  "nombre": "Simulación distribuida",
+  "resumen": "Generación 5 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-simulacion-g5": {
+  "nombre": "Gemelo digital",
+  "resumen": "Generación 6 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-optica-g0": {
+  "nombre": "Telémetro óptico",
+  "resumen": "Generación 1 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-optica-g1": {
+  "nombre": "Visor de puntería",
+  "resumen": "Generación 2 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-optica-g2": {
+  "nombre": "Estabilización de línea de mira",
+  "resumen": "Generación 3 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-optica-g3": {
+  "nombre": "Designación láser",
+  "resumen": "Generación 4 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-optica-g4": {
+  "nombre": "Puntería asistida",
+  "resumen": "Generación 5 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-optica-g5": {
+  "nombre": "Puntería automática",
+  "resumen": "Generación 6 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-inteligencia-g0": {
+  "nombre": "Interceptación de radio",
+  "resumen": "Generación 1 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-inteligencia-g1": {
+  "nombre": "Radiogoniometría",
+  "resumen": "Generación 2 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-inteligencia-g2": {
+  "nombre": "Interceptación a gran escala",
+  "resumen": "Generación 3 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-inteligencia-g3": {
+  "nombre": "Análisis automatizado de tráfico",
+  "resumen": "Generación 4 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-inteligencia-g4": {
+  "nombre": "Interceptación de banda ancha",
+  "resumen": "Generación 5 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-inteligencia-g5": {
+  "nombre": "Análisis masivo",
+  "resumen": "Generación 6 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-sensores-g0": {
+  "nombre": "Óptica de precisión",
+  "resumen": "Generación 1 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-sensores-g1": {
+  "nombre": "Visión nocturna pasiva",
+  "resumen": "Generación 2 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-sensores-g2": {
+  "nombre": "Infrarrojo de barrido",
+  "resumen": "Generación 3 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-sensores-g3": {
+  "nombre": "Imagen térmica",
+  "resumen": "Generación 4 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-sensores-g4": {
+  "nombre": "Matriz de plano focal",
+  "resumen": "Generación 5 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-sensores-g5": {
+  "nombre": "Imagen multiespectral",
+  "resumen": "Generación 6 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-sensores-g6": {
+  "nombre": "Imagen hiperespectral",
+  "resumen": "Generación 7 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-computacion-g0": {
+  "nombre": "Calculadora mecánica",
+  "resumen": "Generación 1 de la línea «Computación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-contrabateria": {
+  "nombre": "Radar de contrabatería",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-computacion-g6": {
+  "nombre": "Computación paralela",
+  "resumen": "Generación 7 de la línea «Computación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-computacion-g7": {
+  "nombre": "Computación distribuida",
+  "resumen": "Generación 8 de la línea «Computación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-computacion-g8": {
+  "nombre": "Computación de alto rendimiento",
+  "resumen": "Generación 9 de la línea «Computación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guiado-g0": {
+  "nombre": "Giróscopo de precisión",
+  "resumen": "Generación 1 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guiado-g2": {
+  "nombre": "Plataforma estabilizada",
+  "resumen": "Generación 3 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guiado-g3": {
+  "nombre": "Inercial de anillo láser",
+  "resumen": "Generación 4 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guiado-g4": {
+  "nombre": "Guiado por contorno del terreno",
+  "resumen": "Generación 5 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guiado-g5": {
+  "nombre": "Guiado por satélite",
+  "resumen": "Generación 6 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-interceptor": {
+  "nombre": "Interceptor de fase media",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guiado-g6": {
+  "nombre": "Guiado híbrido",
+  "resumen": "Generación 7 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guiado-g7": {
+  "nombre": "Navegación sin satélite",
+  "resumen": "Generación 8 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-redes-g0": {
+  "nombre": "Conmutación de circuitos",
+  "resumen": "Generación 1 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-redes-g2": {
+  "nombre": "Red de área extensa",
+  "resumen": "Generación 3 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-redes-g3": {
+  "nombre": "Interconexión abierta",
+  "resumen": "Generación 4 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-redes-g4": {
+  "nombre": "Red de banda ancha",
+  "resumen": "Generación 5 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-redes-g5": {
+  "nombre": "Red definida por software",
+  "resumen": "Generación 6 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radar-g1": {
+  "nombre": "Radar de vigilancia",
+  "resumen": "Generación 2 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-radar-tactico": {
+  "nombre": "Radar táctico desplegable",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radar-g2": {
+  "nombre": "Radar de dirección de tiro",
+  "resumen": "Generación 3 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radar-g3": {
+  "nombre": "Radar Doppler",
+  "resumen": "Generación 4 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radar-g4": {
+  "nombre": "Radar transhorizonte",
+  "resumen": "Generación 5 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-awacs": {
+  "nombre": "Alerta aérea temprana aerotransportada",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radar-g5": {
+  "nombre": "Barrido electrónico pasivo",
+  "resumen": "Generación 6 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radar-g6": {
+  "nombre": "Barrido electrónico activo",
+  "resumen": "Generación 7 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radar-g7": {
+  "nombre": "Radar multifunción",
+  "resumen": "Generación 8 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radar-g8": {
+  "nombre": "Radar fotónico",
+  "resumen": "Generación 9 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guerra-electronica-g0": {
+  "nombre": "Interferencia de barrido",
+  "resumen": "Generación 1 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guerra-electronica-g1": {
+  "nombre": "Contramedidas de ruido",
+  "resumen": "Generación 2 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guerra-electronica-g2": {
+  "nombre": "Engaño electrónico",
+  "resumen": "Generación 3 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guerra-electronica-g3": {
+  "nombre": "Supresión electrónica de defensas",
+  "resumen": "Generación 4 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guerra-electronica-g4": {
+  "nombre": "Contramedidas adaptativas",
+  "resumen": "Generación 5 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guerra-electronica-g5": {
+  "nombre": "Ataque electrónico dirigido",
+  "resumen": "Generación 6 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-guerra-electronica-g6": {
+  "nombre": "Dominio del espectro",
+  "resumen": "Generación 7 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-mando-g0": {
+  "nombre": "Centro de operaciones",
+  "resumen": "Generación 1 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-mando-g1": {
+  "nombre": "Mando automatizado",
+  "resumen": "Generación 2 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-mando-g2": {
+  "nombre": "Imagen única de situación",
+  "resumen": "Generación 3 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-mando-g3": {
+  "nombre": "Mando en red",
+  "resumen": "Generación 4 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-mando-g4": {
+  "nombre": "Fusión multidominio",
+  "resumen": "Generación 5 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-mando-g5": {
+  "nombre": "Mando asistido",
+  "resumen": "Generación 6 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-datos-g1": {
+  "nombre": "Proceso por lotes",
+  "resumen": "Generación 2 de la línea «Tratamiento de datos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-datos-g3": {
+  "nombre": "Almacén de datos",
+  "resumen": "Generación 4 de la línea «Tratamiento de datos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-datos-g4": {
+  "nombre": "Datos masivos",
+  "resumen": "Generación 5 de la línea «Tratamiento de datos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-datos-g5": {
+  "nombre": "Tratamiento en tiempo real",
+  "resumen": "Generación 6 de la línea «Tratamiento de datos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-ciberdefensa-g0": {
+  "nombre": "Control de acceso",
+  "resumen": "Generación 1 de la línea «Ciberdefensa». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-ciberdefensa-g2": {
+  "nombre": "Detección de intrusiones",
+  "resumen": "Generación 3 de la línea «Ciberdefensa». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-ciberdefensa-g3": {
+  "nombre": "Respuesta automatizada",
+  "resumen": "Generación 4 de la línea «Ciberdefensa». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-defensa-infra": {
+  "nombre": "Protección de infraestructura crítica",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-ciberdefensa-g4": {
+  "nombre": "Arquitectura de confianza cero",
+  "resumen": "Generación 5 de la línea «Ciberdefensa». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-ciberataque-g0": {
+  "nombre": "Intrusión oportunista",
+  "resumen": "Generación 1 de la línea «Operaciones digitales ofensivas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-ciberataque-g1": {
+  "nombre": "Explotación dirigida",
+  "resumen": "Generación 2 de la línea «Operaciones digitales ofensivas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-ciberataque-g2": {
+  "nombre": "Persistencia en red ajena",
+  "resumen": "Generación 3 de la línea «Operaciones digitales ofensivas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-apagon": {
+  "nombre": "Negación de la red eléctrica",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-ciber-sanidad": {
+  "nombre": "Interrupción de servicios esenciales",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-ciberataque-g4": {
+  "nombre": "Campaña sostenida",
+  "resumen": "Generación 5 de la línea «Operaciones digitales ofensivas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-uuv": {
+  "nombre": "Vehículo submarino no tripulado",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-inf-criptografia-g5": {
+  "nombre": "Cifrado homomórfico",
+  "resumen": "Generación 6 de la línea «Criptografía». Fecha orientativa, tomada de Blue Marble Crisis."
+ }
+}

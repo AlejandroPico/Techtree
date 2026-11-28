@@ -126,6 +126,7 @@ a320 | 1988 | I | Avión comercial de mandos electrónicos | mandos-electricos, 
 materiales-compuestos-avion | 2011 | I | Avión comercial de materiales compuestos | fibra-carbono, a320 | Boeing 787. |
 dron-cuadricoptero | 2010 | I | Dron cuadricóptero de consumo | bateria-litio, giroscopo-mems | Estabilizado por sensores y un microcontrolador. |
 giroscopo-mems | 1991 | I | Sensores inerciales microelectromecánicos | cmos, giroscopo | Acelerómetros y giróscopos tallados en silicio. |
+@ espacio | Cohetería y espacio | #8f86c9
 @@ espacio | Astronáutica
 cohete-etapas | 1929 | C | Cohete de varias etapas | ecuacion-cohete | Soltar masa muerta para alcanzar la órbita. | Konstantín Tsiolkovski
 r7 | 1957-08 | I | Cohete R-7 | v2, cohete-etapas | Primer misil intercontinental y lanzador del Sputnik. | Serguéi Koroliov

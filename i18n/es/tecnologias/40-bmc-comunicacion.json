@@ -1,0 +1,18 @@
+{
+ "bmc-soc-medios-g0": {
+  "nombre": "Prensa de masas",
+  "resumen": "Generación 1 de la línea «Medios y opinión». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-soc-medios-g2": {
+  "nombre": "Televisión",
+  "resumen": "Generación 3 de la línea «Medios y opinión». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-soc-medios-g4": {
+  "nombre": "Medios en red",
+  "resumen": "Generación 5 de la línea «Medios y opinión». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-soc-medios-g5": {
+  "nombre": "Medios personalizados",
+  "resumen": "Generación 6 de la línea «Medios y opinión». Fecha orientativa, tomada de Blue Marble Crisis."
+ }
+}

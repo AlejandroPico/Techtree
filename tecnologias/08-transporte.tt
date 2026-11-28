@@ -2,15 +2,15 @@
 @@ terrestre | Transporte terrestre
 narria | ~-7000 | H | Narria y trineo | cuerda, piedra-pulimentada | Plataforma arrastrada sobre patines o rodillos para mover cargas pesadas.
 rueda | ~-3500 | I | Rueda con eje | herramientas-cobre, narria | Discos macizos y eje ajustado; Liubliana, Bronocice, Mesopotamia. |
-carro-bueyes | ~-3400 | I | Carro de cuatro ruedas | rueda, traccion-bovina | Carros macizos tirados por bueyes en Mesopotamia, el Cáucaso y Europa central. | 
+carro-bueyes | ~-3400 | I | Carro de cuatro ruedas | rueda, traccion-bovina | Carros macizos tirados por bueyes en Mesopotamia, el Cáucaso y Europa central. |
 rueda-radios | ~-2000 | I | Rueda de radios | rueda, bronce | Ligera; carros de Sintashta. |
-carro-guerra | ~-2000 | I | Carro ligero de dos ruedas | rueda-radios, doma-caballo | Plataforma ligera tirada por caballos para arqueros; estepa euroasiática y Próximo Oriente. | 
+carro-guerra | ~-2000 | I | Carro ligero de dos ruedas | rueda-radios, doma-caballo | Plataforma ligera tirada por caballos para arqueros; estepa euroasiática y Próximo Oriente. |
 montar | ~-1000 | T | Monta a caballo con bocado | doma-caballo, bronce | Caballería propiamente dicha. |
 calzada | -312 | S | Calzada pavimentada | cal, groma | Firme de varias capas con drenaje y trazado recto; la Vía Apia une Roma y Capua.
 groma | ~-400 | H | Groma y nivelación | geometria-egipcia | Instrumentos de agrimensor. |
 carretilla | ~100 | I | Carretilla | rueda | Una sola rueda bajo la carga; representada en tumbas de la China Han.
 estribo | ~300 | I | Estribo | montar, forja | China de la dinastía Jin. |
-herradura | ~900 | I | Herradura clavada | forja, montar | Protege el casco en suelos duros y húmedos; Europa altomedieval. | 
+herradura | ~900 | I | Herradura clavada | forja, montar | Protege el casco en suelos duros y húmedos; Europa altomedieval. |
 draisiana | 1817 | I | Draisiana | rueda-radios | Vehículo de dos ruedas en línea. | Karl Drais
 velocipedo | 1863 | I | Velocípedo de pedales | draisiana, manivela | Pedales acoplados directamente a la rueda delantera. | Pierre Michaux, Pierre Lallement
 bicicleta | 1885 | I | Bicicleta de seguridad | velocipedo, rodamiento-bolas, cadena-rodillos | Ruedas iguales y transmisión por cadena. | John Kemp Starley
@@ -33,7 +33,7 @@ coche-electrico | 1884 | I | Automóvil eléctrico | acumulador-plomo, motor-ele
 cadena-montaje | 1913 | T | Cadena de montaje móvil | piezas-intercambiables, automovil | El chasis avanza por una cinta y cada obrero repite una operación; Highland Park. | Henry Ford
 arranque-electrico | 1912 | I | Motor de arranque eléctrico | automovil, acumulador-plomo | Elimina la manivela y hace el automóvil accesible a cualquiera. | Charles Kettering
 hibrido | 1997 | I | Automóvil híbrido en serie | automovil, microprocesador | Motor de gasolina y eléctrico combinados con frenada regenerativa; Toyota Prius.
-electrico-litio | 2008 | I | Automóvil eléctrico de iones de litio | bateria-litio, motor-induccion | Tesla Roadster: autonomía superior a 300 km con celdas de iones de litio. | 
+electrico-litio | 2008 | I | Automóvil eléctrico de iones de litio | bateria-litio, motor-induccion | Tesla Roadster: autonomía superior a 300 km con celdas de iones de litio. |
 @@ naval | Navegación
 balsa | ~-50000 | I | Embarcaciones para travesías marinas | cuerda-primitiva, achelense | Necesarias para poblar Sahul. |
 canoa-monoxila | ~-8000 | I | Canoa monóxila | piedra-pulimentada, hogar | Tronco vaciado con fuego y azuela; la canoa de Pesse (Países Bajos) es la más antigua conservada.
@@ -45,7 +45,7 @@ vela-latina | ~200 | I | Vela latina | vela | Vela triangular sobre entena incli
 brujula | ~1040 | I | Brújula magnética | magnetita | Pez y aguja imantados; uso náutico hacia 1100. | Shen Kuo
 astrolabio | ~-140 | I | Astrolabio | trigonometria | Proyección estereográfica del cielo. | Hiparco
 portulano | ~1275 | I | Carta portulana | brujula, pergamino | Carta náutica con rumbos y costas a escala; la Carta Pisana es la más antigua.
-carabela | ~1440 | I | Carabela | vela-latina, timon-codaste, brujula | Nave ligera de aparejo latino para la exploración atlántica portuguesa. | 
+carabela | ~1440 | I | Carabela | vela-latina, timon-codaste, brujula | Nave ligera de aparejo latino para la exploración atlántica portuguesa. |
 astrolabio-nautico | ~1480 | I | Astrolabio náutico | astrolabio, carabela | Latitud por la altura del Sol. |
 proyeccion-mercator | 1569 | C | Proyección de Mercator | portulano | Mapa cilíndrico conforme donde un rumbo constante es una línea recta. | Gerardus Mercator
 octante | 1731 | I | Octante | telescopio-reflector | Dos espejos superponen el astro y el horizonte: altura medida desde un barco en movimiento. | John Hadley
@@ -68,6 +68,7 @@ helicoptero | 1939 | I | Helicóptero práctico | autogiro | VS-300: rotor princ
 cabina-presurizada | 1938 | I | Cabina presurizada | avion, hall-heroult | Fuselaje estanco que mantiene la presión para volar sobre el mal tiempo; Boeing 307.
 vuelo-supersonico | 1947 | D | Vuelo supersónico | turborreactor, motor-cohete-liquido | El Bell X-1 con motor cohete supera la velocidad del sonido en vuelo nivelado. | Chuck Yeager
 reactor-comercial | 1952 | S | Avión comercial a reacción | turborreactor, cabina-presurizada | De Havilland Comet: primer servicio regular de pasajeros con turborreactores.
+@ espacio | Cohetería y espacio | #8f86c9
 @@ espacio | Astronáutica
 cohete-polvora | ~1232 | I | Cohete de pólvora | polvora, papel | Tubos de pólvora que se impulsan por reacción; flechas de fuego en el asedio de Kaifeng.
 ecuacion-cohete | 1903 | C | Ecuación del cohete | principia, cohete-polvora | Relaciona la velocidad final con la masa de propulsante y la velocidad de escape. | Konstantín Tsiolkovski
@@ -79,7 +80,7 @@ vuelo-tripulado | 1961-04-12 | D | Vuelo espacial tripulado | sputnik | Vostok 1
 alunizaje | 1969-07-20 | D | Alunizaje tripulado | vuelo-tripulado, circuito-integrado, pila-combustible | Apolo 11: dos astronautas pisan la Luna y vuelven a la Tierra. | Neil Armstrong, Buzz Aldrin
 pila-combustible | 1839 | I | Pila de combustible | electrolisis-agua, platino-maleable | Hidrógeno y oxígeno producen electricidad y agua sobre electrodos de platino. | William Grove
 estacion-espacial | 1971-04 | S | Estación espacial | vuelo-tripulado | Saliut 1: laboratorio habitable en órbita.
-sonda-interestelar | 1977-09 | I | Sondas Voyager | alunizaje | Asistencias gravitatorias hacia los planetas exteriores; la Voyager 1 cruzó la heliopausa en 2012. | 
-transbordador | 1981-04 | I | Transbordador espacial | alunizaje, microprocesador | Orbitador reutilizable con escudo térmico de losetas cerámicas. | 
+sonda-interestelar | 1977-09 | I | Sondas Voyager | alunizaje | Asistencias gravitatorias hacia los planetas exteriores; la Voyager 1 cruzó la heliopausa en 2012. |
+transbordador | 1981-04 | I | Transbordador espacial | alunizaje, microprocesador | Orbitador reutilizable con escudo térmico de losetas cerámicas. |
 telescopio-espacial | 1990-04 | I | Telescopio espacial | transbordador, ccd | Hubble: espejo de 2,4 m fuera de la atmósfera, reparable en órbita.
 cohete-reutilizable | 2015-12-21 | I | Cohete orbital reutilizable | transbordador, gps | Aterrizaje de la primera etapa del Falcon 9. |

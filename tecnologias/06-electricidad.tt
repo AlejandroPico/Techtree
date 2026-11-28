@@ -44,7 +44,7 @@ transmision-alterna | 1891 | S | Transmisión trifásica a distancia | transform
 central-niagara | 1895 | S | Gran central de corriente alterna | transmision-alterna, central-hidroelectrica | Central Adams del Niágara. | George Westinghouse
 @@ iluminacion | Iluminación
 lampara-aceite | ~-4500 | H | Lámpara de aceite con mecha | lampara-grasa, ceramica-vasijas | Recipiente de cerámica con pico para la mecha y depósito de aceite vegetal.
-vela-cera | ~-500 | I | Vela | lampara-aceite, apicultura | Mecha embebida en cera o sebo. |
+vela-cera | ~-500 | I | Vela de cera o sebo | lampara-aceite, apicultura | Mecha embebida en cera o sebo. |
 lampara-argand | 1780 | I | Lámpara de Argand | lampara-aceite, vidrio-soplado | Mecha hueca y tubo de vidrio. | Aimé Argand
 luz-calcio | 1826 | I | Luz de calcio | hidrogeno, oxigeno | Cal incandescente bajo llama oxhídrica. | Thomas Drummond
 bomba-geissler | 1855 | H | Bomba de vacío de mercurio | barometro, vidrio-soplado | El vacío de Torricelli repetido con una columna de mercurio móvil: sin pistón ni fugas. | Heinrich Geissler

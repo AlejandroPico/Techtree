@@ -47,7 +47,7 @@
   "aProject": "El proyecto",
   "aVersion": "Versión",
   "aUpdated": "Actualización",
-  "aUpdatedOn": "16 de noviembre de 2026",
+  "aUpdatedOn": "28 de noviembre de 2026",
   "aContent": "Contenido",
   "aContentValue": "{n} avances · {e} enlaces · {d} ámbitos",
   "aSpan": "Alcance",
@@ -74,5 +74,8 @@
   "progressive": "Carga progresiva",
   "progressiveHelp": "Los textos de cada ficha se descargan al abrirla; desactivada, se descarga todo al inicio",
   "aV030": "El árbol crece hasta 3.779 avances: materiales desde la prehistoria, óptica y acústica, componentes eléctricos, energía nuclear y fusión, chips célebres, metalurgia paso a paso, relojería e instrumentos, química de laboratorio, medicina, telecomunicación, programas, barcos, aviones y naves espaciales. Los textos se cargan a medida que se necesitan, y esa carga progresiva puede desactivarse en Capas.",
-  "aV020date": "15 de noviembre de 2026"
+  "aV020date": "15 de noviembre de 2026",
+  "aV030date": "16 de noviembre de 2026",
+  "aV040": "Llega el árbol de Blue Marble Crisis: guerra terrestre, naval y aérea, cohetes y satélites, energía nuclear, defensa NBQ, sensores, guerra digital, industria, economía, sanidad, doctrinas, inteligencia y política, del siglo XX a hoy.",
+  "aV050": "Cada materia tiene ahora un solo ámbito: lo que llegó del videojuego se ha repartido dentro de los que ya había. Los avances repetidos se han fundido en uno y los dos árboles están unidos en ambas direcciones: el submarino nuclear, el radar o la máquina Enigma son una sola tarjeta con todo lo que necesitaron y todo lo que hicieron posible."
 }

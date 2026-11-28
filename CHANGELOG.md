@@ -1,5 +1,14 @@
 # Historial
 
+## 0.5.0 · 28 de noviembre de 2026
+
+- F1a.1 · Ámbitos unificados: de 40 a 29. Las familias de Blue Marble Crisis pasan a ser subámbitos dentro del ámbito propio que les corresponde (Armamento y guerra, Electrónica e informática, Cohetería y espacio, Física y energía nuclear, Medicina, Economía y organización…). Ámbitos nuevos solo para lo que no existía: Industria, Defensa NBQ, Doctrinas militares, Inteligencia y contrainteligencia, Política y sociedad.
+- Astronáutica sale de Transporte y forma «Cohetería y espacio»; la energía nuclear y la fusión salen de Energía y forman «Física y energía nuclear». Renombrados: «Medicina», «Física», «Armamento y guerra».
+- F1a.2 · 189 nodos del juego fundidos con avances propios o con otros nodos del juego (fusil de cerrojo, radar, Enigma, ENIAC, submarino nuclear, turborreactor, centrifugadora…); el avance propio hereda sus requisitos.
+- Árboles cosidos: 550 enlaces del juego hacia el árbol propio y 173 en sentido contrario (antes, 37 y 0). Las aplicaciones van al carril de la familia de la que nacen y las medidas de gobierno a «Medidas de gobierno».
+- Fusionados dos duplicados propios (lentes blandas, espectroscopio) y renombrados cuatro nombres repetidos.
+- Formato: líneas `+ id | requisitos` para ampliar requisitos desde otro archivo. Tests nuevos: el árbol es una sola pieza y cada familia importada está enlazada con el árbol propio.
+
 ## 0.4.0 · 16 de noviembre de 2026
 
 - Importado el árbol tecnológico de Blue Marble Crisis (1900–2026): 966 avances en 16 ámbitos nuevos y 152 subámbitos (uno por familia de desarrollo). Total: 4.745 avances y 7.393 requisitos.

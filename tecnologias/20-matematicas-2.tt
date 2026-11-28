@@ -13,7 +13,7 @@ resto-chino | ~400 | C | Teorema chino del resto | varillas-calculo | Hallar un 
 aritmetica-indoarabiga | ~825 | C | Aritmética con cifras hindúes | cero, numeracion-decimal | El tratado que da nombre a la palabra «algoritmo». | al-Juarismi
 numeros-amigos | ~850 | C | Regla de los números amigos | algoritmo-euclides | Fórmula que genera pares de números amigos. | Thábit ibn Qurra
 cero-gwalior | 876 | D | Inscripción del cero de Gwalior | cero | El cero escrito como un pequeño círculo en un templo de la India. |
-fracciones-decimales-arabes | 952 | C | Fracciones decimales | aritmetica-indoarabiga | Primer uso conocido de la coma decimal. | al-Uqlidisi
+fracciones-decimales-arabes | 952 | C | Fracciones decimales árabes | aritmetica-indoarabiga | Primer uso conocido de la coma decimal. | al-Uqlidisi
 induccion-matematica | ~1000 | C | Razonamiento por inducción | algebra | Demostrar para un caso y pasar de cada número al siguiente. | al-Karaji
 triangulo-aritmetico | ~1050 | C | Triángulo aritmético | induccion-matematica | Coeficientes binomiales; Jia Xian, al-Karaji, Jayam y, siglos después, Pascal. | Jia Xian
 sucesion-fibonacci | 1202 | C | Sucesión de Fibonacci | liber-abaci | Cada término es la suma de los dos anteriores. | Fibonacci

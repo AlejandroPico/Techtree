@@ -351,10 +351,6 @@
   "nombre": "Calorímetro de hielo",
   "resumen": "Mide calor."
  },
- "espectroscopio": {
-  "nombre": "Espectroscopio de prisma",
-  "resumen": "Colimador, prisma y anteojo."
- },
  "refractometro": {
   "nombre": "Refractómetro",
   "resumen": "Índice de refracción."

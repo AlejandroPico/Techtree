@@ -83,6 +83,7 @@ histeresis | 1890 | C | Ley de la histéresis | electroiman | Pérdidas magnéti
 calculo-operacional | 1893 | C | Cálculo operacional | ecuaciones-maxwell | Método de Heaviside para circuitos. | Oliver Heaviside
 ecuaciones-telegrafista | 1876 | C | Ecuaciones del telegrafista | ecuaciones-maxwell, cable-transatlantico | Teoría de las líneas de transmisión. | Oliver Heaviside
 @ energia | Energía y máquinas | #d1663f
+@ nuclear | Física y energía nuclear | #c9b24f
 @@ nuclear | Energía nuclear
 equivalencia-masa-energia | 1905-09 | C | Equivalencia entre masa y energía | relatividad-especial | E = mc². | Albert Einstein
 defecto-masa | 1920 | D | Defecto de masa | espectrometro-masas, equivalencia-masa-energia | El helio pesa menos que cuatro hidrógenos. | Francis Aston, Arthur Eddington
@@ -128,6 +129,7 @@ vitrificacion-residuos | 1978 | T | Vitrificación de residuos | vidrio-borosili
 reactor-epr | 2018 | S | Reactores de tercera generación | reactor-agua-presion | EPR y AP1000 con seguridad pasiva. |
 reactor-modular | 2020 | S | Reactores modulares pequeños | reactor-naval | Akademik Lomonósov, central flotante. |
 reactor-oklo | 1972 | D | Reactor natural de Oklo | uranio-235, espectrometro-masas | Fisión espontánea en Gabón hace 2000 millones de años. | Francis Perrin
+@ nuclear | Física y energía nuclear | #c9b24f
 @@ fusion | Fusión nuclear
 fusion-laboratorio | 1934 | D | Fusión de deuterio | deuterio, cockcroft-walton | Deuterones acelerados producen helio-3 y tritio. | Mark Oliphant
 cockcroft-walton | 1932-04 | I | Acelerador Cockcroft-Walton | bobina-induccion, proton | Primera desintegración nuclear con partículas aceleradas. | John Cockcroft, Ernest Walton

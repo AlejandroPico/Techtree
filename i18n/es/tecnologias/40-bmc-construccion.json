@@ -1,0 +1,22 @@
+{
+ "bmc-soc-urbanismo-g1": {
+  "nombre": "Vivienda social",
+  "resumen": "Generación 2 de la línea «Infraestructura urbana». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-soc-urbanismo-g2": {
+  "nombre": "Planificación urbana",
+  "resumen": "Generación 3 de la línea «Infraestructura urbana». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-soc-urbanismo-g3": {
+  "nombre": "Transporte metropolitano",
+  "resumen": "Generación 4 de la línea «Infraestructura urbana». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-soc-urbanismo-g4": {
+  "nombre": "Ciudad eficiente",
+  "resumen": "Generación 5 de la línea «Infraestructura urbana». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-soc-urbanismo-g5": {
+  "nombre": "Ciudad instrumentada",
+  "resumen": "Generación 6 de la línea «Infraestructura urbana». Fecha orientativa, tomada de Blue Marble Crisis."
+ }
+}

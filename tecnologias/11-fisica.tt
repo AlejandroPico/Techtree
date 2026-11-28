@@ -1,4 +1,4 @@
-@ fisica | Física y astronomía | #7c8fe0
+@ fisica | Física | #7c8fe0
 @@ mecanica | Mecánica y astronomía
 ley-palanca | ~-250 | C | Ley de la palanca | elementos, palanca | Equilibrio según distancias y pesos. | Arquímedes
 hidrostatica | ~-250 | C | Principio de Arquímedes | ley-palanca | Empuje igual al peso del fluido desalojado. | Arquímedes
@@ -71,5 +71,5 @@ quarks | 1964 | C | Modelo de quarks | ciclotron, teoria-grupos | Los hadrones e
 fondo-cosmico | 1965 | D | Fondo cósmico de microondas | expansion-universo, maser | Radiación residual a 2,7 K. | Arno Penzias, Robert Wilson
 modelo-estandar | 1967 | C | Unificación electrodébil | electrodinamica-cuantica, quarks | Electromagnetismo e interacción débil en una sola teoría. | Steven Weinberg, Abdus Salam, Sheldon Glashow
 fusion-fria | 1989 | X | Fusión fría | electrolisis-agua, fision | Anuncio de fusión en una celda electrolítica que nadie logró reproducir. | Martin Fleischmann, Stanley Pons
-boson-higgs | 2012-07-04 | D | Bosón de Higgs | modelo-estandar, superconductividad | Detectado por ATLAS y CMS en el LHC del CERN. | 
-ondas-gravitacionales | 2015-09-14 | D | Ondas gravitacionales | relatividad-general, laser | LIGO registra la fusión de dos agujeros negros. | 
+boson-higgs | 2012-07-04 | D | Bosón de Higgs | modelo-estandar, superconductividad | Detectado por ATLAS y CMS en el LHC del CERN. |
+ondas-gravitacionales | 2015-09-14 | D | Ondas gravitacionales | relatividad-general, laser | LIGO registra la fusión de dos agujeros negros. |

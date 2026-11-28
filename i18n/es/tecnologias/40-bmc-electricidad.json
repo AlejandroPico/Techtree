@@ -1,0 +1,46 @@
+{
+ "bmc-ele-radio-g1": {
+  "nombre": "Radio de válvulas",
+  "resumen": "Generación 2 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radio-g2": {
+  "nombre": "Radio de campaña",
+  "resumen": "Generación 3 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radio-g4": {
+  "nombre": "Enlace de datos táctico",
+  "resumen": "Generación 5 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radio-g5": {
+  "nombre": "Salto de frecuencia",
+  "resumen": "Generación 6 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radio-g6": {
+  "nombre": "Enlace de banda ancha",
+  "resumen": "Generación 7 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ele-radio-g7": {
+  "nombre": "Malla resistente",
+  "resumen": "Generación 8 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ind-energia-g2": {
+  "nombre": "Térmica de gran escala",
+  "resumen": "Generación 3 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ind-energia-g3": {
+  "nombre": "Hidroeléctrica de embalse",
+  "resumen": "Generación 4 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ind-energia-g4": {
+  "nombre": "Nuclear civil",
+  "resumen": "Generación 5 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ind-energia-g6": {
+  "nombre": "Renovable a escala",
+  "resumen": "Generación 7 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-ind-energia-g7": {
+  "nombre": "Red inteligente",
+  "resumen": "Generación 8 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+ }
+}

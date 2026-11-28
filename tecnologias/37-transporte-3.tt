@@ -95,7 +95,7 @@ rueda-timon | ~1703 | H | Rueda de timón | timon-codaste | Sustituye al pinzote
 bomba-cadena-naval | ~1770 | H | Bomba de achique de cadena | bomba-cadena | Navíos británicos. |
 distancias-lunares | 1767 | T | Longitud por distancias lunares | sextante, tabla-senos | Almanaque Náutico. | Nevil Maskelyne
 almanaque-nautico | 1767 | S | Almanaque Náutico | distancias-lunares | Efemérides anuales. |
-faro-fresnel | 1823 | H | Lente de Fresnel | ondas-transversales, lampara-argand | Faro de Cordouan. | Augustin Fresnel
+faro-fresnel | 1823 | H | Faro con lente de Fresnel | ondas-transversales, lampara-argand, lente-fresnel | Faro de Cordouan. | Augustin Fresnel
 codigo-senales | 1857 | S | Código internacional de señales | navio-linea | Banderas. |
 vapor-transatlantico | 1838 | S | Travesía atlántica a vapor | barco-vapor | Sirius y Great Western. |
 great-eastern | 1858 | I | Great Eastern | casco-hierro | Doble casco, 211 m. | Isambard Brunel

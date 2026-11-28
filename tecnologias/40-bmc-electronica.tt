@@ -1,0 +1,100 @@
+# Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
+@ electronica | (existente) | #888888
+@@ inf-simulacion | Simulación
+bmc-inf-simulacion-g0 | ~1900 | I | Juego de mesa de estado mayor | tabuladora | Generación 1 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-simulacion-g1 | ~1950 | I | Simulación analógica | bmc-inf-simulacion-g0, bmc-ele-computacion-g0 | Generación 2 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-simulacion-g2 | ~1968 | I | Simulación por computador | bmc-inf-simulacion-g1, computador-transistores, sketchpad | Generación 3 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-simulacion-g3 | ~1988 | I | Adiestramiento sintético | bmc-inf-simulacion-g2, microprocesador | Generación 4 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-simulacion-g4 | ~2004 | I | Simulación distribuida | bmc-inf-simulacion-g3, bmc-ele-computacion-g6 | Generación 5 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-simulacion-g5 | ~2020 | I | Gemelo digital | bmc-inf-simulacion-g4, bmc-ele-computacion-g7 | Generación 6 de la línea «Simulación». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ ele-optica | Óptica y puntería
+bmc-ele-optica-g0 | ~1905 | I | Telémetro óptico | prismaticos | Generación 1 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-optica-g1 | ~1930 | I | Visor de puntería | bmc-ele-optica-g0, bmc-ele-sensores-g0 | Generación 2 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-optica-g2 | ~1955 | I | Estabilización de línea de mira | bmc-ele-optica-g1, bmc-ele-sensores-g1 | Generación 3 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-optica-g3 | ~1968 | I | Designación láser | bmc-ele-optica-g2, bmc-ele-sensores-g2, laser | Generación 4 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-optica-g4 | ~1985 | I | Puntería asistida | bmc-ele-optica-g3, bmc-ele-sensores-g3, ccd | Generación 5 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-optica-g5 | ~2005 | I | Puntería automática | bmc-ele-optica-g4, bmc-ele-sensores-g4 | Generación 6 de la línea «Óptica y puntería». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ ele-inteligencia | Inteligencia de señales
+bmc-ele-inteligencia-g0 | ~1914 | I | Interceptación de radio | radiotelegrafia | Generación 1 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-inteligencia-g1 | ~1935 | I | Radiogoniometría | bmc-ele-inteligencia-g0, bmc-ele-radio-g1 | Generación 2 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-inteligencia-g2 | ~1950 | I | Interceptación a gran escala | bmc-ele-inteligencia-g1, radioenlace-microondas | Generación 3 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-inteligencia-g3 | ~1975 | I | Análisis automatizado de tráfico | bmc-ele-inteligencia-g2, bmc-ele-radio-g4, computador-transistores | Generación 4 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-inteligencia-g4 | ~1995 | I | Interceptación de banda ancha | bmc-ele-inteligencia-g3, bmc-ele-radio-g5 | Generación 5 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-inteligencia-g5 | ~2012 | I | Análisis masivo | bmc-ele-inteligencia-g4, bmc-ele-radio-g7 | Generación 6 de la línea «Inteligencia de señales». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ ele-sensores | Sensores ópticos e infrarrojos
+bmc-ele-sensores-g0 | ~1915 | I | Óptica de precisión | radiotelegrafia, efecto-fotoelectrico | Generación 1 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-sensores-g1 | ~1944 | I | Visión nocturna pasiva | bmc-ele-sensores-g0, bmc-ele-radio-g2, iconoscopio | Generación 2 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-sensores-g2 | ~1958 | I | Infrarrojo de barrido | bmc-ele-sensores-g1, radioenlace-microondas | Generación 3 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-sensores-g3 | ~1972 | I | Imagen térmica | bmc-ele-sensores-g2, bmc-ele-radio-g4, ccd | Generación 4 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-sensores-g4 | ~1986 | I | Matriz de plano focal | bmc-ele-sensores-g3, bmc-ele-radio-g5 | Generación 5 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-sensores-g5 | ~2000 | I | Imagen multiespectral | bmc-ele-sensores-g4, bmc-ele-radio-g6, sensor-cmos | Generación 6 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-sensores-g6 | ~2016 | I | Imagen hiperespectral | bmc-ele-sensores-g5, bmc-ele-radio-g7 | Generación 7 de la línea «Sensores ópticos e infrarrojos». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ ele-computacion | Computación
+bmc-ele-computacion-g0 | ~1928 | I | Calculadora mecánica | bmc-ele-radio-g1, tabuladora | Generación 1 de la línea «Computación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-app-contrabateria | ~1978 | S | Radar de contrabatería | bmc-ele-radar-g4, microprocesador | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-computacion-g6 | ~1996 | I | Computación paralela | ordenador-personal, bmc-ele-radio-g6 | Generación 7 de la línea «Computación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-computacion-g7 | ~2008 | I | Computación distribuida | bmc-ele-computacion-g6, bmc-ele-radio-g6, computacion-nube | Generación 8 de la línea «Computación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-computacion-g8 | ~2018 | I | Computación de alto rendimiento | bmc-ele-computacion-g7, bmc-ele-radio-g7 | Generación 9 de la línea «Computación». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ ele-guiado | Guiado y navegación
+bmc-ele-guiado-g0 | ~1930 | I | Giróscopo de precisión | bmc-ele-computacion-g0, girocompas | Generación 1 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guiado-g2 | ~1960 | I | Plataforma estabilizada | navegacion-inercial, computador-transistores, laser | Generación 3 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guiado-g3 | ~1974 | I | Inercial de anillo láser | bmc-ele-guiado-g2, miniordenador | Generación 4 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guiado-g4 | ~1984 | I | Guiado por contorno del terreno | bmc-ele-guiado-g3, microprocesador | Generación 5 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guiado-g5 | ~1994 | I | Guiado por satélite | bmc-ele-guiado-g4, ordenador-personal, giroscopo-mems | Generación 6 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-app-interceptor | ~1995 | S | Interceptor de fase media | bmc-coh-solido-g4, bmc-esp-alerta-g1, bmc-ele-guiado-g5 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guiado-g6 | ~2008 | I | Guiado híbrido | bmc-ele-guiado-g5, bmc-ele-computacion-g6, gps | Generación 7 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guiado-g7 | ~2024 | I | Navegación sin satélite | bmc-ele-guiado-g6, bmc-ele-computacion-g8 | Generación 8 de la línea «Guiado y navegación». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ inf-redes | Redes
+bmc-inf-redes-g0 | ~1940 | I | Conmutación de circuitos | bmc-ele-computacion-g0, conmutador-strowger | Generación 1 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-redes-g2 | ~1980 | I | Red de área extensa | arpanet, microprocesador, internet | Generación 3 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-redes-g3 | ~1990 | I | Interconexión abierta | bmc-inf-redes-g2, ordenador-personal, web | Generación 4 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-redes-g4 | ~2000 | I | Red de banda ancha | bmc-inf-redes-g3, bmc-ele-computacion-g6, adsl | Generación 5 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-redes-g5 | ~2014 | I | Red definida por software | bmc-inf-redes-g4, bmc-ele-computacion-g7 | Generación 6 de la línea «Redes». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ ele-radar | Radar
+bmc-ele-radar-g1 | ~1941 | I | Radar de vigilancia | radar, bmc-ele-radio-g2, magnetron | Generación 2 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-app-radar-tactico | ~1941 | S | Radar táctico desplegable | bmc-ele-radar-g1 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radar-g2 | ~1948 | I | Radar de dirección de tiro | bmc-ele-radar-g1, bmc-ele-radio-g2, tubo-ondas-progresivas | Generación 3 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radar-g3 | ~1958 | I | Radar Doppler | bmc-ele-radar-g2, radioenlace-microondas, transistor-silicio | Generación 4 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radar-g4 | ~1968 | I | Radar transhorizonte | bmc-ele-radar-g3, bmc-ele-radio-g4 | Generación 5 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-app-awacs | ~1977 | S | Alerta aérea temprana aerotransportada | bmc-ele-radar-g4, bmc-air-transporte-g3, bmc-inf-mando-g1 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radar-g5 | ~1980 | I | Barrido electrónico pasivo | bmc-ele-radar-g4, bmc-ele-radio-g4 | Generación 6 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radar-g6 | ~1994 | I | Barrido electrónico activo | bmc-ele-radar-g5, bmc-ele-radio-g5 | Generación 7 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radar-g7 | ~2010 | I | Radar multifunción | bmc-ele-radar-g6, bmc-ele-radio-g6, nitruro-galio-potencia | Generación 8 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-radar-g8 | ~2026 | I | Radar fotónico | bmc-ele-radar-g7, bmc-ele-radio-g7 | Generación 9 de la línea «Radar». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ ele-guerra-electronica | Guerra electrónica
+bmc-ele-guerra-electronica-g0 | ~1942 | I | Interferencia de barrido | bmc-ele-radar-g1, bmc-ele-computacion-g0, magnetron | Generación 1 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guerra-electronica-g1 | ~1955 | I | Contramedidas de ruido | bmc-ele-guerra-electronica-g0, bmc-ele-radar-g2, eniac, transistor-silicio | Generación 2 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guerra-electronica-g2 | ~1968 | I | Engaño electrónico | bmc-ele-guerra-electronica-g1, bmc-ele-radar-g4, miniordenador | Generación 3 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guerra-electronica-g3 | ~1980 | I | Supresión electrónica de defensas | bmc-ele-guerra-electronica-g2, bmc-ele-radar-g5, microprocesador | Generación 4 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guerra-electronica-g4 | ~1994 | I | Contramedidas adaptativas | bmc-ele-guerra-electronica-g3, bmc-ele-radar-g6, ordenador-personal, radio-definida-software | Generación 5 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guerra-electronica-g5 | ~2010 | I | Ataque electrónico dirigido | bmc-ele-guerra-electronica-g4, bmc-ele-radar-g7, bmc-ele-computacion-g7 | Generación 6 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-ele-guerra-electronica-g6 | ~2026 | I | Dominio del espectro | bmc-ele-guerra-electronica-g5, bmc-ele-radar-g8, bmc-ele-computacion-g8 | Generación 7 de la línea «Guerra electrónica». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ inf-mando | Mando y control digital
+bmc-inf-mando-g0 | ~1944 | I | Centro de operaciones | bmc-ele-computacion-g0, bmc-ele-radio-g2, radar | Generación 1 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-mando-g1 | ~1962 | I | Mando automatizado | bmc-inf-mando-g0, computador-transistores, radioenlace-microondas | Generación 2 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-mando-g2 | ~1980 | I | Imagen única de situación | bmc-inf-mando-g1, microprocesador, bmc-ele-radio-g5, internet | Generación 3 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-mando-g3 | ~1996 | I | Mando en red | bmc-inf-mando-g2, bmc-ele-computacion-g6, bmc-ele-radio-g6, gps | Generación 4 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-mando-g4 | ~2012 | I | Fusión multidominio | bmc-inf-mando-g3, bmc-ele-computacion-g7, bmc-ele-radio-g7 | Generación 5 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-mando-g5 | ~2026 | I | Mando asistido | bmc-inf-mando-g4, bmc-ele-computacion-g8, bmc-ele-radio-g7 | Generación 6 de la línea «Mando y control digital». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ inf-datos | Tratamiento de datos
+bmc-inf-datos-g1 | ~1955 | I | Proceso por lotes | tabuladora, eniac | Generación 2 de la línea «Tratamiento de datos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-datos-g3 | ~1992 | I | Almacén de datos | base-relacional, ordenador-personal | Generación 4 de la línea «Tratamiento de datos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-datos-g4 | ~2008 | I | Datos masivos | bmc-inf-datos-g3, bmc-ele-computacion-g6, mapreduce | Generación 5 de la línea «Tratamiento de datos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-datos-g5 | ~2020 | I | Tratamiento en tiempo real | bmc-inf-datos-g4, bmc-ele-computacion-g7 | Generación 6 de la línea «Tratamiento de datos». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ inf-ciberdefensa | Ciberdefensa
+bmc-inf-ciberdefensa-g0 | ~1975 | I | Control de acceso | arpanet, tiempo-compartido | Generación 1 de la línea «Ciberdefensa». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-ciberdefensa-g2 | ~1999 | I | Detección de intrusiones | cortafuegos, bmc-inf-redes-g3, criptografia-eliptica, ssl | Generación 3 de la línea «Ciberdefensa». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-ciberdefensa-g3 | ~2010 | I | Respuesta automatizada | bmc-inf-ciberdefensa-g2, bmc-inf-redes-g4, criptografia-eliptica | Generación 4 de la línea «Ciberdefensa». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-app-defensa-infra | ~2012 | S | Protección de infraestructura crítica | bmc-inf-ciberdefensa-g3, bmc-ind-energia-g6 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-ciberdefensa-g4 | ~2020 | I | Arquitectura de confianza cero | bmc-inf-ciberdefensa-g3, bmc-inf-redes-g5, bmc-inf-criptografia-g5, https-generalizado | Generación 5 de la línea «Ciberdefensa». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ inf-ciberataque | Operaciones digitales ofensivas
+bmc-inf-ciberataque-g0 | ~1985 | I | Intrusión oportunista | bmc-inf-redes-g2, clave-publica, internet | Generación 1 de la línea «Operaciones digitales ofensivas». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-ciberataque-g1 | ~1998 | I | Explotación dirigida | bmc-inf-ciberataque-g0, bmc-inf-redes-g3, criptografia-eliptica, gusano-morris | Generación 2 de la línea «Operaciones digitales ofensivas». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-ciberataque-g2 | ~2008 | I | Persistencia en red ajena | bmc-inf-ciberataque-g1, bmc-inf-redes-g4, criptografia-eliptica | Generación 3 de la línea «Operaciones digitales ofensivas». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-app-apagon | ~2016 | S | Negación de la red eléctrica | ciberarma, bmc-ind-energia-g6 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-app-ciber-sanidad | ~2018 | S | Interrupción de servicios esenciales | ciberarma, bmc-soc-sanidad-g4 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-inf-ciberataque-g4 | ~2024 | I | Campaña sostenida | ciberarma, bmc-inf-redes-g5, bmc-inf-criptografia-g5 | Generación 5 de la línea «Operaciones digitales ofensivas». Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ inf-ia | Inteligencia artificial
+bmc-app-uuv | ~2010 | S | Vehículo submarino no tripulado | bmc-mar-sonar-g5, maquinas-vectores-soporte | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
+@@ inf-criptografia | Criptografía
+bmc-inf-criptografia-g5 | ~2014 | I | Cifrado homomórfico | criptografia-eliptica, bmc-ele-computacion-g7, bmc-inf-redes-g4, aes | Generación 6 de la línea «Criptografía». Fecha orientativa, tomada de Blue Marble Crisis. |

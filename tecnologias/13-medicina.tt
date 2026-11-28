@@ -1,4 +1,4 @@
-@ medicina | Medicina y biología | #d97a8c
+@ medicina | Medicina | #d97a8c
 @@ antigua | Medicina antigua y cirugía
 amputacion | ~-29000 | T | Amputación quirúrgica | laminas | Pierna amputada con supervivencia del paciente; Liang Tebo (Borneo). |
 trepanacion | ~-6500 | T | Trepanación | piedra-pulimentada | Cráneos perforados con cicatrización. |
@@ -23,7 +23,7 @@ lavado-manos | 1847 | D | Antisepsia de manos | ensayo-clinico, cloro | El lavad
 antisepsia | 1867 | T | Cirugía antiséptica | teoria-germinal, benceno | Fenol sobre heridas, manos e instrumental: la mortalidad operatoria se desploma. | Joseph Lister
 grupos-sanguineos | 1901 | D | Grupos sanguíneos | microscopio-acromatico | Sistema ABO: transfusiones seguras. | Karl Landsteiner
 electrocardiograma | 1903 | I | Electrocardiógrafo | galvanometro | Galvanómetro de cuerda que registra el corazón. | Willem Einthoven
-radiografia | 1896 | T | Radiografía médica | rayos-x, placa-seca | Uso clínico a las semanas del descubrimiento. | 
+radiografia | 1896 | T | Radiografía médica | rayos-x, placa-seca | Uso clínico a las semanas del descubrimiento. |
 trasplante-rinon | 1954-12 | T | Trasplante renal | grupos-sanguineos, anestesia | Entre gemelos idénticos. | Joseph Murray
 marcapasos | 1958 | I | Marcapasos implantable | transistor-silicio, electrocardiograma | Estimulador implantado con transistores de silicio. | Rune Elmqvist, Åke Senning
 tomografia | 1971 | I | Tomografía computarizada | radiografia, miniordenador | Reconstrucción por ordenador de cortes de rayos X. | Godfrey Hounsfield, Allan Cormack
@@ -56,7 +56,7 @@ sulfamidas | 1932 | M | Sulfamidas | salvarsan | Prontosil: primer antibacterian
 penicilina-industrial | 1942 | T | Producción masiva de penicilina | penicilina, cultivo-puro-levadura | Fermentación en tanque profundo. | Howard Florey, Ernst Chain
 cultivo-puro-levadura | 1883 | T | Cultivo puro de levaduras | pasteurizacion | Aislar una sola célula de levadura da fermentaciones reproducibles; Carlsberg. | Emil Hansen
 pildora | 1960 | M | Anticonceptivo oral | hormonas | Progestágeno y estrógeno sintéticos. | Gregory Pincus, Carl Djerassi
-antirretrovirales | 1996 | M | Terapia antirretroviral combinada | virus, secuenciacion | Combinación de fármacos que controla el VIH. | 
+antirretrovirales | 1996 | M | Terapia antirretroviral combinada | virus, secuenciacion | Combinación de fármacos que controla el VIH. |
 @@ genetica | Evolución y genética
 lamarckismo | 1809 | X | Herencia de los caracteres adquiridos | clasificacion-linneo | Primera teoría evolutiva coherente, con un mecanismo descartado. | Jean-Baptiste Lamarck
 clasificacion-linneo | 1735 | C | Clasificación linneana | microscopio | Systema Naturae: jerarquía de clases, órdenes, géneros y especies con nombre doble. | Carlos Linneo
@@ -70,5 +70,5 @@ adn-recombinante | 1973 | T | ADN recombinante | codigo-genetico | Genes cortado
 secuenciacion | 1977 | T | Secuenciación del ADN | adn-recombinante | Método de terminadores de cadena. | Frederick Sanger
 pcr | 1983 | T | PCR | secuenciacion | Amplificación exponencial de ADN. | Kary Mullis
 clonacion | 1996-07-05 | D | Clonación de un mamífero adulto | fecundacion-in-vitro | La oveja Dolly nace del núcleo de una célula adulta. | Ian Wilmut
-genoma-humano | 2003-04 | D | Genoma humano | secuenciacion, pcr, internet | Secuencia de referencia completada por un consorcio internacional. | 
+genoma-humano | 2003-04 | D | Genoma humano | secuenciacion, pcr, internet | Secuencia de referencia completada por un consorcio internacional. |
 crispr | 2012-06 | T | Edición genética CRISPR-Cas9 | genoma-humano | Corte programable del ADN guiado por ARN. | Jennifer Doudna, Emmanuelle Charpentier

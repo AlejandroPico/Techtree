@@ -4,13 +4,13 @@
 
 Forma parte del mismo ecosistema que [Historicmap](https://github.com/AlejandroPico/Historicmap) y está pensado para servir de base de datos a otros proyectos (entre ellos, un futuro videojuego).
 
-## Estado (0.4.0)
+## Estado (0.5.0)
 
 | | |
 |---|---|
-| Avances | 4.745 |
-| Requisitos | 7.393 |
-| Ámbitos / subámbitos | 38 / 268 |
+| Avances | 4.554 |
+| Requisitos | 7.403 |
+| Ámbitos / subámbitos | 29 / 244 |
 | Motor | probado con 1.000.000 de elementos sintéticos (`?stress=1000000`) |
 
 El objetivo es crecer por fases hasta decenas de miles de avances; ver [tareas.md](tareas.md).
@@ -25,7 +25,8 @@ i18n/<idioma>/           todo lo traducible, por idioma
   ambitos.json             nombres de ámbitos y subámbitos
   tecnologias/*.json       nombre y resumen de cada tecnología, un archivo por cada .tt
 tools/build_data.py      valida y compila
-tools/importar_bmc.py    trae el árbol de Blue Marble Crisis a tecnologias/40-bmc-*.tt
+tools/importar_bmc.py    trae el árbol de Blue Marble Crisis a tecnologias/40-bmc-*.tt, repartido en los ámbitos
+                         propios, sin duplicados (tabla FUSE) y cosido en ambas direcciones (40-bmc-enlaces.tt)
 public/data/ (generado)  indice.json · textos/<idioma>/… · techtree.json · techtree.db (SQLite)
 src/                     aplicación TypeScript + WebGL2 (Vite)
 tests/test_data.py       garantías de la base de datos
@@ -55,6 +56,7 @@ id | año | tipo | Nombre | requisitos,inmediatos | Resumen | Personas
 
 - **año**: entero, negativo = a. C., o fecha `AAAA-MM` / `AAAA-MM-DD`; prefijo `~` = fecha aproximada.
 - Un ámbito o subámbito puede continuar en otro archivo repitiendo su cabecera `@` / `@@`.
+- `+ id | req1, req2` añade requisitos a un avance definido en otro archivo (lo usa la importación del juego).
 - **tipo**: `D` descubrimiento · `I` invento · `T` técnica/proceso · `M` material · `H` herramienta · `C` concepto/teoría · `S` sistema/infraestructura · `X` vía muerta, superada o pseudociencia.
 - **requisitos**: solo los inmediatos. La bombilla requiere la bomba de Sprengel, no el fuego.
 

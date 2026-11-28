@@ -51,6 +51,10 @@
   "nombre": "Disuasión submarina",
   "resumen": "Generación 5 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis."
  },
+ "bmc-app-guerra-naval": {
+  "nombre": "Doctrina naval integrada",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
  "bmc-doc-mar-g5": {
   "nombre": "Control del mar en red",
   "resumen": "Generación 6 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis."
@@ -58,6 +62,26 @@
  "bmc-doc-mar-g6": {
   "nombre": "Negación de área marítima",
   "resumen": "Generación 7 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-contrainsurgencia-g0": {
+  "nombre": "Pacificación colonial",
+  "resumen": "Generación 1 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-contrainsurgencia-g1": {
+  "nombre": "Guerra irregular",
+  "resumen": "Generación 2 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-contrainsurgencia-g2": {
+  "nombre": "Contrainsurgencia poblacional",
+  "resumen": "Generación 3 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-contrainsurgencia-g3": {
+  "nombre": "Estabilización",
+  "resumen": "Generación 4 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-contrainsurgencia-g4": {
+  "nombre": "Asesoramiento y capacitación",
+  "resumen": "Generación 5 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
  },
  "bmc-doc-air-g0": {
   "nombre": "Reconocimiento aéreo",
@@ -87,42 +111,6 @@
   "nombre": "Negación de área aérea",
   "resumen": "Generación 7 de la línea «Doctrina aérea». Fecha orientativa, tomada de Blue Marble Crisis."
  },
- "bmc-doc-esp-g0": {
-  "nombre": "Reconocimiento desde órbita",
-  "resumen": "Generación 1 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis."
- },
- "bmc-doc-esp-g1": {
-  "nombre": "Apoyo espacial a la fuerza",
-  "resumen": "Generación 2 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis."
- },
- "bmc-doc-esp-g2": {
-  "nombre": "Dependencia orbital reconocida",
-  "resumen": "Generación 3 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis."
- },
- "bmc-doc-esp-g3": {
-  "nombre": "Resiliencia orbital",
-  "resumen": "Generación 4 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis."
- },
- "bmc-doc-disuasion-g0": {
-  "nombre": "Represalia masiva",
-  "resumen": "Generación 1 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
- },
- "bmc-doc-disuasion-g1": {
-  "nombre": "Respuesta flexible",
-  "resumen": "Generación 2 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
- },
- "bmc-doc-disuasion-g2": {
-  "nombre": "Capacidad de segundo golpe",
-  "resumen": "Generación 3 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
- },
- "bmc-doc-disuasion-g3": {
-  "nombre": "Estabilidad estratégica",
-  "resumen": "Generación 4 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
- },
- "bmc-doc-disuasion-g4": {
-  "nombre": "Disuasión integrada",
-  "resumen": "Generación 5 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
- },
  "bmc-doc-montania-g0": {
   "nombre": "Tropas de montaña",
   "resumen": "Generación 1 de la línea «Guerra en terreno difícil». Fecha orientativa, tomada de Blue Marble Crisis."
@@ -147,32 +135,56 @@
   "nombre": "Combate subterráneo",
   "resumen": "Generación 6 de la línea «Guerra en terreno difícil». Fecha orientativa, tomada de Blue Marble Crisis."
  },
- "bmc-doc-contrainsurgencia-g0": {
-  "nombre": "Pacificación colonial",
-  "resumen": "Generación 1 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ "bmc-doc-ciber-g0": {
+  "nombre": "Seguridad de las comunicaciones",
+  "resumen": "Generación 1 de la línea «Doctrina digital». Fecha orientativa, tomada de Blue Marble Crisis."
  },
- "bmc-doc-contrainsurgencia-g1": {
-  "nombre": "Guerra irregular",
-  "resumen": "Generación 2 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ "bmc-doc-ciber-g1": {
+  "nombre": "Guerra de la información",
+  "resumen": "Generación 2 de la línea «Doctrina digital». Fecha orientativa, tomada de Blue Marble Crisis."
  },
- "bmc-doc-contrainsurgencia-g2": {
-  "nombre": "Contrainsurgencia poblacional",
-  "resumen": "Generación 3 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ "bmc-doc-ciber-g2": {
+  "nombre": "Operaciones en el ciberespacio",
+  "resumen": "Generación 3 de la línea «Doctrina digital». Fecha orientativa, tomada de Blue Marble Crisis."
  },
- "bmc-doc-contrainsurgencia-g3": {
-  "nombre": "Estabilización",
-  "resumen": "Generación 4 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ "bmc-doc-ciber-g3": {
+  "nombre": "Defensa activa en red",
+  "resumen": "Generación 4 de la línea «Doctrina digital». Fecha orientativa, tomada de Blue Marble Crisis."
  },
- "bmc-doc-contrainsurgencia-g4": {
-  "nombre": "Asesoramiento y capacitación",
-  "resumen": "Generación 5 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis."
+ "bmc-doc-disuasion-g0": {
+  "nombre": "Represalia masiva",
+  "resumen": "Generación 1 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
  },
- "bmc-app-guerra-naval": {
-  "nombre": "Doctrina naval integrada",
-  "resumen": "Aplicación que combina doctrina naval, guerra antisubmarina. Fecha orientativa, tomada de Blue Marble Crisis."
+ "bmc-doc-disuasion-g1": {
+  "nombre": "Respuesta flexible",
+  "resumen": "Generación 2 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
  },
- "bmc-app-defensa-activa": {
-  "nombre": "Defensa activa en capas",
-  "resumen": "Aplicación que combina defensa antiaérea de campaña, mando y control digital. Fecha orientativa, tomada de Blue Marble Crisis."
+ "bmc-doc-disuasion-g2": {
+  "nombre": "Capacidad de segundo golpe",
+  "resumen": "Generación 3 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-disuasion-g3": {
+  "nombre": "Estabilidad estratégica",
+  "resumen": "Generación 4 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-disuasion-g4": {
+  "nombre": "Disuasión integrada",
+  "resumen": "Generación 5 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-esp-g0": {
+  "nombre": "Reconocimiento desde órbita",
+  "resumen": "Generación 1 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-esp-g1": {
+  "nombre": "Apoyo espacial a la fuerza",
+  "resumen": "Generación 2 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-esp-g2": {
+  "nombre": "Dependencia orbital reconocida",
+  "resumen": "Generación 3 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-doc-esp-g3": {
+  "nombre": "Resiliencia orbital",
+  "resumen": "Generación 4 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis."
  }
 }

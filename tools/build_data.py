@@ -5,6 +5,7 @@ Entrada
   tecnologias/*.tt          fuente canónica (estructura + texto en español), una tecnología por línea:
       @ id-ambito | Nombre del ámbito | #color
       @@ id-subambito | Nombre del subámbito
+      + id-existente | requisitos, añadidos   (amplía los requisitos de un avance de otro archivo)
       id | año | tipo | Nombre | requisitos,inmediatos | Resumen | Personas
     Año: entero (negativo = a. C.) o fecha AAAA-MM / AAAA-MM-DD; prefijo ~ = fecha aproximada.
     Tipos: D descubrimiento · I invento · T técnica/proceso · M material · H herramienta
@@ -31,13 +32,16 @@ KIND_ORDER = list(KINDS.values())
 
 
 def parse():
-    domains, subs, nodes, errors = [], [], [], []
+    domains, subs, nodes, errors, extra = [], [], [], [], []
     for path in sorted(SRC.glob('*.tt')):
         dom = sub = None
         for n, raw in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
             line = raw.strip()
             if not line or line.startswith('#'): continue
             where = f'{path.name}:{n}'
+            if line.startswith('+'):  # + id | req, req  -> añade requisitos a un avance definido en otro archivo
+                p = [x.strip() for x in line[1:].split('|')]
+                extra.append((p[0], [r.strip() for r in p[1].split(',') if r.strip()], where)); continue
             if line.startswith('@@'):
                 p = [x.strip() for x in line[2:].split('|')]
                 sid = f"{dom['id']}/{p[0]}"; sub = next((x for x in subs if x['id'] == sid), None)
@@ -59,6 +63,11 @@ def parse():
             nodes.append({'id': p[0], 'year': int(m.group(1)), 'date': ys if m.group(2) else '', 'approx': approx, 'kind': KINDS[p[2]], 'name': p[3],
                           'requires': [r.strip() for r in p[4].split(',') if r.strip()], 'summary': p[5], 'people': p[6],
                           'domain': dom['id'], 'sub': sub['id'], '_w': where, '_f': path.stem})
+    by = {n['id']: n for n in nodes}
+    for i, reqs, where in extra:
+        if i not in by: errors.append(f'{where}: «+ {i}» no corresponde a ningún avance'); continue
+        for r in reqs:
+            if r not in by[i]['requires']: by[i]['requires'].append(r)
     return domains, subs, nodes, errors
 
 
@@ -105,6 +114,8 @@ def main():
     files = {}
     for n in nodes: files.setdefault(n['_f'], {})[n['id']] = {'nombre': n['name'], 'resumen': n['summary']}
     for stem, table in files.items(): dump(I18N / 'es' / 'tecnologias' / f'{stem}.json', table, pretty=True)
+    for stale in (I18N / 'es' / 'tecnologias').glob('*.json'):
+        if stale.stem not in files: stale.unlink()
 
     # 2. Índice estructural, sin textos.
     dump(OUT / 'indice.json', {
@@ -120,6 +131,8 @@ def main():
         for f in sorted((lang_dir / 'tecnologias').glob('*.json')): tr.update(load(f))
         name = lambda n: tr.get(n['id'], {}).get('nombre') or n['name']
         dump(OUT / 'textos' / lang / 'nombres.json', {'domains': [areas.get(d['id'], d['name']) for d in domains], 'subs': [areas.get(s['id'], s['name']) for s in subs], 'names': [name(n) for n in nodes]})
+        for stale in (OUT / 'textos' / lang).glob('detalle-*.json'):
+            if stale.stem[8:] not in {d['id'] for d in domains}: stale.unlink()
         for d in domains:
             dump(OUT / 'textos' / lang / f"detalle-{d['id']}.json", {str(i): tr.get(n['id'], {}).get('resumen') or n['summary'] for i, n in enumerate(nodes) if n['domain'] == d['id']})
 

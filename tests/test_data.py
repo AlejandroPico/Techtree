@@ -36,6 +36,28 @@ class DataTest(unittest.TestCase):
             self.assertEqual(len(n['requires']), len(set(n['requires'])), n['id'])
             self.assertNotIn(n['id'], n['requires'])
 
+    def test_single_tree(self):
+        """Todo el árbol forma una sola pieza: ningún ámbito queda aislado del resto."""
+        parent = {i: i for i in self.by}
+        def find(x):
+            while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
+            return x
+        for n in self.data['nodes']:
+            for r in n['requires']: parent[find(n['id'])] = find(r)
+        self.assertEqual(len({find(i) for i in self.by}), 1)
+
+    def test_imported_families_are_stitched(self):
+        """Cada familia importada de Blue Marble Crisis tiene al menos un enlace con el árbol propio."""
+        imported = lambda i: i.startswith('bmc-')
+        linked = set()
+        for n in self.data['nodes']:
+            for r in n['requires']:
+                if imported(n['id']) != imported(r): linked.add((n if imported(n['id']) else self.by[r])['sub'])
+        families = {n['sub'] for n in self.data['nodes'] if imported(n['id'])}
+        self.assertEqual(families - linked, set())
+        both_ways = [sum(1 for n in self.data['nodes'] if imported(n['id']) != a for r in n['requires'] if imported(r) == a) for a in (True, False)]
+        self.assertGreater(min(both_ways), 100, 'debe haber enlaces en las dos direcciones')
+
     def test_sqlite_matches_json(self):
         db = sqlite3.connect(ROOT / 'public' / 'data' / 'techtree.db')
         self.assertEqual(db.execute('SELECT count(*) FROM technology').fetchone()[0], len(self.data['nodes']))

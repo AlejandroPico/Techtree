@@ -47,7 +47,7 @@
   "aProject": "The project",
   "aVersion": "Version",
   "aUpdated": "Updated",
-  "aUpdatedOn": "16 November 2026",
+  "aUpdatedOn": "28 November 2026",
   "aContent": "Content",
   "aContentValue": "{n} advances · {e} links · {d} fields",
   "aSpan": "Span",
@@ -74,5 +74,8 @@
   "progressive": "Progressive loading",
   "progressiveHelp": "Card texts are downloaded when opened; when off, everything is downloaded at start",
   "aV030": "The tree grows to 3,779 advances: materials since prehistory, optics and acoustics, electrical components, nuclear power and fusion, famous chips, step-by-step metallurgy, clockmaking and instruments, laboratory chemistry, medicine, telecommunications, software, ships, aircraft and spacecraft. Texts now load as needed; this can be switched off under Layers.",
-  "aV020date": "15 November 2026"
+  "aV020date": "15 November 2026",
+  "aV030date": "16 November 2026",
+  "aV040": "The Blue Marble Crisis tree arrives: land, naval and air warfare, rockets and satellites, nuclear power, CBRN defence, sensors, digital warfare, industry, economy, health, doctrine, intelligence and politics.",
+  "aV050": "Each subject now has a single field, repeated advances have been merged and both trees are joined in both directions."
 }

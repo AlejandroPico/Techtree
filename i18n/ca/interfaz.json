@@ -47,7 +47,7 @@
   "aProject": "El projecte",
   "aVersion": "Versió",
   "aUpdated": "Actualització",
-  "aUpdatedOn": "16 de novembre de 2026",
+  "aUpdatedOn": "28 de novembre de 2026",
   "aContent": "Contingut",
   "aContentValue": "{n} avenços · {e} enllaços · {d} àmbits",
   "aSpan": "Abast",
@@ -74,5 +74,8 @@
   "progressive": "Càrrega progressiva",
   "progressiveHelp": "Els textos de cada fitxa es descarreguen en obrir-la; desactivada, es descarrega tot a l’inici",
   "aV030": "L’arbre creix fins a 3.779 avenços, amb materials des de la prehistòria, òptica, acústica, components elèctrics, energia nuclear, xips, metal·lúrgia, rellotgeria, química, medicina, telecomunicació i transport. Els textos es carreguen a mesura que calen; es pot desactivar a Capes.",
-  "aV020date": "15 de novembre de 2026"
+  "aV020date": "15 de novembre de 2026",
+  "aV030date": "16 de novembre de 2026",
+  "aV040": "Arriba l’arbre de Blue Marble Crisis: guerra, espai, energia nuclear, defensa NBQ, sensors, guerra digital, indústria, economia, sanitat, doctrines, intel·ligència i política.",
+  "aV050": "Cada matèria té ara un sol àmbit, els avenços repetits s’han fos i els dos arbres estan units en totes dues direccions."
 }

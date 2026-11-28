@@ -1,4 +1,4 @@
-@ fisica | Física y astronomía | #7c8fe0
+@ fisica | Física | #7c8fe0
 @@ optica | Óptica
 espejo-metal | ~-4000 | I | Espejo de metal pulido | cobre-reduccion, pulido-abrasivos | Discos de cobre y bronce bruñidos en Egipto y Mesopotamia. |
 lente-cristal-roca | ~-750 | I | Lente de cristal de roca | pulido-abrasivos | Lente de Nimrud, pulida en cuarzo; su uso como lupa es discutido. |
@@ -40,7 +40,7 @@ prisma-nicol | 1828 | H | Prisma de Nicol | doble-refraccion, cristal-islandia |
 microscopio-polarizacion | 1834 | H | Microscopio petrográfico | prisma-nicol, microscopio-acromatico | Minerales en lámina delgada con luz polarizada. | Henry Fox Talbot
 estereoscopio | 1838 | I | Estereoscopio | espejo-vidrio-azogue | Dos imágenes dan relieve. | Charles Wheatstone
 objetivo-petzval | 1840 | I | Objetivo de retrato calculado | daguerrotipo, vidrio-optico | Primer objetivo diseñado matemáticamente. | Joseph Petzval
-actividad-optica | 1848 | D | Quiralidad molecular | polarizacion, microscopio-acromatico | Cristales de tartrato especulares. | Louis Pasteur
+actividad-optica | 1848 | D | Actividad óptica de las disoluciones | polarizacion, microscopio-acromatico | Cristales de tartrato especulares. | Louis Pasteur
 polarimetro | 1840 | H | Polarímetro | prisma-nicol | Mide azúcares por rotación óptica. | Jean-Baptiste Biot
 teoria-color-tricromatica | 1802 | C | Teoría tricromática del color | dispersion-luz | Tres receptores en el ojo. | Thomas Young, Hermann von Helmholtz
 espectro-electromagnetico | 1865 | C | Espectro electromagnético | ecuaciones-maxwell, radiacion-infrarroja, radiacion-ultravioleta | Luz, calor radiante y ondas eléctricas son lo mismo. | James Clerk Maxwell

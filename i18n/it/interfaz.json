@@ -47,7 +47,7 @@
   "aProject": "Il progetto",
   "aVersion": "Versione",
   "aUpdated": "Aggiornamento",
-  "aUpdatedOn": "16 novembre 2026",
+  "aUpdatedOn": "28 novembre 2026",
   "aContent": "Contenuto",
   "aContentValue": "{n} progressi · {e} collegamenti · {d} ambiti",
   "aSpan": "Estensione",
@@ -74,5 +74,8 @@
   "progressive": "Caricamento progressivo",
   "progressiveHelp": "I testi di ogni scheda si scaricano all’apertura; disattivato, tutto si scarica all’avvio",
   "aV030": "L’albero cresce fino a 3.779 progressi. I testi si caricano quando servono; si può disattivare in Livelli.",
-  "aV020date": "15 novembre 2026"
+  "aV020date": "15 novembre 2026",
+  "aV030date": "16 novembre 2026",
+  "aV040": "Arriva l’albero di Blue Marble Crisis: guerra, spazio, nucleare, difesa NBC, sensori, guerra digitale, industria, economia, sanità, dottrine, intelligence e politica.",
+  "aV050": "Ogni materia ha ora un solo ambito, i doppioni sono stati fusi e i due alberi sono collegati in entrambe le direzioni."
 }

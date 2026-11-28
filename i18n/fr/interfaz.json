@@ -47,7 +47,7 @@
   "aProject": "Le projet",
   "aVersion": "Version",
   "aUpdated": "Mise à jour",
-  "aUpdatedOn": "16 novembre 2026",
+  "aUpdatedOn": "28 novembre 2026",
   "aContent": "Contenu",
   "aContentValue": "{n} avancées · {e} liens · {d} domaines",
   "aSpan": "Étendue",
@@ -74,5 +74,8 @@
   "progressive": "Chargement progressif",
   "progressiveHelp": "Les textes de chaque fiche sont téléchargés à l’ouverture ; désactivé, tout est téléchargé au départ",
   "aV030": "L’arbre atteint 3 779 avancées. Les textes se chargent au fur et à mesure ; cela peut être désactivé dans Calques.",
-  "aV020date": "15 novembre 2026"
+  "aV020date": "15 novembre 2026",
+  "aV030date": "16 novembre 2026",
+  "aV040": "L’arbre de Blue Marble Crisis arrive : guerre, espace, nucléaire, défense NRBC, capteurs, guerre numérique, industrie, économie, santé, doctrines, renseignement et politique.",
+  "aV050": "Chaque matière n’a plus qu’un domaine, les doublons ont été fusionnés et les deux arbres sont reliés dans les deux sens."
 }

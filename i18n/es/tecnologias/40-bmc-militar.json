@@ -1,0 +1,714 @@
+{
+ "bmc-tie-logistica-g0": {
+  "nombre": "Ferrocarril militar",
+  "resumen": "Generación 1 de la línea «Logística terrestre». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-logistica-g1": {
+  "nombre": "Transporte motorizado",
+  "resumen": "Generación 2 de la línea «Logística terrestre». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-base-naval": {
+  "nombre": "Base naval de escuadra",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-logistica-g2": {
+  "nombre": "Cadena de suministro",
+  "resumen": "Generación 3 de la línea «Logística terrestre». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-logistica-g4": {
+  "nombre": "Logística informatizada",
+  "resumen": "Generación 5 de la línea «Logística terrestre». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-logistica-g5": {
+  "nombre": "Logística predictiva",
+  "resumen": "Generación 6 de la línea «Logística terrestre». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-logistica-g0": {
+  "nombre": "Carboneras y estaciones",
+  "resumen": "Generación 1 de la línea «Logística naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-logistica-g1": {
+  "nombre": "Reabastecimiento en la mar",
+  "resumen": "Generación 2 de la línea «Logística naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-logistica-g2": {
+  "nombre": "Tren logístico de escuadra",
+  "resumen": "Generación 3 de la línea «Logística naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-logistica-g3": {
+  "nombre": "Buque de apoyo polivalente",
+  "resumen": "Generación 4 de la línea «Logística naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-logistica-g4": {
+  "nombre": "Sostenimiento expedicionario",
+  "resumen": "Generación 5 de la línea «Logística naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-logistica-g5": {
+  "nombre": "Logística naval distribuida",
+  "resumen": "Generación 6 de la línea «Logística naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-propulsion-g0": {
+  "nombre": "Turbina de vapor",
+  "resumen": "Generación 1 de la línea «Propulsión naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-propulsion-g1": {
+  "nombre": "Caldera de alta presión",
+  "resumen": "Generación 2 de la línea «Propulsión naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-propulsion-g2": {
+  "nombre": "Propulsión diésel",
+  "resumen": "Generación 3 de la línea «Propulsión naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-propulsion-g3": {
+  "nombre": "Turbina de gas naval",
+  "resumen": "Generación 4 de la línea «Propulsión naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-propulsion-g4": {
+  "nombre": "Propulsión integrada eléctrica",
+  "resumen": "Generación 5 de la línea «Propulsión naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-propulsion-g5": {
+  "nombre": "Propulsión híbrida",
+  "resumen": "Generación 6 de la línea «Propulsión naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-propulsion-g6": {
+  "nombre": "Propulsión silenciosa",
+  "resumen": "Generación 7 de la línea «Propulsión naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-minas-g0": {
+  "nombre": "Mina de contacto",
+  "resumen": "Generación 1 de la línea «Minas y contramedidas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-minas-g1": {
+  "nombre": "Mina de influencia",
+  "resumen": "Generación 2 de la línea «Minas y contramedidas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-minas-g2": {
+  "nombre": "Dragado mecánico",
+  "resumen": "Generación 3 de la línea «Minas y contramedidas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-minas-g3": {
+  "nombre": "Caza de minas por sonar",
+  "resumen": "Generación 4 de la línea «Minas y contramedidas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-minas-g4": {
+  "nombre": "Contramedidas no tripuladas",
+  "resumen": "Generación 5 de la línea «Minas y contramedidas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-minas-g5": {
+  "nombre": "Barrido autónomo",
+  "resumen": "Generación 6 de la línea «Minas y contramedidas». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-motor-g0": {
+  "nombre": "Motor de pistón refrigerado",
+  "resumen": "Generación 1 de la línea «Motores aeronáuticos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-base-aerea": {
+  "nombre": "Base aérea de despliegue",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-motor-g4": {
+  "nombre": "Postcombustión eficiente",
+  "resumen": "Generación 5 de la línea «Motores aeronáuticos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-motor-g6": {
+  "nombre": "Motor de ciclo variable",
+  "resumen": "Generación 7 de la línea «Motores aeronáuticos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-submarino-g0": {
+  "nombre": "Submarino de patrulla",
+  "resumen": "Generación 1 de la línea «Submarinos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-submarino-g1": {
+  "nombre": "Submarino oceánico",
+  "resumen": "Generación 2 de la línea «Submarinos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-submarino-g2": {
+  "nombre": "Casco hidrodinámico",
+  "resumen": "Generación 3 de la línea «Submarinos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-submarino-g5": {
+  "nombre": "Submarino silencioso",
+  "resumen": "Generación 6 de la línea «Submarinos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-submarino-g6": {
+  "nombre": "Propulsión independiente del aire",
+  "resumen": "Generación 7 de la línea «Submarinos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-submarino-g7": {
+  "nombre": "Submarino no tripulado",
+  "resumen": "Generación 8 de la línea «Submarinos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-as-g0": {
+  "nombre": "Bomba de caída libre",
+  "resumen": "Generación 1 de la línea «Munición aire-suelo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-as-g1": {
+  "nombre": "Bomba pesada",
+  "resumen": "Generación 2 de la línea «Munición aire-suelo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-as-g2": {
+  "nombre": "Bomba planeadora",
+  "resumen": "Generación 3 de la línea «Munición aire-suelo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-as-g5": {
+  "nombre": "Munición de ataque directo",
+  "resumen": "Generación 6 de la línea «Munición aire-suelo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-as-g6": {
+  "nombre": "Munición merodeadora",
+  "resumen": "Generación 7 de la línea «Munición aire-suelo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-ingenieria-g0": {
+  "nombre": "Fortificación de campaña",
+  "resumen": "Generación 1 de la línea «Ingeniería de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-ingenieria-g1": {
+  "nombre": "Puente móvil",
+  "resumen": "Generación 2 de la línea «Ingeniería de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-ingenieria-g2": {
+  "nombre": "Desminado mecanizado",
+  "resumen": "Generación 3 de la línea «Ingeniería de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-puente-asalto": {
+  "nombre": "Puente de asalto mecanizado",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-ingenieria-g3": {
+  "nombre": "Ingeniería de asalto",
+  "resumen": "Generación 4 de la línea «Ingeniería de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-ingenieria-g4": {
+  "nombre": "Movilidad asistida",
+  "resumen": "Generación 5 de la línea «Ingeniería de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-ingenieria-g5": {
+  "nombre": "Ingeniería robotizada",
+  "resumen": "Generación 6 de la línea «Ingeniería de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-antiaerea-g0": {
+  "nombre": "Cañón antiaéreo",
+  "resumen": "Generación 1 de la línea «Defensa antiaérea de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-antiaerea-g1": {
+  "nombre": "Dirección de tiro antiaérea",
+  "resumen": "Generación 2 de la línea «Defensa antiaérea de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-antiaerea-g3": {
+  "nombre": "Antiaérea móvil",
+  "resumen": "Generación 4 de la línea «Defensa antiaérea de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-bateria-antimisil": {
+  "nombre": "Batería antimisil de teatro",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-antiaerea-g4": {
+  "nombre": "Defensa de punto",
+  "resumen": "Generación 5 de la línea «Defensa antiaérea de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-antiaerea-g5": {
+  "nombre": "Defensa en capas",
+  "resumen": "Generación 6 de la línea «Defensa antiaérea de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-antiaerea-g6": {
+  "nombre": "Defensa contra saturación",
+  "resumen": "Generación 7 de la línea «Defensa antiaérea de campaña». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-anfibio-g0": {
+  "nombre": "Desembarco por lanchas",
+  "resumen": "Generación 1 de la línea «Guerra anfibia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-anfibio-g1": {
+  "nombre": "Buque de desembarco",
+  "resumen": "Generación 2 de la línea «Guerra anfibia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-anfibio-g2": {
+  "nombre": "Asalto vertical",
+  "resumen": "Generación 3 de la línea «Guerra anfibia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-anfibio-g3": {
+  "nombre": "Buque de asalto polivalente",
+  "resumen": "Generación 4 de la línea «Guerra anfibia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-anfibio-g4": {
+  "nombre": "Desembarco desde el horizonte",
+  "resumen": "Generación 5 de la línea «Guerra anfibia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-anfibio-g5": {
+  "nombre": "Asalto distribuido",
+  "resumen": "Generación 6 de la línea «Guerra anfibia». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aa-g0": {
+  "nombre": "Ametralladora sincronizada",
+  "resumen": "Generación 1 de la línea «Munición aire-aire». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aa-g1": {
+  "nombre": "Cañón de aviación",
+  "resumen": "Generación 2 de la línea «Munición aire-aire». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aa-g3": {
+  "nombre": "Misil de guía radárica",
+  "resumen": "Generación 4 de la línea «Munición aire-aire». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aa-g4": {
+  "nombre": "Misil de largo alcance",
+  "resumen": "Generación 5 de la línea «Munición aire-aire». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aa-g5": {
+  "nombre": "Misil de alta maniobrabilidad",
+  "resumen": "Generación 6 de la línea «Munición aire-aire». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aa-g6": {
+  "nombre": "Misil de red",
+  "resumen": "Generación 7 de la línea «Munición aire-aire». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-mecanizacion-g0": {
+  "nombre": "Tracción mecánica",
+  "resumen": "Generación 1 de la línea «Mecanización». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-mecanizacion-g1": {
+  "nombre": "Vehículo de cadenas",
+  "resumen": "Generación 2 de la línea «Mecanización». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-mecanizacion-g2": {
+  "nombre": "Transporte blindado",
+  "resumen": "Generación 3 de la línea «Mecanización». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-artilleria-autopropulsada": {
+  "nombre": "Artillería autopropulsada",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-mecanizacion-g3": {
+  "nombre": "Vehículo de combate de infantería",
+  "resumen": "Generación 4 de la línea «Mecanización». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-mecanizacion-g4": {
+  "nombre": "Plataforma modular",
+  "resumen": "Generación 5 de la línea «Mecanización». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-mecanizacion-g5": {
+  "nombre": "Vehículo en red",
+  "resumen": "Generación 6 de la línea «Mecanización». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-mecanizacion-g6": {
+  "nombre": "Vehículo opcionalmente tripulado",
+  "resumen": "Generación 7 de la línea «Mecanización». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-sonar-g0": {
+  "nombre": "Hidrófono",
+  "resumen": "Generación 1 de la línea «Guerra antisubmarina». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-sonar-g2": {
+  "nombre": "Sonar de casco",
+  "resumen": "Generación 3 de la línea «Guerra antisubmarina». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-sonar-g3": {
+  "nombre": "Sonar remolcado",
+  "resumen": "Generación 4 de la línea «Guerra antisubmarina». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-fragata-asw": {
+  "nombre": "Fragata antisubmarina",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-sonar-g4": {
+  "nombre": "Proceso de señal digital",
+  "resumen": "Generación 5 de la línea «Guerra antisubmarina». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-sonar-g5": {
+  "nombre": "Red de vigilancia submarina",
+  "resumen": "Generación 6 de la línea «Guerra antisubmarina». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-sonar-g6": {
+  "nombre": "Detección multiestática",
+  "resumen": "Generación 7 de la línea «Guerra antisubmarina». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-blindaje-g0": {
+  "nombre": "Blindaje remachado",
+  "resumen": "Generación 1 de la línea «Blindaje». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-blindaje-g1": {
+  "nombre": "Blindaje soldado",
+  "resumen": "Generación 2 de la línea «Blindaje». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-blindaje-g2": {
+  "nombre": "Blindaje inclinado",
+  "resumen": "Generación 3 de la línea «Blindaje». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-blindaje-g3": {
+  "nombre": "Blindaje compuesto",
+  "resumen": "Generación 4 de la línea «Blindaje». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-blindaje-g4": {
+  "nombre": "Blindaje reactivo",
+  "resumen": "Generación 5 de la línea «Blindaje». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-blindaje-g5": {
+  "nombre": "Protección activa",
+  "resumen": "Generación 6 de la línea «Blindaje». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-blindaje-g6": {
+  "nombre": "Protección multicapa",
+  "resumen": "Generación 7 de la línea «Blindaje». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-especiales-g0": {
+  "nombre": "Tropas de asalto",
+  "resumen": "Generación 1 de la línea «Fuerzas especiales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-especiales-g1": {
+  "nombre": "Comandos",
+  "resumen": "Generación 2 de la línea «Fuerzas especiales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-especiales-g2": {
+  "nombre": "Fuerzas aerotransportadas",
+  "resumen": "Generación 3 de la línea «Fuerzas especiales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-especiales-g3": {
+  "nombre": "Operaciones especiales permanentes",
+  "resumen": "Generación 4 de la línea «Fuerzas especiales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-especiales-g4": {
+  "nombre": "Acción directa de precisión",
+  "resumen": "Generación 5 de la línea «Fuerzas especiales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-especiales-g5": {
+  "nombre": "Operaciones de bajo perfil",
+  "resumen": "Generación 6 de la línea «Fuerzas especiales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-especiales-g6": {
+  "nombre": "Fuerzas integradas multidominio",
+  "resumen": "Generación 7 de la línea «Fuerzas especiales». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-bombardero-g0": {
+  "nombre": "Bombardero bimotor",
+  "resumen": "Generación 1 de la línea «Bombardeo estratégico». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-bombardero-g1": {
+  "nombre": "Bombardero pesado",
+  "resumen": "Generación 2 de la línea «Bombardeo estratégico». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-bombardero-g3": {
+  "nombre": "Bombardero a reacción",
+  "resumen": "Generación 4 de la línea «Bombardeo estratégico». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-bombardero-g4": {
+  "nombre": "Bombardero supersónico",
+  "resumen": "Generación 5 de la línea «Bombardeo estratégico». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-bombardero-g5": {
+  "nombre": "Bombardero de firma reducida",
+  "resumen": "Generación 6 de la línea «Bombardeo estratégico». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-bombardero-g6": {
+  "nombre": "Plataforma de ataque de largo alcance",
+  "resumen": "Generación 7 de la línea «Bombardeo estratégico». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-canon-g1": {
+  "nombre": "Obús de campaña",
+  "resumen": "Generación 2 de la línea «Artillería de tubo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-canon-g2": {
+  "nombre": "Cañón antitanque",
+  "resumen": "Generación 3 de la línea «Artillería de tubo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-canon-g3": {
+  "nombre": "Cañón de ánima lisa",
+  "resumen": "Generación 4 de la línea «Artillería de tubo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-carro-principal": {
+  "nombre": "Carro de combate principal",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-canon-g4": {
+  "nombre": "Munición de energía cinética",
+  "resumen": "Generación 5 de la línea «Artillería de tubo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-canon-g5": {
+  "nombre": "Munición guiada de artillería",
+  "resumen": "Generación 6 de la línea «Artillería de tubo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-canon-g6": {
+  "nombre": "Cañón de largo alcance",
+  "resumen": "Generación 7 de la línea «Artillería de tubo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-atgm-g0": {
+  "nombre": "Fusil antitanque",
+  "resumen": "Generación 1 de la línea «Armas contracarro». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-atgm-g3": {
+  "nombre": "Guía semiautomática",
+  "resumen": "Generación 4 de la línea «Armas contracarro». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-atgm-g4": {
+  "nombre": "Dispara y olvida",
+  "resumen": "Generación 5 de la línea «Armas contracarro». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-atgm-g5": {
+  "nombre": "Ataque por el techo",
+  "resumen": "Generación 6 de la línea «Armas contracarro». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-atgm-g6": {
+  "nombre": "Contracarro de infantería ligera",
+  "resumen": "Generación 7 de la línea «Armas contracarro». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-patrulla-g0": {
+  "nombre": "Hidroavión de patrulla",
+  "resumen": "Generación 1 de la línea «Patrulla marítima». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-patrulla-g1": {
+  "nombre": "Avión de patrulla de largo alcance",
+  "resumen": "Generación 2 de la línea «Patrulla marítima». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-patrulla-g2": {
+  "nombre": "Patrulla con sonoboyas",
+  "resumen": "Generación 3 de la línea «Patrulla marítima». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-patrulla-g3": {
+  "nombre": "Patrulla con proceso digital",
+  "resumen": "Generación 4 de la línea «Patrulla marítima». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-patrulla-g4": {
+  "nombre": "Patrulla no tripulada",
+  "resumen": "Generación 5 de la línea «Patrulla marítima». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-casco-g1": {
+  "nombre": "Compartimentación",
+  "resumen": "Generación 2 de la línea «Casco y estructura naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-casco-g2": {
+  "nombre": "Casco soldado",
+  "resumen": "Generación 3 de la línea «Casco y estructura naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-destructor": {
+  "nombre": "Destructor de escolta",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-casco-g3": {
+  "nombre": "Casco de bloques",
+  "resumen": "Generación 4 de la línea «Casco y estructura naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-casco-g4": {
+  "nombre": "Casco de firma reducida",
+  "resumen": "Generación 5 de la línea «Casco y estructura naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-casco-g5": {
+  "nombre": "Casco modular",
+  "resumen": "Generación 6 de la línea «Casco y estructura naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-casco-g6": {
+  "nombre": "Casco compuesto",
+  "resumen": "Generación 7 de la línea «Casco y estructura naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-artilleria-g1": {
+  "nombre": "Dirección de tiro centralizada",
+  "resumen": "Generación 2 de la línea «Artillería naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-artilleria-g2": {
+  "nombre": "Artillería polivalente",
+  "resumen": "Generación 3 de la línea «Artillería naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-artilleria-g3": {
+  "nombre": "Montaje automático",
+  "resumen": "Generación 4 de la línea «Artillería naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-artilleria-g4": {
+  "nombre": "Munición naval guiada",
+  "resumen": "Generación 5 de la línea «Artillería naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-artilleria-g5": {
+  "nombre": "Artillería de apoyo de largo alcance",
+  "resumen": "Generación 6 de la línea «Artillería naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-transporte-g0": {
+  "nombre": "Transporte ligero",
+  "resumen": "Generación 1 de la línea «Transporte aéreo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-transporte-g1": {
+  "nombre": "Transporte de asalto",
+  "resumen": "Generación 2 de la línea «Transporte aéreo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-transporte-g2": {
+  "nombre": "Reabastecimiento en vuelo",
+  "resumen": "Generación 3 de la línea «Transporte aéreo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-transporte-g3": {
+  "nombre": "Transporte estratégico",
+  "resumen": "Generación 4 de la línea «Transporte aéreo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-transporte-g4": {
+  "nombre": "Transporte de gran capacidad",
+  "resumen": "Generación 5 de la línea «Transporte aéreo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-transporte-g5": {
+  "nombre": "Puente aéreo integrado",
+  "resumen": "Generación 6 de la línea «Transporte aéreo». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-dron-g0": {
+  "nombre": "Blanco radiocontrolado",
+  "resumen": "Generación 1 de la línea «Sistemas no tripulados aéreos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-dron-g1": {
+  "nombre": "Dron de reconocimiento",
+  "resumen": "Generación 2 de la línea «Sistemas no tripulados aéreos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-dron-g2": {
+  "nombre": "Dron de vigilancia persistente",
+  "resumen": "Generación 3 de la línea «Sistemas no tripulados aéreos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-dron-g4": {
+  "nombre": "Dron táctico de bajo coste",
+  "resumen": "Generación 5 de la línea «Sistemas no tripulados aéreos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-dron-g5": {
+  "nombre": "Enjambre coordinado",
+  "resumen": "Generación 6 de la línea «Sistemas no tripulados aéreos». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-aeronaval-g1": {
+  "nombre": "Portaaviones de escuadra",
+  "resumen": "Generación 2 de la línea «Aviación embarcada». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-aeronaval-g2": {
+  "nombre": "Cubierta angulada y catapulta",
+  "resumen": "Generación 3 de la línea «Aviación embarcada». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-aeronaval-g3": {
+  "nombre": "Ala embarcada polivalente",
+  "resumen": "Generación 4 de la línea «Aviación embarcada». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-aeronaval-g4": {
+  "nombre": "Catapulta electromagnética",
+  "resumen": "Generación 5 de la línea «Aviación embarcada». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-caza-g1": {
+  "nombre": "Caza monoplano",
+  "resumen": "Generación 2 de la línea «Caza». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-caza-g3": {
+  "nombre": "Caza supersónico",
+  "resumen": "Generación 4 de la línea «Caza». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-caza-g4": {
+  "nombre": "Caza polivalente",
+  "resumen": "Generación 5 de la línea «Caza». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-caza-g5": {
+  "nombre": "Caza de superioridad",
+  "resumen": "Generación 6 de la línea «Caza». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-caza-g6": {
+  "nombre": "Caza de baja observabilidad",
+  "resumen": "Generación 7 de la línea «Caza». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-cohete-g0": {
+  "nombre": "Cohete de saturación",
+  "resumen": "Generación 1 de la línea «Artillería de cohetes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-cohete-g1": {
+  "nombre": "Lanzacohetes múltiple",
+  "resumen": "Generación 2 de la línea «Artillería de cohetes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-cohete-g2": {
+  "nombre": "Cohete de largo alcance",
+  "resumen": "Generación 3 de la línea «Artillería de cohetes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-cohete-g3": {
+  "nombre": "Lanzador modular",
+  "resumen": "Generación 4 de la línea «Artillería de cohetes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-cohete-g4": {
+  "nombre": "Cohete guiado de saturación",
+  "resumen": "Generación 5 de la línea «Artillería de cohetes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-cohete-g5": {
+  "nombre": "Fuego de precisión en profundidad",
+  "resumen": "Generación 6 de la línea «Artillería de cohetes». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aerodinamica-g2": {
+  "nombre": "Ala laminar",
+  "resumen": "Generación 3 de la línea «Aerodinámica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aerodinamica-g5": {
+  "nombre": "Geometría variable",
+  "resumen": "Generación 6 de la línea «Aerodinámica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aerodinamica-g7": {
+  "nombre": "Ala adaptativa",
+  "resumen": "Generación 8 de la línea «Aerodinámica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-aerodinamica-g8": {
+  "nombre": "Configuración sin cola",
+  "resumen": "Generación 9 de la línea «Aerodinámica». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-furtividad-g0": {
+  "nombre": "Camuflaje activo",
+  "resumen": "Generación 1 de la línea «Firma reducida». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-furtividad-g1": {
+  "nombre": "Absorción de radar",
+  "resumen": "Generación 2 de la línea «Firma reducida». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-furtividad-g3": {
+  "nombre": "Configuración continua",
+  "resumen": "Generación 4 de la línea «Firma reducida». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-furtividad-g4": {
+  "nombre": "Gestión de firma completa",
+  "resumen": "Generación 5 de la línea «Firma reducida». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-helicoptero-g1": {
+  "nombre": "Helicóptero de transporte",
+  "resumen": "Generación 2 de la línea «Helicópteros». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-helicoptero-g2": {
+  "nombre": "Helicóptero de ataque",
+  "resumen": "Generación 3 de la línea «Helicópteros». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-helicoptero-g3": {
+  "nombre": "Rotor rígido",
+  "resumen": "Generación 4 de la línea «Helicópteros». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-helicoptero-g5": {
+  "nombre": "Rotor compuesto de alta velocidad",
+  "resumen": "Generación 6 de la línea «Helicópteros». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-misil-g0": {
+  "nombre": "Misil antibuque",
+  "resumen": "Generación 1 de la línea «Misil naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-misil-g1": {
+  "nombre": "Lanzamiento vertical",
+  "resumen": "Generación 2 de la línea «Misil naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-app-crucero-misiles": {
+  "nombre": "Crucero lanzamisiles",
+  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-misil-g2": {
+  "nombre": "Misil de crucero embarcado",
+  "resumen": "Generación 3 de la línea «Misil naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-misil-g3": {
+  "nombre": "Ataque en profundidad desde el mar",
+  "resumen": "Generación 4 de la línea «Misil naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-mar-misil-g4": {
+  "nombre": "Misil antibuque de largo alcance",
+  "resumen": "Generación 5 de la línea «Misil naval». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-infanteria-g3": {
+  "nombre": "Equipo individual integrado",
+  "resumen": "Generación 4 de la línea «Equipo de infantería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-infanteria-g5": {
+  "nombre": "Soldado en red",
+  "resumen": "Generación 6 de la línea «Equipo de infantería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-tie-infanteria-g6": {
+  "nombre": "Equipo asistido",
+  "resumen": "Generación 7 de la línea «Equipo de infantería». Fecha orientativa, tomada de Blue Marble Crisis."
+ },
+ "bmc-air-hipersonico-g1": {
+  "nombre": "Estatorreactor de combustión supersónica",
+  "resumen": "Generación 2 de la línea «Vuelo hipersónico». Fecha orientativa, tomada de Blue Marble Crisis."
+ }
+}

@@ -124,6 +124,7 @@ central-solar-termica | 1984 | S | Central termosolar | espejo, turbina-vapor | 
 aerogenerador-moderno | 1979 | I | Aerogenerador tripala moderno | aerogenerador, fibra-vidrio | Concepto danés. |
 parque-eolico-marino | 1991 | S | Parque eólico marino | aerogenerador-moderno | Vindeby. |
 bombeo-reversible | 1907 | S | Central de bombeo | central-hidroelectrica | Almacena energía subiendo agua. |
+@ nuclear | Física y energía nuclear | #c9b24f
 @@ nuclear | Energía nuclear
 reactor-agua-presion | 1957 | S | Reactor de agua a presión | central-nuclear, submarino-nuclear | Shippingport. |
 reactor-reproductor | 1951-12 | I | Reactor reproductor | reactor-cp1, plutonio-239 | EBR-I produce la primera electricidad nuclear. |

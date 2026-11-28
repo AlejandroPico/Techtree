@@ -2,13 +2,13 @@
 @@ tiempo | Medida del tiempo
 calendario-lunar | ~-8000 | C | Calendario lunar | muescas-conteo | Alineación de fosos de Warren Field (Escocia). |
 calendario-solar | ~-2700 | C | Calendario civil de 365 días | geometria-egipcia, jeroglificos | Doce meses de treinta días más cinco añadidos; Egipto.
-reloj-sol | ~-1500 | I | Reloj de sol | calendario-solar | Reloj de sombra egipcio. | 
-clepsidra | ~-1400 | I | Clepsidra | reloj-sol, ceramica-vasijas | Reloj de agua de Karnak. | 
+reloj-sol | ~-1500 | I | Reloj de sol | calendario-solar | Reloj de sombra egipcio. |
+clepsidra | ~-1400 | I | Clepsidra | reloj-sol, ceramica-vasijas | Reloj de agua de Karnak. |
 calendario-juliano | -45 | C | Calendario juliano | calendario-solar | Año de 365 días con uno bisiesto cada cuatro.
 reloj-su-song | 1094 | I | Torre de reloj astronómico | clepsidra, engranaje, rueda-hidraulica | Torre de Kaifeng con esfera armilar y escape hidromecánico. | Su Song
 escape-mecanico | ~1280 | I | Reloj mecánico de escape | engranaje, clepsidra | Rueda catalina y foliot. |
 reloj-muelle | ~1430 | I | Reloj de muelle | escape-mecanico, acero-cementado | Un resorte en espiral sustituye a las pesas: el reloj se vuelve portátil.
-calendario-gregoriano | 1582 | C | Calendario gregoriano | calendario-juliano, heliocentrismo | Corrige el desfase del juliano. | 
+calendario-gregoriano | 1582 | C | Calendario gregoriano | calendario-juliano, heliocentrismo | Corrige el desfase del juliano. |
 reloj-pendulo | 1656 | I | Reloj de péndulo | escape-mecanico, caida-libre | Error de segundos al día. | Christiaan Huygens
 volante-espiral | 1675 | I | Volante con espiral | reloj-muelle, reloj-pendulo | Oscilador para relojes portátiles. | Christiaan Huygens, Robert Hooke
 reloj-cuarzo | 1927 | I | Reloj de cuarzo | triodo, regeneracion | Oscilador piezoeléctrico. | Warren Marrison
