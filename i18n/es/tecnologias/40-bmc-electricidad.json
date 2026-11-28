@@ -1,46 +1,46 @@
 {
  "bmc-ele-radio-g1": {
   "nombre": "Radio de válvulas",
-  "resumen": "Generación 2 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Emisores y receptores de válvulas que transmiten voz y no solo Morse. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ele-radio-g2": {
   "nombre": "Radio de campaña",
-  "resumen": "Generación 3 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Equipos portátiles robustos para comunicar unidades en combate, como el walkie-talkie SCR-300. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ele-radio-g4": {
   "nombre": "Enlace de datos táctico",
-  "resumen": "Generación 5 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Transmisión de datos digitales entre unidades militares: Link 11 y sucesores. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ele-radio-g5": {
   "nombre": "Salto de frecuencia",
-  "resumen": "Generación 6 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "La emisora cambia de frecuencia cientos de veces por segundo para evitar escuchas e interferencias. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ele-radio-g6": {
   "nombre": "Enlace de banda ancha",
-  "resumen": "Generación 7 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Enlaces militares de alta capacidad que transmiten vídeo y datos en tiempo real. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ele-radio-g7": {
   "nombre": "Malla resistente",
-  "resumen": "Generación 8 de la línea «Radio y enlace». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Redes de radio en malla que se reorganizan solas si cae un nodo. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-energia-g2": {
   "nombre": "Térmica de gran escala",
-  "resumen": "Generación 3 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Grandes centrales térmicas de carbón y fuelóleo con turbinas de cientos de megavatios. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-energia-g3": {
   "nombre": "Hidroeléctrica de embalse",
-  "resumen": "Generación 4 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Grandes presas con embalse que regulan el caudal y producen electricidad a gran escala. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-energia-g4": {
   "nombre": "Nuclear civil",
-  "resumen": "Generación 5 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Parque de centrales nucleares de agua ligera conectadas a la red nacional. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-energia-g6": {
   "nombre": "Renovable a escala",
-  "resumen": "Generación 7 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Eólica y solar fotovoltaica instaladas en gigavatios gracias a la caída de su coste. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-energia-g7": {
   "nombre": "Red inteligente",
-  "resumen": "Generación 8 de la línea «Energía eléctrica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Red con contadores digitales, gestión de la demanda y almacenamiento en baterías. Fecha orientativa; línea tomada de Blue Marble Crisis."
  }
 }

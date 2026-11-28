@@ -1,114 +1,88 @@
 # Requisitos añadidos a avances propios por la importación de Blue Marble Crisis.
-+ adn-recombinante | bmc-ind-quimica-g4
 + ak-47 | bmc-ind-montaje-g2
-+ ala-delta | bmc-ind-siderurgia-g3
 + ala-flecha | bmc-air-aerodinamica-g2
-+ alexnet | bmc-ele-computacion-g7
 + alphafold | alexnet, bmc-med-investigacion-g5
 + alunizaje | bmc-esp-reentrada-g1
 + arpanet | bmc-inf-redes-g0, bmc-soc-investigacion-g3
-+ avion | bmc-ind-siderurgia-g0
-+ avion-furtivo | bmc-air-aerodinamica-g5, bmc-air-furtividad-g1, bmc-ele-radar-g4, bmc-ele-radar-g5
++ avion-furtivo | bmc-air-furtividad-g1, bmc-ele-radar-g5
 + b-29 | bmc-air-bombardero-g1
 + banco-sangre | bmc-med-trauma-g1
 + base-relacional | bmc-inf-datos-g1
 + bateria-red | bmc-ind-energia-g6
-+ bazuca | bmc-ind-quimica-g2, bmc-tie-atgm-g0
++ bazuca | bmc-tie-atgm-g0
 + bitcoin | bmc-eco-banca-g4, criptografia-eliptica
 + black-scholes | bmc-eco-capital-g1
 + bomba-gps | bmc-ele-guiado-g5
-+ bomba-laser | bmc-air-as-g2, bmc-ele-guiado-g2
++ bomba-laser | bmc-air-as-g2
 + bomba-termonuclear | bmc-nuc-dispositivo-g1
-+ bombe | bmc-ele-computacion-g0, bmc-inf-redes-g0, bmc-int-criptoanalisis-g1
++ bombe | bmc-ele-computacion-g0, bmc-int-criptoanalisis-g1
 + cadena-montaje | bmc-ind-montaje-g0
 + cajero-automatico | bmc-eco-banca-g2
 + capsula-comercial | bmc-esp-reentrada-g4
-+ caza | bmc-air-motor-g0
 + central-nuclear | bmc-nuc-reactor-g1
-+ centrifugadora-gas | bmc-ind-quimica-g3
-+ chaleco-antibalas | bmc-ind-montaje-g4, bmc-tie-infanteria-g3
++ chaleco-antibalas | bmc-tie-infanteria-g3
 + ciberarma | bmc-inf-ciberataque-g2, bmc-inf-redes-g4
 + clave-publica | bmc-cin-cifrado-g3
-+ cohete-reutilizable | bmc-coh-liquido-g4, bmc-ind-quimica-g6, bmc-ind-siderurgia-g7
-+ colossus | bmc-ele-computacion-g0
++ cohete-reutilizable | bmc-coh-liquido-g4
 + comercio-electronico | bmc-eco-banca-g3, bmc-eco-comercio-g3
 + congreso-dartmouth | bmc-soc-investigacion-g2
 + contabilidad-nacional | bmc-eco-planificacion-g0
-+ contenedor | bmc-ind-montaje-g3, bmc-tie-logistica-g2
++ contenedor | bmc-tie-logistica-g2
 + control-numerico | bmc-ind-automatizacion-g1
 + convertiplano | bmc-air-helicoptero-g3
-+ corona-recuperacion | bmc-ele-sensores-g2, bmc-esp-observacion-g0
++ corona-recuperacion | bmc-esp-observacion-g0
 + cortafuegos | bmc-inf-ciberdefensa-g0
 + craqueo-termico | bmc-ind-quimica-g0
-+ crispr | bmc-ind-quimica-g6
 + deep-blue | bmc-ele-computacion-g6
 + defensa-antimisiles | bmc-ele-radar-g7
-+ difusion-gaseosa | bmc-ind-quimica-g2
-+ dron-armado | bmc-air-dron-g2, bmc-ele-radio-g6, bmc-esp-comunicacion-g3
++ dron-armado | bmc-air-dron-g2, bmc-esp-comunicacion-g3
 + dron-cuadricoptero | dron-armado
 + elementos-finitos | bmc-inf-simulacion-g1
-+ eniac | bmc-ele-computacion-g0, bmc-ele-radio-g2
-+ ensayo-aleatorizado | bmc-med-investigacion-g1, bmc-soc-investigacion-g2
++ eniac | bmc-ele-computacion-g0
++ ensayo-aleatorizado | bmc-med-investigacion-g1
 + erradicacion-viruela | bmc-med-epidemias-g3
-+ estacion-espacial | bmc-esp-reentrada-g1
 + estacion-internacional | bmc-soc-investigacion-g4
 + fugaku | bmc-ele-computacion-g8
-+ fusil-asalto | bmc-ind-montaje-g2
-+ gas-cloro | bmc-ind-quimica-g0
 + genoma-humano | bmc-soc-investigacion-g4
 + gps | bmc-esp-navegacion-g2
 + gran-colisionador | bmc-soc-investigacion-g4
 + https-generalizado | bmc-inf-ciberdefensa-g3
-+ iss-ocupacion | bmc-coh-liquido-g4, bmc-esp-reentrada-g3
-+ jato | bmc-coh-solido-g0, bmc-ind-quimica-g2
++ jato | bmc-coh-solido-g0
 + jeep | bmc-ind-montaje-g2, bmc-tie-mecanizacion-g1
 + laparoscopia | bmc-med-cirugia-g4
-+ laser | bmc-ele-sensores-g2, bmc-ind-energia-g3
 + mandos-electricos | bmc-air-aerodinamica-g5
 + mapreduce | bmc-inf-datos-g3
 + maquina-enigma | bmc-cin-cifrado-g0
-+ me-262 | bmc-air-aerodinamica-g2, bmc-air-caza-g1
++ me-262 | bmc-air-caza-g1
 + megaconstelacion | bmc-esp-lanzador-g3
-+ microprocesador | bmc-ele-radio-g4
-+ mir | bmc-coh-liquido-g4, bmc-esp-reentrada-g2
 + misil-aire-aire | bmc-air-aa-g1, bmc-ele-sensores-g1
-+ misil-anticarro | bmc-ind-quimica-g2
 + misil-crucero | bmc-ele-guiado-g0
 + misil-crucero-moderno | bmc-ele-guiado-g2, bmc-ele-guiado-g3
-+ misil-hipersonico | bmc-air-hipersonico-g1, bmc-ele-guiado-g6, bmc-esp-reentrada-g3
++ misil-hipersonico | bmc-air-hipersonico-g1, bmc-ele-guiado-g6
 + misil-intercontinental | bmc-coh-liquido-g1, bmc-esp-reentrada-g0, navegacion-inercial
 + misil-submarino | bmc-doc-disuasion-g0
-+ misil-tierra-aire | bmc-coh-solido-g2, bmc-ele-radar-g2, bmc-tie-antiaerea-g1
-+ modelo-lenguaje | bmc-ele-computacion-g8
-+ motor-hidrogeno | bmc-coh-liquido-g1, bmc-ind-quimica-g3
++ misil-tierra-aire | bmc-tie-antiaerea-g1
++ motor-hidrogeno | bmc-coh-liquido-g1
 + nasa | bmc-soc-investigacion-g2
 + navegacion-inercial | bmc-ele-guiado-g0
 + no-proliferacion | bmc-nuc-verificacion-g1
 + ojivas-multiples | bmc-doc-disuasion-g2, bmc-ele-guiado-g2, bmc-esp-reentrada-g1, bmc-nuc-dispositivo-g3
 + oms | bmc-med-epidemias-g2
-+ penicilina-industrial | bmc-ind-quimica-g2, bmc-med-farmacos-g1, bmc-soc-educacion-g2, bmc-soc-sanidad-g0
++ penicilina-industrial | bmc-med-farmacos-g1, bmc-soc-sanidad-g0
 + pgp | clave-publica
 + portacontenedores-celular | bmc-mar-casco-g3
-+ r7 | bmc-coh-liquido-g1
-+ radar | bmc-ele-radio-g1
 + radar-control-aereo | bmc-ele-radar-g1
 + radar-meteorologico | bmc-ele-radar-g2
-+ radiodifusion | bmc-ele-radio-g1, bmc-soc-medios-g0
++ radiodifusion | bmc-soc-medios-g0
 + radioenlace-microondas | bmc-ele-radio-g2
-+ rcp | bmc-med-cirugia-g3
-+ reactor-modular | bmc-ind-energia-g6, bmc-nuc-reactor-g4
-+ reactor-naval | bmc-mar-propulsion-g2, bmc-nuc-reactor-g1
-+ red-interconectada | bmc-ind-siderurgia-g1
++ reactor-modular | bmc-nuc-reactor-g4
 + redes-sociales | bmc-soc-medios-g4
-+ robot-industrial | bmc-ind-montaje-g3
 + satelite-espia | bmc-ele-sensores-g2, bmc-int-analisis-g3, bmc-int-fotografia-g3
 + seat-600 | bmc-ind-montaje-g3
-+ separacion-electromagnetica | bmc-ind-quimica-g2
-+ sistema-nacional-salud | bmc-pol-administracion-g2, bmc-soc-educacion-g2, bmc-soc-servicios-g1
-+ sobrealimentador | bmc-air-motor-g0, bmc-ind-siderurgia-g1
++ sistema-nacional-salud | bmc-pol-administracion-g2, bmc-soc-servicios-g1
++ sobrealimentador | bmc-air-motor-g0
 + sonar | bmc-mar-sonar-g0
 + ssl | clave-publica
-+ submarino-nuclear | bmc-mar-propulsion-g2
 + supercargador | bmc-ind-energia-g6
 + superpetrolero | bmc-mar-propulsion-g2
 + syncom | bmc-esp-comunicacion-g0
@@ -117,13 +91,8 @@
 + telefonia-1g | bmc-ele-radio-g4
 + television-satelite | bmc-esp-comunicacion-g0, bmc-soc-medios-g2
 + titan-supercomputador | bmc-ele-computacion-g7
-+ tomografia | bmc-soc-educacion-g3
-+ transbordador | bmc-coh-liquido-g3, bmc-coh-solido-g4
-+ turbofan | bmc-ind-quimica-g3, bmc-ind-siderurgia-g3
-+ turborreactor | bmc-ind-siderurgia-g2
++ transbordador | bmc-coh-solido-g4
 + uci | banco-sangre
 + v2 | bmc-ele-guiado-g0
 + video-en-linea | bmc-soc-medios-g4
-+ vuelo-tripulado | bmc-coh-liquido-g1, bmc-esp-reentrada-g0
 + watson | bmc-ele-computacion-g7
-+ wikipedia | bmc-soc-educacion-g4

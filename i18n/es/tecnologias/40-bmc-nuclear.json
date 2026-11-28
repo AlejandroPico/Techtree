@@ -1,94 +1,94 @@
 {
  "bmc-nuc-reactor-g1": {
   "nombre": "Reactor de investigación",
-  "resumen": "Generación 2 de la línea «Física de reactores». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reactores de investigación para producir isótopos y estudiar materiales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-reactor-g3": {
   "nombre": "Reactor compacto",
-  "resumen": "Generación 4 de la línea «Física de reactores». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reactores compactos para buques y bases aisladas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-reactor-g4": {
   "nombre": "Reactor de seguridad pasiva",
-  "resumen": "Generación 5 de la línea «Física de reactores». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reactores que se enfrían solos ante un fallo, sin bombas ni operadores: AP1000, ESBWR. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-custodia-g0": {
   "nombre": "Custodia centralizada",
-  "resumen": "Generación 1 de la línea «Mando y custodia nuclear». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Control centralizado de las armas nucleares por la autoridad civil. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-custodia-g1": {
   "nombre": "Enlace de autorización",
-  "resumen": "Generación 2 de la línea «Mando y custodia nuclear». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Procedimientos de autorización y regla de dos personas para el lanzamiento. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-app-silo": {
   "nombre": "Silo endurecido",
-  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Silos de hormigón armado que protegen los misiles intercontinentales de un ataque."
  },
  "bmc-nuc-custodia-g2": {
   "nombre": "Enlace de acción permisiva",
-  "resumen": "Generación 3 de la línea «Mando y custodia nuclear». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Bloqueos electrónicos que impiden el uso sin código: PAL. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-custodia-g3": {
   "nombre": "Mando resistente",
-  "resumen": "Generación 4 de la línea «Mando y custodia nuclear». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Mando nuclear capaz de funcionar tras un primer ataque. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-custodia-g4": {
   "nombre": "Custodia distribuida",
-  "resumen": "Generación 5 de la línea «Mando y custodia nuclear». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Custodia distribuida y verificable de las armas nucleares. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-dispositivo-g1": {
   "nombre": "Dispositivo de implosión mejorada",
-  "resumen": "Generación 2 de la línea «Dispositivos nucleares». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Implosión con núcleo levitado que mejora el rendimiento. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-dispositivo-g3": {
   "nombre": "Miniaturización de ojivas",
-  "resumen": "Generación 4 de la línea «Dispositivos nucleares». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Ojivas lo bastante pequeñas para misiles y proyectiles de artillería. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-app-triada": {
   "nombre": "Tríada estratégica completa",
-  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Misiles terrestres, submarinos lanzamisiles y bombarderos como tres vías de represalia nuclear."
  },
  "bmc-nuc-dispositivo-g5": {
   "nombre": "Ojiva de potencia seleccionable",
-  "resumen": "Generación 6 de la línea «Dispositivos nucleares». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Ojivas de potencia seleccionable antes del lanzamiento. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-verificacion-g0": {
   "nombre": "Detección sísmica de ensayos",
-  "resumen": "Generación 1 de la línea «Verificación y control». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Detección sísmica de ensayos nucleares subterráneos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-verificacion-g1": {
   "nombre": "Vigilancia atmosférica",
-  "resumen": "Generación 2 de la línea «Verificación y control». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Detección de radionúclidos en la atmósfera tras un ensayo nuclear. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-verificacion-g2": {
   "nombre": "Inspección internacional",
-  "resumen": "Generación 3 de la línea «Verificación y control». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Inspecciones del Organismo Internacional de Energía Atómica. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-verificacion-g3": {
   "nombre": "Verificación por satélite",
-  "resumen": "Generación 4 de la línea «Verificación y control». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Verificación de tratados desde satélite. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-verificacion-g4": {
   "nombre": "Vigilancia continua",
-  "resumen": "Generación 5 de la línea «Verificación y control». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Red de vigilancia continua del Tratado de Prohibición Completa. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-naval-g1": {
   "nombre": "Reactor de larga duración",
-  "resumen": "Generación 2 de la línea «Propulsión naval nuclear». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reactores navales con núcleos de larga vida que reducen las recargas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-naval-g2": {
   "nombre": "Reactor naval silencioso",
-  "resumen": "Generación 3 de la línea «Propulsión naval nuclear». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reactores con circulación natural para reducir el ruido. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-naval-g3": {
   "nombre": "Reactor de vida de casco",
-  "resumen": "Generación 4 de la línea «Propulsión naval nuclear». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Núcleos que duran toda la vida del buque sin recarga. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-enriquecimiento-g3": {
   "nombre": "Centrifugación avanzada",
-  "resumen": "Generación 4 de la línea «Enriquecimiento». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Centrífugas de fibra de carbono más rápidas y eficientes. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-nuc-enriquecimiento-g4": {
   "nombre": "Separación por láser",
-  "resumen": "Generación 5 de la línea «Enriquecimiento». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Separación de isótopos mediante láseres sintonizados. Fecha orientativa; línea tomada de Blue Marble Crisis."
  }
 }

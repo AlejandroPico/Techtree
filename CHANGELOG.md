@@ -1,5 +1,11 @@
 # Historial
 
+## 0.6.0 · 28 de noviembre de 2026
+
+- F1a.3 · Resúmenes reales para los 777 nodos que vienen de Blue Marble Crisis (líneas, aplicaciones y medidas de gobierno), con ejemplos históricos concretos, en `tools/bmc_textos.txt` (`id del juego | resumen | año opcional`). El importador los lee y aplica el año si se indica (p. ej. Kriegsspiel, 1824).
+- Una generación fundida con un avance propio solo hereda requisitos de su propia familia: fuera enlaces como submarino nuclear ← propulsión diésel, avión ← acero al carbono, láser ← hidroeléctrica de embalse, CRISPR ← química verde. Quitados también Wikipedia de la educación y el robot industrial del montaje de los años 40.
+- 4.554 avances y 7.340 requisitos.
+
 ## 0.5.0 · 28 de noviembre de 2026
 
 - F1a.1 · Ámbitos unificados: de 40 a 29. Las familias de Blue Marble Crisis pasan a ser subámbitos dentro del ámbito propio que les corresponde (Armamento y guerra, Electrónica e informática, Cohetería y espacio, Física y energía nuclear, Medicina, Economía y organización…). Ámbitos nuevos solo para lo que no existía: Industria, Defensa NBQ, Doctrinas militares, Inteligencia y contrainteligencia, Política y sociedad.

@@ -92,6 +92,8 @@ FUSE = {
 NAME = {'mar_propulsion_g3': 'Turbina de gas naval', 'ele_guerra_electronica_g3': 'Supresión electrónica de defensas',
         'act_diplomacia_publica': 'Adoptar la diplomacia pública', 'act_escolarizacion': 'Implantar la escolarización obligatoria'}
 
+FAMILY_ANCHOR = {'inf_simulacion': 'curvas-nivel'}  # requisito de arranque para familias cuya primera generación es antigua
+
 FAMILY_TECH = {
  'ind_siderurgia': 'siemens-martin acero-aleado acero-inoxidable aleacion-7075 superaleaciones titanio-industrial fibra-carbono materiales-compuestos-avion metamateriales',
  'ind_quimica': 'haber-bosch-industrial craqueo-termico macromoleculas polietileno reformado-catalitico ziegler-natta catalisis-asimetrica quimica-clic',
@@ -154,8 +156,8 @@ FAMILY_USE = {
  'ele_radar': 'radar-naval radar-meteorologico radar-control-aereo avion-furtivo defensa-antimisiles', 'ele_computacion': 'deep-blue watson titan-supercomputador fugaku',
  'ele_guiado': 'misil-intercontinental ojivas-multiples misil-crucero-moderno bomba-gps', 'ele_sensores': 'misil-aire-aire satelite-espia', 'inf_criptografia': 'pgp ssl bitcoin',
  'tie_mecanizacion': 'jeep', 'eco_banca': 'tarjeta-credito cajero-automatico comercio-electronico bitcoin', 'eco_capital': 'black-scholes', 'eco_planificacion': 'contabilidad-nacional',
- 'soc_medios': 'redes-sociales video-en-linea', 'soc_educacion': 'wikipedia', 'soc_investigacion': 'nasa congreso-dartmouth arpanet estacion-internacional genoma-humano gran-colisionador',
- 'ind_montaje': 'jeep robot-industrial seat-600', 'ind_energia': 'bateria-red supercargador', 'med_trauma': 'uci', 'med_epidemias': 'oms erradicacion-viruela',
+ 'soc_medios': 'redes-sociales video-en-linea', 'soc_investigacion': 'nasa congreso-dartmouth arpanet estacion-internacional genoma-humano gran-colisionador',
+ 'ind_montaje': 'jeep seat-600', 'ind_energia': 'bateria-red supercargador', 'med_trauma': 'uci', 'med_epidemias': 'oms erradicacion-viruela',
  'pol_administracion': 'sistema-nacional-salud', 'soc_servicios': 'sistema-nacional-salud', 'doc_disuasion': 'misil-submarino ojivas-multiples', 'esp_navegacion': 'gps',
  'esp_lanzador': 'megaconstelacion', 'esp_observacion': 'teledeteccion', 'esp_comunicacion': 'television-satelite', 'nuc_verificacion': 'no-proliferacion',
  'air_dron': 'dron-cuadricoptero', 'ele_radio': 'telefonia-1g', 'inf_ia': 'robotaxi alphafold', 'inf_datos': 'mapreduce', 'inf_simulacion': 'elementos-finitos',
@@ -179,6 +181,11 @@ def main():
     src = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8')); now = datetime.date.today().year
     own_year, own_reqs = own_tree()
     keep = {n['id']: n for n in src if n['kind'] != 'mejora' and n['year'] <= now}
+    texts = {}
+    for raw in (ROOT / 'tools' / 'bmc_textos.txt').read_text(encoding='utf-8').splitlines():
+        if raw.strip() and not raw.startswith('#'):
+            f = [x.strip() for x in raw.split('|')]; texts[f[0]] = f[1]
+            if len(f) > 2 and f[2] and f[0] in keep: keep[f[0]]['year'] = int(f[2])
     tid = lambda i: 'bmc-' + i.replace('_', '-').lower()
     def target(i):  # id final de un nodo del juego (fusionado o no)
         seen = set()
@@ -217,14 +224,20 @@ def main():
         if n['id'] in FUSE:  # el avance propio hereda los requisitos del juego
             t = target(n['id'])
             if t in own_year:
+                same = {tid(r) for r in n['prerequisites'] if r in keep and keep[r]['family'] == n['family']} if n['kind'] == 'linea' else None
                 for r in reqs:
+                    if same is not None and r not in same: continue  # una generación fundida solo hereda su propia línea
                     if r not in own_year and year.get(r, 10**9) <= own_year[t]: plus[t].add(r)
             stats['fusionados'] += 1; continue
         cat = n['categories'][0]; fam, fname = family_of(n)
         fcat = fam_nodes[fam][0]['categories'][0] if fam in fam_nodes else cat  # el carril manda: la aplicación va al ámbito de su familia
         dom = 'politica' if n['kind'] == 'accion' else FAMILY_DOMAIN.get(fam, DOMAIN[fcat])
-        if not reqs: reqs = [ANCHOR[cat]]; stats['anclados'] += 1
-        if n['kind'] == 'linea': text = f"Generación {n['generation'] + 1} de la línea «{n['familyName']}». Fecha orientativa, tomada de Blue Marble Crisis."
+        if not reqs: reqs = [FAMILY_ANCHOR.get(n['family'], ANCHOR[cat])]; stats['anclados'] += 1
+        text = texts.get(n['id'])
+        if text: text += ' Fecha orientativa; línea tomada de Blue Marble Crisis.' if n['kind'] == 'linea' else ''
+        else: stats['sin texto'] += 1
+        if text: pass
+        elif n['kind'] == 'linea': text = f"Generación {n['generation'] + 1} de la línea «{n['familyName']}». Fecha orientativa, tomada de Blue Marble Crisis."
         elif n['kind'] == 'aplicacion': text = 'Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis.'
         else: text = f"Medida de gobierno («{n['familyName']}»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
         kind = 'I' if n['kind'] == 'linea' else 'S'

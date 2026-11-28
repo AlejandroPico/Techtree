@@ -1,522 +1,522 @@
 {
  "bmc-soc-movilizacion-g0": {
   "nombre": "Servicio militar general",
-  "resumen": "Generación 1 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Servicio militar obligatorio para todos los varones. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-movilizacion-g1": {
   "nombre": "Economía de guerra",
-  "resumen": "Generación 2 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Economía nacional subordinada a la guerra: racionamiento, control de precios y trabajo dirigido. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-movilizacion-g2": {
   "nombre": "Movilización total",
-  "resumen": "Generación 3 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Movilización de toda la sociedad, incluidas las mujeres en la industria. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-movilizacion-g3": {
   "nombre": "Reserva profesional",
-  "resumen": "Generación 4 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reservistas profesionales en lugar de reclutamiento. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-movilizacion-g4": {
   "nombre": "Movilización selectiva",
-  "resumen": "Generación 5 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Movilización selectiva según perfiles profesionales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-movilizacion-g5": {
   "nombre": "Resiliencia civil",
-  "resumen": "Generación 6 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Preparación de la población civil ante crisis y conflictos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-administracion-g0": {
   "nombre": "Administración de notables",
-  "resumen": "Generación 1 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Administración en manos de notables y clientelas locales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-administracion-g1": {
   "nombre": "Función pública profesional",
-  "resumen": "Generación 2 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Funcionarios de carrera seleccionados por oposición. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-administracion-g2": {
   "nombre": "Administración de guerra",
-  "resumen": "Generación 3 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Ministerios y juntas extraordinarios que dirigen la economía de guerra. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-administracion-g3": {
   "nombre": "Administración de bienestar",
-  "resumen": "Generación 4 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Administración que gestiona sanidad, pensiones y educación universales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-administracion-g4": {
   "nombre": "Administración descentralizada",
-  "resumen": "Generación 5 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Transferencia de competencias a regiones y municipios. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-administracion-g5": {
   "nombre": "Administración informatizada",
-  "resumen": "Generación 6 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Administración pública informatizada. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-administracion-g6": {
   "nombre": "Administración digital",
-  "resumen": "Generación 7 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Trámites administrativos por internet. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-administracion-g7": {
   "nombre": "Administración basada en datos",
-  "resumen": "Generación 8 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Administración que decide con análisis de datos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-propaganda-g0": {
   "nombre": "Prensa afín",
-  "resumen": "Generación 1 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Periódicos afines al gobierno. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-propaganda-g1": {
   "nombre": "Oficina de propaganda de guerra",
-  "resumen": "Generación 2 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Oficinas oficiales de propaganda de guerra: Comité Creel (1917). Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-propaganda-g2": {
   "nombre": "Propaganda radiofónica",
-  "resumen": "Generación 3 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Propaganda radiofónica de masas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-propaganda-g3": {
   "nombre": "Propaganda de masas",
-  "resumen": "Generación 4 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Propaganda de masas con cine, radio y prensa controlados. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-propaganda-g4": {
   "nombre": "Propaganda televisada",
-  "resumen": "Generación 5 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Propaganda televisada. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-app-guerra-politica": {
   "nombre": "Guerra política",
-  "resumen": "Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Uso coordinado de propaganda, diplomacia y apoyo encubierto para debilitar al adversario."
  },
  "bmc-pol-propaganda-g5": {
   "nombre": "Sondeo de opinión pública",
-  "resumen": "Generación 6 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Sondeos de opinión pública permanentes. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-propaganda-g6": {
   "nombre": "Comunicación política segmentada",
-  "resumen": "Generación 7 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Comunicación política segmentada por grupos de votantes. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-propaganda-g7": {
   "nombre": "Comunicación política automatizada",
-  "resumen": "Generación 8 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Comunicación política automatizada. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-partidos-g0": {
   "nombre": "Notables y clientelas",
-  "resumen": "Generación 1 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Política de notables y clientelas locales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-partidos-g1": {
   "nombre": "Partido de masas",
-  "resumen": "Generación 2 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Partidos de masas con afiliados y prensa propia. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-partidos-g2": {
   "nombre": "Partido único",
-  "resumen": "Generación 3 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Régimen de partido único. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-partidos-g3": {
   "nombre": "Sistema de partidos estable",
-  "resumen": "Generación 4 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Sistema de partidos estable. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-partidos-g4": {
   "nombre": "Representación proporcional consolidada",
-  "resumen": "Generación 5 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Representación proporcional consolidada. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-partidos-g5": {
   "nombre": "Financiación regulada de partidos",
-  "resumen": "Generación 6 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Financiación pública y regulada de partidos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-partidos-g6": {
   "nombre": "Participación digital",
-  "resumen": "Generación 7 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Participación política por medios digitales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-orden-g0": {
   "nombre": "Policía gubernativa",
-  "resumen": "Generación 1 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Policía gubernativa al servicio del gobierno. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-orden-g1": {
   "nombre": "Orden público de emergencia",
-  "resumen": "Generación 2 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Medidas de orden público de emergencia. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-orden-g2": {
   "nombre": "Policía política",
-  "resumen": "Generación 3 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Policía política que persigue a la oposición. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-orden-g3": {
   "nombre": "Orden público de posguerra",
-  "resumen": "Generación 4 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reorganización del orden público tras la guerra. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-orden-g4": {
   "nombre": "Policía de proximidad",
-  "resumen": "Generación 5 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Policía de proximidad integrada en el barrio. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-orden-g5": {
   "nombre": "Gestión de concentraciones masivas",
-  "resumen": "Generación 6 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Gestión de concentraciones masivas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-orden-g6": {
   "nombre": "Orden público con medios técnicos",
-  "resumen": "Generación 7 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Orden público con cámaras y medios técnicos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-orden-g7": {
   "nombre": "Gestión de crisis internas",
-  "resumen": "Generación 8 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Gestión de crisis internas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-diplomacia-g0": {
   "nombre": "Legaciones y cancillerías",
-  "resumen": "Generación 1 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Legaciones y cancillerías tradicionales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-diplomacia-g1": {
   "nombre": "Servicio exterior profesional",
-  "resumen": "Generación 2 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Servicio exterior profesional por oposición. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-diplomacia-g2": {
   "nombre": "Diplomacia cultural",
-  "resumen": "Generación 3 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Diplomacia cultural: institutos y becas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-diplomacia-g3": {
   "nombre": "Diplomacia pública",
-  "resumen": "Generación 4 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Diplomacia dirigida a la opinión pública extranjera. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-diplomacia-g4": {
   "nombre": "Influencia mediante ayuda exterior",
-  "resumen": "Generación 5 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Influencia mediante ayuda al desarrollo. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-diplomacia-g5": {
   "nombre": "Influencia en foros multilaterales",
-  "resumen": "Generación 6 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Influencia en organismos multilaterales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-pol-diplomacia-g6": {
   "nombre": "Influencia exterior en red",
-  "resumen": "Generación 7 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Influencia exterior en redes. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-act-emitir-deuda": {
   "nombre": "Emitir deuda pública",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "El Estado se financia emitiendo bonos que suscriben bancos y ahorradores."
  },
  "bmc-act-aranceles": {
   "nombre": "Elevar los aranceles",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Subir los derechos de aduana para proteger la industria nacional."
  },
  "bmc-act-servicio-militar": {
   "nombre": "Implantar el servicio militar obligatorio",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Todos los varones en edad militar prestan servicio y pasan a la reserva."
  },
  "bmc-act-ley-marcial": {
   "nombre": "Declarar la ley marcial",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Las autoridades militares asumen el gobierno y la justicia."
  },
  "bmc-act-aislamiento": {
   "nombre": "Cerrar el país al exterior",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Restringir el comercio, los viajes y la información con el exterior."
  },
  "bmc-act-apertura": {
   "nombre": "Abrir el país al exterior",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Abrir el país al comercio, la inversión y los viajes."
  },
  "bmc-act-fundar-servicio": {
   "nombre": "Fundar un servicio de inteligencia",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Crear un servicio secreto permanente, como el británico de 1909."
  },
  "bmc-act-subir-impuestos": {
   "nombre": "Elevar la presión fiscal",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Aumentar la presión fiscal para financiar el gasto público."
  },
  "bmc-act-bajar-impuestos": {
   "nombre": "Aliviar la presión fiscal",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reducir impuestos para estimular la economía."
  },
  "bmc-act-censura": {
   "nombre": "Establecer la censura de prensa",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Someter la prensa a censura previa."
  },
  "bmc-act-propaganda": {
   "nombre": "Campaña de propaganda",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Lanzar campañas de propaganda oficial."
  },
  "bmc-act-economia-guerra": {
   "nombre": "Declarar la economía de guerra",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Subordinar la producción, el trabajo y los precios a las necesidades de la guerra."
  },
  "bmc-act-estado-excepcion": {
   "nombre": "Declarar el estado de excepción",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Suspender garantías constitucionales durante una crisis."
  },
  "bmc-act-libertad-prensa": {
   "nombre": "Garantizar la libertad de prensa",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Garantizar por ley la libertad de prensa."
  },
  "bmc-act-sufragio": {
   "nombre": "Ampliar el sufragio",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Extender el derecho de voto, incluido el de las mujeres."
  },
  "bmc-act-escolarizacion": {
   "nombre": "Implantar la escolarización obligatoria",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Hacer obligatoria la escuela hasta una edad determinada."
  },
  "bmc-act-plan-quinquenal": {
   "nombre": "Aprobar un plan quinquenal",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Fijar objetivos de producción para cinco años."
  },
  "bmc-act-reserva-estrategica": {
   "nombre": "Constituir reserva estratégica",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Acumular reservas de combustible, alimentos y materias primas."
  },
  "bmc-act-presupuesto-ciencia": {
   "nombre": "Ampliar el presupuesto de ciencia",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Aumentar la financiación pública de la investigación."
  },
  "bmc-act-vivienda": {
   "nombre": "Plan público de vivienda",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Construir vivienda pública a gran escala."
  },
  "bmc-act-devaluar": {
   "nombre": "Devaluar la moneda",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reducir el valor de la moneda para abaratar las exportaciones."
  },
  "bmc-act-austeridad": {
   "nombre": "Programa de austeridad",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Recortar el gasto público para reducir el déficit."
  },
  "bmc-act-embargo": {
   "nombre": "Declarar embargo comercial",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Prohibir el comercio con un país."
  },
  "bmc-act-pensiones": {
   "nombre": "Establecer pensiones públicas",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Establecer pensiones de jubilación públicas."
  },
  "bmc-act-partido-unico": {
   "nombre": "Instaurar el partido único",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Prohibir los demás partidos e instaurar el partido único."
  },
  "bmc-act-gasto-contraciclico": {
   "nombre": "Gasto contracíclico",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Aumentar el gasto público en las recesiones, según Keynes."
  },
  "bmc-act-purga-interna": {
   "nombre": "Depuración interna del aparato del Estado",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Depurar el aparato del Estado de supuestos desleales."
  },
  "bmc-act-policia-politica": {
   "nombre": "Crear una policía política",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Crear una policía dedicada a perseguir la oposición."
  },
  "bmc-act-nacionalizar": {
   "nombre": "Nacionalizar un sector estratégico",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Pasar a propiedad estatal un sector estratégico."
  },
  "bmc-act-oficina-criptoanalisis": {
   "nombre": "Crear una oficina de criptoanálisis",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Crear una oficina estatal de descifrado."
  },
  "bmc-act-formacion-tecnica": {
   "nombre": "Plan de formación técnica",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Formar técnicos y obreros especializados a gran escala."
  },
  "bmc-act-movilizacion-total": {
   "nombre": "Ordenar la movilización total",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Movilizar a toda la población y la economía para la guerra."
  },
  "bmc-act-programa-nuclear": {
   "nombre": "Iniciar un programa nuclear",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Iniciar un programa de investigación y armas nucleares."
  },
  "bmc-act-ley-secretos": {
   "nombre": "Ley de secretos oficiales",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Ley que castiga la revelación de secretos oficiales."
  },
  "bmc-act-fuga-cerebros": {
   "nombre": "Captar investigación extranjera",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Captar científicos e investigación extranjeros: operación Paperclip."
  },
  "bmc-act-secreto-industrial": {
   "nombre": "Blindar la investigación militar",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Clasificar la investigación militar y la industria asociada."
  },
  "bmc-act-abrir-comercio": {
   "nombre": "Abrir el comercio exterior",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reducir barreras al comercio exterior."
  },
  "bmc-act-reconversion": {
   "nombre": "Reconversión industrial",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reconvertir la industria de guerra a producción civil."
  },
  "bmc-act-complejo-militar": {
   "nombre": "Consolidar el complejo militar-industrial",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Consolidar la alianza entre ejército, industria y ciencia."
  },
  "bmc-act-red-exterior": {
   "nombre": "Desplegar una red de agentes en el exterior",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Desplegar agentes de inteligencia en el extranjero."
  },
  "bmc-act-apertura-politica": {
   "nombre": "Apertura política",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Liberalizar el régimen político."
  },
  "bmc-act-elecciones-libres": {
   "nombre": "Convocar elecciones libres",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Convocar elecciones libres y competitivas."
  },
  "bmc-act-defensa-civil": {
   "nombre": "Organizar la defensa civil",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Organizar la defensa civil de la población."
  },
  "bmc-act-sanidad-universal": {
   "nombre": "Implantar la sanidad universal",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Garantizar asistencia sanitaria a toda la población."
  },
  "bmc-act-escucha-estrategica": {
   "nombre": "Programa de escucha estratégica",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Programa nacional de interceptación de comunicaciones."
  },
  "bmc-act-habilitaciones": {
   "nombre": "Sistema de habilitaciones de seguridad",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Sistema de habilitaciones de seguridad para el personal."
  },
  "bmc-act-reforma-administrativa": {
   "nombre": "Reforma de la administración",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reformar la administración pública."
  },
  "bmc-act-programa-espacial": {
   "nombre": "Iniciar un programa espacial",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Iniciar un programa espacial nacional."
  },
  "bmc-act-agencia-avanzada": {
   "nombre": "Crear una agencia de proyectos avanzados",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Crear una agencia de proyectos avanzados como DARPA."
  },
  "bmc-act-contravigilancia-estado": {
   "nombre": "Implantar la contravigilancia del Estado",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Implantar la contravigilancia estatal."
  },
  "bmc-act-acuerdo-suministro": {
   "nombre": "Asegurar el suministro estratégico",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Asegurar por tratado el suministro de recursos estratégicos."
  },
  "bmc-act-cifrado-estatal": {
   "nombre": "Cifrar las comunicaciones del Estado",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Cifrar todas las comunicaciones del Estado."
  },
  "bmc-act-renunciar-nuclear": {
   "nombre": "Renunciar al arma nuclear",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Renunciar al arma nuclear mediante tratado."
  },
  "bmc-act-descentralizar": {
   "nombre": "Descentralizar la administración",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Transferir competencias a regiones y municipios."
  },
  "bmc-act-mercado-capital": {
   "nombre": "Liberalizar el mercado de capitales",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Liberalizar los movimientos de capital."
  },
  "bmc-act-suprimir-servicio": {
   "nombre": "Suprimir el servicio militar obligatorio",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Suprimir el servicio militar obligatorio."
  },
  "bmc-act-reserva-profesional": {
   "nombre": "Profesionalizar la reserva",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Profesionalizar la reserva."
  },
  "bmc-act-diplomacia-publica": {
   "nombre": "Adoptar la diplomacia pública",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Dirigirse directamente a la opinión pública extranjera."
  },
  "bmc-act-desclasificar": {
   "nombre": "Desclasificar los archivos del Estado",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Desclasificar los archivos del Estado."
  },
  "bmc-act-privatizar": {
   "nombre": "Privatizar un sector público",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Privatizar un sector público."
  },
  "bmc-act-influencia-exterior": {
   "nombre": "Programa de influencia exterior",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Programa de influencia en el exterior."
  },
  "bmc-act-auditoria-interna": {
   "nombre": "Auditoría interna permanente",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Auditoría interna permanente de la administración."
  },
  "bmc-act-prohibir-quimicas": {
   "nombre": "Renunciar a las armas químicas",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Renunciar a las armas químicas por la Convención de 1993."
  },
  "bmc-act-programa-osint": {
   "nombre": "Programa de fuentes abiertas",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Programa de inteligencia de fuentes abiertas."
  },
  "bmc-act-proteccion-datos": {
   "nombre": "Proteger los datos personales",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Proteger por ley los datos personales."
  },
  "bmc-act-operaciones-digitales": {
   "nombre": "Autorizar operaciones digitales encubiertas",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Autorizar operaciones digitales encubiertas."
  },
  "bmc-act-vigilancia-masiva": {
   "nombre": "Implantar la vigilancia masiva",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Implantar la vigilancia masiva de las comunicaciones."
  },
  "bmc-act-influencia-redes": {
   "nombre": "Operación de influencia en red",
-  "resumen": "Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Lanzar operaciones de influencia en redes sociales."
  },
  "bmc-soc-servicios-g0": {
   "nombre": "Seguro obrero",
-  "resumen": "Generación 1 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Seguros obligatorios de accidente y enfermedad para obreros. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-servicios-g1": {
   "nombre": "Pensiones públicas",
-  "resumen": "Generación 2 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Pensiones públicas de jubilación como la Social Security estadounidense (1935). Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-servicios-g2": {
   "nombre": "Estado de bienestar",
-  "resumen": "Generación 3 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Estado de bienestar: sanidad, pensiones y desempleo para todos, según el informe Beveridge. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-servicios-g3": {
   "nombre": "Servicios universales",
-  "resumen": "Generación 4 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Servicios públicos universales de educación, sanidad y protección social. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-servicios-g4": {
   "nombre": "Renta y transferencias",
-  "resumen": "Generación 5 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Transferencias de renta a hogares con bajos ingresos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-servicios-g5": {
   "nombre": "Servicios digitales",
-  "resumen": "Generación 6 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Servicios sociales tramitados por medios digitales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-informacion-g0": {
   "nombre": "Propaganda de guerra",
-  "resumen": "Generación 1 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Propaganda de guerra oficial en prensa y carteles. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-informacion-g1": {
   "nombre": "Radio exterior",
-  "resumen": "Generación 2 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Emisoras de radio dirigidas al extranjero: BBC World Service. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-informacion-g2": {
   "nombre": "Guerra psicológica",
-  "resumen": "Generación 3 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Guerra psicológica contra la moral del enemigo. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-informacion-g4": {
   "nombre": "Influencia en redes",
-  "resumen": "Generación 5 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Operaciones de influencia en redes sociales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-informacion-g5": {
   "nombre": "Influencia automatizada",
-  "resumen": "Generación 6 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Influencia automatizada con cuentas falsas e inteligencia artificial. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-derechos-g0": {
   "nombre": "Sufragio ampliado",
-  "resumen": "Generación 1 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Sufragio universal masculino y extensión del voto a las mujeres tras la Primera Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-derechos-g1": {
   "nombre": "Derechos laborales",
-  "resumen": "Generación 2 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reconocimiento de sindicatos, jornada y negociación colectiva. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-derechos-g2": {
   "nombre": "Igualdad ante la ley",
-  "resumen": "Generación 3 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Igualdad formal ante la ley y fin de la segregación legal. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-derechos-g3": {
   "nombre": "Derechos de minorías",
-  "resumen": "Generación 4 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Protección legal de minorías étnicas, religiosas y sexuales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-derechos-g4": {
   "nombre": "Protección de datos personales",
-  "resumen": "Generación 5 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Leyes de protección de datos personales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-derechos-g5": {
   "nombre": "Derechos digitales",
-  "resumen": "Generación 6 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Derechos de privacidad y libertad en el entorno digital. Fecha orientativa; línea tomada de Blue Marble Crisis."
  }
 }

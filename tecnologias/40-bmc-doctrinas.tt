@@ -1,57 +1,57 @@
 # Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
 @ doctrinas | Doctrinas militares | #a08070
 @@ doc-tie | Doctrina terrestre
-bmc-doc-tie-g0 | ~1900 | I | Infantería de masas | bmc-tie-logistica-g0, ametralladora | Generación 1 de la línea «Doctrina terrestre». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-tie-g1 | ~1915 | I | Guerra de trincheras | bmc-doc-tie-g0, bmc-tie-logistica-g0, radio-voz | Generación 2 de la línea «Doctrina terrestre». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-tie-g2 | ~1936 | I | Guerra móvil | bmc-doc-tie-g1, bmc-tie-logistica-g1, tanque | Generación 3 de la línea «Doctrina terrestre». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-tie-g3 | ~1943 | I | Armas combinadas | bmc-doc-tie-g2, bmc-tie-logistica-g1 | Generación 4 de la línea «Doctrina terrestre». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-tie-g4 | ~1960 | I | Defensa elástica en profundidad | bmc-doc-tie-g3, bmc-tie-logistica-g2 | Generación 5 de la línea «Doctrina terrestre». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-tie-g5 | ~1982 | I | Batalla aeroterrestre | bmc-doc-tie-g4, contenedor | Generación 6 de la línea «Doctrina terrestre». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-tie-g6 | ~2005 | I | Maniobra distribuida | bmc-doc-tie-g5, bmc-tie-logistica-g4, gps | Generación 7 de la línea «Doctrina terrestre». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-tie-g7 | ~2022 | I | Combate multidominio | bmc-doc-tie-g6, bmc-tie-logistica-g5 | Generación 8 de la línea «Doctrina terrestre». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-doc-tie-g0 | ~1900 | I | Infantería de masas | bmc-tie-logistica-g0, ametralladora | Ejércitos de reclutas en masa que atacan en formación cerrada con apoyo de artillería: la doctrina de 1914. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-tie-g1 | ~1915 | I | Guerra de trincheras | bmc-doc-tie-g0, bmc-tie-logistica-g0, radio-voz | Líneas fortificadas continuas, ataques tras bombardeos prolongados y desgaste: el Frente Occidental. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-tie-g2 | ~1936 | I | Guerra móvil | bmc-doc-tie-g1, bmc-tie-logistica-g1, tanque | Concentración de carros, aviación y radio para romper y explotar en profundidad: la guerra relámpago alemana. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-tie-g3 | ~1943 | I | Armas combinadas | bmc-doc-tie-g2, bmc-tie-logistica-g1 | Infantería, carros, artillería e ingenieros integrados en grupos de combate que se apoyan mutuamente. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-tie-g4 | ~1960 | I | Defensa elástica en profundidad | bmc-doc-tie-g3, bmc-tie-logistica-g2 | Defensa escalonada que cede terreno para desgastar al atacante y contraatacar sus flancos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-tie-g5 | ~1982 | I | Batalla aeroterrestre | bmc-doc-tie-g4, contenedor | AirLand Battle: ataque simultáneo al frente y a la retaguardia enemiga con fuego aéreo y terrestre. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-tie-g6 | ~2005 | I | Maniobra distribuida | bmc-doc-tie-g5, bmc-tie-logistica-g4, gps | Pequeñas unidades dispersas y conectadas que se concentran solo para atacar. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-tie-g7 | ~2022 | I | Combate multidominio | bmc-doc-tie-g6, bmc-tie-logistica-g5 | Operaciones coordinadas en tierra, mar, aire, espacio y ciberespacio. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ doc-mar | Doctrina naval
-bmc-doc-mar-g0 | ~1900 | I | Flota de batalla | casco-acero, submarino-electrico | Generación 1 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-mar-g1 | ~1915 | I | Guerra de corso | bmc-doc-mar-g0, casco-acero, dreadnought | Generación 2 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-mar-g2 | ~1941 | I | Escolta de convoyes | bmc-doc-mar-g1, bmc-mar-casco-g2, portaaviones | Generación 3 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-mar-g3 | ~1955 | I | Proyección aeronaval | bmc-doc-mar-g2, bmc-mar-casco-g2, submarino-nuclear | Generación 4 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-mar-g4 | ~1968 | I | Disuasión submarina | bmc-doc-mar-g3, bmc-mar-casco-g3 | Generación 5 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-app-guerra-naval | ~1968 | S | Doctrina naval integrada | bmc-doc-mar-g4, bmc-mar-sonar-g3 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-mar-g5 | ~1995 | I | Control del mar en red | bmc-doc-mar-g4, bmc-mar-casco-g4 | Generación 6 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-mar-g6 | ~2015 | I | Negación de área marítima | bmc-doc-mar-g5, bmc-mar-casco-g5 | Generación 7 de la línea «Doctrina naval». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-doc-mar-g0 | ~1900 | I | Flota de batalla | casco-acero, submarino-electrico | Flotas de acorazados que buscan la batalla decisiva, según la teoría del poder naval de Mahan. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-mar-g1 | ~1915 | I | Guerra de corso | bmc-doc-mar-g0, casco-acero, dreadnought | Ataque al comercio enemigo con submarinos y cruceros auxiliares. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-mar-g2 | ~1941 | I | Escolta de convoyes | bmc-doc-mar-g1, bmc-mar-casco-g2, portaaviones | Mercantes agrupados con escolta antisubmarina: batalla del Atlántico. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-mar-g3 | ~1955 | I | Proyección aeronaval | bmc-doc-mar-g2, bmc-mar-casco-g2, submarino-nuclear | El portaaviones como núcleo de la flota para golpear en tierra y en el mar. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-mar-g4 | ~1968 | I | Disuasión submarina | bmc-doc-mar-g3, bmc-mar-casco-g3 | Submarinos lanzamisiles ocultos en el océano como garantía de represalia nuclear. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-app-guerra-naval | ~1968 | S | Doctrina naval integrada | bmc-doc-mar-g4, bmc-mar-sonar-g3 | Coordinación de superficie, submarinos y aviación naval en una sola doctrina. |
+bmc-doc-mar-g5 | ~1995 | I | Control del mar en red | bmc-doc-mar-g4, bmc-mar-casco-g4 | Control del mar mediante buques, aviones y sensores conectados. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-mar-g6 | ~2015 | I | Negación de área marítima | bmc-doc-mar-g5, bmc-mar-casco-g5 | Misiles y submarinos costeros que impiden acercarse a una flota superior. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ doc-contrainsurgencia | Contrainsurgencia
-bmc-doc-contrainsurgencia-g0 | ~1900 | I | Pacificación colonial | fusil-cerrojo | Generación 1 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-contrainsurgencia-g1 | ~1945 | I | Guerra irregular | bmc-doc-contrainsurgencia-g0, fusil-semiautomatico, helicoptero | Generación 2 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-contrainsurgencia-g2 | ~1960 | I | Contrainsurgencia poblacional | bmc-doc-contrainsurgencia-g1, fusil-asalto | Generación 3 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-contrainsurgencia-g3 | ~1995 | I | Estabilización | bmc-doc-contrainsurgencia-g2, chaleco-antibalas | Generación 4 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-contrainsurgencia-g4 | ~2010 | I | Asesoramiento y capacitación | bmc-doc-contrainsurgencia-g3, bmc-tie-infanteria-g5 | Generación 5 de la línea «Contrainsurgencia». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-doc-contrainsurgencia-g0 | ~1900 | I | Pacificación colonial | fusil-cerrojo | Control del territorio colonial con columnas y puestos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-contrainsurgencia-g1 | ~1945 | I | Guerra irregular | bmc-doc-contrainsurgencia-g0, fusil-semiautomatico, helicoptero | Guerrilla y lucha contra la guerrilla tras la Segunda Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-contrainsurgencia-g2 | ~1960 | I | Contrainsurgencia poblacional | bmc-doc-contrainsurgencia-g1, fusil-asalto | Ganarse a la población para aislar a la insurgencia: Malasia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-contrainsurgencia-g3 | ~1995 | I | Estabilización | bmc-doc-contrainsurgencia-g2, chaleco-antibalas | Operaciones de estabilización tras el conflicto. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-contrainsurgencia-g4 | ~2010 | I | Asesoramiento y capacitación | bmc-doc-contrainsurgencia-g3, bmc-tie-infanteria-g5 | Formar, equipar y asesorar a las fuerzas armadas locales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ doc-air | Doctrina aérea
-bmc-doc-air-g0 | ~1914 | I | Reconocimiento aéreo | avion | Generación 1 de la línea «Doctrina aérea». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-air-g1 | ~1940 | I | Superioridad aérea | bmc-doc-air-g0, avion-metalico, caza | Generación 2 de la línea «Doctrina aérea». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-air-g2 | ~1943 | I | Bombardeo estratégico | bmc-doc-air-g1, bmc-air-aerodinamica-g2 | Generación 3 de la línea «Doctrina aérea». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-air-g3 | ~1950 | I | Apoyo aéreo cercano | bmc-doc-air-g2, ala-flecha, b-29 | Generación 4 de la línea «Doctrina aérea». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-air-g4 | ~1972 | I | Supresión de defensas | bmc-doc-air-g3, bmc-air-aerodinamica-g5, bomba-laser | Generación 5 de la línea «Doctrina aérea». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-air-g5 | ~1991 | I | Campaña de precisión | bmc-doc-air-g4, mandos-electricos | Generación 6 de la línea «Doctrina aérea». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-air-g6 | ~2012 | I | Negación de área aérea | bmc-doc-air-g5, bmc-air-aerodinamica-g7 | Generación 7 de la línea «Doctrina aérea». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-doc-air-g0 | ~1914 | I | Reconocimiento aéreo | avion | La aviación como ojos del ejército: reconocimiento y corrección del tiro artillero. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-air-g1 | ~1940 | I | Superioridad aérea | bmc-doc-air-g0, avion-metalico, caza | Destruir la aviación enemiga para dominar el cielo antes de cualquier otra misión. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-air-g2 | ~1943 | I | Bombardeo estratégico | bmc-doc-air-g1, bmc-air-aerodinamica-g2 | Bombardeo de industria y ciudades para quebrar la capacidad de guerra enemiga, según Douhet. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-air-g3 | ~1950 | I | Apoyo aéreo cercano | bmc-doc-air-g2, ala-flecha, b-29 | Aviones que atacan objetivos cercanos a las tropas propias en coordinación con ellas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-air-g4 | ~1972 | I | Supresión de defensas | bmc-doc-air-g3, bmc-air-aerodinamica-g5, bomba-laser | Neutralizar radares y misiles antiaéreos antes de atacar: misiones Wild Weasel. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-air-g5 | ~1991 | I | Campaña de precisión | bmc-doc-air-g4, mandos-electricos | Campañas de bombas guiadas contra centros de gravedad: Guerra del Golfo (1991). Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-air-g6 | ~2012 | I | Negación de área aérea | bmc-doc-air-g5, bmc-air-aerodinamica-g7 | Defensas antiaéreas que niegan el uso del espacio aéreo propio al adversario. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ doc-montania | Guerra en terreno difícil
-bmc-doc-montania-g0 | ~1915 | I | Tropas de montaña | fusil-cerrojo | Generación 1 de la línea «Guerra en terreno difícil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-montania-g1 | ~1940 | I | Guerra ártica | bmc-doc-montania-g0, fusil-semiautomatico | Generación 2 de la línea «Guerra en terreno difícil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-montania-g2 | ~1950 | I | Guerra en selva | bmc-doc-montania-g1, fusil-asalto | Generación 3 de la línea «Guerra en terreno difícil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-montania-g3 | ~1967 | I | Guerra en desierto | bmc-doc-montania-g2, fusil-asalto | Generación 4 de la línea «Guerra en terreno difícil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-montania-g4 | ~1993 | I | Guerra urbana | bmc-doc-montania-g3, chaleco-antibalas | Generación 5 de la línea «Guerra en terreno difícil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-montania-g5 | ~2015 | I | Combate subterráneo | bmc-doc-montania-g4, bmc-tie-infanteria-g5 | Generación 6 de la línea «Guerra en terreno difícil». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-doc-montania-g0 | ~1915 | I | Tropas de montaña | fusil-cerrojo | Unidades alpinas especializadas: Alpini, Gebirgsjäger. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-montania-g1 | ~1940 | I | Guerra ártica | bmc-doc-montania-g0, fusil-semiautomatico | Combate con frío extremo, esquís y trineos: guerra de Invierno. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-montania-g2 | ~1950 | I | Guerra en selva | bmc-doc-montania-g1, fusil-asalto | Patrullas, emboscadas y abastecimiento aéreo en selva. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-montania-g3 | ~1967 | I | Guerra en desierto | bmc-doc-montania-g2, fusil-asalto | Movilidad, abastecimiento de agua y navegación en desierto: el Afrika Korps y el LRDG. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-montania-g4 | ~1993 | I | Guerra urbana | bmc-doc-montania-g3, chaleco-antibalas | Combate casa por casa en ciudades, con equipos pequeños y apoyo de fuego directo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-montania-g5 | ~2015 | I | Combate subterráneo | bmc-doc-montania-g4, bmc-tie-infanteria-g5 | Combate en túneles e instalaciones subterráneas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ doc-ciber | Doctrina digital
-bmc-doc-ciber-g0 | ~1950 | I | Seguridad de las comunicaciones | maquina-enigma | Generación 1 de la línea «Doctrina digital». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-ciber-g1 | ~1990 | I | Guerra de la información | bmc-doc-ciber-g0, cortafuegos, internet | Generación 2 de la línea «Doctrina digital». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-ciber-g2 | ~2005 | I | Operaciones en el ciberespacio | bmc-doc-ciber-g1, bmc-inf-ciberdefensa-g2 | Generación 3 de la línea «Doctrina digital». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-ciber-g3 | ~2018 | I | Defensa activa en red | bmc-doc-ciber-g2, bmc-inf-ciberdefensa-g3 | Generación 4 de la línea «Doctrina digital». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-doc-ciber-g0 | ~1950 | I | Seguridad de las comunicaciones | maquina-enigma | Protección de comunicaciones contra escucha (COMSEC). Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-ciber-g1 | ~1990 | I | Guerra de la información | bmc-doc-ciber-g0, cortafuegos, internet | La información como arma: guerra de mando y control. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-ciber-g2 | ~2005 | I | Operaciones en el ciberespacio | bmc-doc-ciber-g1, bmc-inf-ciberdefensa-g2 | El ciberespacio como ámbito de operaciones militares con mandos propios. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-ciber-g3 | ~2018 | I | Defensa activa en red | bmc-doc-ciber-g2, bmc-inf-ciberdefensa-g3 | Actuar contra la amenaza en redes ajenas antes de que ataque. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ doc-disuasion | Doctrina de disuasión
-bmc-doc-disuasion-g0 | ~1954 | I | Represalia masiva | bomba-termonuclear | Generación 1 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-disuasion-g1 | ~1962 | I | Respuesta flexible | bmc-doc-disuasion-g0, bmc-nuc-dispositivo-g3, misil-submarino | Generación 2 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-disuasion-g2 | ~1968 | I | Capacidad de segundo golpe | bmc-doc-disuasion-g1, bmc-nuc-dispositivo-g3 | Generación 3 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-disuasion-g3 | ~1980 | I | Estabilidad estratégica | bmc-doc-disuasion-g2, ojivas-multiples | Generación 4 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-disuasion-g4 | ~2010 | I | Disuasión integrada | bmc-doc-disuasion-g3, bmc-nuc-dispositivo-g5 | Generación 5 de la línea «Doctrina de disuasión». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-doc-disuasion-g0 | ~1954 | I | Represalia masiva | bomba-termonuclear | Amenaza de represalia nuclear total ante cualquier agresión (doctrina Dulles). Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-disuasion-g1 | ~1962 | I | Respuesta flexible | bmc-doc-disuasion-g0, bmc-nuc-dispositivo-g3, misil-submarino | Respuesta graduada, convencional o nuclear, según la escala de la agresión. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-disuasion-g2 | ~1968 | I | Capacidad de segundo golpe | bmc-doc-disuasion-g1, bmc-nuc-dispositivo-g3 | Fuerzas nucleares que sobreviven a un primer ataque y aseguran la represalia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-disuasion-g3 | ~1980 | I | Estabilidad estratégica | bmc-doc-disuasion-g2, ojivas-multiples | Control de armamentos y equilibrio para evitar la guerra por accidente. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-disuasion-g4 | ~2010 | I | Disuasión integrada | bmc-doc-disuasion-g3, bmc-nuc-dispositivo-g5 | Disuasión que combina nuclear, convencional, espacio y ciberespacio. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ doc-esp | Doctrina espacial
-bmc-doc-esp-g0 | ~1960 | I | Reconocimiento desde órbita | bmc-esp-observacion-g0, satelite-espia | Generación 1 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-esp-g1 | ~1980 | I | Apoyo espacial a la fuerza | bmc-doc-esp-g0, bmc-esp-observacion-g2 | Generación 2 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-esp-g2 | ~1995 | I | Dependencia orbital reconocida | bmc-doc-esp-g1, bmc-esp-observacion-g3, gps | Generación 3 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-doc-esp-g3 | ~2012 | I | Resiliencia orbital | bmc-doc-esp-g2, bmc-esp-observacion-g4 | Generación 4 de la línea «Doctrina espacial». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-doc-esp-g0 | ~1960 | I | Reconocimiento desde órbita | bmc-esp-observacion-g0, satelite-espia | Uso de satélites de reconocimiento para la planificación estratégica. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-esp-g1 | ~1980 | I | Apoyo espacial a la fuerza | bmc-doc-esp-g0, bmc-esp-observacion-g2 | Satélites de comunicaciones, navegación y alerta integrados en las operaciones. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-esp-g2 | ~1995 | I | Dependencia orbital reconocida | bmc-doc-esp-g1, bmc-esp-observacion-g3, gps | Las fuerzas armadas reconocen que dependen del espacio para combatir. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-doc-esp-g3 | ~2012 | I | Resiliencia orbital | bmc-doc-esp-g2, bmc-esp-observacion-g4 | Constelaciones redundantes que soportan ataques a satélites. Fecha orientativa; línea tomada de Blue Marble Crisis. |

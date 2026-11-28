@@ -1,60 +1,60 @@
 # Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
 @ medicina | (existente) | #888888
 @@ soc-sanidad | Sanidad
-bmc-soc-sanidad-g0 | ~1900 | I | Higiene pública | teoria-germinal | Generación 1 de la línea «Sanidad». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-sanidad-g4 | ~2005 | I | Medicina de precisión | tomografia, bmc-soc-educacion-g4, secuenciacion | Generación 5 de la línea «Sanidad». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-sanidad-g5 | ~2022 | I | Sanidad preventiva de datos | bmc-soc-sanidad-g4, bmc-soc-educacion-g5 | Generación 6 de la línea «Sanidad». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-soc-sanidad-g0 | ~1900 | I | Higiene pública | teoria-germinal | Agua potable, alcantarillado e inspección sanitaria. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-sanidad-g4 | ~2005 | I | Medicina de precisión | tomografia, bmc-soc-educacion-g4, secuenciacion | Tratamientos adaptados al perfil genético de cada paciente. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-sanidad-g5 | ~2022 | I | Sanidad preventiva de datos | bmc-soc-sanidad-g4, bmc-soc-educacion-g5 | Prevención sanitaria basada en el análisis de datos de salud. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ med-cirugia | Cirugía de guerra
-bmc-med-cirugia-g0 | ~1900 | I | Cirugía de campaña | radiografia | Generación 1 de la línea «Cirugía de guerra». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-cirugia-g1 | ~1916 | I | Cirugía de urgencia | bmc-med-cirugia-g0 | Generación 2 de la línea «Cirugía de guerra». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-cirugia-g2 | ~1938 | I | Cirugía reglada de retaguardia | bmc-med-cirugia-g1 | Generación 3 de la línea «Cirugía de guerra». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-cirugia-g3 | ~1955 | I | Cirugía especializada | bmc-med-cirugia-g2 | Generación 4 de la línea «Cirugía de guerra». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-cirugia-g4 | ~1974 | I | Cirugía asistida por imagen | bmc-med-cirugia-g3 | Generación 5 de la línea «Cirugía de guerra». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-med-cirugia-g0 | ~1900 | I | Cirugía de campaña | radiografia | Amputaciones y curas en hospitales de campaña al comenzar el siglo XX. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-cirugia-g1 | ~1916 | I | Cirugía de urgencia | bmc-med-cirugia-g0 | Desbridamiento precoz de heridas e irrigación antiséptica: método Carrel-Dakin. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-cirugia-g2 | ~1938 | I | Cirugía reglada de retaguardia | bmc-med-cirugia-g1 | Hospitales quirúrgicos de retaguardia organizados. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-cirugia-g3 | ~1955 | I | Cirugía especializada | bmc-med-cirugia-g2 | Especialidades quirúrgicas: neurocirugía, cirugía torácica y vascular. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-cirugia-g4 | ~1974 | I | Cirugía asistida por imagen | bmc-med-cirugia-g3 | Cirugía guiada por imagen en tiempo real. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ med-epidemias | Salud pública
-bmc-med-epidemias-g0 | ~1900 | I | Higiene de campaña | teoria-germinal | Generación 1 de la línea «Salud pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-epidemias-g1 | ~1922 | I | Vacunación sistemática | bmc-med-epidemias-g0, bmc-soc-sanidad-g0, vacuna-bcg | Generación 2 de la línea «Salud pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-epidemias-g2 | ~1946 | I | Control epidemiológico | bmc-med-epidemias-g1, penicilina-industrial | Generación 3 de la línea «Salud pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-epidemias-g3 | ~1965 | I | Erradicación de endemias | bmc-med-epidemias-g2, sistema-nacional-salud, oms | Generación 4 de la línea «Salud pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-epidemias-g4 | ~1985 | I | Vigilancia epidemiológica | bmc-med-epidemias-g3, tomografia, erradicacion-viruela | Generación 5 de la línea «Salud pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-epidemias-g5 | ~2005 | I | Respuesta rápida a brotes | bmc-med-epidemias-g4, tomografia, secuenciacion-masiva | Generación 6 de la línea «Salud pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-epidemias-g6 | ~2024 | I | Vigilancia genómica de patógenos | bmc-med-epidemias-g5, bmc-soc-sanidad-g5 | Generación 7 de la línea «Salud pública». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-med-epidemias-g0 | ~1900 | I | Higiene de campaña | teoria-germinal | Higiene de campamentos y control del agua contra el tifus y la disentería. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-epidemias-g1 | ~1922 | I | Vacunación sistemática | bmc-med-epidemias-g0, bmc-soc-sanidad-g0, vacuna-bcg | Vacunación sistemática de tropas y población. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-epidemias-g2 | ~1946 | I | Control epidemiológico | bmc-med-epidemias-g1, penicilina-industrial | Control epidemiológico organizado: DDT contra el tifus y la malaria. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-epidemias-g3 | ~1965 | I | Erradicación de endemias | bmc-med-epidemias-g2, sistema-nacional-salud, oms | Campañas internacionales de erradicación de enfermedades endémicas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-epidemias-g4 | ~1985 | I | Vigilancia epidemiológica | bmc-med-epidemias-g3, tomografia, erradicacion-viruela | Vigilancia epidemiológica permanente. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-epidemias-g5 | ~2005 | I | Respuesta rápida a brotes | bmc-med-epidemias-g4, tomografia, secuenciacion-masiva | Equipos internacionales de respuesta rápida a brotes. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-epidemias-g6 | ~2024 | I | Vigilancia genómica de patógenos | bmc-med-epidemias-g5, bmc-soc-sanidad-g5 | Secuenciación genómica de patógenos en vigilancia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ med-trauma | Atención al herido
-bmc-med-trauma-g0 | ~1900 | I | Primeros auxilios | bmc-med-cirugia-g0, antisepsia | Generación 1 de la línea «Atención al herido». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-trauma-g1 | ~1915 | I | Clasificación de heridos | bmc-med-trauma-g0, bmc-med-cirugia-g0, grupos-sanguineos | Generación 2 de la línea «Atención al herido». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-trauma-g4 | ~1985 | I | Control de hemorragias en el punto | rcp, bmc-med-cirugia-g4 | Generación 5 de la línea «Atención al herido». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-trauma-g5 | ~2004 | I | Soporte vital de combate | bmc-med-trauma-g4, laparoscopia | Generación 6 de la línea «Atención al herido». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-trauma-g6 | ~2026 | I | Soporte vital prolongado | bmc-med-trauma-g5, cirugia-robotica | Generación 7 de la línea «Atención al herido». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-med-trauma-g0 | ~1900 | I | Primeros auxilios | bmc-med-cirugia-g0, antisepsia | Primeros auxilios: vendajes de urgencia y torniquete. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-trauma-g1 | ~1915 | I | Clasificación de heridos | bmc-med-trauma-g0, bmc-med-cirugia-g0, grupos-sanguineos | Clasificación de heridos por gravedad: triaje. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-trauma-g4 | ~1985 | I | Control de hemorragias en el punto | rcp, bmc-med-cirugia-g4 | Torniquetes y hemostáticos en el punto de la herida. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-trauma-g5 | ~2004 | I | Soporte vital de combate | bmc-med-trauma-g4, laparoscopia | Protocolos de soporte vital de combate: TCCC. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-trauma-g6 | ~2026 | I | Soporte vital prolongado | bmc-med-trauma-g5, cirugia-robotica | Soporte vital prolongado cuando la evacuación se retrasa. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ med-evacuacion | Evacuación sanitaria
-bmc-med-evacuacion-g0 | ~1901 | I | Camillero y tren sanitario | bmc-tie-logistica-g0, automovil | Generación 1 de la línea «Evacuación sanitaria». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-evacuacion-g1 | ~1917 | I | Ambulancia motorizada | bmc-med-evacuacion-g0, bmc-tie-logistica-g0, avion-metalico | Generación 2 de la línea «Evacuación sanitaria». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-evacuacion-g2 | ~1940 | I | Evacuación por carretera organizada | bmc-med-evacuacion-g1, bmc-tie-logistica-g1, helicoptero | Generación 3 de la línea «Evacuación sanitaria». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-evacuacion-g3 | ~1953 | I | Evacuación por helicóptero | bmc-med-evacuacion-g2, bmc-tie-logistica-g2 | Generación 4 de la línea «Evacuación sanitaria». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-evacuacion-g4 | ~1970 | I | Cadena de evacuación escalonada | bmc-med-evacuacion-g3, contenedor | Generación 5 de la línea «Evacuación sanitaria». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-evacuacion-g5 | ~1990 | I | Evacuación aérea estratégica | bmc-med-evacuacion-g4, bmc-tie-logistica-g4 | Generación 6 de la línea «Evacuación sanitaria». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-evacuacion-g6 | ~2012 | I | Evacuación con soporte en ruta | bmc-med-evacuacion-g5, bmc-tie-logistica-g5 | Generación 7 de la línea «Evacuación sanitaria». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-med-evacuacion-g0 | ~1901 | I | Camillero y tren sanitario | bmc-tie-logistica-g0, automovil | Camilleros y trenes hospital para evacuar heridos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-evacuacion-g1 | ~1917 | I | Ambulancia motorizada | bmc-med-evacuacion-g0, bmc-tie-logistica-g0, avion-metalico | Ambulancias motorizadas en la Primera Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-evacuacion-g2 | ~1940 | I | Evacuación por carretera organizada | bmc-med-evacuacion-g1, bmc-tie-logistica-g1, helicoptero | Evacuación por carretera organizada por escalones. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-evacuacion-g3 | ~1953 | I | Evacuación por helicóptero | bmc-med-evacuacion-g2, bmc-tie-logistica-g2 | Evacuación de heridos en helicóptero desde la guerra de Corea. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-evacuacion-g4 | ~1970 | I | Cadena de evacuación escalonada | bmc-med-evacuacion-g3, contenedor | Cadena escalonada de evacuación del frente a la retaguardia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-evacuacion-g5 | ~1990 | I | Evacuación aérea estratégica | bmc-med-evacuacion-g4, bmc-tie-logistica-g4 | Evacuación aérea estratégica a hospitales nacionales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-evacuacion-g6 | ~2012 | I | Evacuación con soporte en ruta | bmc-med-evacuacion-g5, bmc-tie-logistica-g5 | Cuidados intensivos durante el traslado. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ med-farmacos | Farmacología
-bmc-med-farmacos-g0 | ~1902 | I | Farmacopea básica | aspirina | Generación 1 de la línea «Farmacología». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-farmacos-g1 | ~1918 | I | Antisépticos de guerra | bmc-med-farmacos-g0, bmc-ind-quimica-g0, salvarsan | Generación 2 de la línea «Farmacología». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-farmacos-g3 | ~1958 | I | Antibióticos de amplio espectro | penicilina-industrial, bmc-ind-quimica-g3 | Generación 4 de la línea «Farmacología». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-farmacos-g4 | ~1976 | I | Farmacología dirigida | bmc-med-farmacos-g3, bmc-ind-quimica-g4, anticuerpos-monoclonales | Generación 5 de la línea «Farmacología». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-farmacos-g5 | ~1994 | I | Fármacos de síntesis dirigida | bmc-med-farmacos-g4, bmc-ind-quimica-g5 | Generación 6 de la línea «Farmacología». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-farmacos-g6 | ~2012 | I | Terapias biológicas | bmc-med-farmacos-g5, bmc-ind-quimica-g6 | Generación 7 de la línea «Farmacología». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-med-farmacos-g0 | ~1902 | I | Farmacopea básica | aspirina | Farmacopea básica de comienzos de siglo: opiáceos, quinina y aspirina. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-farmacos-g1 | ~1918 | I | Antisépticos de guerra | bmc-med-farmacos-g0, bmc-ind-quimica-g0, salvarsan | Antisépticos usados en heridas de guerra. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-farmacos-g3 | ~1958 | I | Antibióticos de amplio espectro | penicilina-industrial, bmc-ind-quimica-g3 | Antibióticos de amplio espectro: tetraciclinas y cloranfenicol. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-farmacos-g4 | ~1976 | I | Farmacología dirigida | bmc-med-farmacos-g3, bmc-ind-quimica-g4, anticuerpos-monoclonales | Fármacos diseñados contra una diana molecular concreta. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-farmacos-g5 | ~1994 | I | Fármacos de síntesis dirigida | bmc-med-farmacos-g4, bmc-ind-quimica-g5 | Diseño racional de fármacos por ordenador. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-farmacos-g6 | ~2012 | I | Terapias biológicas | bmc-med-farmacos-g5, bmc-ind-quimica-g6 | Anticuerpos monoclonales y otras terapias biológicas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ med-rehabilitacion | Rehabilitación
-bmc-med-rehabilitacion-g0 | ~1904 | I | Convalecencia organizada | bmc-med-trauma-g0 | Generación 1 de la línea «Rehabilitación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-rehabilitacion-g1 | ~1920 | I | Rehabilitación funcional | bmc-med-rehabilitacion-g0, bmc-med-trauma-g1 | Generación 2 de la línea «Rehabilitación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-rehabilitacion-g2 | ~1946 | I | Prótesis y readaptación | bmc-med-rehabilitacion-g1, banco-sangre | Generación 3 de la línea «Rehabilitación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-rehabilitacion-g3 | ~1968 | I | Rehabilitación intensiva | bmc-med-rehabilitacion-g2, rcp, protesis-cadera | Generación 4 de la línea «Rehabilitación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-rehabilitacion-g4 | ~1992 | I | Prótesis avanzadas | bmc-med-rehabilitacion-g3, bmc-med-trauma-g4 | Generación 5 de la línea «Rehabilitación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-rehabilitacion-g5 | ~2014 | I | Rehabilitación asistida | bmc-med-rehabilitacion-g4, bmc-med-trauma-g5 | Generación 6 de la línea «Rehabilitación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-med-rehabilitacion-g0 | ~1904 | I | Convalecencia organizada | bmc-med-trauma-g0 | Convalecencia organizada en hospitales de retaguardia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-rehabilitacion-g1 | ~1920 | I | Rehabilitación funcional | bmc-med-rehabilitacion-g0, bmc-med-trauma-g1 | Rehabilitación funcional y fisioterapia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-rehabilitacion-g2 | ~1946 | I | Prótesis y readaptación | bmc-med-rehabilitacion-g1, banco-sangre | Prótesis y readaptación de mutilados de guerra. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-rehabilitacion-g3 | ~1968 | I | Rehabilitación intensiva | bmc-med-rehabilitacion-g2, rcp, protesis-cadera | Rehabilitación intensiva tras lesiones graves. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-rehabilitacion-g4 | ~1992 | I | Prótesis avanzadas | bmc-med-rehabilitacion-g3, bmc-med-trauma-g4 | Prótesis avanzadas con microprocesador. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-rehabilitacion-g5 | ~2014 | I | Rehabilitación asistida | bmc-med-rehabilitacion-g4, bmc-med-trauma-g5 | Rehabilitación asistida por robots y exoesqueletos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ med-investigacion | Investigación biomédica
-bmc-med-investigacion-g0 | ~1908 | I | Laboratorio clínico | bmc-soc-investigacion-g0, placa-petri | Generación 1 de la línea «Investigación biomédica». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-investigacion-g1 | ~1936 | I | Investigación biomédica | bmc-med-investigacion-g0, bmc-soc-investigacion-g1 | Generación 2 de la línea «Investigación biomédica». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-investigacion-g3 | ~1978 | I | Biología molecular aplicada | ensayo-aleatorizado, bmc-soc-investigacion-g3, adn-recombinante | Generación 4 de la línea «Investigación biomédica». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-investigacion-g4 | ~1998 | I | Genómica aplicada | bmc-med-investigacion-g3, bmc-soc-investigacion-g4, secuenciacion | Generación 5 de la línea «Investigación biomédica». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-investigacion-g5 | ~2018 | I | Biomedicina computacional | bmc-med-investigacion-g4, bmc-soc-investigacion-g5, crispr, genoma-humano | Generación 6 de la línea «Investigación biomédica». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-med-investigacion-g0 | ~1908 | I | Laboratorio clínico | bmc-soc-investigacion-g0, placa-petri | Laboratorios clínicos en hospitales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-investigacion-g1 | ~1936 | I | Investigación biomédica | bmc-med-investigacion-g0, bmc-soc-investigacion-g1 | Institutos de investigación biomédica. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-investigacion-g3 | ~1978 | I | Biología molecular aplicada | ensayo-aleatorizado, bmc-soc-investigacion-g3, adn-recombinante | Biología molecular aplicada a la medicina. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-investigacion-g4 | ~1998 | I | Genómica aplicada | bmc-med-investigacion-g3, bmc-soc-investigacion-g4, secuenciacion | Genómica aplicada a la medicina. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-investigacion-g5 | ~2018 | I | Biomedicina computacional | bmc-med-investigacion-g4, bmc-soc-investigacion-g5, crispr, genoma-humano | Biomedicina computacional. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ med-psiquiatria | Salud mental
-bmc-med-psiquiatria-g0 | ~1917 | I | Reconocimiento del agotamiento de combate | bmc-soc-sanidad-g0 | Generación 1 de la línea «Salud mental». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-psiquiatria-g1 | ~1943 | I | Atención de proximidad | bmc-med-psiquiatria-g0, penicilina-industrial | Generación 2 de la línea «Salud mental». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-psiquiatria-g2 | ~1965 | I | Atención estructurada | bmc-med-psiquiatria-g1, sistema-nacional-salud, benzodiacepinas | Generación 3 de la línea «Salud mental». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-psiquiatria-g3 | ~1988 | I | Programas de apoyo continuado | bmc-med-psiquiatria-g2, tomografia, fluoxetina | Generación 4 de la línea «Salud mental». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-med-psiquiatria-g4 | ~2010 | I | Atención integrada | bmc-med-psiquiatria-g3, bmc-soc-sanidad-g4 | Generación 5 de la línea «Salud mental». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-med-psiquiatria-g0 | ~1917 | I | Reconocimiento del agotamiento de combate | bmc-soc-sanidad-g0 | El «shell shock» se reconoce como trastorno en la Primera Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-psiquiatria-g1 | ~1943 | I | Atención de proximidad | bmc-med-psiquiatria-g0, penicilina-industrial | Atención psiquiátrica cerca del frente con pronto regreso a la unidad. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-psiquiatria-g2 | ~1965 | I | Atención estructurada | bmc-med-psiquiatria-g1, sistema-nacional-salud, benzodiacepinas | Atención psiquiátrica estructurada para combatientes. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-psiquiatria-g3 | ~1988 | I | Programas de apoyo continuado | bmc-med-psiquiatria-g2, tomografia, fluoxetina | Programas de apoyo continuado; el trastorno de estrés postraumático entra en los manuales (1980). Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-med-psiquiatria-g4 | ~2010 | I | Atención integrada | bmc-med-psiquiatria-g3, bmc-soc-sanidad-g4 | Atención integrada en salud mental. Fecha orientativa; línea tomada de Blue Marble Crisis. |

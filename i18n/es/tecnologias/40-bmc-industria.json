@@ -1,126 +1,126 @@
 {
  "bmc-ind-siderurgia-g0": {
   "nombre": "Acero al carbono",
-  "resumen": "Generación 1 de la línea «Siderurgia». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Acero corriente producido en masa en convertidores y hornos Siemens-Martin: la base material de ferrocarriles, buques y cañones. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-siderurgia-g1": {
   "nombre": "Acero aleado",
-  "resumen": "Generación 2 de la línea «Siderurgia». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Aceros al níquel, cromo y molibdeno para blindajes, cañones y motores; la Primera Guerra Mundial dispara su demanda. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-siderurgia-g2": {
   "nombre": "Acero de alta resistencia",
-  "resumen": "Generación 3 de la línea «Siderurgia». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Aceros templados y revenidos de alta resistencia que permiten estructuras más ligeras en carros, aviones y puentes. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-siderurgia-g3": {
   "nombre": "Aleaciones ligeras",
-  "resumen": "Generación 4 de la línea «Siderurgia». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Aleaciones de aluminio, magnesio y titanio producidas a escala industrial para la aviación de posguerra. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-siderurgia-g5": {
   "nombre": "Compuestos metálicos",
-  "resumen": "Generación 6 de la línea «Siderurgia». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Aleaciones solidificadas direccionalmente y monocristalinas para turbinas que trabajan por encima de su punto de fusión con refrigeración interna. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-siderurgia-g6": {
   "nombre": "Materiales compuestos avanzados",
-  "resumen": "Generación 7 de la línea «Siderurgia». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Fibra de carbono y resinas epoxi en estructuras primarias: alas, fuselajes y palas de rotor. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-siderurgia-g7": {
   "nombre": "Compuestos de matriz cerámica",
-  "resumen": "Generación 8 de la línea «Siderurgia». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Fibras cerámicas en matriz cerámica que soportan 1300 °C; toberas, frenos y piezas calientes de turbina. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-siderurgia-g8": {
   "nombre": "Metamateriales estructurales",
-  "resumen": "Generación 9 de la línea «Siderurgia». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Estructuras con geometría interna diseñada que obtienen propiedades mecánicas que ningún material macizo tiene; aún experimentales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-quimica-g0": {
   "nombre": "Química de síntesis",
-  "resumen": "Generación 1 de la línea «Química industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Industria química basada en la síntesis: colorantes, amoníaco Haber-Bosch, explosivos y fármacos producidos en grandes plantas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-quimica-g2": {
   "nombre": "Polímeros",
-  "resumen": "Generación 3 de la línea «Química industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Plásticos y fibras sintéticas a escala industrial: nailon, PVC, polietileno y caucho sintético para la guerra. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-quimica-g3": {
   "nombre": "Petroquímica integrada",
-  "resumen": "Generación 4 de la línea «Química industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Complejos que transforman el petróleo en cientos de productos intermedios: plásticos, disolventes, fertilizantes y fibras. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-quimica-g4": {
   "nombre": "Catálisis avanzada",
-  "resumen": "Generación 5 de la línea «Química industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Catalizadores diseñados (zeolitas, metalocenos) que hacen reacciones más selectivas y baratas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-quimica-g5": {
   "nombre": "Química fina",
-  "resumen": "Generación 6 de la línea «Química industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Producción de moléculas complejas de alto valor y bajo volumen: principios activos, pigmentos especiales, aditivos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-quimica-g6": {
   "nombre": "Química verde",
-  "resumen": "Generación 7 de la línea «Química industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Procesos que reducen residuos, disolventes tóxicos y consumo energético desde el diseño de la reacción. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-quimica-g7": {
   "nombre": "Síntesis dirigida",
-  "resumen": "Generación 8 de la línea «Química industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Síntesis planificada con ayuda de bases de datos, robots de laboratorio e inteligencia artificial. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-montaje-g0": {
   "nombre": "Producción en cadena",
-  "resumen": "Generación 1 de la línea «Líneas de montaje». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Montaje en serie con piezas intercambiables y puestos especializados, antes de la cadena móvil. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-montaje-g2": {
   "nombre": "Producción de guerra",
-  "resumen": "Generación 3 de la línea «Líneas de montaje». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Conversión de la industria civil a producción militar masiva: miles de aviones, carros y buques Liberty al año. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-montaje-g3": {
   "nombre": "Control de calidad estadístico",
-  "resumen": "Generación 4 de la línea «Líneas de montaje». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Muestreo estadístico y gráficos de control para mantener la calidad en series largas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-montaje-g4": {
   "nombre": "Producción ajustada",
-  "resumen": "Generación 5 de la línea «Líneas de montaje». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Sistema Toyota: producción justo a tiempo, cero existencias y mejora continua. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-montaje-g5": {
   "nombre": "Célula flexible",
-  "resumen": "Generación 6 de la línea «Líneas de montaje». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Células de máquinas de control numérico y robots que cambian de producto sin parar la línea. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-montaje-g6": {
   "nombre": "Fabricación integrada",
-  "resumen": "Generación 7 de la línea «Líneas de montaje». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Diseño, planificación y fabricación conectados por un mismo sistema informático (CIM). Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-montaje-g7": {
   "nombre": "Fabricación aditiva",
-  "resumen": "Generación 8 de la línea «Líneas de montaje». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Impresión 3D de piezas finales en metal y polímero para series cortas y repuestos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-extraccion-g0": {
   "nombre": "Minería mecanizada",
-  "resumen": "Generación 1 de la línea «Minería y extracción». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Perforadoras neumáticas, explosivos y transporte mecánico en la minería subterránea. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-extraccion-g5": {
   "nombre": "Recuperación asistida",
-  "resumen": "Generación 6 de la línea «Minería y extracción». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Inyección de agua, gas o vapor para extraer el petróleo que queda en el yacimiento. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-extraccion-g6": {
   "nombre": "Extracción de tierras raras",
-  "resumen": "Generación 7 de la línea «Minería y extracción». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Extracción y separación de tierras raras para imanes, láseres y electrónica. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-extraccion-g7": {
   "nombre": "Reciclado estratégico",
-  "resumen": "Generación 8 de la línea «Minería y extracción». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Recuperación sistemática de metales críticos de residuos electrónicos y baterías. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-automatizacion-g0": {
   "nombre": "Control mecánico",
-  "resumen": "Generación 1 de la línea «Automatización». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Levas, reguladores y temporizadores mecánicos que encadenan operaciones sin intervención humana. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-automatizacion-g1": {
   "nombre": "Control por relés",
-  "resumen": "Generación 2 de la línea «Automatización». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Armarios de relés que gobiernan secuencias de máquinas y procesos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-automatizacion-g4": {
   "nombre": "Célula robotizada",
-  "resumen": "Generación 5 de la línea «Automatización». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Varios robots coordinados en una estación de trabajo cerrada: soldadura y pintura de carrocerías. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-automatizacion-g5": {
   "nombre": "Planta automatizada",
-  "resumen": "Generación 6 de la línea «Automatización». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Plantas gobernadas por autómatas programables y sistemas de supervisión con pocos operarios. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-ind-automatizacion-g6": {
   "nombre": "Planta autónoma",
-  "resumen": "Generación 7 de la línea «Automatización». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Fábricas que ajustan su producción solas con sensores, visión artificial y aprendizaje automático. Fecha orientativa; línea tomada de Blue Marble Crisis."
  }
 }

@@ -1,222 +1,222 @@
 {
  "bmc-soc-educacion-g0": {
   "nombre": "Alfabetización general",
-  "resumen": "Generación 1 de la línea «Educación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Escuela primaria para la mayoría de la población. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-educacion-g1": {
   "nombre": "Escolarización obligatoria",
-  "resumen": "Generación 2 de la línea «Educación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Escuela obligatoria hasta los 12-14 años en casi toda Europa. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-educacion-g2": {
   "nombre": "Enseñanza técnica",
-  "resumen": "Generación 3 de la línea «Educación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Formación profesional técnica a gran escala para la industria. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-educacion-g3": {
   "nombre": "Universidad de masas",
-  "resumen": "Generación 4 de la línea «Educación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Acceso masivo a la universidad tras la Segunda Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-educacion-g4": {
   "nombre": "Formación continua",
-  "resumen": "Generación 5 de la línea «Educación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Formación a lo largo de toda la vida laboral. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-educacion-g5": {
   "nombre": "Educación digital",
-  "resumen": "Generación 6 de la línea «Educación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Enseñanza apoyada en ordenadores, plataformas digitales y cursos en línea. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-banca-g0": {
   "nombre": "Banca comercial",
-  "resumen": "Generación 1 de la línea «Banca». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Bancos comerciales que captan depósitos y conceden créditos a empresas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-banca-g1": {
   "nombre": "Banco central moderno",
-  "resumen": "Generación 2 de la línea «Banca». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Bancos centrales que fijan tipos de interés y regulan el crédito. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-banca-g2": {
   "nombre": "Banca de inversión",
-  "resumen": "Generación 3 de la línea «Banca». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Banca de inversión que financia grandes empresas y emisiones. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-banca-g3": {
   "nombre": "Banca internacional",
-  "resumen": "Generación 4 de la línea «Banca». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Banca internacional y mercado de eurodólares. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-banca-g4": {
   "nombre": "Banca electrónica",
-  "resumen": "Generación 5 de la línea «Banca». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Banca electrónica por teléfono e internet. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-banca-g5": {
   "nombre": "Pagos instantáneos",
-  "resumen": "Generación 6 de la línea «Banca». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Pagos instantáneos entre cuentas en segundos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-comercio-g0": {
   "nombre": "Comercio bilateral",
-  "resumen": "Generación 1 de la línea «Comercio exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Comercio exterior regulado por tratados bilaterales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-comercio-g1": {
   "nombre": "Acuerdos arancelarios",
-  "resumen": "Generación 2 de la línea «Comercio exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Acuerdo General sobre Aranceles y Comercio (GATT). Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-comercio-g2": {
   "nombre": "Zona de libre comercio",
-  "resumen": "Generación 3 de la línea «Comercio exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Zonas de libre comercio y uniones aduaneras. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-comercio-g3": {
   "nombre": "Cadena de valor global",
-  "resumen": "Generación 4 de la línea «Comercio exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Producción repartida en cadenas de valor globales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-comercio-g4": {
   "nombre": "Comercio digital",
-  "resumen": "Generación 5 de la línea «Comercio exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Comercio digital transfronterizo. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-comercio-g5": {
   "nombre": "Comercio resiliente",
-  "resumen": "Generación 6 de la línea «Comercio exterior». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Diversificación de proveedores para resistir crisis. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-capital-g0": {
   "nombre": "Bolsa de valores",
-  "resumen": "Generación 1 de la línea «Mercados de capital». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Bolsas de valores donde cotizan acciones y obligaciones. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-capital-g1": {
   "nombre": "Mercado de deuda pública",
-  "resumen": "Generación 2 de la línea «Mercados de capital». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Mercados de deuda pública. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-capital-g2": {
   "nombre": "Mercado de derivados",
-  "resumen": "Generación 3 de la línea «Mercados de capital». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Mercados organizados de futuros y opciones. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-capital-g3": {
   "nombre": "Mercado electrónico",
-  "resumen": "Generación 4 de la línea «Mercados de capital». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Bolsas electrónicas sin parqué. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-capital-g4": {
   "nombre": "Negociación algorítmica",
-  "resumen": "Generación 5 de la línea «Mercados de capital». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Negociación algorítmica de alta frecuencia. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-industrial-g0": {
   "nombre": "Fomento arancelario",
-  "resumen": "Generación 1 de la línea «Política industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Aranceles que protegen la industria nacional naciente. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-industrial-g1": {
   "nombre": "Complejo industrial dirigido",
-  "resumen": "Generación 2 de la línea «Política industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Complejos industriales dirigidos por el Estado. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-industrial-g2": {
   "nombre": "Reconversión de posguerra",
-  "resumen": "Generación 3 de la línea «Política industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reconversión de la industria tras la guerra. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-industrial-g3": {
   "nombre": "Campeones nacionales",
-  "resumen": "Generación 4 de la línea «Política industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Grandes empresas nacionales apoyadas por el Estado. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-industrial-g4": {
   "nombre": "Política de innovación",
-  "resumen": "Generación 5 de la línea «Política industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Política de innovación y apoyo a la investigación empresarial. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-industrial-g5": {
   "nombre": "Autonomía estratégica",
-  "resumen": "Generación 6 de la línea «Política industrial». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Autonomía estratégica en sectores críticos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-investigacion-g0": {
   "nombre": "Academia nacional",
-  "resumen": "Generación 1 de la línea «Instituciones de investigación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Academias nacionales de ciencias que asesoran al Estado. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-investigacion-g1": {
   "nombre": "Laboratorio estatal",
-  "resumen": "Generación 2 de la línea «Instituciones de investigación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Laboratorios estatales de investigación. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-investigacion-g2": {
   "nombre": "Complejo científico-militar",
-  "resumen": "Generación 3 de la línea «Instituciones de investigación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Alianza de ciencia, industria y ejército nacida en la Segunda Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-investigacion-g3": {
   "nombre": "Agencia de proyectos avanzados",
-  "resumen": "Generación 4 de la línea «Instituciones de investigación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Agencias que financian proyectos de alto riesgo: ARPA (1958). Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-investigacion-g4": {
   "nombre": "Investigación público-privada",
-  "resumen": "Generación 5 de la línea «Instituciones de investigación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Investigación conjunta de universidades, Estado y empresas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-soc-investigacion-g5": {
   "nombre": "Red internacional de investigación",
-  "resumen": "Generación 6 de la línea «Instituciones de investigación». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Grandes redes internacionales de investigación. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-infraestructura-g0": {
   "nombre": "Red ferroviaria",
-  "resumen": "Generación 1 de la línea «Infraestructura de transporte». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Red ferroviaria nacional como columna vertebral económica. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-infraestructura-g1": {
   "nombre": "Red de carreteras",
-  "resumen": "Generación 2 de la línea «Infraestructura de transporte». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Redes de carreteras para el transporte motorizado. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-infraestructura-g5": {
   "nombre": "Corredores logísticos",
-  "resumen": "Generación 6 de la línea «Infraestructura de transporte». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Corredores logísticos que combinan puertos, ferrocarril y carretera. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-fiscalidad-g0": {
   "nombre": "Impuesto sobre la renta",
-  "resumen": "Generación 1 de la línea «Fiscalidad». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Impuesto sobre la renta personal: Estados Unidos lo aprueba en 1913. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-fiscalidad-g1": {
   "nombre": "Recaudación centralizada",
-  "resumen": "Generación 2 de la línea «Fiscalidad». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Recaudación centralizada de impuestos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-fiscalidad-g2": {
   "nombre": "Impuesto sobre el valor añadido",
-  "resumen": "Generación 3 de la línea «Fiscalidad». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Impuesto sobre el valor añadido, ideado en Francia (1954). Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-fiscalidad-g3": {
   "nombre": "Administración tributaria informatizada",
-  "resumen": "Generación 4 de la línea «Fiscalidad». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Administración tributaria informatizada. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-fiscalidad-g4": {
   "nombre": "Fiscalidad internacional",
-  "resumen": "Generación 5 de la línea «Fiscalidad». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Normas fiscales internacionales contra la evasión. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-fiscalidad-g5": {
   "nombre": "Fiscalidad de datos",
-  "resumen": "Generación 6 de la línea «Fiscalidad». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Fiscalidad de la economía digital y de los datos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-planificacion-g0": {
   "nombre": "Plan quinquenal",
-  "resumen": "Generación 1 de la línea «Planificación económica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Primer plan quinquenal soviético: industrialización dirigida. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-planificacion-g1": {
   "nombre": "Asignación centralizada",
-  "resumen": "Generación 2 de la línea «Planificación económica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Asignación centralizada de recursos y precios fijados por el Estado. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-planificacion-g2": {
   "nombre": "Planificación sectorial",
-  "resumen": "Generación 3 de la línea «Planificación económica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Planificación por sectores industriales. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-planificacion-g3": {
   "nombre": "Planificación asistida por cálculo",
-  "resumen": "Generación 4 de la línea «Planificación económica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Planificación asistida por modelos matemáticos y ordenadores. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-planificacion-g4": {
   "nombre": "Planificación indicativa",
-  "resumen": "Generación 5 de la línea «Planificación económica». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Planificación indicativa sin órdenes obligatorias. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-recursos-g0": {
   "nombre": "Reserva estratégica",
-  "resumen": "Generación 1 de la línea «Gestión de recursos estratégicos». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reservas estratégicas de petróleo y materias primas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-recursos-g1": {
   "nombre": "Racionamiento",
-  "resumen": "Generación 2 de la línea «Gestión de recursos estratégicos». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Racionamiento de alimentos y combustible. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-recursos-g2": {
   "nombre": "Acuerdos de suministro",
-  "resumen": "Generación 3 de la línea «Gestión de recursos estratégicos». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Acuerdos de suministro a largo plazo. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-recursos-g3": {
   "nombre": "Diversificación de proveedores",
-  "resumen": "Generación 4 de la línea «Gestión de recursos estratégicos». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Diversificación de proveedores de materias primas. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-recursos-g4": {
   "nombre": "Reservas críticas",
-  "resumen": "Generación 5 de la línea «Gestión de recursos estratégicos». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Reservas de minerales críticos. Fecha orientativa; línea tomada de Blue Marble Crisis."
  },
  "bmc-eco-recursos-g5": {
   "nombre": "Cadena de suministro segura",
-  "resumen": "Generación 6 de la línea «Gestión de recursos estratégicos». Fecha orientativa, tomada de Blue Marble Crisis."
+  "resumen": "Cadenas de suministro protegidas frente a crisis. Fecha orientativa; línea tomada de Blue Marble Crisis."
  }
 }

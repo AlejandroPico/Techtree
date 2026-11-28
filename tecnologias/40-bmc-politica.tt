@@ -1,142 +1,142 @@
 # Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
 @ politica | Política y sociedad | #a07f5f
 @@ soc-movilizacion | Movilización civil
-bmc-soc-movilizacion-g0 | ~1900 | I | Servicio militar general | bmc-soc-educacion-g0, ferrocarril-publico | Generación 1 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-movilizacion-g1 | ~1917 | I | Economía de guerra | bmc-soc-movilizacion-g0, bmc-soc-educacion-g0 | Generación 2 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-movilizacion-g2 | ~1941 | I | Movilización total | bmc-soc-movilizacion-g1, bmc-soc-educacion-g2, radiodifusion | Generación 3 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-movilizacion-g3 | ~1975 | I | Reserva profesional | bmc-soc-movilizacion-g2, bmc-soc-educacion-g3 | Generación 4 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-movilizacion-g4 | ~2000 | I | Movilización selectiva | bmc-soc-movilizacion-g3, bmc-soc-educacion-g4 | Generación 5 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-movilizacion-g5 | ~2020 | I | Resiliencia civil | bmc-soc-movilizacion-g4, bmc-soc-educacion-g5 | Generación 6 de la línea «Movilización civil». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-soc-movilizacion-g0 | ~1900 | I | Servicio militar general | bmc-soc-educacion-g0, ferrocarril-publico | Servicio militar obligatorio para todos los varones. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-movilizacion-g1 | ~1917 | I | Economía de guerra | bmc-soc-movilizacion-g0, bmc-soc-educacion-g0 | Economía nacional subordinada a la guerra: racionamiento, control de precios y trabajo dirigido. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-movilizacion-g2 | ~1941 | I | Movilización total | bmc-soc-movilizacion-g1, bmc-soc-educacion-g2, radiodifusion | Movilización de toda la sociedad, incluidas las mujeres en la industria. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-movilizacion-g3 | ~1975 | I | Reserva profesional | bmc-soc-movilizacion-g2, bmc-soc-educacion-g3 | Reservistas profesionales en lugar de reclutamiento. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-movilizacion-g4 | ~2000 | I | Movilización selectiva | bmc-soc-movilizacion-g3, bmc-soc-educacion-g4 | Movilización selectiva según perfiles profesionales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-movilizacion-g5 | ~2020 | I | Resiliencia civil | bmc-soc-movilizacion-g4, bmc-soc-educacion-g5 | Preparación de la población civil ante crisis y conflictos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ pol-administracion | Administración del Estado
-bmc-pol-administracion-g0 | ~1900 | I | Administración de notables | tabuladora | Generación 1 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-administracion-g1 | ~1918 | I | Función pública profesional | bmc-pol-administracion-g0, bmc-soc-educacion-g0 | Generación 2 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-administracion-g2 | ~1940 | I | Administración de guerra | bmc-pol-administracion-g1, bmc-soc-educacion-g1 | Generación 3 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-administracion-g3 | ~1955 | I | Administración de bienestar | bmc-pol-administracion-g2, bmc-soc-educacion-g2, computador-transistores | Generación 4 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-administracion-g4 | ~1972 | I | Administración descentralizada | bmc-pol-administracion-g3, bmc-soc-educacion-g3 | Generación 5 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-administracion-g5 | ~1990 | I | Administración informatizada | bmc-pol-administracion-g4, bmc-soc-educacion-g4, internet | Generación 6 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-administracion-g6 | ~2008 | I | Administración digital | bmc-pol-administracion-g5, bmc-soc-educacion-g4 | Generación 7 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-administracion-g7 | ~2026 | I | Administración basada en datos | bmc-pol-administracion-g6, bmc-soc-educacion-g5 | Generación 8 de la línea «Administración del Estado». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-pol-administracion-g0 | ~1900 | I | Administración de notables | tabuladora | Administración en manos de notables y clientelas locales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-administracion-g1 | ~1918 | I | Función pública profesional | bmc-pol-administracion-g0, bmc-soc-educacion-g0 | Funcionarios de carrera seleccionados por oposición. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-administracion-g2 | ~1940 | I | Administración de guerra | bmc-pol-administracion-g1, bmc-soc-educacion-g1 | Ministerios y juntas extraordinarios que dirigen la economía de guerra. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-administracion-g3 | ~1955 | I | Administración de bienestar | bmc-pol-administracion-g2, bmc-soc-educacion-g2, computador-transistores | Administración que gestiona sanidad, pensiones y educación universales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-administracion-g4 | ~1972 | I | Administración descentralizada | bmc-pol-administracion-g3, bmc-soc-educacion-g3 | Transferencia de competencias a regiones y municipios. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-administracion-g5 | ~1990 | I | Administración informatizada | bmc-pol-administracion-g4, bmc-soc-educacion-g4, internet | Administración pública informatizada. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-administracion-g6 | ~2008 | I | Administración digital | bmc-pol-administracion-g5, bmc-soc-educacion-g4 | Trámites administrativos por internet. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-administracion-g7 | ~2026 | I | Administración basada en datos | bmc-pol-administracion-g6, bmc-soc-educacion-g5 | Administración que decide con análisis de datos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ pol-propaganda | Propaganda y opinión pública
-bmc-pol-propaganda-g0 | ~1900 | I | Prensa afín | bmc-soc-medios-g0, rotativa | Generación 1 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-propaganda-g1 | ~1915 | I | Oficina de propaganda de guerra | bmc-pol-propaganda-g0, bmc-soc-medios-g0 | Generación 2 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-propaganda-g2 | ~1932 | I | Propaganda radiofónica | bmc-pol-propaganda-g1, radiodifusion, television-electronica | Generación 3 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-propaganda-g3 | ~1943 | I | Propaganda de masas | bmc-pol-propaganda-g2, radiodifusion | Generación 4 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-propaganda-g4 | ~1960 | I | Propaganda televisada | bmc-pol-propaganda-g3, bmc-soc-medios-g2 | Generación 5 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-app-guerra-politica | ~1962 | S | Guerra política | bmc-pol-propaganda-g4, bmc-cin-engano-g3, bmc-int-agentes-g3 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-propaganda-g5 | ~1978 | I | Sondeo de opinión pública | bmc-pol-propaganda-g4, television-satelite | Generación 6 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-propaganda-g6 | ~2000 | I | Comunicación política segmentada | bmc-pol-propaganda-g5, bmc-soc-medios-g4 | Generación 7 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-propaganda-g7 | ~2020 | I | Comunicación política automatizada | bmc-pol-propaganda-g6, bmc-soc-medios-g5, redes-sociales | Generación 8 de la línea «Propaganda y opinión pública». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-pol-propaganda-g0 | ~1900 | I | Prensa afín | bmc-soc-medios-g0, rotativa | Periódicos afines al gobierno. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-propaganda-g1 | ~1915 | I | Oficina de propaganda de guerra | bmc-pol-propaganda-g0, bmc-soc-medios-g0 | Oficinas oficiales de propaganda de guerra: Comité Creel (1917). Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-propaganda-g2 | ~1932 | I | Propaganda radiofónica | bmc-pol-propaganda-g1, radiodifusion, television-electronica | Propaganda radiofónica de masas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-propaganda-g3 | ~1943 | I | Propaganda de masas | bmc-pol-propaganda-g2, radiodifusion | Propaganda de masas con cine, radio y prensa controlados. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-propaganda-g4 | ~1960 | I | Propaganda televisada | bmc-pol-propaganda-g3, bmc-soc-medios-g2 | Propaganda televisada. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-app-guerra-politica | ~1962 | S | Guerra política | bmc-pol-propaganda-g4, bmc-cin-engano-g3, bmc-int-agentes-g3 | Uso coordinado de propaganda, diplomacia y apoyo encubierto para debilitar al adversario. |
+bmc-pol-propaganda-g5 | ~1978 | I | Sondeo de opinión pública | bmc-pol-propaganda-g4, television-satelite | Sondeos de opinión pública permanentes. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-propaganda-g6 | ~2000 | I | Comunicación política segmentada | bmc-pol-propaganda-g5, bmc-soc-medios-g4 | Comunicación política segmentada por grupos de votantes. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-propaganda-g7 | ~2020 | I | Comunicación política automatizada | bmc-pol-propaganda-g6, bmc-soc-medios-g5, redes-sociales | Comunicación política automatizada. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ pol-partidos | Partidos y representación
-bmc-pol-partidos-g0 | ~1900 | I | Notables y clientelas | rotativa | Generación 1 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-partidos-g1 | ~1918 | I | Partido de masas | bmc-pol-partidos-g0, bmc-pol-administracion-g0 | Generación 2 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-partidos-g2 | ~1935 | I | Partido único | bmc-pol-partidos-g1, bmc-pol-administracion-g1 | Generación 3 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-partidos-g3 | ~1950 | I | Sistema de partidos estable | bmc-pol-partidos-g2, bmc-pol-administracion-g2 | Generación 4 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-partidos-g4 | ~1970 | I | Representación proporcional consolidada | bmc-pol-partidos-g3, bmc-pol-administracion-g3 | Generación 5 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-partidos-g5 | ~1990 | I | Financiación regulada de partidos | bmc-pol-partidos-g4, bmc-pol-administracion-g4 | Generación 6 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-partidos-g6 | ~2015 | I | Participación digital | bmc-pol-partidos-g5, bmc-pol-administracion-g6 | Generación 7 de la línea «Partidos y representación». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-pol-partidos-g0 | ~1900 | I | Notables y clientelas | rotativa | Política de notables y clientelas locales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-partidos-g1 | ~1918 | I | Partido de masas | bmc-pol-partidos-g0, bmc-pol-administracion-g0 | Partidos de masas con afiliados y prensa propia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-partidos-g2 | ~1935 | I | Partido único | bmc-pol-partidos-g1, bmc-pol-administracion-g1 | Régimen de partido único. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-partidos-g3 | ~1950 | I | Sistema de partidos estable | bmc-pol-partidos-g2, bmc-pol-administracion-g2 | Sistema de partidos estable. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-partidos-g4 | ~1970 | I | Representación proporcional consolidada | bmc-pol-partidos-g3, bmc-pol-administracion-g3 | Representación proporcional consolidada. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-partidos-g5 | ~1990 | I | Financiación regulada de partidos | bmc-pol-partidos-g4, bmc-pol-administracion-g4 | Financiación pública y regulada de partidos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-partidos-g6 | ~2015 | I | Participación digital | bmc-pol-partidos-g5, bmc-pol-administracion-g6 | Participación política por medios digitales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ pol-orden | Control interno y orden público
-bmc-pol-orden-g0 | ~1900 | I | Policía gubernativa | bmc-pol-administracion-g0, telefono | Generación 1 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-orden-g1 | ~1917 | I | Orden público de emergencia | bmc-pol-orden-g0, bmc-pol-administracion-g0, radio-voz | Generación 2 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-orden-g2 | ~1936 | I | Policía política | bmc-pol-orden-g1, bmc-pol-administracion-g1 | Generación 3 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-orden-g3 | ~1950 | I | Orden público de posguerra | bmc-pol-orden-g2, bmc-pol-administracion-g2 | Generación 4 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-orden-g4 | ~1972 | I | Policía de proximidad | bmc-pol-orden-g3, bmc-pol-administracion-g4 | Generación 5 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-orden-g5 | ~1990 | I | Gestión de concentraciones masivas | bmc-pol-orden-g4, bmc-pol-administracion-g5 | Generación 6 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-orden-g6 | ~2008 | I | Orden público con medios técnicos | bmc-pol-orden-g5, bmc-pol-administracion-g6 | Generación 7 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-orden-g7 | ~2026 | I | Gestión de crisis internas | bmc-pol-orden-g6, bmc-pol-administracion-g7 | Generación 8 de la línea «Control interno y orden público». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-pol-orden-g0 | ~1900 | I | Policía gubernativa | bmc-pol-administracion-g0, telefono | Policía gubernativa al servicio del gobierno. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-orden-g1 | ~1917 | I | Orden público de emergencia | bmc-pol-orden-g0, bmc-pol-administracion-g0, radio-voz | Medidas de orden público de emergencia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-orden-g2 | ~1936 | I | Policía política | bmc-pol-orden-g1, bmc-pol-administracion-g1 | Policía política que persigue a la oposición. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-orden-g3 | ~1950 | I | Orden público de posguerra | bmc-pol-orden-g2, bmc-pol-administracion-g2 | Reorganización del orden público tras la guerra. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-orden-g4 | ~1972 | I | Policía de proximidad | bmc-pol-orden-g3, bmc-pol-administracion-g4 | Policía de proximidad integrada en el barrio. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-orden-g5 | ~1990 | I | Gestión de concentraciones masivas | bmc-pol-orden-g4, bmc-pol-administracion-g5 | Gestión de concentraciones masivas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-orden-g6 | ~2008 | I | Orden público con medios técnicos | bmc-pol-orden-g5, bmc-pol-administracion-g6 | Orden público con cámaras y medios técnicos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-orden-g7 | ~2026 | I | Gestión de crisis internas | bmc-pol-orden-g6, bmc-pol-administracion-g7 | Gestión de crisis internas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ pol-diplomacia | Diplomacia pública e influencia exterior
-bmc-pol-diplomacia-g0 | ~1900 | I | Legaciones y cancillerías | telegrafo-electrico | Generación 1 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-diplomacia-g1 | ~1925 | I | Servicio exterior profesional | bmc-pol-diplomacia-g0, bmc-pol-administracion-g1, bmc-soc-informacion-g0, radiodifusion | Generación 2 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-diplomacia-g2 | ~1948 | I | Diplomacia cultural | bmc-pol-diplomacia-g1, bmc-pol-administracion-g2, bmc-soc-informacion-g1 | Generación 3 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-diplomacia-g3 | ~1968 | I | Diplomacia pública | bmc-pol-diplomacia-g2, bmc-pol-administracion-g3, bmc-soc-informacion-g2 | Generación 4 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-diplomacia-g4 | ~1985 | I | Influencia mediante ayuda exterior | bmc-pol-diplomacia-g3, bmc-pol-administracion-g4, internet | Generación 5 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-diplomacia-g5 | ~2002 | I | Influencia en foros multilaterales | bmc-pol-diplomacia-g4, bmc-pol-administracion-g5, bmc-pol-diplomacia-g3 | Generación 6 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-pol-diplomacia-g6 | ~2022 | I | Influencia exterior en red | bmc-pol-diplomacia-g5, bmc-pol-administracion-g6, bmc-soc-informacion-g4 | Generación 7 de la línea «Diplomacia pública e influencia exterior». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-pol-diplomacia-g0 | ~1900 | I | Legaciones y cancillerías | telegrafo-electrico | Legaciones y cancillerías tradicionales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-diplomacia-g1 | ~1925 | I | Servicio exterior profesional | bmc-pol-diplomacia-g0, bmc-pol-administracion-g1, bmc-soc-informacion-g0, radiodifusion | Servicio exterior profesional por oposición. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-diplomacia-g2 | ~1948 | I | Diplomacia cultural | bmc-pol-diplomacia-g1, bmc-pol-administracion-g2, bmc-soc-informacion-g1 | Diplomacia cultural: institutos y becas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-diplomacia-g3 | ~1968 | I | Diplomacia pública | bmc-pol-diplomacia-g2, bmc-pol-administracion-g3, bmc-soc-informacion-g2 | Diplomacia dirigida a la opinión pública extranjera. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-diplomacia-g4 | ~1985 | I | Influencia mediante ayuda exterior | bmc-pol-diplomacia-g3, bmc-pol-administracion-g4, internet | Influencia mediante ayuda al desarrollo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-diplomacia-g5 | ~2002 | I | Influencia en foros multilaterales | bmc-pol-diplomacia-g4, bmc-pol-administracion-g5, bmc-pol-diplomacia-g3 | Influencia en organismos multilaterales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-pol-diplomacia-g6 | ~2022 | I | Influencia exterior en red | bmc-pol-diplomacia-g5, bmc-pol-administracion-g6, bmc-soc-informacion-g4 | Influencia exterior en redes. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ medidas | Medidas de gobierno
-bmc-act-emitir-deuda | ~1900 | S | Emitir deuda pública | bmc-eco-banca-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-aranceles | ~1900 | S | Elevar los aranceles | bmc-eco-comercio-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-servicio-militar | ~1900 | S | Implantar el servicio militar obligatorio | bmc-soc-movilizacion-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-ley-marcial | ~1900 | S | Declarar la ley marcial | enciclopedia-diderot | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-aislamiento | ~1900 | S | Cerrar el país al exterior | banco-central | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-apertura | ~1900 | S | Abrir el país al exterior | banco-central | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-fundar-servicio | ~1909 | S | Fundar un servicio de inteligencia | bmc-int-agentes-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-subir-impuestos | ~1913 | S | Elevar la presión fiscal | bmc-eco-fiscalidad-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-bajar-impuestos | ~1913 | S | Aliviar la presión fiscal | bmc-eco-fiscalidad-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-censura | ~1914 | S | Establecer la censura de prensa | bmc-soc-medios-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-propaganda | ~1914 | S | Campaña de propaganda | bmc-soc-informacion-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-economia-guerra | ~1917 | S | Declarar la economía de guerra | bmc-soc-movilizacion-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-estado-excepcion | ~1917 | S | Declarar el estado de excepción | bmc-pol-orden-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-libertad-prensa | ~1918 | S | Garantizar la libertad de prensa | bmc-soc-derechos-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-sufragio | ~1918 | S | Ampliar el sufragio | bmc-soc-derechos-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-escolarizacion | ~1920 | S | Implantar la escolarización obligatoria | bmc-soc-educacion-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-plan-quinquenal | ~1928 | S | Aprobar un plan quinquenal | bmc-eco-planificacion-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-reserva-estrategica | ~1930 | S | Constituir reserva estratégica | bmc-eco-recursos-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-presupuesto-ciencia | ~1930 | S | Ampliar el presupuesto de ciencia | bmc-soc-investigacion-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-vivienda | ~1930 | S | Plan público de vivienda | bmc-soc-urbanismo-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-devaluar | ~1931 | S | Devaluar la moneda | bmc-eco-banca-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-austeridad | ~1935 | S | Programa de austeridad | bmc-eco-fiscalidad-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-embargo | ~1935 | S | Declarar embargo comercial | bmc-eco-comercio-g0 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-pensiones | ~1935 | S | Establecer pensiones públicas | bmc-soc-servicios-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-partido-unico | ~1935 | S | Instaurar el partido único | bmc-pol-partidos-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-gasto-contraciclico | ~1936 | S | Gasto contracíclico | bmc-eco-fiscalidad-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-purga-interna | ~1936 | S | Depuración interna del aparato del Estado | bmc-pol-orden-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-policia-politica | ~1936 | S | Crear una policía política | bmc-pol-orden-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-nacionalizar | ~1938 | S | Nacionalizar un sector estratégico | bmc-eco-industrial-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-oficina-criptoanalisis | ~1938 | S | Crear una oficina de criptoanálisis | telegrafo-electrico | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-formacion-tecnica | ~1940 | S | Plan de formación técnica | bmc-soc-educacion-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-movilizacion-total | ~1941 | S | Ordenar la movilización total | bmc-soc-movilizacion-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-programa-nuclear | ~1942 | S | Iniciar un programa nuclear | reactor-cp1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-ley-secretos | ~1942 | S | Ley de secretos oficiales | bmc-cin-personal-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-fuga-cerebros | ~1945 | S | Captar investigación extranjera | bmc-soc-investigacion-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-secreto-industrial | ~1945 | S | Blindar la investigación militar | bmc-soc-investigacion-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-abrir-comercio | ~1947 | S | Abrir el comercio exterior | bmc-eco-comercio-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-reconversion | ~1950 | S | Reconversión industrial | bmc-eco-industrial-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-complejo-militar | ~1950 | S | Consolidar el complejo militar-industrial | bmc-soc-investigacion-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-red-exterior | ~1950 | S | Desplegar una red de agentes en el exterior | bmc-int-agentes-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-apertura-politica | ~1950 | S | Apertura política | bmc-pol-partidos-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-elecciones-libres | ~1950 | S | Convocar elecciones libres | bmc-pol-partidos-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-defensa-civil | ~1955 | S | Organizar la defensa civil | bmc-app-defensa-civil | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-sanidad-universal | ~1955 | S | Implantar la sanidad universal | sistema-nacional-salud | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-escucha-estrategica | ~1955 | S | Programa de escucha estratégica | bmc-int-escucha-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-habilitaciones | ~1955 | S | Sistema de habilitaciones de seguridad | bmc-cin-personal-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-reforma-administrativa | ~1955 | S | Reforma de la administración | bmc-pol-administracion-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-programa-espacial | ~1957 | S | Iniciar un programa espacial | bmc-coh-liquido-g1 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-agencia-avanzada | ~1958 | S | Crear una agencia de proyectos avanzados | bmc-soc-investigacion-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-contravigilancia-estado | ~1958 | S | Implantar la contravigilancia del Estado | bmc-app-contravigilancia | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-acuerdo-suministro | ~1960 | S | Asegurar el suministro estratégico | bmc-eco-recursos-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-cifrado-estatal | ~1962 | S | Cifrar las comunicaciones del Estado | bmc-cin-cifrado-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-renunciar-nuclear | ~1970 | S | Renunciar al arma nuclear | bmc-nuc-verificacion-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-descentralizar | ~1972 | S | Descentralizar la administración | bmc-pol-administracion-g4 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-mercado-capital | ~1975 | S | Liberalizar el mercado de capitales | bmc-eco-capital-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-suprimir-servicio | ~1975 | S | Suprimir el servicio militar obligatorio | bmc-soc-movilizacion-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-reserva-profesional | ~1975 | S | Profesionalizar la reserva | bmc-soc-movilizacion-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-diplomacia-publica | ~1975 | S | Adoptar la diplomacia pública | bmc-pol-diplomacia-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-desclasificar | ~1975 | S | Desclasificar los archivos del Estado | bmc-pol-administracion-g4 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-privatizar | ~1979 | S | Privatizar un sector público | bmc-eco-capital-g2 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-influencia-exterior | ~1985 | S | Programa de influencia exterior | bmc-pol-diplomacia-g4 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-auditoria-interna | ~1994 | S | Auditoría interna permanente | bmc-cin-deteccion-g4 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-prohibir-quimicas | ~1995 | S | Renunciar a las armas químicas | bmc-nbq-deteccion-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-programa-osint | ~1998 | S | Programa de fuentes abiertas | bmc-int-fuentes-abiertas-g4 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-proteccion-datos | ~2000 | S | Proteger los datos personales | bmc-soc-derechos-g4 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-operaciones-digitales | ~2003 | S | Autorizar operaciones digitales encubiertas | bmc-int-intrusion-g3 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-vigilancia-masiva | ~2008 | S | Implantar la vigilancia masiva | bmc-inf-datos-g4 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-act-influencia-redes | ~2010 | S | Operación de influencia en red | bmc-soc-informacion-g4 | Medida de gobierno («Acciones de gobierno»): no se descubre, se adopta. Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-act-emitir-deuda | ~1900 | S | Emitir deuda pública | bmc-eco-banca-g0 | El Estado se financia emitiendo bonos que suscriben bancos y ahorradores. |
+bmc-act-aranceles | ~1900 | S | Elevar los aranceles | bmc-eco-comercio-g0 | Subir los derechos de aduana para proteger la industria nacional. |
+bmc-act-servicio-militar | ~1900 | S | Implantar el servicio militar obligatorio | bmc-soc-movilizacion-g0 | Todos los varones en edad militar prestan servicio y pasan a la reserva. |
+bmc-act-ley-marcial | ~1900 | S | Declarar la ley marcial | enciclopedia-diderot | Las autoridades militares asumen el gobierno y la justicia. |
+bmc-act-aislamiento | ~1900 | S | Cerrar el país al exterior | banco-central | Restringir el comercio, los viajes y la información con el exterior. |
+bmc-act-apertura | ~1900 | S | Abrir el país al exterior | banco-central | Abrir el país al comercio, la inversión y los viajes. |
+bmc-act-fundar-servicio | ~1909 | S | Fundar un servicio de inteligencia | bmc-int-agentes-g0 | Crear un servicio secreto permanente, como el británico de 1909. |
+bmc-act-subir-impuestos | ~1913 | S | Elevar la presión fiscal | bmc-eco-fiscalidad-g0 | Aumentar la presión fiscal para financiar el gasto público. |
+bmc-act-bajar-impuestos | ~1913 | S | Aliviar la presión fiscal | bmc-eco-fiscalidad-g0 | Reducir impuestos para estimular la economía. |
+bmc-act-censura | ~1914 | S | Establecer la censura de prensa | bmc-soc-medios-g0 | Someter la prensa a censura previa. |
+bmc-act-propaganda | ~1914 | S | Campaña de propaganda | bmc-soc-informacion-g0 | Lanzar campañas de propaganda oficial. |
+bmc-act-economia-guerra | ~1917 | S | Declarar la economía de guerra | bmc-soc-movilizacion-g1 | Subordinar la producción, el trabajo y los precios a las necesidades de la guerra. |
+bmc-act-estado-excepcion | ~1917 | S | Declarar el estado de excepción | bmc-pol-orden-g1 | Suspender garantías constitucionales durante una crisis. |
+bmc-act-libertad-prensa | ~1918 | S | Garantizar la libertad de prensa | bmc-soc-derechos-g0 | Garantizar por ley la libertad de prensa. |
+bmc-act-sufragio | ~1918 | S | Ampliar el sufragio | bmc-soc-derechos-g0 | Extender el derecho de voto, incluido el de las mujeres. |
+bmc-act-escolarizacion | ~1920 | S | Implantar la escolarización obligatoria | bmc-soc-educacion-g1 | Hacer obligatoria la escuela hasta una edad determinada. |
+bmc-act-plan-quinquenal | ~1928 | S | Aprobar un plan quinquenal | bmc-eco-planificacion-g0 | Fijar objetivos de producción para cinco años. |
+bmc-act-reserva-estrategica | ~1930 | S | Constituir reserva estratégica | bmc-eco-recursos-g0 | Acumular reservas de combustible, alimentos y materias primas. |
+bmc-act-presupuesto-ciencia | ~1930 | S | Ampliar el presupuesto de ciencia | bmc-soc-investigacion-g1 | Aumentar la financiación pública de la investigación. |
+bmc-act-vivienda | ~1930 | S | Plan público de vivienda | bmc-soc-urbanismo-g1 | Construir vivienda pública a gran escala. |
+bmc-act-devaluar | ~1931 | S | Devaluar la moneda | bmc-eco-banca-g1 | Reducir el valor de la moneda para abaratar las exportaciones. |
+bmc-act-austeridad | ~1935 | S | Programa de austeridad | bmc-eco-fiscalidad-g1 | Recortar el gasto público para reducir el déficit. |
+bmc-act-embargo | ~1935 | S | Declarar embargo comercial | bmc-eco-comercio-g0 | Prohibir el comercio con un país. |
+bmc-act-pensiones | ~1935 | S | Establecer pensiones públicas | bmc-soc-servicios-g1 | Establecer pensiones de jubilación públicas. |
+bmc-act-partido-unico | ~1935 | S | Instaurar el partido único | bmc-pol-partidos-g2 | Prohibir los demás partidos e instaurar el partido único. |
+bmc-act-gasto-contraciclico | ~1936 | S | Gasto contracíclico | bmc-eco-fiscalidad-g1 | Aumentar el gasto público en las recesiones, según Keynes. |
+bmc-act-purga-interna | ~1936 | S | Depuración interna del aparato del Estado | bmc-pol-orden-g2 | Depurar el aparato del Estado de supuestos desleales. |
+bmc-act-policia-politica | ~1936 | S | Crear una policía política | bmc-pol-orden-g2 | Crear una policía dedicada a perseguir la oposición. |
+bmc-act-nacionalizar | ~1938 | S | Nacionalizar un sector estratégico | bmc-eco-industrial-g1 | Pasar a propiedad estatal un sector estratégico. |
+bmc-act-oficina-criptoanalisis | ~1938 | S | Crear una oficina de criptoanálisis | telegrafo-electrico | Crear una oficina estatal de descifrado. |
+bmc-act-formacion-tecnica | ~1940 | S | Plan de formación técnica | bmc-soc-educacion-g2 | Formar técnicos y obreros especializados a gran escala. |
+bmc-act-movilizacion-total | ~1941 | S | Ordenar la movilización total | bmc-soc-movilizacion-g2 | Movilizar a toda la población y la economía para la guerra. |
+bmc-act-programa-nuclear | ~1942 | S | Iniciar un programa nuclear | reactor-cp1 | Iniciar un programa de investigación y armas nucleares. |
+bmc-act-ley-secretos | ~1942 | S | Ley de secretos oficiales | bmc-cin-personal-g2 | Ley que castiga la revelación de secretos oficiales. |
+bmc-act-fuga-cerebros | ~1945 | S | Captar investigación extranjera | bmc-soc-investigacion-g2 | Captar científicos e investigación extranjeros: operación Paperclip. |
+bmc-act-secreto-industrial | ~1945 | S | Blindar la investigación militar | bmc-soc-investigacion-g2 | Clasificar la investigación militar y la industria asociada. |
+bmc-act-abrir-comercio | ~1947 | S | Abrir el comercio exterior | bmc-eco-comercio-g1 | Reducir barreras al comercio exterior. |
+bmc-act-reconversion | ~1950 | S | Reconversión industrial | bmc-eco-industrial-g2 | Reconvertir la industria de guerra a producción civil. |
+bmc-act-complejo-militar | ~1950 | S | Consolidar el complejo militar-industrial | bmc-soc-investigacion-g2 | Consolidar la alianza entre ejército, industria y ciencia. |
+bmc-act-red-exterior | ~1950 | S | Desplegar una red de agentes en el exterior | bmc-int-agentes-g3 | Desplegar agentes de inteligencia en el extranjero. |
+bmc-act-apertura-politica | ~1950 | S | Apertura política | bmc-pol-partidos-g3 | Liberalizar el régimen político. |
+bmc-act-elecciones-libres | ~1950 | S | Convocar elecciones libres | bmc-pol-partidos-g3 | Convocar elecciones libres y competitivas. |
+bmc-act-defensa-civil | ~1955 | S | Organizar la defensa civil | bmc-app-defensa-civil | Organizar la defensa civil de la población. |
+bmc-act-sanidad-universal | ~1955 | S | Implantar la sanidad universal | sistema-nacional-salud | Garantizar asistencia sanitaria a toda la población. |
+bmc-act-escucha-estrategica | ~1955 | S | Programa de escucha estratégica | bmc-int-escucha-g3 | Programa nacional de interceptación de comunicaciones. |
+bmc-act-habilitaciones | ~1955 | S | Sistema de habilitaciones de seguridad | bmc-cin-personal-g3 | Sistema de habilitaciones de seguridad para el personal. |
+bmc-act-reforma-administrativa | ~1955 | S | Reforma de la administración | bmc-pol-administracion-g3 | Reformar la administración pública. |
+bmc-act-programa-espacial | ~1957 | S | Iniciar un programa espacial | bmc-coh-liquido-g1 | Iniciar un programa espacial nacional. |
+bmc-act-agencia-avanzada | ~1958 | S | Crear una agencia de proyectos avanzados | bmc-soc-investigacion-g3 | Crear una agencia de proyectos avanzados como DARPA. |
+bmc-act-contravigilancia-estado | ~1958 | S | Implantar la contravigilancia del Estado | bmc-app-contravigilancia | Implantar la contravigilancia estatal. |
+bmc-act-acuerdo-suministro | ~1960 | S | Asegurar el suministro estratégico | bmc-eco-recursos-g2 | Asegurar por tratado el suministro de recursos estratégicos. |
+bmc-act-cifrado-estatal | ~1962 | S | Cifrar las comunicaciones del Estado | bmc-cin-cifrado-g3 | Cifrar todas las comunicaciones del Estado. |
+bmc-act-renunciar-nuclear | ~1970 | S | Renunciar al arma nuclear | bmc-nuc-verificacion-g2 | Renunciar al arma nuclear mediante tratado. |
+bmc-act-descentralizar | ~1972 | S | Descentralizar la administración | bmc-pol-administracion-g4 | Transferir competencias a regiones y municipios. |
+bmc-act-mercado-capital | ~1975 | S | Liberalizar el mercado de capitales | bmc-eco-capital-g2 | Liberalizar los movimientos de capital. |
+bmc-act-suprimir-servicio | ~1975 | S | Suprimir el servicio militar obligatorio | bmc-soc-movilizacion-g3 | Suprimir el servicio militar obligatorio. |
+bmc-act-reserva-profesional | ~1975 | S | Profesionalizar la reserva | bmc-soc-movilizacion-g3 | Profesionalizar la reserva. |
+bmc-act-diplomacia-publica | ~1975 | S | Adoptar la diplomacia pública | bmc-pol-diplomacia-g3 | Dirigirse directamente a la opinión pública extranjera. |
+bmc-act-desclasificar | ~1975 | S | Desclasificar los archivos del Estado | bmc-pol-administracion-g4 | Desclasificar los archivos del Estado. |
+bmc-act-privatizar | ~1979 | S | Privatizar un sector público | bmc-eco-capital-g2 | Privatizar un sector público. |
+bmc-act-influencia-exterior | ~1985 | S | Programa de influencia exterior | bmc-pol-diplomacia-g4 | Programa de influencia en el exterior. |
+bmc-act-auditoria-interna | ~1994 | S | Auditoría interna permanente | bmc-cin-deteccion-g4 | Auditoría interna permanente de la administración. |
+bmc-act-prohibir-quimicas | ~1995 | S | Renunciar a las armas químicas | bmc-nbq-deteccion-g3 | Renunciar a las armas químicas por la Convención de 1993. |
+bmc-act-programa-osint | ~1998 | S | Programa de fuentes abiertas | bmc-int-fuentes-abiertas-g4 | Programa de inteligencia de fuentes abiertas. |
+bmc-act-proteccion-datos | ~2000 | S | Proteger los datos personales | bmc-soc-derechos-g4 | Proteger por ley los datos personales. |
+bmc-act-operaciones-digitales | ~2003 | S | Autorizar operaciones digitales encubiertas | bmc-int-intrusion-g3 | Autorizar operaciones digitales encubiertas. |
+bmc-act-vigilancia-masiva | ~2008 | S | Implantar la vigilancia masiva | bmc-inf-datos-g4 | Implantar la vigilancia masiva de las comunicaciones. |
+bmc-act-influencia-redes | ~2010 | S | Operación de influencia en red | bmc-soc-informacion-g4 | Lanzar operaciones de influencia en redes sociales. |
 @@ soc-servicios | Servicios sociales
-bmc-soc-servicios-g0 | ~1905 | I | Seguro obrero | cooperativa | Generación 1 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-servicios-g1 | ~1935 | I | Pensiones públicas | bmc-soc-servicios-g0, bmc-eco-fiscalidad-g1 | Generación 2 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-servicios-g2 | ~1948 | I | Estado de bienestar | bmc-soc-servicios-g1, bmc-eco-fiscalidad-g1 | Generación 3 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-servicios-g3 | ~1970 | I | Servicios universales | bmc-soc-servicios-g2, bmc-eco-fiscalidad-g2, computador-transistores | Generación 4 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-servicios-g4 | ~1995 | I | Renta y transferencias | bmc-soc-servicios-g3, bmc-eco-fiscalidad-g3 | Generación 5 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-servicios-g5 | ~2015 | I | Servicios digitales | bmc-soc-servicios-g4, bmc-eco-fiscalidad-g4 | Generación 6 de la línea «Servicios sociales». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-soc-servicios-g0 | ~1905 | I | Seguro obrero | cooperativa | Seguros obligatorios de accidente y enfermedad para obreros. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-servicios-g1 | ~1935 | I | Pensiones públicas | bmc-soc-servicios-g0, bmc-eco-fiscalidad-g1 | Pensiones públicas de jubilación como la Social Security estadounidense (1935). Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-servicios-g2 | ~1948 | I | Estado de bienestar | bmc-soc-servicios-g1, bmc-eco-fiscalidad-g1 | Estado de bienestar: sanidad, pensiones y desempleo para todos, según el informe Beveridge. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-servicios-g3 | ~1970 | I | Servicios universales | bmc-soc-servicios-g2, bmc-eco-fiscalidad-g2, computador-transistores | Servicios públicos universales de educación, sanidad y protección social. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-servicios-g4 | ~1995 | I | Renta y transferencias | bmc-soc-servicios-g3, bmc-eco-fiscalidad-g3 | Transferencias de renta a hogares con bajos ingresos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-servicios-g5 | ~2015 | I | Servicios digitales | bmc-soc-servicios-g4, bmc-eco-fiscalidad-g4 | Servicios sociales tramitados por medios digitales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ soc-informacion | Operaciones de información
-bmc-soc-informacion-g0 | ~1914 | I | Propaganda de guerra | bmc-soc-medios-g0, rotativa | Generación 1 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-informacion-g1 | ~1938 | I | Radio exterior | bmc-soc-informacion-g0, radiodifusion, television-electronica | Generación 2 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-informacion-g2 | ~1950 | I | Guerra psicológica | bmc-soc-informacion-g1, bmc-soc-medios-g2 | Generación 3 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-informacion-g4 | ~2010 | I | Influencia en redes | bmc-pol-diplomacia-g3, bmc-soc-medios-g4, redes-sociales | Generación 5 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-informacion-g5 | ~2022 | I | Influencia automatizada | bmc-soc-informacion-g4, bmc-soc-medios-g5 | Generación 6 de la línea «Operaciones de información». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-soc-informacion-g0 | ~1914 | I | Propaganda de guerra | bmc-soc-medios-g0, rotativa | Propaganda de guerra oficial en prensa y carteles. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-informacion-g1 | ~1938 | I | Radio exterior | bmc-soc-informacion-g0, radiodifusion, television-electronica | Emisoras de radio dirigidas al extranjero: BBC World Service. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-informacion-g2 | ~1950 | I | Guerra psicológica | bmc-soc-informacion-g1, bmc-soc-medios-g2 | Guerra psicológica contra la moral del enemigo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-informacion-g4 | ~2010 | I | Influencia en redes | bmc-pol-diplomacia-g3, bmc-soc-medios-g4, redes-sociales | Operaciones de influencia en redes sociales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-informacion-g5 | ~2022 | I | Influencia automatizada | bmc-soc-informacion-g4, bmc-soc-medios-g5 | Influencia automatizada con cuentas falsas e inteligencia artificial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ soc-derechos | Derechos civiles
-bmc-soc-derechos-g0 | ~1918 | I | Sufragio ampliado | bmc-soc-educacion-g0, imprenta | Generación 1 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-derechos-g1 | ~1936 | I | Derechos laborales | bmc-soc-derechos-g0, bmc-soc-educacion-g1, radiodifusion | Generación 2 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-derechos-g2 | ~1960 | I | Igualdad ante la ley | bmc-soc-derechos-g1, bmc-soc-educacion-g3 | Generación 3 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-derechos-g3 | ~1975 | I | Derechos de minorías | bmc-soc-derechos-g2, bmc-soc-educacion-g3, internet | Generación 4 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-derechos-g4 | ~2000 | I | Protección de datos personales | bmc-soc-derechos-g3, bmc-soc-educacion-g4 | Generación 5 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-soc-derechos-g5 | ~2020 | I | Derechos digitales | bmc-soc-derechos-g4, bmc-soc-educacion-g5 | Generación 6 de la línea «Derechos civiles». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-soc-derechos-g0 | ~1918 | I | Sufragio ampliado | bmc-soc-educacion-g0, imprenta | Sufragio universal masculino y extensión del voto a las mujeres tras la Primera Guerra Mundial. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-derechos-g1 | ~1936 | I | Derechos laborales | bmc-soc-derechos-g0, bmc-soc-educacion-g1, radiodifusion | Reconocimiento de sindicatos, jornada y negociación colectiva. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-derechos-g2 | ~1960 | I | Igualdad ante la ley | bmc-soc-derechos-g1, bmc-soc-educacion-g3 | Igualdad formal ante la ley y fin de la segregación legal. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-derechos-g3 | ~1975 | I | Derechos de minorías | bmc-soc-derechos-g2, bmc-soc-educacion-g3, internet | Protección legal de minorías étnicas, religiosas y sexuales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-derechos-g4 | ~2000 | I | Protección de datos personales | bmc-soc-derechos-g3, bmc-soc-educacion-g4 | Leyes de protección de datos personales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-soc-derechos-g5 | ~2020 | I | Derechos digitales | bmc-soc-derechos-g4, bmc-soc-educacion-g5 | Derechos de privacidad y libertad en el entorno digital. Fecha orientativa; línea tomada de Blue Marble Crisis. |

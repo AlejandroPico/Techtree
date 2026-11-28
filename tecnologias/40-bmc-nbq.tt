@@ -1,27 +1,27 @@
 # Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
 @ nbq | Defensa NBQ | #8fb04f
 @@ nbq-proteccion | Protección NBQ
-bmc-nbq-proteccion-g0 | ~1917 | I | Máscara de filtro | gas-cloro | Generación 1 de la línea «Protección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-proteccion-g1 | ~1942 | I | Traje protector | bmc-nbq-proteccion-g0, bmc-nbq-deteccion-g0, neopreno | Generación 2 de la línea «Protección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-app-defensa-civil | ~1955 | S | Defensa civil | bmc-soc-movilizacion-g2, bmc-nbq-proteccion-g1 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-proteccion-g2 | ~1960 | I | Sobrepresión en vehículo | bmc-nbq-proteccion-g1, bmc-nbq-deteccion-g1 | Generación 3 de la línea «Protección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-proteccion-g3 | ~1978 | I | Descontaminación de campaña | bmc-nbq-proteccion-g2, bmc-nbq-deteccion-g2 | Generación 4 de la línea «Protección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-proteccion-g4 | ~1998 | I | Protección permeable ligera | bmc-nbq-proteccion-g3, bmc-nbq-deteccion-g3 | Generación 5 de la línea «Protección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-proteccion-g5 | ~2018 | I | Protección integrada | bmc-nbq-proteccion-g4, bmc-nbq-deteccion-g4 | Generación 6 de la línea «Protección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-nbq-proteccion-g0 | ~1917 | I | Máscara de filtro | gas-cloro | Máscaras con filtro de carbón activo contra gases de guerra, introducidas en 1915-1917. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-proteccion-g1 | ~1942 | I | Traje protector | bmc-nbq-proteccion-g0, bmc-nbq-deteccion-g0, neopreno | Trajes impermeables de caucho contra agentes vesicantes. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-app-defensa-civil | ~1955 | S | Defensa civil | bmc-soc-movilizacion-g2, bmc-nbq-proteccion-g1 | Refugios, alarmas, evacuación y formación de la población ante bombardeos y ataques nucleares. |
+bmc-nbq-proteccion-g2 | ~1960 | I | Sobrepresión en vehículo | bmc-nbq-proteccion-g1, bmc-nbq-deteccion-g1 | Vehículos con sobrepresión de aire filtrado que impiden la entrada de agentes. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-proteccion-g3 | ~1978 | I | Descontaminación de campaña | bmc-nbq-proteccion-g2, bmc-nbq-deteccion-g2 | Descontaminación de personal y equipos en campaña. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-proteccion-g4 | ~1998 | I | Protección permeable ligera | bmc-nbq-proteccion-g3, bmc-nbq-deteccion-g3 | Trajes permeables ligeros con carbón activo que dejan transpirar. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-proteccion-g5 | ~2018 | I | Protección integrada | bmc-nbq-proteccion-g4, bmc-nbq-deteccion-g4 | Protección integrada en uniforme, vehículos e instalaciones. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ nbq-deteccion | Detección NBQ
-bmc-nbq-deteccion-g0 | ~1936 | I | Detección química de campaña | craqueo-termico, gas-cloro | Generación 1 de la línea «Detección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-deteccion-g1 | ~1952 | I | Detección por papel reactivo | bmc-nbq-deteccion-g0, bmc-ind-quimica-g2 | Generación 2 de la línea «Detección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-deteccion-g2 | ~1975 | I | Espectrometría de campaña | bmc-nbq-deteccion-g1, bmc-ind-quimica-g4, espectrometria-masas-organica | Generación 3 de la línea «Detección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-deteccion-g3 | ~1995 | I | Detección a distancia | bmc-nbq-deteccion-g2, bmc-ind-quimica-g5, pcr | Generación 4 de la línea «Detección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-deteccion-g4 | ~2010 | I | Detección biológica rápida | bmc-nbq-deteccion-g3, bmc-ind-quimica-g6 | Generación 5 de la línea «Detección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-deteccion-g5 | ~2026 | I | Vigilancia ambiental continua | bmc-nbq-deteccion-g4, bmc-ind-quimica-g7 | Generación 6 de la línea «Detección NBQ». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-nbq-deteccion-g0 | ~1936 | I | Detección química de campaña | craqueo-termico, gas-cloro | Equipos químicos de campaña para identificar gases. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-deteccion-g1 | ~1952 | I | Detección por papel reactivo | bmc-nbq-deteccion-g0, bmc-ind-quimica-g2 | Papeles que cambian de color en contacto con agentes químicos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-deteccion-g2 | ~1975 | I | Espectrometría de campaña | bmc-nbq-deteccion-g1, bmc-ind-quimica-g4, espectrometria-masas-organica | Detectores portátiles por espectrometría de movilidad iónica que identifican agentes químicos en segundos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-deteccion-g3 | ~1995 | I | Detección a distancia | bmc-nbq-deteccion-g2, bmc-ind-quimica-g5, pcr | Detección de nubes químicas a distancia por infrarrojo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-deteccion-g4 | ~2010 | I | Detección biológica rápida | bmc-nbq-deteccion-g3, bmc-ind-quimica-g6 | Identificación rápida de bacterias y virus en campaña mediante inmunoensayo y PCR. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-deteccion-g5 | ~2026 | I | Vigilancia ambiental continua | bmc-nbq-deteccion-g4, bmc-ind-quimica-g7 | Redes de sensores que vigilan continuamente el aire en busca de agentes químicos, biológicos y radiactivos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ nbq-agentes | Agentes químicos y biológicos
-bmc-app-arma-quimica | ~1938 | S | Cabeza química | iperita, bmc-coh-solido-g0 | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-app-arma-biologica | ~1952 | S | Cabeza biológica | agente-nervioso, jato | Aplicación que combina varias líneas de desarrollo. Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-agentes-g3 | ~1970 | I | Agente binario | agente-nervioso, bmc-ind-quimica-g3 | Generación 4 de la línea «Agentes químicos y biológicos». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-app-arma-quimica | ~1938 | S | Cabeza química | iperita, bmc-coh-solido-g0 | Proyectiles, bombas y cabezas de cohete cargados con agentes químicos. |
+bmc-app-arma-biologica | ~1952 | S | Cabeza biológica | agente-nervioso, jato | Municiones cargadas con agentes biológicos; prohibidas por la Convención de 1972. |
+bmc-nbq-agentes-g3 | ~1970 | I | Agente binario | agente-nervioso, bmc-ind-quimica-g3 | Agentes binarios: dos componentes inocuos que se mezclan en vuelo. Fecha orientativa; línea tomada de Blue Marble Crisis. |
 @@ nbq-medica | Contramedidas médicas
-bmc-nbq-medica-g0 | ~1940 | I | Antídoto de campaña | bmc-soc-sanidad-g0 | Generación 1 de la línea «Contramedidas médicas». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-medica-g1 | ~1958 | I | Profilaxis masiva | bmc-nbq-medica-g0, sistema-nacional-salud, penicilina-industrial | Generación 2 de la línea «Contramedidas médicas». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-medica-g2 | ~1980 | I | Vacuna de respuesta rápida | bmc-nbq-medica-g1, tomografia | Generación 3 de la línea «Contramedidas médicas». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-medica-g3 | ~2005 | I | Producción de vacuna a escala | bmc-nbq-medica-g2, bmc-soc-sanidad-g4 | Generación 4 de la línea «Contramedidas médicas». Fecha orientativa, tomada de Blue Marble Crisis. |
-bmc-nbq-medica-g4 | ~2021 | I | Plataforma de respuesta en semanas | bmc-nbq-medica-g3, bmc-soc-sanidad-g4, vacuna-arnm | Generación 5 de la línea «Contramedidas médicas». Fecha orientativa, tomada de Blue Marble Crisis. |
+bmc-nbq-medica-g0 | ~1940 | I | Antídoto de campaña | bmc-soc-sanidad-g0 | Antídotos de campaña contra agentes químicos: atropina y oximas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-medica-g1 | ~1958 | I | Profilaxis masiva | bmc-nbq-medica-g0, sistema-nacional-salud, penicilina-industrial | Profilaxis masiva con antibióticos y vacunas frente a agentes biológicos. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-medica-g2 | ~1980 | I | Vacuna de respuesta rápida | bmc-nbq-medica-g1, tomografia | Desarrollo rápido de vacunas ante amenazas biológicas nuevas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-medica-g3 | ~2005 | I | Producción de vacuna a escala | bmc-nbq-medica-g2, bmc-soc-sanidad-g4 | Capacidad industrial para producir vacunas a gran escala en una emergencia. Fecha orientativa; línea tomada de Blue Marble Crisis. |
+bmc-nbq-medica-g4 | ~2021 | I | Plataforma de respuesta en semanas | bmc-nbq-medica-g3, bmc-soc-sanidad-g4, vacuna-arnm | Plataformas de ARN mensajero y vectores virales que producen vacunas en semanas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
