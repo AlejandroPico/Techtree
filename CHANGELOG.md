@@ -1,5 +1,17 @@
 # Historial
 
+## 0.10.0 · 5 de diciembre de 2026
+
+- F1.2 · Neolítico y Calcolítico (10.000–3.300 a. C.): 137 avances nuevos en `tecnologias/48-neolitico.tt` y 10 requisitos nuevos para avances existentes.
+  - Domesticación planta a planta: higuera de Gilgal, escandas, cebadas, trigos desnudos, lenteja, guisante, garbanzo, yero, haba, lino, centeno y avena; calabaza, frijol, chile, aguacate y la milpa; quinua, oca, pallar, mandioca y cacahuete; taro, banana y caña de azúcar en Kuk; soja, arroz indica y arrozales inundados; palmera datilera, sorgo y frutales.
+  - Técnicas agrarias: selección de semilla, hoz curva, trillo de sílex, roza y quema, drenaje, estercolado, barbecho y parcelarios con muros (Céide).
+  - Ganadería animal a animal: cabra, oveja, cebú, caballo de Botai, cuy, gallina, rediles, trashumancia, ganadería lechera y persistencia de la lactasa; pastoreo en el Sáhara verde.
+  - Cerámica (sahariana, impresa, de bandas, Halaf, El Obeid, Yangshao, de paredes finísimas), terrazos, estatuas de Ain Ghazal, sellos de estampa, comercio de obsidiana, Spondylus, cornalina, jadeíta alpina y ámbar.
+  - Arquitectura: pilares de Göbekli Tepe, casa rectangular, torre de Jericó, Çatalhöyük y su pintura mural, templo de Eridu, dólmenes, menhires, el Gran Menhir Partido, túmulos, recintos de fosos, megapoblados de Cucuteni-Trypillia; pozos de Chipre y pozos de madera.
+  - Metales: calentamiento de minerales, fundición de Belovode, hacha plana, molde bivalvo, Nahal Mishmar, oro de Varna, plata.
+  - Navegación a Chipre, Creta y Melos, canoa de Dufuna, trineo de perros de Zhokhov, vasija de Bronocice; signos de Jiahu y de Vinča, fichas complejas y bullas; Nabta Playa y Goseck; taladro dental de Mehrgarh y los tatuajes de Ötzi; maza, puñal de cobre y poblados fortificados; flautas de Jiahu; bebida fermentada de Jiahu, fermentación de pescado y minería de sal; expansión neolítica por Europa, pastores de la estepa, templos de El Obeid y expansión de Uruk.
+- 5.123 avances, 8.255 requisitos.
+
 ## 0.9.0 · 5 de diciembre de 2026
 
 - F1.1 · Prehistoria (hasta 10.000 a. C.): 182 avances nuevos en `tecnologias/47-prehistoria.tt` y 11 requisitos nuevos para avances que ya existían.

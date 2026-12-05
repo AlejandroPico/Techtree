@@ -1,0 +1,550 @@
+{
+ "higuera-partenocarpica": {
+  "nombre": "Higuera cultivada",
+  "resumen": "Higos partenocárpicos (sin semilla fértil) en Gilgal I (valle del Jordán): solo pueden reproducirse por esquejes plantados por humanos."
+ },
+ "escanda-menor": {
+  "nombre": "Escanda menor (einkorn)",
+  "resumen": "Trigo de un grano domesticado en el Karacadağ (Turquía), uno de los ocho cultivos fundadores."
+ },
+ "escanda-mayor": {
+  "nombre": "Escanda (emmer)",
+  "resumen": "Trigo de dos granos del sur del Levante, el cereal principal del Egipto faraónico."
+ },
+ "cebada-vestida": {
+  "nombre": "Cebada de dos y seis carreras",
+  "resumen": "La cebada de seis carreras, más productiva, aparece hacia 8000 a. C."
+ },
+ "trigo-desnudo": {
+  "nombre": "Trigo desnudo",
+  "resumen": "Trigos que se desprenden de la gluma al trillar (duro y harinero): menos trabajo para obtener el grano."
+ },
+ "lenteja": {
+  "nombre": "Lenteja",
+  "resumen": "Uno de los cultivos fundadores; en Yiftahel (Israel) se almacenan toneladas hacia 8200 a. C."
+ },
+ "guisante": {
+  "nombre": "Guisante",
+  "resumen": "Cultivo fundador del Creciente Fértil, extendido con la agricultura hasta Europa y la India."
+ },
+ "garbanzo": {
+  "nombre": "Garbanzo",
+  "resumen": "Domesticado en el sudeste de Anatolia a partir de una especie silvestre muy escasa."
+ },
+ "yero-almorta": {
+  "nombre": "Yero y almorta",
+  "resumen": "Legumbres de grano para personas y forraje para el ganado."
+ },
+ "lino-cultivado": {
+  "nombre": "Lino cultivado",
+  "resumen": "Cultivo fundador por su fibra y su semilla oleaginosa; Tell Ramad (Siria)."
+ },
+ "haba": {
+  "nombre": "Haba",
+  "resumen": "Habas almacenadas en Ahihud y Nahal Zippori (Israel), del décimo milenio antes del presente."
+ },
+ "centeno-avena": {
+  "nombre": "Centeno y avena",
+  "resumen": "Malas hierbas de los campos de trigo que acaban cultivándose por sí mismas en los climas fríos de Europa."
+ },
+ "calabaza": {
+  "nombre": "Calabaza",
+  "resumen": "Cucurbita pepo en la cueva de Guilá Naquitz (Oaxaca), anterior al maíz."
+ },
+ "calabaza-vinatera": {
+  "nombre": "Calabaza vinatera",
+  "resumen": "El primer recipiente cultivado, presente en América, África y Asia."
+ },
+ "frijol": {
+  "nombre": "Frijol",
+  "resumen": "Phaseolus domesticado en Mesoamérica y, de forma independiente, en los Andes."
+ },
+ "chile": {
+  "nombre": "Chile",
+  "resumen": "Capsicum domesticado en el centro-este de México."
+ },
+ "milpa": {
+  "nombre": "Milpa",
+  "resumen": "Maíz, frijol y calabaza en el mismo campo: el frijol fija nitrógeno y trepa por el maíz, la calabaza cubre el suelo."
+ },
+ "quinua": {
+  "nombre": "Quinua",
+  "resumen": "Pseudocereal del altiplano andino, tolerante al frío y a la sal."
+ },
+ "mandioca": {
+  "nombre": "Mandioca",
+  "resumen": "Tubérculo del suroeste de la Amazonía; exige procesarlo para eliminar el cianuro."
+ },
+ "cacahuete": {
+  "nombre": "Cacahuete",
+  "resumen": "Restos de Ñanchoc (Perú) de hace unos 7.600 años."
+ },
+ "algodon-americano": {
+  "nombre": "Algodón americano",
+  "resumen": "Gossypium hirsutum y barbadense domesticados en México y en la costa peruana."
+ },
+ "taro-kuk": {
+  "nombre": "Taro",
+  "resumen": "Cultivo en los humedales de Kuk (Nueva Guinea), una de las cunas independientes de la agricultura."
+ },
+ "banana": {
+  "nombre": "Banana",
+  "resumen": "Fitolitos de banano cultivado en Kuk; la planta llegará a África y la India."
+ },
+ "cana-azucar": {
+  "nombre": "Caña de azúcar",
+  "resumen": "Domesticada en Nueva Guinea; se masca durante milenios antes de obtener azúcar."
+ },
+ "soja": {
+  "nombre": "Soja",
+  "resumen": "Semillas que aumentan de tamaño en el norte de China y en Japón."
+ },
+ "arroz-indica": {
+  "nombre": "Arroz indica",
+  "resumen": "Domesticación o hibridación en el valle del Ganges con arroz japonica llegado de China."
+ },
+ "arrozal": {
+  "nombre": "Arrozal inundado",
+  "resumen": "Campos con diques y canales en Chuodun y Tianluoshan (bajo Yangtsé)."
+ },
+ "datil": {
+  "nombre": "Palmera datilera",
+  "resumen": "Los oasis del Golfo cultivan dátiles; la palmera se reproduce por hijuelos."
+ },
+ "sorgo": {
+  "nombre": "Sorgo",
+  "resumen": "Domesticación incipiente en el este de Sudán (cultura de Butana)."
+ },
+ "manzano-frutales": {
+  "nombre": "Frutales de pepita y hueso",
+  "resumen": "Manzanos del Tian Shan, almendros y granados en Asia occidental."
+ },
+ "drenaje-kuk": {
+  "nombre": "Zanjas de drenaje",
+  "resumen": "Canales excavados en los humedales de Kuk para cultivar en montículos."
+ },
+ "roza-quema": {
+  "nombre": "Roza y quema",
+  "resumen": "Talar y quemar el bosque para sembrar sobre las cenizas, y desplazarse cuando el suelo se agota."
+ },
+ "abono-estiercol": {
+  "nombre": "Abonado con estiércol",
+  "resumen": "Los isótopos de nitrógeno de los granos muestran campos estercolados en la Europa neolítica."
+ },
+ "barbecho": {
+  "nombre": "Barbecho",
+  "resumen": "Dejar la tierra en descanso para recuperar fertilidad."
+ },
+ "campos-ceide": {
+  "nombre": "Parcelario con muros",
+  "resumen": "Céide Fields (Irlanda): kilómetros de muros de piedra que dividen pastos y campos."
+ },
+ "seleccion-semillas": {
+  "nombre": "Selección de semilla",
+  "resumen": "Guardar el grano de las plantas mejores para sembrar: el mecanismo humano de la domesticación."
+ },
+ "trillo-silex": {
+  "nombre": "Trillo con dientes de sílex",
+  "resumen": "Tabla con lascas incrustadas arrastrada sobre la mies."
+ },
+ "hoz-curva": {
+  "nombre": "Hoz curva con dientes de sílex",
+  "resumen": "Mango de madera o asta con una hilera de dientes de sílex pegados con betún."
+ },
+ "cabra": {
+  "nombre": "Cabra",
+  "resumen": "Domesticada en los Zagros (Ganj Dareh), con sacrificio selectivo de machos jóvenes."
+ },
+ "oveja": {
+  "nombre": "Oveja",
+  "resumen": "Domesticada en el sudeste de Anatolia; la lana aparecerá miles de años después."
+ },
+ "cebu": {
+  "nombre": "Cebú",
+  "resumen": "Bovino jorobado domesticado en Mehrgarh (Pakistán), adaptado al calor."
+ },
+ "caballo-botai": {
+  "nombre": "Caballo de Botai",
+  "resumen": "Grasas de leche de yegua y desgaste de bocado en los dientes de los caballos de Botai (Kazajistán); no es el antepasado del caballo moderno."
+ },
+ "cuy": {
+  "nombre": "Cuy",
+  "resumen": "Cobaya domesticada en los Andes para carne."
+ },
+ "pollo-bambu": {
+  "nombre": "Gallina",
+  "resumen": "Domesticada del gallo bankiva en el sudeste asiático; su difusión es posterior."
+ },
+ "trashumancia-neolitica": {
+  "nombre": "Pastoreo trashumante",
+  "resumen": "Desplazar rebaños entre pastos de verano en montaña e invierno en el llano."
+ },
+ "redil": {
+  "nombre": "Redil y corral",
+  "resumen": "Cercados para guardar el ganado de noche."
+ },
+ "ganaderia-lechera": {
+  "nombre": "Ganadería lechera",
+  "resumen": "Rebaños gestionados para leche: perfiles de sacrificio de terneros y abundancia de grasas lácteas."
+ },
+ "lactasa-persistente": {
+  "nombre": "Persistencia de la lactasa",
+  "resumen": "Una mutación que permite digerir la leche en la edad adulta se difunde rápidamente en Europa y África oriental."
+ },
+ "ceramica-sahara": {
+  "nombre": "Cerámica sahariana",
+  "resumen": "Cazadores-recolectores del Sáhara entonces verde (Ounjougou, Malí) hacen vasijas para cocer cereales silvestres."
+ },
+ "neolitico-preceramico": {
+  "nombre": "Neolítico Precerámico",
+  "resumen": "Aldeas agrícolas del Levante y Anatolia sin cerámica: recipientes de piedra, cestos y «vajilla blanca» de cal."
+ },
+ "ceramica-impresa": {
+  "nombre": "Cerámica impresa",
+  "resumen": "Decoración con conchas, peines o cuerdas antes de cocer; muy extendida en el Mediterráneo y el Sáhara."
+ },
+ "ceramica-bandas": {
+  "nombre": "Cerámica de bandas",
+  "resumen": "Vasos con espirales y meandros incisos de los primeros agricultores de Europa central (LBK)."
+ },
+ "ceramica-halaf": {
+  "nombre": "Cerámica de Halaf",
+  "resumen": "Vasos finos pintados con motivos geométricos y bucráneos en el norte de Mesopotamia, cocidos en hornos de alta temperatura."
+ },
+ "ceramica-ubaid": {
+  "nombre": "Cerámica de El Obeid",
+  "resumen": "Cerámica pintada producida en masa en el sur de Mesopotamia, con formas estandarizadas."
+ },
+ "ceramica-yangshao": {
+  "nombre": "Cerámica de Yangshao",
+  "resumen": "Vasijas rojas pintadas en negro con peces y caras humanas del valle del río Amarillo."
+ },
+ "ceramica-cuerda": {
+  "nombre": "Cerámica cordada",
+  "resumen": "Vasos decorados con impresiones de cuerda, que dan nombre a una cultura de la Europa del III milenio."
+ },
+ "ceramica-cascara-huevo": {
+  "nombre": "Cerámica de paredes finísimas",
+  "resumen": "Vasos de Longshan y del Obeid de menos de 1 mm de grosor."
+ },
+ "crisol-ceramico": {
+  "nombre": "Crisol cerámico refractario",
+  "resumen": "Recipientes de arcilla con desgrasantes que soportan la fusión del cobre."
+ },
+ "terrazo-cal": {
+  "nombre": "Suelos de terrazo",
+  "resumen": "Pavimentos de cal pulida con piedrecillas en Çayönü y Nevalı Çori."
+ },
+ "estuco-figurado": {
+  "nombre": "Estatuas de yeso de Ain Ghazal",
+  "resumen": "Figuras humanas de cal sobre armazón de cañas, de hasta un metro, con ojos de betún."
+ },
+ "sellos-estampa": {
+  "nombre": "Sellos de estampa",
+  "resumen": "Sellos de arcilla o piedra para marcar propiedad o decorar en Anatolia y el Levante."
+ },
+ "obsidiana-anatolia": {
+  "nombre": "Comercio de obsidiana de Anatolia",
+  "resumen": "La obsidiana de Capadocia llega a cientos de kilómetros; su análisis químico permite reconstruir redes de intercambio."
+ },
+ "spondylus": {
+  "nombre": "Brazaletes de Spondylus",
+  "resumen": "Conchas del Egeo talladas en brazaletes que circulan hasta el norte de Europa."
+ },
+ "cornalina": {
+  "nombre": "Cuentas de cornalina",
+  "resumen": "Cuentas perforadas de Mehrgarh; en el Indo se calentará la piedra para intensificar el rojo."
+ },
+ "turquesa": {
+  "nombre": "Turquesa",
+  "resumen": "Cuentas de turquesa en Mehrgarh y el Sinaí."
+ },
+ "betun-adhesivo": {
+  "nombre": "Betún como adhesivo e impermeabilizante",
+  "resumen": "En Mesopotamia se usa betún para pegar dientes de hoz, calafatear cestos y fijar mosaicos."
+ },
+ "tejido-nahal-hemar": {
+  "nombre": "Tejidos de Nahal Hemar",
+  "resumen": "Redes, cestos y telas de lino anudadas y cosidas en una cueva del desierto de Judea."
+ },
+ "tejido-plantas-japon": {
+  "nombre": "Tejido de corteza y ortiga",
+  "resumen": "Fibras de ortiga, corteza de tilo y cáñamo en el Neolítico del norte de Europa y en Jomon."
+ },
+ "fusayola-ceramica": {
+  "nombre": "Fusayola de cerámica",
+  "resumen": "El peso cerámico del huso se produce en serie y estandariza el grosor del hilo."
+ },
+ "pozo-madera": {
+  "nombre": "Pozo revestido de madera",
+  "resumen": "Pozos de Kückhoven y Altscherbitz (Alemania) con armazón de troncos ensamblados: carpintería neolítica muy precisa."
+ },
+ "arco-madera-arco": {
+  "nombre": "Doblado de madera al vapor",
+  "resumen": "Curvar madera calentándola para mangos y arcos; deducido de mangos de hacha neolíticos."
+ },
+ "pilares-t": {
+  "nombre": "Pilares en T de Göbekli Tepe",
+  "resumen": "Monolitos de hasta 5 m y varias toneladas tallados con animales en relieve, por grupos de cazadores-recolectores."
+ },
+ "casa-rectangular": {
+  "nombre": "Casa rectangular",
+  "resumen": "El paso de la cabaña redonda a la casa rectangular permite ampliar y dividir el espacio en habitaciones."
+ },
+ "torre-jerico": {
+  "nombre": "Torre de Jericó",
+  "resumen": "Torre de piedra de 8,5 m con escalera interior de 22 peldaños."
+ },
+ "catalhoyuk": {
+  "nombre": "Çatalhöyük",
+  "resumen": "Unas 5.000 personas en casas adosadas sin calles, con acceso por el tejado y bancos con enterramientos."
+ },
+ "pintura-mural": {
+  "nombre": "Pintura mural",
+  "resumen": "Murales de Çatalhöyük con escenas de caza y el que algunos interpretan como el primer plano de un poblado."
+ },
+ "cimientos-piedra": {
+  "nombre": "Zócalo de piedra",
+  "resumen": "Muros de adobe sobre cimientos de piedra contra la humedad."
+ },
+ "templo-eridu": {
+  "nombre": "Templo de Eridu",
+  "resumen": "Santuario reconstruido 18 veces sobre sí mismo hasta convertirse en el templo de Enki."
+ },
+ "dolmen": {
+  "nombre": "Dolmen",
+  "resumen": "Cámaras funerarias de grandes losas en Bretaña y la península ibérica."
+ },
+ "menhir": {
+  "nombre": "Menhir y alineaciones",
+  "resumen": "Las alineaciones de Carnac reúnen unos 3.000 menhires."
+ },
+ "gran-menhir": {
+  "nombre": "Gran Menhir Partido",
+  "resumen": "Menhir de Locmariaquer de 20 m y unas 280 t, transportado y levantado sin metal."
+ },
+ "tumulo": {
+  "nombre": "Túmulo",
+  "resumen": "Montículos de tierra o piedra sobre cámaras funerarias, como Barnenez (Bretaña)."
+ },
+ "recinto-fosos": {
+  "nombre": "Recinto de fosos",
+  "resumen": "Recintos circulares con fosos y empalizadas en Europa central, como Goseck."
+ },
+ "cromlech": {
+  "nombre": "Círculo de piedras",
+  "resumen": "Círculos de piedras alzadas; los primeros de Stonehenge se levantan hacia 3000 a. C."
+ },
+ "casa-dos-plantas": {
+  "nombre": "Casas de dos plantas",
+  "resumen": "Las casas de Tell Hassuna y de la cultura de Cucuteni-Trypillia tienen planta alta."
+ },
+ "megapoblado-trypillia": {
+  "nombre": "Megapoblados de Cucuteni-Trypillia",
+  "resumen": "Asentamientos planificados de hasta 15.000 habitantes en anillos concéntricos de casas, en Ucrania."
+ },
+ "pozo-chipre": {
+  "nombre": "Pozos de Chipre",
+  "resumen": "Pozos excavados en la roca de Kissonerga-Mylouthkia y Shillourokambos, de hasta 8 m."
+ },
+ "dique-proteccion": {
+  "nombre": "Diques contra la crecida",
+  "resumen": "Terraplenes para proteger campos y aldeas de las inundaciones en Mesopotamia y China."
+ },
+ "cobre-tal-yawan": {
+  "nombre": "Calentamiento de minerales de cobre",
+  "resumen": "Cuentas de malaquita calentadas en Anatolia; paso intermedio entre el cobre nativo y la reducción."
+ },
+ "fundicion-belovode": {
+  "nombre": "Fundición de cobre de Belovode",
+  "resumen": "Escorias y gotas de cobre en Belovode (Serbia): una de las fundiciones más antiguas conocidas."
+ },
+ "hacha-cobre": {
+  "nombre": "Hacha plana de cobre",
+  "resumen": "Hachas fundidas en molde abierto y martilladas; la de Ötzi lleva un 99,7 % de cobre."
+ },
+ "molde-bivalvo": {
+  "nombre": "Molde bivalvo",
+  "resumen": "Dos mitades de piedra o arcilla para fundir piezas con volumen por las dos caras."
+ },
+ "nahal-mishmar": {
+  "nombre": "Tesoro de Nahal Mishmar",
+  "resumen": "400 objetos de cobre arsenical fundidos a la cera perdida (cetros, coronas) en el desierto de Judea."
+ },
+ "punzon-cobre": {
+  "nombre": "Punzón y alfiler de cobre",
+  "resumen": "Los primeros objetos de cobre son pequeños: punzones, alfileres y anzuelos."
+ },
+ "oro-varna": {
+  "nombre": "Oro de Varna",
+  "resumen": "La necrópolis búlgara contiene más de 3.000 objetos de oro, el tesoro de oro trabajado más antiguo."
+ },
+ "plata-copelada": {
+  "nombre": "Plata",
+  "resumen": "Objetos de plata en Anatolia y Mesopotamia, obtenida separándola del plomo."
+ },
+ "colonizacion-chipre": {
+  "nombre": "Colonización de Chipre",
+  "resumen": "Agricultores llegan a Chipre por mar con ganado, cereales y hasta ciervos y zorros: travesías planificadas de 70 km."
+ },
+ "canoa-dufuna": {
+  "nombre": "Canoa de Dufuna",
+  "resumen": "Canoa de caoba de 8,4 m hallada en Nigeria: la más antigua de África y la segunda del mundo."
+ },
+ "navegacion-creta": {
+  "nombre": "Poblamiento de Creta",
+  "resumen": "Los primeros agricultores de Creta llegan por mar desde Anatolia con animales y semillas."
+ },
+ "obsidiana-melos": {
+  "nombre": "Obsidiana de Melos",
+  "resumen": "Obsidiana de la isla de Melos en la cueva de Franchthi (Grecia): prueba de navegación en el Egeo antes de la agricultura."
+ },
+ "trineo-zhokhov": {
+  "nombre": "Trineo de perros",
+  "resumen": "En la isla de Zhokhov (Siberia) aparecen patines de trineo y perros criados para tirar de ellos."
+ },
+ "carreta-bronocice": {
+  "nombre": "Vasija de Bronocice",
+  "resumen": "Un vaso polaco con el dibujo más antiguo de un vehículo con ruedas."
+ },
+ "signos-jiahu": {
+  "nombre": "Signos de Jiahu",
+  "resumen": "Signos grabados en caparazones de tortuga en Jiahu (China); su relación con la escritura china se discute."
+ },
+ "signos-vinca": {
+  "nombre": "Signos de Vinča",
+  "resumen": "Repertorio de signos incisos en cerámica de los Balcanes, como las tablillas de Tărtăria; no es escritura plena."
+ },
+ "bullas": {
+  "nombre": "Bullas con fichas",
+  "resumen": "Envoltorios de arcilla que encierran fichas y se marcan por fuera con ellas: el paso hacia los signos sobre tablillas."
+ },
+ "fichas-complejas": {
+  "nombre": "Fichas complejas",
+  "resumen": "Fichas con incisiones y formas nuevas para bienes elaborados (tejidos, aceite, perfume) en ciudades de Mesopotamia."
+ },
+ "nabta-playa": {
+  "nombre": "Círculo de Nabta Playa",
+  "resumen": "Piedras alineadas en el desierto egipcio que marcan el solsticio de verano y la llegada de las lluvias."
+ },
+ "recinto-goseck": {
+  "nombre": "Recinto de Goseck",
+  "resumen": "Puertas orientadas a la salida y puesta del sol en el solsticio de invierno."
+ },
+ "orientacion-tumbas": {
+  "nombre": "Orientación astronómica de las tumbas",
+  "resumen": "Muchos dólmenes ibéricos se orientan a la salida del sol en otoño e invierno."
+ },
+ "taladro-dental": {
+  "nombre": "Taladro dental de Mehrgarh",
+  "resumen": "Once molares perforados en vida con taladro de arco y puntas de sílex en Mehrgarh (Pakistán)."
+ },
+ "tatuaje-terapeutico": {
+  "nombre": "Tatuajes terapéuticos de Ötzi",
+  "resumen": "Las 61 líneas tatuadas de Ötzi coinciden con zonas de dolor articular."
+ },
+ "hongo-abedul-otzi": {
+  "nombre": "Hongo yesquero y de abedul",
+  "resumen": "Ötzi llevaba Piptoporus betulinus, un hongo con propiedades antiparasitarias."
+ },
+ "maza-piedra": {
+  "nombre": "Maza de cabeza de piedra",
+  "resumen": "Cabezas de piedra perforadas para mango: un arma especializada contra personas en Anatolia y Mesopotamia."
+ },
+ "punal-cobre": {
+  "nombre": "Puñal de cobre",
+  "resumen": "Hojas de cobre con remaches o espiga, como el puñal de Remedello o el de Ötzi (este, de sílex)."
+ },
+ "poblado-fortificado": {
+  "nombre": "Poblado fortificado",
+  "resumen": "Fosos, empalizadas y murallas se generalizan: Talheim y Schöneck-Kilianstädten revelan matanzas neolíticas."
+ },
+ "flautas-jiahu": {
+  "nombre": "Flautas de Jiahu",
+  "resumen": "Flautas de hueso de grulla con siete agujeros afinados; algunas aún pueden tocarse."
+ },
+ "muela-barquiforme": {
+  "nombre": "Molino de vaivén",
+  "resumen": "Muela de piedra en forma de barca sobre la que se frota otra para moler grano."
+ },
+ "bebida-jiahu": {
+  "nombre": "Bebida fermentada de Jiahu",
+  "resumen": "Residuos de arroz, miel y espino en vasijas de Jiahu: la bebida alcohólica más antigua químicamente identificada."
+ },
+ "jarras-almacen": {
+  "nombre": "Jarras de almacenamiento",
+  "resumen": "Grandes vasijas para guardar grano, aceite y líquidos, más resistentes a roedores que los cestos."
+ },
+ "fermentacion-pescado": {
+  "nombre": "Fermentación de pescado",
+  "resumen": "Fosas con miles de peces fermentados en Norje Sunnansund (Suecia)."
+ },
+ "jadeita-alpina": {
+  "nombre": "Hachas de jadeíta alpina",
+  "resumen": "Hachas pulidas de jadeíta del Piamonte llegan a Escocia e Irlanda: objetos de prestigio que nunca se usaron."
+ },
+ "punta-flecha-bifacial": {
+  "nombre": "Punta de flecha bifacial",
+  "resumen": "Puntas con aletas y pedúnculo talladas por presión."
+ },
+ "oca-olluco": {
+  "nombre": "Oca, olluco y mashua",
+  "resumen": "Tubérculos andinos de altura que completan a la patata en el altiplano."
+ },
+ "frijol-lima": {
+  "nombre": "Pallar (frijol de Lima)",
+  "resumen": "Leguminosa domesticada en los Andes, distinta del frijol mesoamericano."
+ },
+ "aguacate": {
+  "nombre": "Aguacate",
+  "resumen": "Selección de frutos más grandes en Tehuacán y Coxcatlán (México)."
+ },
+ "pastoralismo-sahara": {
+  "nombre": "Pastoreo en el Sáhara verde",
+  "resumen": "Pastores con ganado bovino en un Sáhara húmedo, antes de la agricultura africana; las pinturas del Tassili los representan."
+ },
+ "mineria-sal": {
+  "nombre": "Minería de sal",
+  "resumen": "Galerías de Duzdağı (Azerbaiyán) para extraer sal gema, un bien imprescindible para la ganadería."
+ },
+ "estiercol-combustible": {
+  "nombre": "Estiércol como combustible",
+  "resumen": "Tortas de estiércol secas donde escasea la madera, como en Çatalhöyük y en las estepas."
+ },
+ "adobe-molde": {
+  "nombre": "Adobe moldeado",
+  "resumen": "Ladrillos de barro hechos en molde de madera: tamaño uniforme y paredes rectas."
+ },
+ "ambar-baltico": {
+  "nombre": "Comercio de ámbar báltico",
+  "resumen": "Cuentas de ámbar del Báltico circulan por Europa central; más tarde llegarán a Micenas."
+ },
+ "cristal-roca": {
+  "nombre": "Cristal de roca tallado",
+  "resumen": "Cuentas y piezas de cuarzo hialino, como las puntas de flecha del dolmen de Valencina."
+ },
+ "neolitizacion-europa": {
+  "nombre": "Expansión del Neolítico por Europa",
+  "resumen": "Agricultores de Anatolia llegan a Grecia hacia 6500 a. C. y a Gran Bretaña hacia 4000 a. C., por el Danubio y por el Mediterráneo."
+ },
+ "expansion-indoeuropea": {
+  "nombre": "Pastores de la estepa",
+  "resumen": "Los pastores yamnaya, con carros de bueyes y caballos, se extienden por Eurasia a partir del IV milenio a. C."
+ },
+ "redes-intercambio": {
+  "nombre": "Redes de intercambio a larga distancia",
+  "resumen": "Obsidiana, conchas, piedras verdes y ámbar recorren cientos de kilómetros de aldea en aldea."
+ },
+ "templo-administracion": {
+  "nombre": "Templo como centro económico",
+  "resumen": "En el periodo de El Obeid los templos almacenan y redistribuyen grano, ganado y tejidos."
+ },
+ "expansion-uruk": {
+  "nombre": "Expansión de Uruk",
+  "resumen": "Colonias y puestos comerciales de Uruk hasta Anatolia e Irán: la primera red urbana."
+ },
+ "jerarquia-varna": {
+  "nombre": "Élites hereditarias",
+  "resumen": "Unas pocas tumbas de Varna concentran casi todo el oro: desigualdad marcada mucho antes de las ciudades."
+ }
+}

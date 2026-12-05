@@ -82,6 +82,7 @@
   "aV070": "Las líneas del videojuego ya no empiezan en 1900: cada una arranca de sus antecedentes, desde la falange sumeria, la escítala o las cartas de Amarna hasta el mando por misión, el gabinete negro o la Conferencia de La Haya. Nuevos carriles con los tipos de buque, vehículo blindado, aeronave y unidad militar: del monitor y el cazatorpedero al portaaviones nuclear, del Renault FT al carro con blindaje compuesto.",
   "aV080": "Nuevo botón con forma de ojo para cambiar de visualización: además del cronograma, una vista radial (el árbol enrollado, con el tiempo creciendo del centro hacia fuera), la cadena de requisitos de cualquier avance paso a paso, las corrientes de cada ámbito a lo largo de la historia, un mapa de ámbitos en anillos y la matriz de qué ámbitos dependen de cuáles. Corte en una fecha: elige un año y ve qué existía en cada ámbito y qué acababa de llegar.",
   "aV090": "La Prehistoria, mucho más densa: todas las grandes industrias de la piedra, del Lomekwiense al Magdaleniense, sus útiles, el hueso y el asta, la caza, el vestido, el arte de Chauvet a Lascaux, los primeros enterramientos, las travesías por mar y los primeros cuidados médicos.",
+  "aV0100": "El Neolítico y el Calcolítico en detalle: cada planta y cada animal domesticados en las distintas cunas de la agricultura, las primeras aldeas y ciudades, la cerámica, los megalitos, los primeros metales y los signos que preceden a la escritura.",
   "views": "Visualización",
   "v.cronograma": "Cronograma por ámbitos",
   "v.radial": "Vista radial",
