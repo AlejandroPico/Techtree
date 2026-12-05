@@ -16,7 +16,8 @@ Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1
 ## Comprobaciones pendientes
 
 - Capa de Wikidata: revisar por lotes (traducir descripciones en inglés, asignar ámbito propio y requisitos reales) y pasar a revisados los avances que lo merezcan.
-- Vistas alternativas: probarlas en móvil y con `?stress=` (están pensadas para el corpus real; con millones de elementos la radial dibuja en 2D y puede ir lenta).
+- Vistas alternativas: probarlas en móvil y con `?stress=` (están pensadas para el corpus real; con millones de elementos la radial, el cono y los estratos dibujan en 2D y pueden ir lentos). En las vistas 3D falta el gesto de pellizco y el giro con el teclado.
+- Globo de relaciones (como en Relitree): pendiente de que los avances tengan lugar geográfico (F2).
 - Ampliar los resúmenes demasiado breves (unos 730 de menos de 24 caracteres).
 
 - Medir fotogramas por segundo en una GPU real con `?stress=1000000` (en el entorno de desarrollo solo había WebGL por software).

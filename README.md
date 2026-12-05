@@ -4,14 +4,15 @@
 
 Forma parte del mismo ecosistema que [Historicmap](https://github.com/AlejandroPico/Historicmap) y está pensado para servir de base de datos a otros proyectos (entre ellos, un futuro videojuego).
 
-## Estado (0.17.0)
+## Estado (0.18.0)
 
 | | |
 |---|---|
 | Avances | 18.465 (5.599 revisados y 12.866 importados de Wikidata sin revisar) |
 | Requisitos | 19.254 |
 | Ámbitos / subámbitos | 30 / 265 |
-| Vistas | cronograma, radial, cadena de requisitos, corrientes por época, corte en una fecha, mapa de ámbitos y matriz de dependencias |
+| Vistas | cronograma, radial, cono temporal 3D, árbol genealógico, estratos por época 3D, cadena de requisitos, corrientes por época, corte en una fecha, mapa de ámbitos y matriz de dependencias |
+| Filtros y capas | por tipo, ámbito y descendencia; franjas de ámbitos, eje temporal y colores se pueden apagar y el cronograma se reorganiza (hasta quedar como un único árbol) |
 | Motor | probado con 1.000.000 de elementos sintéticos (`?stress=1000000`) |
 
 El objetivo es crecer por fases hasta decenas de miles de avances; ver [tareas.md](tareas.md).

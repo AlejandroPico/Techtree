@@ -1,5 +1,16 @@
 # Historial
 
+## 0.18.0 · 5 de diciembre de 2026
+
+- Filtros, capas y visualizaciones traídos de Relitree y adaptados al árbol tecnológico.
+  - Filtros: además del tipo de avance, ámbitos activables uno a uno (con «Todos» y «Ninguno») y «Descendencia mínima», que oculta lo que hace posible a menos de N avances y deja el tronco del árbol. El panel muestra cuántos avances quedan. Filtrar rehace la disposición: los carriles vacíos desaparecen y el resto se junta.
+  - Capas nuevas: «Franjas de ámbitos», «Eje temporal» y «Colores de los ámbitos». Sin franjas, cada avance se coloca en la fila libre más cercana a la de su requisito principal y todo queda como un único árbol que se ramifica desde la raíz. Sin eje temporal, cada columna es una generación (pasos desde la raíz) y la regla cuenta generaciones. Sin colores, todo en un tono neutro. Las tres se recuerdan entre visitas.
+  - El panel de capas solo muestra las que influyen en la visualización elegida, con una nota que lo explica.
+  - Visualizaciones nuevas: cono temporal 3D (el cronograma enrollado en un cono: el pasado en el vértice, hoy en el borde y un sector por ámbito; se gira, se inclina y se recorre en el tiempo), árbol genealógico (cada avance cuelga de su requisito principal, desde abajo o desde la izquierda, y se puede desplegar solo la rama de un avance) y estratos por época 3D (una lámina por época con los ámbitos a lo ancho y el tiempo en profundidad; cada época se puede aislar).
+  - La vista radial y el cono también se reinterpretan con las capas: sin franjas ni eje temporal se convierten en árboles radiales por generaciones. Corrientes, corte, mapa y matriz respetan los filtros y los colores.
+  - No se ha traído el globo de relaciones de Relitree: los avances no tienen todavía lugar geográfico (llegará con F2).
+- `layout.ts`: requisito principal y generación de cada avance visible, orden topológico estable y disposición sin franjas.
+
 ## 0.17.0 · 5 de diciembre de 2026
 
 - F1b · Capa importada de Wikidata, marcada «sin revisar»: 12.866 avances en un ámbito propio, «Wikidata (sin revisar)», con diez subámbitos: inventos y descubrimientos con inventor o descubridor y fecha (2,6 mil), modelos de avión por fecha de primer vuelo (2,5 mil), clases de buque (2 mil), exoplanetas (3,4 mil), lenguajes de programación, sistemas operativos, modelos de automóvil, teléfonos móviles, clases de locomotora y armas de fuego.

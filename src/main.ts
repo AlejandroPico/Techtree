@@ -1,15 +1,15 @@
 import './style.css';
-import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink } from 'lucide';
+import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge } from 'lucide';
 import { loadTree, stressTree, ancestors, KINDS, DAYS, type Tree, type Tech, type Kind } from './model';
-import { computeLayout, Grid, CARD_W, CARD_H } from './layout';
+import { computeLayout, Grid, CARD_W, CARD_H, GEN_W, type Layout } from './layout';
 import { Renderer, type RectSet, type EdgeSet, type View } from './renderer';
 import { periods, NOW } from './periods';
 import { t, lang, num, formatYear, monthName } from './i18n';
 import { aboutContent } from './about';
-import { AltViews, VIEWS, isView, type ViewId } from './views';
+import { AltViews, VIEWS, isView, LAYERS, type ViewId, type LayerId } from './views';
 
 declare const __VERSION__: string;
-const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink };
+const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge };
 const icon = (name: string) => `<i data-lucide="${name}"></i>`;
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -31,6 +31,10 @@ function applyAppearance() {
 }
 
 let showWikidata = (() => { try { return localStorage.getItem('techtree-wikidata') !== 'off'; } catch { return true; } })();
+/** Capas que cambian la disposición: se recuerdan entre visitas. */
+const saved = (() => { try { return JSON.parse(localStorage.getItem('techtree-layout') ?? '{}') as Record<string, boolean>; } catch { return {}; } })();
+let showBands = saved.bands ?? true, timeAxis = saved.time ?? true, domainColors = saved.colors ?? true;
+const saveLayout = () => { try { localStorage.setItem('techtree-layout', JSON.stringify({ bands: showBands, time: timeAxis, colors: domainColors })); } catch { /* sin almacenamiento */ } };
 let progressive = (() => { try { return localStorage.getItem('techtree-progressive') !== 'off'; } catch { return true; } })();
 // ───────── Estructura ─────────
 const tool = (id: string, name: string, label: string, extra = '') => `<button id="${id}" class="icon-button" title="${label}" aria-label="${label}" ${extra}>${icon(name)}</button>`;
@@ -45,8 +49,11 @@ $('#app').innerHTML = `
     ${tool('fullscreen-button', 'maximize', t('fullscreen'))}${tool('appearance-button', 'contrast', t('theme'), 'aria-expanded="false"')}${tool('about-button', 'info', t('about'))}
   </nav>
   ${popover('search-panel', t('search'), `<input id="search-input" type="search" placeholder="${t('searchPlaceholder')}" autocomplete="off"><div id="search-results" class="results"></div>`)}
-  ${popover('filters-panel', t('kindsTitle'), KINDS.map(k => toggle('kind-' + k, `<span class="swatch" style="background:var(--muted);opacity:${k === 'via-muerta' ? .45 : .9}"></span>`, t('k.' + k), '')).join(''))}
-  ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-wikidata', icon('database'), t('wikidata'), t('wikidataHelp'), showWikidata) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive))}
+  ${popover('filters-panel', t('filters'), `<h3 class="filter-title">${t('domainsTitle')}<span><button data-domains="all">${t('all')}</button><button data-domains="none">${t('noneShort')}</button></span></h3><div id="domain-chips" class="chips"></div>
+    <h3 class="filter-title">${t('kindsTitle')}</h3>${KINDS.map(k => toggle('kind-' + k, `<span class="swatch" style="background:var(--muted);opacity:${k === 'via-muerta' ? .45 : .9}"></span>`, t('k.' + k), '')).join('')}
+    <h3 class="filter-title">${t('minEnables')}</h3><label class="range-row"><input id="min-enables" type="range" min="0" max="12" step="1" value="0"><b id="min-enables-value">0</b></label><p class="filter-help">${t('minEnablesHelp')}</p>
+    <p id="filter-count" class="filter-help"></p>`)}
+  ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-bands', icon('rows-3'), t('bands'), t('bandsHelp'), showBands) + toggle('layer-time', icon('clock'), t('timeAxis'), t('timeAxisHelp'), timeAxis) + toggle('layer-colors', icon('shapes'), t('domainColors'), t('domainColorsHelp'), domainColors) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-wikidata', icon('database'), t('wikidata'), t('wikidataHelp'), showWikidata) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive) + `<p id="layers-note" class="filter-help"></p>`)}
   <section id="views-panel" class="popover views-popover" role="group" aria-label="${t('views')}" hidden>${VIEWS.map(v => `<button data-view="${v.id}" aria-pressed="false">${icon(v.icon)}<span>${t('v.' + v.id)}</span></button>`).join('')}</section>
   <section id="appearance-panel" class="popover appearance-popover" hidden>${appearances.map(a => `<button class="icon-button" data-appearance="${a}" title="${t(a)}" aria-label="${t(a)}">${icon(appearanceIcons[a])}</button>`).join('')}</section>
   <aside id="card" class="tech-card" hidden></aside>
@@ -67,37 +74,48 @@ const DOCK = 112;
 let tree: Tree = await loadTree(base, lang);
 const stress = Math.min(3_000_000, Number(params.get('stress')) || 0);
 if (stress > 0) tree = stressTree(tree, stress);
-const layout = computeLayout(tree), grid = new Grid(layout), N = tree.nodes.length;
+const N = tree.nodes.length;
 const domainRgb = tree.domains.map(d => rgb(d.color).map(c => Math.round(c * 255)));
+/** Color de un ámbito, o un gris neutro si la capa de colores está apagada. */
+const neutral = () => theme.light ? [118, 128, 134] : [138, 150, 158];
+const paint = (d: number) => domainColors ? domainRgb[d] : neutral();
+const hexOf = (d: number) => domainColors ? tree.domains[d].color : '#' + neutral().map(c => c.toString(16).padStart(2, '0')).join('');
 const edgeFrom: number[] = [], edgeTo: number[] = [];
 for (const n of tree.nodes) for (const r of n.req) { edgeFrom.push(r); edgeTo.push(n.i); }
 const E = edgeFrom.length;
 
 const view: View = { scale: 1, stretch: 1, x: 0, y: 0, width: innerWidth, height: innerHeight, dpr: Math.min(2, devicePixelRatio || 1) };
-const hiddenKinds = new Set<Kind>(); let showLinks = true, showStages = true, stageColors = true, showNames = true;
+const hiddenKinds = new Set<Kind>(), hiddenDomains = new Set<number>(); let showLinks = true, showStages = true, stageColors = true, showNames = true, minEnables = 0;
 let selected = -1, highlight: Set<number> | null = null;
 
-// Capas estáticas
-const laneRect = new Float32Array(layout.lanes.length * 4), laneColor = new Uint8Array(layout.lanes.length * 4), laneKind = new Float32Array(layout.lanes.length).fill(-1);
-layout.lanes.forEach((l, i) => { laneRect.set([-4000, l.y, layout.width + 8000, l.h], i * 4); laneColor.set([...domainRgb[l.domain], i % 2 ? 20 : 11], i * 4); });
-const laneSet = renderer.rects(laneRect, laneColor, laneKind);
+// Capas del cronograma: se rehacen al filtrar o al cambiar franjas y eje, porque la disposición entera cambia.
+let layout!: Layout, grid!: Grid;
+let laneSet!: RectSet, nodeSet!: RectSet, edgeSet!: EdgeSet, laneRect = new Float32Array(0), laneColor = new Uint8Array(0);
 const nodeRect = new Float32Array(N * 4), nodeColor = new Uint8Array(N * 4), nodeKind = new Float32Array(N);
-for (const n of tree.nodes) { nodeRect.set([layout.x[n.i], layout.y[n.i], CARD_W, CARD_H], n.i * 4); nodeKind[n.i] = KINDS.indexOf(n.kind); }
+for (const n of tree.nodes) nodeKind[n.i] = KINDS.indexOf(n.kind);
 /** Extremos de un enlace: de lado a lado; si la sucesora empieza antes de que acabe su requisito, de borde a borde en vertical. */
 function link(a: number, b: number): [number, number, number, number, number] {
   const { x, y } = layout; if (x[b] >= x[a] + CARD_W + 6 || y[a] === y[b]) return [x[a], y[a] + CARD_H / 2, x[b], y[b] + CARD_H / 2, 0];
   const down = y[b] > y[a]; return [x[a], y[a] + (down ? CARD_H : 0), x[b], y[b] + (down ? 0 : CARD_H), 1]; // el sombreador añade el ancho de tarjeta
 }
 const edgeEnds = new Float32Array(E * 4), edgeColor = new Uint8Array(E * 4), edgeMode = new Float32Array(E);
-for (let e = 0; e < E; e++) { const l = link(edgeFrom[e], edgeTo[e]); edgeEnds.set(l.slice(0, 4), e * 4); edgeMode[e] = l[4]; }
-const visible = (i: number) => !hiddenKinds.has(tree.nodes[i].kind) && (showWikidata || !tree.nodes[i].unreviewed);
+const visible = (i: number) => { const n = tree.nodes[i]; return !hiddenKinds.has(n.kind) && !hiddenDomains.has(n.domainIndex) && (showWikidata || !n.unreviewed) && n.enables.length >= minEnables; };
 function fillColors() {
-  for (const n of tree.nodes) nodeColor.set([...domainRgb[n.domainIndex], visible(n.i) ? (n.unreviewed ? 140 : 255) : 0], n.i * 4); // la capa sin revisar, más tenue
+  for (const n of tree.nodes) nodeColor.set([...paint(n.domainIndex), visible(n.i) ? (n.unreviewed ? 140 : 255) : 0], n.i * 4); // la capa sin revisar, más tenue
   // Los enlaces hacia la capa sin revisar solo se dibujan al seleccionar: son miles desde unos pocos avances de base.
-  for (let e = 0; e < E; e++) edgeColor.set([...domainRgb[tree.nodes[edgeFrom[e]].domainIndex], visible(edgeFrom[e]) && visible(edgeTo[e]) && !tree.nodes[edgeTo[e]].unreviewed ? 255 : 0], e * 4);
+  for (let e = 0; e < E; e++) edgeColor.set([...paint(tree.nodes[edgeFrom[e]].domainIndex), visible(edgeFrom[e]) && visible(edgeTo[e]) && !tree.nodes[edgeTo[e]].unreviewed ? 255 : 0], e * 4);
+  laneColor = new Uint8Array(layout.lanes.length * 4); layout.lanes.forEach((l, i) => laneColor.set([...paint(l.domain), i % 2 ? 20 : 11], i * 4));
 }
-fillColors();
-const nodeSet = renderer.rects(nodeRect, nodeColor, nodeKind), edgeSet = renderer.edges(edgeEnds, edgeColor, edgeMode, E < 150_000);
+function rebuild() {
+  layout = computeLayout(tree, { visible, bands: showBands, time: timeAxis }); grid = new Grid(layout);
+  laneRect = new Float32Array(layout.lanes.length * 4); layout.lanes.forEach((l, i) => laneRect.set([-4000, l.y, layout.width + 8000, l.h], i * 4));
+  for (const n of tree.nodes) nodeRect.set([layout.x[n.i], layout.y[n.i], CARD_W, CARD_H], n.i * 4);
+  for (let e = 0; e < E; e++) { const l = link(edgeFrom[e], edgeTo[e]); edgeEnds.set(l.slice(0, 4), e * 4); edgeMode[e] = l[4]; }
+  fillColors();
+  laneSet = renderer.rects(laneRect, laneColor, new Float32Array(layout.lanes.length).fill(-1), laneSet);
+  nodeSet = renderer.rects(nodeRect, nodeColor, nodeKind, nodeSet); edgeSet = renderer.edges(edgeEnds, edgeColor, edgeMode, E < 150_000, edgeSet);
+}
+rebuild();
 let hiNodes: RectSet | undefined, hiEdges: EdgeSet | undefined, ring: RectSet | undefined;
 
 // ───────── Cámara ─────────
@@ -150,7 +168,7 @@ function select(i: number, fly = false) {
   if (i >= 0) {
     const n = tree.nodes[i], anc = ancestors(tree, i); highlight = new Set([i, ...anc, ...n.enables]);
     const ids = [...highlight].filter(visible), rect = new Float32Array(ids.length * 4), color = new Uint8Array(ids.length * 4), kind = new Float32Array(ids.length);
-    ids.forEach((id, k) => { rect.set(nodeRect.subarray(id * 4, id * 4 + 4), k * 4); color.set([...domainRgb[tree.nodes[id].domainIndex], 255], k * 4); kind[k] = nodeKind[id]; });
+    ids.forEach((id, k) => { rect.set(nodeRect.subarray(id * 4, id * 4 + 4), k * 4); color.set([...paint(tree.nodes[id].domainIndex), 255], k * 4); kind[k] = nodeKind[id]; });
     hiNodes = renderer.rects(rect, color, kind, hiNodes);
     const gold = rgb(theme.gold).map(c => Math.round(c * 255)), ink = rgb(theme.text).map(c => Math.round(c * 255)), ends: number[] = [], cols: number[] = [], modes: number[] = [];
     const push = (a: number, b: number, c: number[], alpha: number) => { if (!visible(a) || !visible(b)) return; const l = link(a, b); ends.push(l[0], l[1], l[2], l[3]); modes.push(l[4]); cols.push(...c, alpha); };
@@ -205,13 +223,13 @@ function drawLabels() {
     });
     ctx.globalAlpha = 1;
   }
-  if (!showNames) return;
+  if (!showNames || !layout.bands.length) return;
   const fade = ctx.createLinearGradient(0, 0, 230, 0); fade.addColorStop(0, theme.background); fade.addColorStop(.45, theme.background + 'cc'); fade.addColorStop(1, theme.background + '00');
   ctx.fillStyle = fade; ctx.fillRect(0, 0, 230, h - DOCK + 30); ctx.textBaseline = 'top';
   for (const b of layout.bands) {
     const top = b.y * s + view.y, bottom = top + b.h * s; if (bottom < 0 || top > h - DOCK || bottom - top < 11) continue;
     const dom = tree.domains[b.domain], y = Math.min(Math.max(top + 4, 60), bottom - 14);
-    ctx.font = '600 10.5px "DM Sans",system-ui,sans-serif'; ctx.fillStyle = dom.color; ctx.fillRect(14, y + 1, 3, 10); ctx.fillStyle = theme.text;
+    ctx.font = '600 10.5px "DM Sans",system-ui,sans-serif'; ctx.fillStyle = hexOf(b.domain); ctx.fillRect(14, y + 1, 3, 10); ctx.fillStyle = theme.text;
     ctx.fillText(dom.name.toUpperCase(), 23, y, 200);
   }
   ctx.font = '10.5px "DM Sans",system-ui,sans-serif'; ctx.fillStyle = theme.muted;
@@ -225,7 +243,7 @@ const ink = (color: string) => { const n = parseInt(color.slice(1), 16); return 
 function drawRuler() {
   const d = view.dpr, w = view.width; rctx.setTransform(d, 0, 0, d, 0, 0); rctx.clearRect(0, 0, w, DOCK);
   const sx = (year: number) => layout.yearToX(year) * hx() + view.x; let top = 26;
-  if (showStages) {
+  if (showStages && layout.time) {
     rctx.font = '500 9.5px "DM Sans",system-ui,sans-serif'; rctx.textBaseline = 'middle';
     for (const p of periods) {
       const x0 = Math.max(-2, sx(p.from)), x1 = Math.min(w + 2, sx(p.to === NOW ? tree.presentYear + 1 : p.to)); if (x1 - x0 < 1.5) continue;
@@ -236,6 +254,17 @@ function drawRuler() {
     top += 47;
   } else top += 14;
   rctx.strokeStyle = theme.muted; rctx.fillStyle = theme.muted; rctx.font = '11.5px Georgia,serif'; rctx.textBaseline = 'top'; rctx.textAlign = 'center'; rctx.lineWidth = 1;
+  if (!layout.time) { // sin eje temporal la regla cuenta generaciones: pasos desde la raíz
+    const step = GEN_W * hx(), every = Math.max(1, Math.ceil(70 / step));
+    for (let g = 0; g < layout.generations; g++) {
+      const x = (g * GEN_W + CARD_W / 2) * hx() + view.x; if (x < -40 || x > w + 40) continue;
+      rctx.globalAlpha = g % every ? .3 : .75; rctx.beginPath(); rctx.moveTo(Math.round(x) + .5, top); rctx.lineTo(Math.round(x) + .5, top + (g % every ? 6 : 12)); rctx.stroke();
+      if (!(g % every) && Math.abs(x - w / 2) > 60) { rctx.globalAlpha = .95; rctx.fillText(String(g + 1), x, top + 16); }
+    }
+    rctx.globalAlpha = 1; rctx.textAlign = 'left';
+    $('#year').textContent = t('generation', { n: num(Math.max(1, Math.min(layout.generations, Math.round(((w / 2 - view.x) / hx() - CARD_W / 2) / GEN_W) + 1))) });
+    return;
+  }
   const placed: number[] = [], { years, xs } = layout;
   for (let b = 0; b < years.length - 1; b++) {
     const x0 = xs[b] * hx() + view.x, x1 = xs[b + 1] * hx() + view.x; if (x1 < -40 || x0 > w + 40) continue;
@@ -274,7 +303,7 @@ function loop(now: number) {
 
 // ───────── Ficha flotante ─────────
 const when = (n: Tech) => { if (!n.date) return formatYear(n.year, n.approx); const [y, m, d] = n.date.split('-').map(Number); return `${d ? d + ' ' : ''}${monthName(m - 1)} ${y}`; };
-const techLink = (n: Tech) => `<button class="tech-link" data-go="${n.i}"><i style="background:${tree.domains[n.domainIndex].color}"></i><strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`;
+const techLink = (n: Tech) => `<button class="tech-link" data-go="${n.i}"><i style="background:${hexOf(n.domainIndex)}"></i><strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`;
 const techList = (ids: number[]) => ids.length ? `<div class="tech-list">${ids.map(i => tree.nodes[i]).sort((a, b) => a.t - b.t).map(techLink).join('')}</div>` : `<p class="empty">${t('none')}</p>`;
 const eyebrow = (n: Tech) => `${t('k.' + n.kind)} · ${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}`;
 const wikidataNote = (n: Tech) => n.unreviewed ? `<p class="tech-unreviewed">${icon('database')}<span>${t('unreviewed')}</span><a href="https://www.wikidata.org/wiki/${n.id.slice(3).toUpperCase()}" target="_blank" rel="noopener">${t('viewOnWikidata')} ${icon('external-link')}</a></p>` : '';
@@ -300,7 +329,7 @@ async function openCard(n: Tech) {
 }
 document.addEventListener('click', e => {
   const el = e.target as HTMLElement, go = el.closest<HTMLElement>('[data-go]'), enc = el.closest<HTMLElement>('[data-enc]');
-  if (go) { $<HTMLDialogElement>('#encyclopedia').close(); closePopovers(); const i = Number(go.dataset.go); if (alt!.view === 'radial' || alt!.view === 'cadena') { select(i); alt!.focus(i); } else { setView('cronograma'); select(i, true); } }
+  if (go) { $<HTMLDialogElement>('#encyclopedia').close(); closePopovers(); const i = Number(go.dataset.go); if (['radial', 'cadena', 'cono', 'estratos', 'arbol'].includes(alt!.view)) { select(i); alt!.focus(i); } else { setView('cronograma'); select(i, true); } }
   else if (enc) openEncyclopedia(Number(enc.dataset.enc));
   else if (el.closest('[data-close-card]')) select(-1);
   else if (el.closest('[data-close]')) closePopovers();
@@ -355,21 +384,40 @@ $('#search-input').addEventListener('input', e => {
   box.innerHTML = hits.length ? hits.slice(0, 40).map(([i]) => { const n = tree.nodes[i]; return `<button class="result" data-go="${i}"><strong>${esc(n.name)}</strong><span>${when(n)}</span><small>${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}${n.people ? ' · ' + esc(n.people) : ''}${n.unreviewed ? ' · ' + t('unreviewed') : ''}</small></button>`; }).join('') : `<p class="empty">${t('noResults')}</p>`;
 });
 const press = (id: string, fn: (on: boolean) => void) => $(id).addEventListener('click', e => { const b = e.currentTarget as HTMLElement, on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); fn(on); invalidate(); });
-for (const k of KINDS) press('#kind-' + k, on => { if (on) hiddenKinds.delete(k); else hiddenKinds.add(k); fillColors(); renderer.setColors(nodeSet, nodeColor); renderer.setColors(edgeSet, edgeColor); if (selected >= 0) select(visible(selected) ? selected : -1); });
-press('#layer-links', on => { showLinks = on; }); press('#layer-stages', on => { showStages = on; }); press('#layer-stage-colors', on => { stageColors = on; }); press('#layer-names', on => { showNames = on; });
-press('#layer-wikidata', on => { showWikidata = on; try { localStorage.setItem('techtree-wikidata', on ? 'on' : 'off'); } catch { /* sin almacenamiento */ } fillColors(); renderer.setColors(nodeSet, nodeColor); renderer.setColors(edgeSet, edgeColor); if (selected >= 0) select(visible(selected) ? selected : -1); });
+/** Filtrar o cambiar franjas y eje rehace la disposición: lo que queda se reinterpreta y se junta. */
+function relayout() {
+  const anchor = selected >= 0 && visible(selected) ? selected : -1; rebuild(); fitScale = fitView().scale;
+  if (anchor >= 0) { select(anchor); Object.assign(view, targetFor(anchor, Math.max(view.scale, .6))); } else { if (selected >= 0) select(-1); Object.assign(view, homeView()); }
+  clampView(); alt?.relayout(); updateFilterCount(); invalidate();
+}
+function updateFilterCount() { let k = 0; for (let i = 0; i < N; i++) if (visible(i)) k++; $('#filter-count').textContent = t('shownCount', { n: num(k), total: num(N) }); }
+for (const k of KINDS) press('#kind-' + k, on => { if (on) hiddenKinds.delete(k); else hiddenKinds.add(k); relayout(); });
+$('#domain-chips').innerHTML = tree.domains.map((d, i) => `<button class="chip" data-domain="${i}" aria-pressed="true"><i style="background:${d.color}"></i>${esc(d.name)}</button>`).join('');
+const syncChips = () => document.querySelectorAll<HTMLElement>('[data-domain]').forEach(b => b.setAttribute('aria-pressed', String(!hiddenDomains.has(Number(b.dataset.domain)))));
+$('#domain-chips').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-domain]'); if (!b) return; const d = Number(b.dataset.domain); if (hiddenDomains.has(d)) hiddenDomains.delete(d); else hiddenDomains.add(d); syncChips(); relayout(); });
+document.querySelectorAll<HTMLElement>('[data-domains]').forEach(b => b.addEventListener('click', () => { hiddenDomains.clear(); if (b.dataset.domains === 'none') tree.domains.forEach((_, i) => hiddenDomains.add(i)); syncChips(); relayout(); }));
+{ const range = $<HTMLInputElement>('#min-enables'); let timer = 0;
+  range.addEventListener('input', () => { $('#min-enables-value').textContent = range.value; clearTimeout(timer); timer = window.setTimeout(() => { minEnables = Number(range.value); relayout(); }, 140); }); }
+press('#layer-links', on => { showLinks = on; }); press('#layer-stages', on => { showStages = on; syncLayers(); alt?.relayout(); }); press('#layer-stage-colors', on => { stageColors = on; alt?.relayout(); }); press('#layer-names', on => { showNames = on; alt?.relayout(); });
+press('#layer-wikidata', on => { showWikidata = on; try { localStorage.setItem('techtree-wikidata', on ? 'on' : 'off'); } catch { /* sin almacenamiento */ } relayout(); });
+press('#layer-bands', on => { showBands = on; saveLayout(); relayout(); });
+press('#layer-time', on => { timeAxis = on; saveLayout(); relayout(); });
+press('#layer-colors', on => { domainColors = on; saveLayout(); recolor(); });
+/** Solo cambian los colores: no hace falta rehacer la disposición. */
+function recolor() { fillColors(); renderer.setColors(nodeSet, nodeColor); renderer.setColors(edgeSet, edgeColor); laneSet = renderer.rects(laneRect, laneColor, new Float32Array(layout.lanes.length).fill(-1), laneSet); if (selected >= 0) select(selected); alt?.relayout(); invalidate(); }
 press('#layer-progressive', on => { progressive = on; try { localStorage.setItem('techtree-progressive', on ? 'on' : 'off'); } catch { /* sin almacenamiento */ } if (!on) void tree.detailAll(); });
 if (!progressive) void tree.detailAll();
 $('#fullscreen-button').addEventListener('click', () => { if (document.fullscreenElement) void document.exitFullscreen(); else void document.documentElement.requestFullscreen?.(); });
 function syncAppearance() {
   applyAppearance(); $('#appearance-button').innerHTML = icon(appearanceIcons[appearance]); $('#appearance-button').title = `${t('theme')}: ${t(appearance)}`;
   document.querySelectorAll<HTMLElement>('[data-appearance]').forEach(b => { if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', String(b.dataset.appearance === appearance)); });
-  refreshIcons(); if (selected >= 0) select(selected); invalidate();
+  refreshIcons(); if (!domainColors && nodeSet) recolor(); else if (selected >= 0) select(selected); invalidate();
 }
 $('#appearance-panel').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('button[data-appearance]'); if (!b) return; appearance = b.dataset.appearance as Appearance; try { localStorage.setItem('techtree-appearance', appearance); } catch { /* sin almacenamiento */ } closePopovers(); syncAppearance(); });
 // ───────── Visualizaciones ─────────
 alt = new AltViews($<HTMLCanvasElement>('#alt'), {
-  tree, layout, visible, selected: () => selected, highlight: () => highlight, showLinks: () => showLinks, select: i => select(i),
+  tree, get layout() { return layout; }, visible, color: hexOf, periodColor: c => stageColors ? c : theme.light ? '#9aa5a4' : '#5a6872',
+  layers: () => ({ links: showLinks, stages: showStages, stageColors, names: showNames, colors: domainColors }), selected: () => selected, highlight: () => highlight, showLinks: () => showLinks, select: i => select(i),
   openTimeline: ({ node, sub, domain, year }) => {
     setView('cronograma'); if (node !== undefined) { select(node, true); return; }
     const lane = sub !== undefined ? layout.lanes.find(l => l.sub === sub) : undefined, band = domain !== undefined ? layout.bands.find(b => b.domain === domain) : undefined, box = lane ?? band; if (!box) return;
@@ -379,8 +427,14 @@ alt = new AltViews($<HTMLCanvasElement>('#alt'), {
     flyTo({ scale, x: view.width / 2 - wx * scale * view.stretch, y: (view.height - DOCK) / 2 - (box.y + box.h / 2) * scale });
   },
 });
+/** Solo se muestran las capas que tienen efecto en la vista actual. */
+function syncLayers() {
+  const list = (VIEWS.find(x => x.id === alt!.view)?.layers ?? LAYERS) as readonly LayerId[]; let hidden = 0;
+  for (const id of LAYERS) { const off = !list.includes(id) || (id === 'stage-colors' && !showStages && list.includes('stages')); $('#layer-' + id).hidden = off; if (!list.includes(id)) hidden++; }
+  $('#layers-note').textContent = hidden ? t('layersHidden') : ''; $('#layers-note').hidden = !hidden;
+}
 function setView(v: ViewId) {
-  alt!.set(v); const timeline = v === 'cronograma';
+  alt!.set(v); const timeline = v === 'cronograma'; syncLayers();
   for (const el of [glCanvas, labelCanvas, $('.time-dock')]) el.hidden = !timeline; $('#alt').hidden = timeline;
   document.querySelectorAll<HTMLElement>('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
   $('#views-button').title = `${t('views')}: ${t('v.' + v)}`;
@@ -447,10 +501,10 @@ function fromHash(animate: boolean) {
   if (!target) return; if (animate) flyTo(target); else { Object.assign(view, target); clampView(); }
 }
 addEventListener('resize', resize); addEventListener('hashchange', () => fromHash(true));
-resize(); Object.assign(view, homeView()); clampView(); syncAppearance(); fromHash(false);
+resize(); Object.assign(view, homeView()); clampView(); syncAppearance(); fromHash(false); updateFilterCount();
 { const h = new URLSearchParams(location.hash.slice(1)).get('v'); let saved: string | null = null; try { saved = localStorage.getItem('techtree-view'); } catch { /* sin almacenamiento */ } const v = isView(h) ? h : isView(saved) ? saved : 'cronograma'; setView(v); }
 if (stress) { toast.textContent = t('stress', { n: num(N) }); console.info(`techtree: ${N} elementos preparados en ${Math.round(performance.now())} ms`); } else toast.hidden = true;
 void document.fonts?.ready.then(() => { fitCache.clear(); invalidate(); });
 requestAnimationFrame(loop);
 /** Acceso programático para pruebas e integraciones con otros proyectos del ecosistema. */
-(window as unknown as { techtree: unknown }).techtree = { tree, layout, view, select, flyTo, fitView };
+(window as unknown as { techtree: unknown }).techtree = { tree, get layout() { return layout; }, view, select, flyTo, fitView, setView };

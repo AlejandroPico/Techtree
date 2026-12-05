@@ -147,3 +147,16 @@ dialog a{color:var(--gold);text-underline-offset:4px}
 .tech-unreviewed svg{width:14px;height:14px}
 .tech-unreviewed{flex-wrap:wrap}.tech-unreviewed a{display:inline-flex;align-items:center;gap:4px;margin-left:auto;color:var(--gold);text-decoration:none;white-space:nowrap}
 .tech-unreviewed a:hover{text-decoration:underline}
+/* Filtros: ámbitos en fichas, deslizador y recuento */
+.filter-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 4px 6px;font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.filter-title:first-child{margin-top:4px}
+.filter-title span{display:flex;gap:4px}.filter-title button{font-size:10.5px;letter-spacing:0;text-transform:none;color:var(--gold);padding:2px 6px;border-radius:2px}
+.filter-title button:hover{background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;padding:0 2px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:12px;font-size:11px;color:var(--text);background:color-mix(in srgb,var(--text) 5%,transparent)}
+.chip i{width:8px;height:8px;border-radius:50%;flex:none}
+.chip[aria-pressed=false]{color:var(--muted);background:transparent;text-decoration:line-through;opacity:.6}.chip[aria-pressed=false] i{opacity:.35}
+.chip:hover{background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.range-row{display:flex;align-items:center;gap:10px;padding:2px 4px}.range-row input{flex:1;accent-color:var(--gold)}.range-row b{min-width:18px;text-align:right;font-size:12px;color:var(--gold)}
+.filter-help{margin:4px 4px 0;font-size:10.5px;color:var(--muted);line-height:1.45}
+#filters-panel,#layers-panel{scrollbar-width:none}#filters-panel::-webkit-scrollbar,#layers-panel::-webkit-scrollbar{display:none}
