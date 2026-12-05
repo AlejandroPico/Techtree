@@ -1,0 +1,262 @@
+{
+ "elemento-azufre": {
+  "nombre": "Azufre reconocido como elemento",
+  "resumen": "Conocido desde la Antigüedad, Lavoisier demuestra que es una sustancia simple y no un compuesto."
+ },
+ "elemento-carbono": {
+  "nombre": "Carbono reconocido como elemento",
+  "resumen": "Lavoisier lo incluye en su lista de 33 sustancias simples; Tennant demuestra en 1797 que el diamante es carbono puro."
+ },
+ "elemento-iridio": {
+  "nombre": "Iridio (Ir)",
+  "resumen": "Elemento 77, hallado con el osmio en el residuo del platino; sus sales de muchos colores le dan nombre."
+ },
+ "elemento-terbio": {
+  "nombre": "Terbio (Tb)",
+  "resumen": "Elemento 65, separado con el erbio de la itria de Ytterby."
+ },
+ "elemento-tulio": {
+  "nombre": "Tulio (Tm)",
+  "resumen": "Elemento 69, separado de la erbia y nombrado por Thule, el norte mítico."
+ },
+ "elemento-neodimio": {
+  "nombre": "Neodimio (Nd)",
+  "resumen": "Elemento 60, la otra mitad del «didimio»; hoy, base de los imanes más potentes."
+ },
+ "elemento-kripton": {
+  "nombre": "Kriptón (Kr)",
+  "resumen": "Elemento 36, «el oculto», hallado semanas antes que el neón en el aire líquido."
+ },
+ "elemento-xenon": {
+  "nombre": "Xenón (Xe)",
+  "resumen": "Elemento 54, «el extraño», el más raro de los gases estables del aire."
+ },
+ "elemento-radio": {
+  "nombre": "Radio (Ra)",
+  "resumen": "Elemento 88, un millón de veces más radiactivo que el uranio; los Curie lo aíslan como metal en 1910."
+ },
+ "elemento-curio": {
+  "nombre": "Curio (Cm)",
+  "resumen": "Elemento 96, obtenido bombardeando plutonio con partículas alfa y nombrado por los Curie."
+ },
+ "elemento-fermio": {
+  "nombre": "Fermio (Fm)",
+  "resumen": "Elemento 100, hallado en el polvo de la explosión termonuclear Ivy Mike y nombrado por Fermi."
+ },
+ "elemento-roentgenio": {
+  "nombre": "Roentgenio (Rg)",
+  "resumen": "Elemento 111, obtenido en el GSI semanas después del darmstatio."
+ },
+ "sol-planeta": {
+  "nombre": "Engranaje de sol y planeta",
+  "resumen": "Watt convierte el vaivén del balancín en giro sin usar la biela, que estaba patentada."
+ },
+ "maquina-doble-efecto": {
+  "nombre": "Máquina de vapor de doble efecto",
+  "resumen": "El vapor empuja el émbolo en las dos carreras: el doble de potencia con el mismo cilindro."
+ },
+ "movimiento-paralelo": {
+  "nombre": "Paralelogramo de Watt",
+  "resumen": "Un varillaje que guía el vástago en línea recta, del que Watt estaba más orgulloso que de ninguna otra invención."
+ },
+ "inyector-giffard": {
+  "nombre": "Inyector de vapor",
+  "resumen": "Usa el propio vapor para meter agua en la caldera a presión, sin bomba mecánica."
+ },
+ "martillo-pilon": {
+  "nombre": "Martillo pilón de vapor",
+  "resumen": "Un martinete movido por vapor que golpea con la fuerza justa para forjar ejes de barco o cascar un huevo."
+ },
+ "rosca-whitworth": {
+  "nombre": "Rosca normalizada Whitworth",
+  "resumen": "Primer sistema de roscas normalizado: ángulo de 55° y paso fijo para cada diámetro."
+ },
+ "calibre-pasa": {
+  "nombre": "Calibres pasa y no pasa",
+  "resumen": "Dos calibres fijos que comprueban si una pieza está dentro de la tolerancia sin medirla."
+ },
+ "torno-automatico": {
+  "nombre": "Torno automático",
+  "resumen": "Un tambor de levas encadena todas las operaciones para fabricar tornillos sin operario."
+ },
+ "talladora-engranajes": {
+  "nombre": "Talladora de engranajes por generación",
+  "resumen": "Una fresa madre helicoidal talla los dientes de forma continua."
+ },
+ "ensayo-materiales": {
+  "nombre": "Máquina universal de ensayos",
+  "resumen": "Kirkaldy abre en Londres un laboratorio para medir la resistencia de materiales con una prensa de 300 t."
+ },
+ "lampara-arco": {
+  "nombre": "Lámpara de arco (bujía de Yáblochkov)",
+  "resumen": "Dos electrodos de carbón paralelos separados por caolín: alumbran las calles de París desde 1878."
+ },
+ "casquillo-rosca": {
+  "nombre": "Casquillo de rosca",
+  "resumen": "El casquillo Edison, con rosca y contacto central, normaliza la conexión de la bombilla."
+ },
+ "bobina-ruhmkorff": {
+  "nombre": "Bobina de Ruhmkorff",
+  "resumen": "Bobina de inducción con interruptor que produce chispas de decenas de centímetros."
+ },
+ "bobina-pupin": {
+  "nombre": "Bobina de carga",
+  "resumen": "Inductancias a lo largo de la línea que reducen la atenuación de la voz."
+ },
+ "locomotora-crampton": {
+  "nombre": "Locomotora Crampton",
+  "resumen": "Grandes ruedas motrices detrás de la caldera, baja y estable: la más rápida de su época en Francia."
+ },
+ "locomotora-mallet": {
+  "nombre": "Locomotora articulada Mallet",
+  "resumen": "Dos grupos de ruedas motrices, uno articulado, para tomar curvas cerradas con mucha potencia."
+ },
+ "enclavamiento": {
+  "nombre": "Enclavamiento de señales y agujas",
+  "resumen": "Palancas que impiden mecánicamente dar vía libre si las agujas no están en posición segura."
+ },
+ "circuito-via": {
+  "nombre": "Circuito de vía",
+  "resumen": "La corriente que pasa por los carriles indica si hay un tren en el cantón: base del bloqueo automático."
+ },
+ "coche-restaurante": {
+  "nombre": "Coche restaurante",
+  "resumen": "George Pullman pone cocinas a bordo de los trenes de largo recorrido."
+ },
+ "vagon-frigorifico": {
+  "nombre": "Vagón frigorífico",
+  "resumen": "Vagones con hielo y ventilación que llevan carne de Chicago a la costa este."
+ },
+ "tunel-mont-cenis": {
+  "nombre": "Túnel del Mont Cenis",
+  "resumen": "Primer gran túnel alpino, de 13,7 km, perforado con perforadoras de aire comprimido."
+ },
+ "funicular": {
+  "nombre": "Funicular",
+  "resumen": "Dos coches unidos por un cable se equilibran en una pendiente; el de Giessbach (Suiza) aún funciona."
+ },
+ "transiberiano": {
+  "nombre": "Transiberiano",
+  "resumen": "9.289 km de Moscú a Vladivostok, la línea más larga del mundo."
+ },
+ "monorrail-suspendido": {
+  "nombre": "Monorraíl suspendido de Wuppertal",
+  "resumen": "Tren colgado de un único carril sobre el río Wupper, todavía en servicio."
+ },
+ "semitono": {
+  "nombre": "Fotograbado en semitono",
+  "resumen": "Una trama descompone la foto en puntos de distinto tamaño para imprimirla con texto."
+ },
+ "flash-magnesio": {
+  "nombre": "Flash de magnesio",
+  "resumen": "Polvo de magnesio y clorato que estalla en un destello para fotografiar interiores."
+ },
+ "zoopraxiscopio": {
+  "nombre": "Zoopraxiscopio",
+  "resumen": "Muybridge proyecta en movimiento sus fotos de un caballo al galope."
+ },
+ "camara-kodak": {
+  "nombre": "Cámara Kodak",
+  "resumen": "«Usted aprieta el botón, nosotros hacemos el resto»: la fotografía al alcance de cualquiera."
+ },
+ "tarjeta-postal": {
+  "nombre": "Tarjeta postal",
+  "resumen": "Austria-Hungría emite la primera tarjeta con franqueo impreso."
+ },
+ "hospital-pabellones": {
+  "nombre": "Hospital de pabellones",
+  "resumen": "Pabellones separados, ventilados y con camas espaciadas siguiendo a Nightingale."
+ },
+ "cesarea-moderna": {
+  "nombre": "Cesárea con sutura uterina",
+  "resumen": "Max Sänger cierra el útero con puntos: la mortalidad de la cesárea cae drásticamente."
+ },
+ "cistoscopio": {
+  "nombre": "Cistoscopio",
+  "resumen": "Endoscopio con luz en la punta para ver el interior de la vejiga."
+ },
+ "radioterapia": {
+  "nombre": "Radioterapia",
+  "resumen": "Primeros tratamientos de tumores de piel con rayos X, meses después de su descubrimiento."
+ },
+ "psicoanalisis": {
+  "nombre": "Psicoanálisis",
+  "resumen": "La interpretación de los sueños: inconsciente, represión y terapia por la palabra; su valor científico se discute."
+ },
+ "vacuna-colera": {
+  "nombre": "Vacuna contra el cólera",
+  "resumen": "Ferran vacuna a miles de personas en Valencia; Haffkine desarrolla otra en la India (1892)."
+ },
+ "vacuna-peste": {
+  "nombre": "Vacuna contra la peste",
+  "resumen": "Haffkine se la inyecta a sí mismo y vacuna en Bombay."
+ },
+ "vacuna-tifoidea": {
+  "nombre": "Vacuna contra el tifus abdominal",
+  "resumen": "Bacterias muertas por calor; se usará en masa en la Primera Guerra Mundial."
+ },
+ "tuberculina": {
+  "nombre": "Tuberculina",
+  "resumen": "Extracto del bacilo que no cura, como esperaba Koch, pero sirve para diagnosticar la infección."
+ },
+ "quimioterapia-ehrlich": {
+  "nombre": "Teoría de las cadenas laterales",
+  "resumen": "Ehrlich imagina receptores y «balas mágicas» que se unen solo al agente causante."
+ },
+ "barco-frigorifico": {
+  "nombre": "Barco frigorífico",
+  "resumen": "El Frigorifique lleva carne congelada de Argentina a Francia."
+ },
+ "desnatadora": {
+  "nombre": "Desnatadora centrífuga",
+  "resumen": "Separa la nata de la leche haciéndola girar: nace la industria lechera."
+ },
+ "silo-agricola": {
+  "nombre": "Silo de forraje",
+  "resumen": "Torre para ensilar maíz verde y alimentar el ganado en invierno."
+ },
+ "radiador-calefaccion": {
+  "nombre": "Calefacción central por radiadores",
+  "resumen": "Agua caliente o vapor que circula por radiadores de hierro fundido."
+ },
+ "teja-mecanica": {
+  "nombre": "Teja mecánica",
+  "resumen": "Teja plana con encajes, prensada a máquina; la teja «de Marsella»."
+ },
+ "ascensor-electrico": {
+  "nombre": "Ascensor eléctrico",
+  "resumen": "Werner von Siemens presenta en Mannheim un ascensor con motor eléctrico."
+ },
+ "escalera-mecanica": {
+  "nombre": "Escalera mecánica",
+  "resumen": "Otis presenta en la Exposición de París la escalera de peldaños planos."
+ },
+ "motor-stirling": {
+  "nombre": "Motor Stirling",
+  "resumen": "Motor de aire caliente de ciclo cerrado que funciona con cualquier fuente de calor."
+ },
+ "molino-multipala": {
+  "nombre": "Molino de viento multipala",
+  "resumen": "Rotor de muchas palas metálicas que se orienta solo y bombea agua en las granjas del Oeste americano."
+ },
+ "cerradura-yale": {
+  "nombre": "Cerradura de cilindro",
+  "resumen": "Pernos de distinta altura que solo alinea la llave correcta."
+ },
+ "imperdible": {
+  "nombre": "Imperdible",
+  "resumen": "Un alambre doblado con muelle y cierre, patentado por Walter Hunt."
+ },
+ "plumilla-acero": {
+  "nombre": "Plumilla de acero",
+  "resumen": "Plumillas estampadas en serie en Birmingham que sustituyen a la pluma de ave."
+ },
+ "telegrafo-cuadruplex": {
+  "nombre": "Telégrafo cuádruplex",
+  "resumen": "Cuatro mensajes simultáneos por un solo hilo, dos en cada sentido."
+ },
+ "ticker-bursatil": {
+  "nombre": "Teletipo bursátil",
+  "resumen": "Imprime las cotizaciones de bolsa en una cinta de papel."
+ }
+}

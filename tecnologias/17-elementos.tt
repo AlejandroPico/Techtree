@@ -29,7 +29,7 @@ elemento-niobio | 1801 | D | Niobio (Nb) | analisis-mineral | Elemento 41. Halla
 elemento-tantalo | 1802 | D | Tántalo (Ta) | analisis-mineral | Elemento 73. Muy resistente a los ácidos. | Anders Ekeberg
 elemento-paladio | 1802 | D | Paladio (Pd) | platino-forjado | Elemento 46. Separado de los residuos del platino. | William Hyde Wollaston
 elemento-cerio | 1803 | D | Cerio (Ce) | analisis-mineral | Elemento 58. Tierra rara más abundante. | Jöns Berzelius, Wilhelm Hisinger, Martin Klaproth
-elemento-osmio-iridio | 1803 | D | Osmio e iridio (Os) | platino-forjado | Elemento 76. Hallados en el residuo negro del platino disuelto. | Smithson Tennant
+elemento-osmio-iridio | 1803 | D | Osmio (Os) | platino-forjado | Elemento 76. Hallado en el residuo negro del platino disuelto en agua regia; su óxido huele a cloro. | Smithson Tennant
 elemento-rodio | 1804 | D | Rodio (Rh) | platino-forjado | Elemento 45. Otro metal del grupo del platino. | William Hyde Wollaston
 elemento-potasio | 1807 | D | Potasio (K) | electroquimica-davy | Elemento 19. Primer metal aislado por electrólisis, de la potasa fundida. | Humphry Davy
 elemento-sodio | 1807 | D | Sodio (Na) | electroquimica-davy | Elemento 11. Aislado de la sosa cáustica fundida. | Humphry Davy
@@ -45,7 +45,7 @@ elemento-silicio | 1824 | D | Silicio (Si) | electroquimica-davy | Elemento 14. 
 elemento-bromo | 1826 | D | Bromo (Br) | analisis-mineral | Elemento 35. Líquido rojo de las salmueras de Montpellier. | Antoine Balard
 elemento-torio | 1829 | D | Torio (Th) | electroquimica-davy | Elemento 90. Aislado de la torita. | Jöns Berzelius
 elemento-lantano | 1839 | D | Lantano (La) | cristalizacion-fraccionada | Elemento 57. Oculto en el cerio. | Carl Mosander
-elemento-erbio-terbio | 1843 | D | Erbio y terbio (Er) | cristalizacion-fraccionada | Elemento 68. Separados de la itria. | Carl Mosander
+elemento-erbio-terbio | 1843 | D | Erbio (Er) | cristalizacion-fraccionada | Elemento 68. Separado de la itria de Ytterby. | Carl Mosander
 elemento-rutenio | 1844 | D | Rutenio (Ru) | platino-forjado | Elemento 44. Último metal del grupo del platino. | Karl Claus
 elemento-cesio | 1860 | D | Cesio (Cs) | espectroscopia | Elemento 55. Primer elemento hallado por sus líneas espectrales. | Robert Bunsen, Gustav Kirchhoff
 elemento-rubidio | 1861 | D | Rubidio (Rb) | espectroscopia | Elemento 37. Líneas rojas en la lepidolita. | Robert Bunsen, Gustav Kirchhoff
@@ -56,13 +56,13 @@ elemento-galio | 1875 | D | Galio (Ga) | espectroscopia, tabla-periodica | Eleme
 elemento-iterbio | 1878 | D | Iterbio (Yb) | cristalizacion-fraccionada | Elemento 70. Separado de la erbia. | Jean de Marignac
 elemento-escandio | 1879 | D | Escandio (Sc) | cristalizacion-fraccionada, tabla-periodica | Elemento 21. El eka-boro predicho. | Lars Nilson
 elemento-samario | 1879 | D | Samario (Sm) | cristalizacion-fraccionada, espectroscopia | Elemento 62. Aislado de la samarskita. | Paul Lecoq de Boisbaudran
-elemento-holmio-tulio | 1879 | D | Holmio y tulio (Ho) | cristalizacion-fraccionada, espectroscopia | Elemento 67. Separados de la erbia. | Per Cleve
+elemento-holmio-tulio | 1879 | D | Holmio (Ho) | cristalizacion-fraccionada, espectroscopia | Elemento 67. Separado de la erbia. | Per Cleve
 elemento-gadolinio | 1880 | D | Gadolinio (Gd) | cristalizacion-fraccionada, espectroscopia | Elemento 64. Muy magnético. | Jean de Marignac
-elemento-praseodimio-neodimio | 1885 | D | Praseodimio y neodimio (Pr) | cristalizacion-fraccionada, espectroscopia | Elemento 59. El «didimio» resultó ser dos elementos. | Carl Auer von Welsbach
+elemento-praseodimio-neodimio | 1885 | D | Praseodimio (Pr) | cristalizacion-fraccionada, espectroscopia | Elemento 59. El «didimio» resultó ser dos elementos; este da sales verdes. | Carl Auer von Welsbach
 elemento-germanio | 1886 | D | Germanio (Ge) | espectroscopia, tabla-periodica | Elemento 32. El eka-silicio predicho. | Clemens Winkler
 elemento-disprosio | 1886 | D | Disprosio (Dy) | cristalizacion-fraccionada, espectroscopia | Elemento 66. «Difícil de obtener». | Paul Lecoq de Boisbaudran
 elemento-fluor | 1886-06 | D | Flúor (F) | electroquimica-davy, platino-maleable | Elemento 9. Electrólisis de fluoruro en celda de platino. | Henri Moissan
-elemento-neon-kripton-xenon | 1898 | D | Neón, kriptón y xenón (Ne) | gases-nobles, licuefaccion-aire | Elemento 10. Destilación fraccionada del aire líquido. | William Ramsay, Morris Travers
+elemento-neon-kripton-xenon | 1898 | D | Neón (Ne) | gases-nobles, licuefaccion-aire | Elemento 10. Destilación fraccionada del aire líquido; brilla en rojo anaranjado en un tubo de descarga. | William Ramsay, Morris Travers
 elemento-actinio | 1899 | D | Actinio (Ac) | polonio-radio | Elemento 89. Hallado en residuos de pechblenda. | André Debierne
 elemento-radon | 1900 | D | Radón (Rn) | polonio-radio | Elemento 86. Gas radiactivo emanado del radio. | Friedrich Dorn
 elemento-europio | 1901 | D | Europio (Eu) | cristalizacion-fraccionada, espectroscopia | Elemento 63. Luego, el rojo de las pantallas de color. | Eugène Demarçay
@@ -75,11 +75,11 @@ elemento-francio | 1939 | D | Francio (Fr) | polonio-radio, radiactividad-artifi
 elemento-astato | 1940 | D | Astato (At) | ciclotron | Elemento 85. Bismuto bombardeado con partículas alfa. | Dale Corson, Kenneth MacKenzie, Emilio Segrè
 elemento-neptunio | 1940 | D | Neptunio (Np) | ciclotron, fision | Elemento 93. Primer transuránido. | Edwin McMillan, Philip Abelson
 elemento-plutonio | 1940-12 | D | Plutonio (Pu) | elemento-neptunio | Elemento 94. Uranio bombardeado con deuterones. | Glenn Seaborg, Arthur Wahl, Joseph Kennedy
-elemento-americio-curio | 1944 | D | Americio y curio (Am) | elemento-plutonio, reactor-cp1 | Elemento 95. Obtenidos en el Proyecto Manhattan. | Glenn Seaborg, Albert Ghiorso
+elemento-americio-curio | 1944 | D | Americio (Am) | elemento-plutonio, reactor-cp1 | Elemento 95. Obtenido en el Proyecto Manhattan; hoy se usa en los detectores de humo. | Glenn Seaborg, Albert Ghiorso
 elemento-prometio | 1945 | D | Prometio (Pm) | reactor-cp1, cromatografia-ionica | Elemento 61. Aislado de productos de fisión. | Jacob Marinsky, Lawrence Glendenin, Charles Coryell
 elemento-berkelio | 1949 | D | Berkelio (Bk) | elemento-americio-curio, ciclotron | Elemento 97. Americio bombardeado con alfa. | Glenn Seaborg, Stanley Thompson, Albert Ghiorso
 elemento-californio | 1950 | D | Californio (Cf) | elemento-americio-curio, ciclotron | Elemento 98. Luego, fuente de neutrones. | Glenn Seaborg, Stanley Thompson, Albert Ghiorso
-elemento-einstenio-fermio | 1952 | D | Einstenio y fermio (Es) | bomba-termonuclear, cromatografia-ionica | Elemento 99. Hallados en los restos del ensayo Ivy Mike. | Albert Ghiorso
+elemento-einstenio-fermio | 1952 | D | Einstenio (Es) | bomba-termonuclear, cromatografia-ionica | Elemento 99. Hallado en los restos del ensayo Ivy Mike. | Albert Ghiorso
 elemento-mendelevio | 1955 | D | Mendelevio (Md) | elemento-einstenio-fermio, ciclotron | Elemento 101. Producido átomo a átomo. | Albert Ghiorso, Glenn Seaborg
 elemento-nobelio | 1958 | D | Nobelio (No) | acelerador-iones-pesados | Elemento 102. Descubrimiento disputado entre Berkeley y Dubná. | Albert Ghiorso, Gueorgui Fliórov
 elemento-lawrencio | 1961 | D | Lawrencio (Lr) | acelerador-iones-pesados | Elemento 103. Californio bombardeado con boro. | Albert Ghiorso
@@ -89,7 +89,7 @@ elemento-seaborgio | 1974 | D | Seaborgio (Sg) | acelerador-iones-pesados | Elem
 elemento-bohrio | 1981 | D | Bohrio (Bh) | acelerador-iones-pesados | Elemento 107. Fusión fría en el GSI de Darmstadt. | Peter Armbruster, Gottfried Münzenberg
 elemento-meitnerio | 1982 | D | Meitnerio (Mt) | elemento-bohrio | Elemento 109. Un solo átomo detectado. | Peter Armbruster, Gottfried Münzenberg
 elemento-hasio | 1984 | D | Hasio (Hs) | elemento-bohrio | Elemento 108. Plomo bombardeado con hierro. | Peter Armbruster, Gottfried Münzenberg
-elemento-darmstatio-roentgenio | 1994 | D | Darmstatio y roentgenio (Ds) | elemento-hasio | Elemento 110. Obtenidos en el GSI. | Sigurd Hofmann
+elemento-darmstatio-roentgenio | 1994 | D | Darmstatio (Ds) | elemento-hasio | Elemento 110. Obtenido en el GSI de Darmstadt. | Sigurd Hofmann
 elemento-copernicio | 1996 | D | Copernicio (Cn) | elemento-darmstatio-roentgenio | Elemento 112. Zinc sobre plomo. | Sigurd Hofmann
 elemento-flerovio | 1998 | D | Flerovio (Fl) | acelerador-iones-pesados | Elemento 114. Calcio-48 sobre plutonio en Dubná. | Yuri Oganesián
 elemento-livermorio | 2000 | D | Livermorio (Lv) | elemento-flerovio | Elemento 116. Calcio-48 sobre curio. | Yuri Oganesián

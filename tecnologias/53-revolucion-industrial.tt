@@ -1,0 +1,103 @@
+# F1.7 · Revoluciones industriales (1760–1914): elementos por separado y huecos en vapor, máquinas herramienta, electricidad, ferrocarril, fotografía, medicina y alimentación.
+@ quimica | Química | #6fb7b0
+@@ elementos | Elementos químicos
+elemento-azufre | 1777 | C | Azufre reconocido como elemento | combustion-lavoisier | Conocido desde la Antigüedad, Lavoisier demuestra que es una sustancia simple y no un compuesto. | Antoine Lavoisier
+elemento-carbono | 1789 | C | Carbono reconocido como elemento | nomenclatura | Lavoisier lo incluye en su lista de 33 sustancias simples; Tennant demuestra en 1797 que el diamante es carbono puro. | Antoine Lavoisier, Smithson Tennant
+elemento-iridio | 1803 | D | Iridio (Ir) | elemento-osmio-iridio | Elemento 77, hallado con el osmio en el residuo del platino; sus sales de muchos colores le dan nombre. | Smithson Tennant
+elemento-terbio | 1843 | D | Terbio (Tb) | elemento-erbio-terbio | Elemento 65, separado con el erbio de la itria de Ytterby. | Carl Mosander
+elemento-tulio | 1879 | D | Tulio (Tm) | elemento-holmio-tulio | Elemento 69, separado de la erbia y nombrado por Thule, el norte mítico. | Per Teodor Cleve
+elemento-neodimio | 1885 | D | Neodimio (Nd) | elemento-praseodimio-neodimio | Elemento 60, la otra mitad del «didimio»; hoy, base de los imanes más potentes. | Carl Auer von Welsbach
+elemento-kripton | 1898 | D | Kriptón (Kr) | elemento-neon-kripton-xenon | Elemento 36, «el oculto», hallado semanas antes que el neón en el aire líquido. | William Ramsay, Morris Travers
+elemento-xenon | 1898 | D | Xenón (Xe) | elemento-kripton | Elemento 54, «el extraño», el más raro de los gases estables del aire. | William Ramsay, Morris Travers
+elemento-radio | 1898 | D | Radio (Ra) | polonio-radio | Elemento 88, un millón de veces más radiactivo que el uranio; los Curie lo aíslan como metal en 1910. | Marie Curie, Pierre Curie
+elemento-curio | 1944 | D | Curio (Cm) | elemento-americio-curio | Elemento 96, obtenido bombardeando plutonio con partículas alfa y nombrado por los Curie. | Glenn Seaborg, Albert Ghiorso
+elemento-fermio | 1952 | D | Fermio (Fm) | elemento-einstenio-fermio | Elemento 100, hallado en el polvo de la explosión termonuclear Ivy Mike y nombrado por Fermi. | Albert Ghiorso
+elemento-roentgenio | 1994 | D | Roentgenio (Rg) | elemento-darmstatio-roentgenio | Elemento 111, obtenido en el GSI semanas después del darmstatio. | Sigurd Hofmann
+@ energia | Energía y máquinas | #d7a24a
+@@ vapor | Vapor
+sol-planeta | 1781 | I | Engranaje de sol y planeta | condensador-watt, engranaje | Watt convierte el vaivén del balancín en giro sin usar la biela, que estaba patentada. | James Watt, William Murdoch
+maquina-doble-efecto | 1782 | I | Máquina de vapor de doble efecto | condensador-watt | El vapor empuja el émbolo en las dos carreras: el doble de potencia con el mismo cilindro. | James Watt
+movimiento-paralelo | 1784 | I | Paralelogramo de Watt | maquina-doble-efecto | Un varillaje que guía el vástago en línea recta, del que Watt estaba más orgulloso que de ninguna otra invención. | James Watt
+inyector-giffard | 1858 | I | Inyector de vapor | vapor-alta-presion | Usa el propio vapor para meter agua en la caldera a presión, sin bomba mecánica. | Henri Giffard
+@@ mecanismos | Mecanismos
+martillo-pilon | 1839 | H | Martillo pilón de vapor | vapor-alta-presion | Un martinete movido por vapor que golpea con la fuerza justa para forjar ejes de barco o cascar un huevo. | James Nasmyth
+rosca-whitworth | 1841 | S | Rosca normalizada Whitworth | torno-paralelo | Primer sistema de roscas normalizado: ángulo de 55° y paso fijo para cada diámetro. | Joseph Whitworth
+calibre-pasa | ~1857 | H | Calibres pasa y no pasa | piezas-intercambiables, micrometro | Dos calibres fijos que comprueban si una pieza está dentro de la tolerancia sin medirla. |
+torno-automatico | 1873 | H | Torno automático | torno-revolver | Un tambor de levas encadena todas las operaciones para fabricar tornillos sin operario. | Christopher Spencer
+talladora-engranajes | 1897 | H | Talladora de engranajes por generación | fresadora | Una fresa madre helicoidal talla los dientes de forma continua. | Robert Hermann Pfauter
+ensayo-materiales | 1865 | S | Máquina universal de ensayos | resistencia-materiales | Kirkaldy abre en Londres un laboratorio para medir la resistencia de materiales con una prensa de 300 t. | David Kirkaldy
+@ electricidad | Electricidad y telecomunicación | #e0c25a
+@@ iluminacion | Iluminación
+lampara-arco | 1876 | I | Lámpara de arco (bujía de Yáblochkov) | arco-electrico, dinamo-gramme | Dos electrodos de carbón paralelos separados por caolín: alumbran las calles de París desde 1878. | Pável Yáblochkov
+casquillo-rosca | 1880 | I | Casquillo de rosca | bombilla | El casquillo Edison, con rosca y contacto central, normaliza la conexión de la bombilla. | Thomas Edison
+@@ corriente | Pilas y corriente
+bobina-ruhmkorff | 1851 | I | Bobina de Ruhmkorff | bobina-induccion | Bobina de inducción con interruptor que produce chispas de decenas de centímetros. | Heinrich Ruhmkorff
+@@ telecom | Telégrafo y teléfono
+bobina-pupin | 1899 | I | Bobina de carga | linea-larga-distancia | Inductancias a lo largo de la línea que reducen la atenuación de la voz. | Michael Pupin
+@ transporte | Transporte | #6aa0b8
+@@ ferrocarril | Ferrocarril
+locomotora-crampton | 1846 | I | Locomotora Crampton | locomotora, distribucion-stephenson | Grandes ruedas motrices detrás de la caldera, baja y estable: la más rápida de su época en Francia. | Thomas Russell Crampton
+locomotora-mallet | 1884 | I | Locomotora articulada Mallet | locomotora-compound | Dos grupos de ruedas motrices, uno articulado, para tomar curvas cerradas con mucha potencia. | Anatole Mallet
+enclavamiento | 1856 | I | Enclavamiento de señales y agujas | telegrafo-ferroviario | Palancas que impiden mecánicamente dar vía libre si las agujas no están en posición segura. | John Saxby
+circuito-via | 1872 | I | Circuito de vía | enclavamiento, pila-daniell | La corriente que pasa por los carriles indica si hay un tren en el cantón: base del bloqueo automático. | William Robinson
+coche-restaurante | 1868 | I | Coche restaurante | coche-cama | George Pullman pone cocinas a bordo de los trenes de largo recorrido. | George Pullman
+vagon-frigorifico | 1878 | I | Vagón frigorífico | frigorifico-amoniaco | Vagones con hielo y ventilación que llevan carne de Chicago a la costa este. | Gustavus Swift
+tunel-mont-cenis | 1871 | I | Túnel del Mont Cenis | perforadora-neumatica, dinamita | Primer gran túnel alpino, de 13,7 km, perforado con perforadoras de aire comprimido. | Germain Sommeiller
+funicular | 1879 | I | Funicular | cable-acero-minero, ferrocarril-publico | Dos coches unidos por un cable se equilibran en una pendiente; el de Giessbach (Suiza) aún funciona. |
+transiberiano | 1904 | S | Transiberiano | ferrocarril-publico, telegrafo-electrico | 9.289 km de Moscú a Vladivostok, la línea más larga del mundo. |
+monorrail-suspendido | 1901 | I | Monorraíl suspendido de Wuppertal | ferrocarril-electrico, viga-doble-t | Tren colgado de un único carril sobre el río Wupper, todavía en servicio. | Eugen Langen
+@ comunicacion | Escritura, imprenta y medios | #c58bd0
+@@ imagen | Fotografía y cine
+semitono | 1881 | I | Fotograbado en semitono | placa-seca, rotativa | Una trama descompone la foto en puntos de distinto tamaño para imprimirla con texto. | Frederic Ives, Georg Meisenbach
+flash-magnesio | 1887 | I | Flash de magnesio | placa-seca, elemento-magnesio | Polvo de magnesio y clorato que estalla en un destello para fotografiar interiores. | Adolf Miethe, Johannes Gaedicke
+zoopraxiscopio | 1879 | I | Zoopraxiscopio | cronofotografia | Muybridge proyecta en movimiento sus fotos de un caballo al galope. | Eadweard Muybridge
+camara-kodak | 1888 | I | Cámara Kodak | pelicula-rollo | «Usted aprieta el botón, nosotros hacemos el resto»: la fotografía al alcance de cualquiera. | George Eastman
+@@ escritura | Escritura
+tarjeta-postal | 1869 | I | Tarjeta postal | sello-postal | Austria-Hungría emite la primera tarjeta con franqueo impreso. |
+@ medicina | Medicina | #d97a8c
+@@ antigua | Medicina antigua y cirugía
+hospital-pabellones | 1858 | S | Hospital de pabellones | hospital, lavado-manos | Pabellones separados, ventilados y con camas espaciadas siguiendo a Nightingale. | Florence Nightingale
+cesarea-moderna | 1882 | T | Cesárea con sutura uterina | antisepsia | Max Sänger cierra el útero con puntos: la mortalidad de la cesárea cae drásticamente. | Max Sänger
+cistoscopio | 1877 | I | Cistoscopio | arco-electrico, lente-concava | Endoscopio con luz en la punta para ver el interior de la vejiga. | Maximilian Nitze
+radioterapia | 1896 | T | Radioterapia | rayos-x | Primeros tratamientos de tumores de piel con rayos X, meses después de su descubrimiento. | Emil Grubbe, Leopold Freund
+psicoanalisis | 1899 | C | Psicoanálisis | neurona | La interpretación de los sueños: inconsciente, represión y terapia por la palabra; su valor científico se discute. | Sigmund Freud
+@@ microbios | Microbiología y vacunas
+vacuna-colera | 1885 | I | Vacuna contra el cólera | teoria-germinal | Ferran vacuna a miles de personas en Valencia; Haffkine desarrolla otra en la India (1892). | Jaume Ferran
+vacuna-peste | 1897 | I | Vacuna contra la peste | vacuna-colera | Haffkine se la inyecta a sí mismo y vacuna en Bombay. | Waldemar Haffkine
+vacuna-tifoidea | 1896 | I | Vacuna contra el tifus abdominal | vacuna-colera | Bacterias muertas por calor; se usará en masa en la Primera Guerra Mundial. | Almroth Wright
+tuberculina | 1890 | I | Tuberculina | bacilo-tuberculosis | Extracto del bacilo que no cura, como esperaba Koch, pero sirve para diagnosticar la infección. | Robert Koch
+quimioterapia-ehrlich | 1897 | C | Teoría de las cadenas laterales | anticuerpos | Ehrlich imagina receptores y «balas mágicas» que se unen solo al agente causante. | Paul Ehrlich
+@ subsistencia | Agricultura, ganadería y alimentación | #8fb04f
+@@ conservacion | Conservación de alimentos
+barco-frigorifico | 1877 | I | Barco frigorífico | frigorifico-amoniaco, barco-vapor | El Frigorifique lleva carne congelada de Argentina a Francia. | Charles Tellier
+desnatadora | 1878 | I | Desnatadora centrífuga | lacteos | Separa la nata de la leche haciéndola girar: nace la industria lechera. | Gustaf de Laval
+@@ agricultura | Agricultura
+silo-agricola | 1873 | I | Silo de forraje | almacen-silos | Torre para ensilar maíz verde y alimentar el ganado en invierno. |
+@ metalurgia | Minería y metalurgia | #c57b57
+@@ hierro | Hierro y acero
+@ construccion | Construcción e ingeniería civil | #a89b8c
+@@ arquitectura | Arquitectura y estructuras
+radiador-calefaccion | 1857 | I | Calefacción central por radiadores | caldera-cornish | Agua caliente o vapor que circula por radiadores de hierro fundido. | Franz San Galli
+teja-mecanica | 1841 | I | Teja mecánica | teja, prensa-hidraulica | Teja plana con encajes, prensada a máquina; la teja «de Marsella». | Gilardoni
+ascensor-electrico | 1880 | I | Ascensor eléctrico | ascensor, motor-electrico | Werner von Siemens presenta en Mannheim un ascensor con motor eléctrico. | Werner von Siemens
+escalera-mecanica | 1900 | I | Escalera mecánica | ascensor-electrico, cadena-rodillos | Otis presenta en la Exposición de París la escalera de peldaños planos. |
+@ energia | Energía y máquinas | #d7a24a
+@@ combustion | Motores de combustión
+motor-stirling | 1816 | I | Motor Stirling | vapor-alta-presion | Motor de aire caliente de ciclo cerrado que funciona con cualquier fuente de calor. | Robert Stirling
+@@ agua-viento | Agua y viento
+molino-multipala | 1854 | I | Molino de viento multipala | cola-orientacion | Rotor de muchas palas metálicas que se orienta solo y bombea agua en las granjas del Oeste americano. | Daniel Halladay
+@@ mecanismos | Mecanismos
+cerradura-yale | 1861 | I | Cerradura de cilindro | torno-revolver | Pernos de distinta altura que solo alinea la llave correcta. | Linus Yale Jr.
+imperdible | 1849 | I | Imperdible | trefilado-hidraulico | Un alambre doblado con muelle y cierre, patentado por Walter Hunt. | Walter Hunt
+@ comunicacion | Escritura, imprenta y medios | #c58bd0
+@@ escritura | Escritura
+plumilla-acero | 1822 | I | Plumilla de acero | laminador, acero-crisol | Plumillas estampadas en serie en Birmingham que sustituyen a la pluma de ave. | John Mitchell
+@ electricidad | Electricidad y telecomunicación | #e0c25a
+@@ telecom | Telégrafo y teléfono
+telegrafo-cuadruplex | 1874 | I | Telégrafo cuádruplex | codigo-morse, rele | Cuatro mensajes simultáneos por un solo hilo, dos en cada sentido. | Thomas Edison
+ticker-bursatil | 1867 | I | Teletipo bursátil | telegrafo-impresor | Imprime las cotizaciones de bolsa en una cinta de papel. | Edward Calahan
+# Avances ya existentes que pasan a depender de estos antecedentes
++ cremallera | imperdible
++ teletipo | ticker-bursatil
++ bombilla-tungsteno | casquillo-rosca
++ gases-nobles-compuestos | elemento-xenon

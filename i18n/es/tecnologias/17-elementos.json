@@ -116,8 +116,8 @@
   "resumen": "Elemento 58. Tierra rara más abundante."
  },
  "elemento-osmio-iridio": {
-  "nombre": "Osmio e iridio (Os)",
-  "resumen": "Elemento 76. Hallados en el residuo negro del platino disuelto."
+  "nombre": "Osmio (Os)",
+  "resumen": "Elemento 76. Hallado en el residuo negro del platino disuelto en agua regia; su óxido huele a cloro."
  },
  "elemento-rodio": {
   "nombre": "Rodio (Rh)",
@@ -180,8 +180,8 @@
   "resumen": "Elemento 57. Oculto en el cerio."
  },
  "elemento-erbio-terbio": {
-  "nombre": "Erbio y terbio (Er)",
-  "resumen": "Elemento 68. Separados de la itria."
+  "nombre": "Erbio (Er)",
+  "resumen": "Elemento 68. Separado de la itria de Ytterby."
  },
  "elemento-rutenio": {
   "nombre": "Rutenio (Ru)",
@@ -224,16 +224,16 @@
   "resumen": "Elemento 62. Aislado de la samarskita."
  },
  "elemento-holmio-tulio": {
-  "nombre": "Holmio y tulio (Ho)",
-  "resumen": "Elemento 67. Separados de la erbia."
+  "nombre": "Holmio (Ho)",
+  "resumen": "Elemento 67. Separado de la erbia."
  },
  "elemento-gadolinio": {
   "nombre": "Gadolinio (Gd)",
   "resumen": "Elemento 64. Muy magnético."
  },
  "elemento-praseodimio-neodimio": {
-  "nombre": "Praseodimio y neodimio (Pr)",
-  "resumen": "Elemento 59. El «didimio» resultó ser dos elementos."
+  "nombre": "Praseodimio (Pr)",
+  "resumen": "Elemento 59. El «didimio» resultó ser dos elementos; este da sales verdes."
  },
  "elemento-germanio": {
   "nombre": "Germanio (Ge)",
@@ -248,8 +248,8 @@
   "resumen": "Elemento 9. Electrólisis de fluoruro en celda de platino."
  },
  "elemento-neon-kripton-xenon": {
-  "nombre": "Neón, kriptón y xenón (Ne)",
-  "resumen": "Elemento 10. Destilación fraccionada del aire líquido."
+  "nombre": "Neón (Ne)",
+  "resumen": "Elemento 10. Destilación fraccionada del aire líquido; brilla en rojo anaranjado en un tubo de descarga."
  },
  "elemento-actinio": {
   "nombre": "Actinio (Ac)",
@@ -300,8 +300,8 @@
   "resumen": "Elemento 94. Uranio bombardeado con deuterones."
  },
  "elemento-americio-curio": {
-  "nombre": "Americio y curio (Am)",
-  "resumen": "Elemento 95. Obtenidos en el Proyecto Manhattan."
+  "nombre": "Americio (Am)",
+  "resumen": "Elemento 95. Obtenido en el Proyecto Manhattan; hoy se usa en los detectores de humo."
  },
  "elemento-prometio": {
   "nombre": "Prometio (Pm)",
@@ -316,8 +316,8 @@
   "resumen": "Elemento 98. Luego, fuente de neutrones."
  },
  "elemento-einstenio-fermio": {
-  "nombre": "Einstenio y fermio (Es)",
-  "resumen": "Elemento 99. Hallados en los restos del ensayo Ivy Mike."
+  "nombre": "Einstenio (Es)",
+  "resumen": "Elemento 99. Hallado en los restos del ensayo Ivy Mike."
  },
  "elemento-mendelevio": {
   "nombre": "Mendelevio (Md)",
@@ -356,8 +356,8 @@
   "resumen": "Elemento 108. Plomo bombardeado con hierro."
  },
  "elemento-darmstatio-roentgenio": {
-  "nombre": "Darmstatio y roentgenio (Ds)",
-  "resumen": "Elemento 110. Obtenidos en el GSI."
+  "nombre": "Darmstatio (Ds)",
+  "resumen": "Elemento 110. Obtenido en el GSI de Darmstadt."
  },
  "elemento-copernicio": {
   "nombre": "Copernicio (Cn)",

@@ -1,5 +1,17 @@
 # Historial
 
+## 0.15.0 · 5 de diciembre de 2026
+
+- F1.7 · Revoluciones industriales (1760–1914): 65 avances nuevos en `tecnologias/53-revolucion-industrial.tt`, que completan los 1.158 que ya había de este periodo, y 4 requisitos nuevos.
+  - Cada elemento con su tarjeta: los nodos que agrupaban dos o tres elementos (osmio e iridio, erbio y terbio, holmio y tulio, praseodimio y neodimio, neón-kriptón-xenón, polonio y radio, americio y curio, einstenio y fermio, darmstatio y roentgenio) se separan, y se añaden el azufre y el carbono como sustancias simples de Lavoisier.
+  - Vapor y máquinas herramienta: sol y planeta, doble efecto, paralelogramo de Watt, inyector Giffard; martillo pilón, rosca Whitworth, calibres pasa/no pasa, torno automático, talladora de engranajes, ensayo de materiales de Kirkaldy.
+  - Electricidad y telecomunicaciones: bujía de Yáblochkov, casquillo de rosca, bobina de Ruhmkorff, bobina de carga de Pupin, telégrafo cuádruplex, teletipo bursátil.
+  - Ferrocarril: locomotoras Crampton y Mallet, enclavamiento, circuito de vía, coche restaurante, vagón frigorífico, túnel del Mont Cenis, funicular, Transiberiano, monorraíl de Wuppertal.
+  - Fotografía: semitono, flash de magnesio, zoopraxiscopio, cámara Kodak; tarjeta postal y plumilla de acero.
+  - Medicina: hospital de pabellones, cesárea moderna, cistoscopio, radioterapia, psicoanálisis, vacunas del cólera (Ferran), la peste y el tifus, tuberculina, teoría de Ehrlich.
+  - Además: barco frigorífico, desnatadora, silo, radiadores, teja mecánica, ascensor eléctrico, escalera mecánica, motor Stirling, molino multipala, cerradura Yale e imperdible.
+- 5.541 avances, 8.897 requisitos.
+
 ## 0.14.0 · 5 de diciembre de 2026
 
 - F1.6 · Edad Moderna (1450–1760): 68 avances nuevos en `tecnologias/52-edad-moderna.tt`, que completan los 359 que ya había, y 5 requisitos nuevos para avances existentes.
