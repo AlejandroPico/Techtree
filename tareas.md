@@ -4,10 +4,9 @@ Pizarra de trabajo. Las fases terminadas se eliminan de aquí y quedan en [CHANG
 
 ## Fases pendientes
 
-Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.230 (×5,9). Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
+Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.325 (×6,0). Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
 
 - **F1 · Densificación por épocas.** Cada tanda se pide por separado; en cada una se densifican todos los ámbitos de esa época con cadenas completas paso a paso.
-  - F1.4 · Edad del Hierro y Antigüedad clásica (1.200 a. C.–500)
   - F1.5 · Edad Media (500–1450)
   - F1.6 · Edad Moderna (1450–1760)
   - F1.7 · Revoluciones industriales (1760–1914)

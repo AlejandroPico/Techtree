@@ -1,0 +1,382 @@
+{
+ "alfabeto-arameo": {
+  "nombre": "Alfabeto arameo",
+  "resumen": "La escritura de la administración persa; de ella derivan el hebreo cuadrado, el siríaco, el árabe y el brahmi."
+ },
+ "escritura-demotica": {
+  "nombre": "Demótico",
+  "resumen": "Cursiva egipcia muy abreviada para documentos cotidianos; una de las tres escrituras de la piedra de Rosetta."
+ },
+ "alfabeto-etrusco": {
+  "nombre": "Alfabeto etrusco",
+  "resumen": "Adaptación del alfabeto griego que transmite las letras a Roma."
+ },
+ "escritura-zapoteca": {
+  "nombre": "Escritura zapoteca",
+  "resumen": "Glifos de San José Mogote y Monte Albán con fechas del calendario ritual: la escritura más antigua de América."
+ },
+ "brahmi": {
+  "nombre": "Escritura brahmi",
+  "resumen": "Abugida de los edictos de Ashoka, de la que descienden las escrituras de la India, el Tíbet y el Sudeste asiático."
+ },
+ "kharosthi": {
+  "nombre": "Kharosthi",
+  "resumen": "Escritura del noroeste de la India, escrita de derecha a izquierda."
+ },
+ "escritura-sello-qin": {
+  "nombre": "Unificación de la escritura china",
+  "resumen": "Qin Shi Huang impone el estilo del pequeño sello y suprime las variantes regionales."
+ },
+ "tablillas-bambu": {
+  "nombre": "Tablillas de bambú",
+  "resumen": "Libros chinos de tiras de bambú atadas con cordel, antes del papel."
+ },
+ "notas-tironianas": {
+  "nombre": "Notas tironianas",
+  "resumen": "Taquigrafía de Tirón, secretario de Cicerón, con unos 4.000 signos."
+ },
+ "puntuacion-alejandrina": {
+  "nombre": "Signos de puntuación y acentos",
+  "resumen": "Aristófanes de Bizancio introduce puntos de pausa y los acentos del griego en la Biblioteca de Alejandría."
+ },
+ "runas": {
+  "nombre": "Alfabeto rúnico",
+  "resumen": "El futhark antiguo de 24 runas, grabado en madera, hueso y metal por los pueblos germánicos."
+ },
+ "ogam": {
+  "nombre": "Ogam",
+  "resumen": "Escritura irlandesa de muescas a lo largo de una arista."
+ },
+ "alfabeto-copto": {
+  "nombre": "Alfabeto copto",
+  "resumen": "Letras griegas más siete demóticas para escribir el egipcio."
+ },
+ "tinta-china": {
+  "nombre": "Tinta china",
+  "resumen": "Barras de hollín y cola que se frotan con agua sobre una piedra de tinta."
+ },
+ "doce-tablas": {
+  "nombre": "Ley de las Doce Tablas",
+  "resumen": "Primera legislación escrita de Roma, expuesta en el foro: base del derecho romano."
+ },
+ "liceo": {
+  "nombre": "Liceo de Aristóteles",
+  "resumen": "Escuela con biblioteca y colecciones de historia natural donde se organiza el saber en disciplinas."
+ },
+ "museo-alejandria": {
+  "nombre": "Museo y Biblioteca de Alejandría",
+  "resumen": "Centro de investigación pagado por los Ptolomeos con cientos de miles de rollos; en él trabajan Euclides, Eratóstenes y Herófilo."
+ },
+ "taxila": {
+  "nombre": "Taxila",
+  "resumen": "Centro de enseñanza del noroeste de la India para medicina, gramática y política."
+ },
+ "nalanda": {
+  "nombre": "Nalanda",
+  "resumen": "Gran monasterio-universidad budista de Bihar, con miles de estudiantes."
+ },
+ "gramatica-panini": {
+  "nombre": "Gramática de Pāṇini",
+  "resumen": "Casi 4.000 reglas que describen el sánscrito como un sistema formal, un precedente de la lingüística moderna."
+ },
+ "trapezitas": {
+  "nombre": "Banqueros de Atenas",
+  "resumen": "Los trapezitas cambian moneda, guardan depósitos y prestan; el banquero Pasión es el más rico de Atenas."
+ },
+ "prestamo-gruesa": {
+  "nombre": "Préstamo a la gruesa",
+  "resumen": "Préstamo marítimo que el prestamista pierde si el barco naufraga: un seguro y un crédito a la vez."
+ },
+ "monopolio-sal-hierro": {
+  "nombre": "Monopolio de la sal y el hierro",
+  "resumen": "La dinastía Han estataliza la sal y las fundiciones de hierro; el debate de 81 a. C. es el primer gran debate sobre política económica."
+ },
+ "ruta-incienso": {
+  "nombre": "Ruta del incienso",
+  "resumen": "Caravanas de dromedarios llevan incienso y mirra de Arabia del sur al Mediterráneo."
+ },
+ "monzon-hipalo": {
+  "nombre": "Navegación con los monzones",
+  "resumen": "Los marinos grecorromanos aprenden a cruzar el océano Índico aprovechando los vientos del monzón."
+ },
+ "sulba-sutras": {
+  "nombre": "Śulba-sūtras",
+  "resumen": "Manuales indios para construir altares con cuerdas: el teorema de Pitágoras y una aproximación de √2."
+ },
+ "tales-teorema": {
+  "nombre": "Teoremas de Tales",
+  "resumen": "Tales mide la altura de las pirámides por sus sombras; se le atribuye el teorema del ángulo inscrito en la semicircunferencia."
+ },
+ "tabla-cuerdas": {
+  "nombre": "Tabla de cuerdas del Almagesto",
+  "resumen": "Ptolomeo calcula cuerdas cada medio grado con el teorema que lleva su nombre."
+ },
+ "hipatia": {
+  "nombre": "Escuela de Hipatia",
+  "resumen": "Comentarios a Diofanto, Apolonio y Ptolomeo, y la última gran escuela matemática de Alejandría."
+ },
+ "aryabhatiya": {
+  "nombre": "Aryabhatiya",
+  "resumen": "Tabla de senos, π ≈ 3,1416 y rotación diaria de la Tierra, en 121 versos."
+ },
+ "binario-pingala": {
+  "nombre": "Combinatoria de Piṅgala",
+  "resumen": "La métrica sánscrita lleva a enumerar combinaciones de sílabas largas y breves: un código binario y el triángulo de Pascal."
+ },
+ "arenario": {
+  "nombre": "El arenario",
+  "resumen": "Arquímedes inventa una notación para números enormes y estima los granos de arena que llenarían el universo."
+ },
+ "aritmetica-nicomaco": {
+  "nombre": "Introducción a la aritmética",
+  "resumen": "Nicómaco de Gerasa resume la teoría de números pitagórica: el manual de aritmética de Europa hasta el Renacimiento."
+ },
+ "abaco-romano": {
+  "nombre": "Ábaco romano de bolsillo",
+  "resumen": "Tablilla de bronce con ranuras y bolitas deslizantes."
+ },
+ "metodo-arquimedes": {
+  "nombre": "El método",
+  "resumen": "Arquímedes equilibra figuras como en una balanza para descubrir áreas y volúmenes, un antecedente del cálculo integral."
+ },
+ "catalogo-gande": {
+  "nombre": "Catálogo de Gan De y Shi Shen",
+  "resumen": "Primeros catálogos de estrellas chinos; Gan De podría haber visto un satélite de Júpiter a simple vista."
+ },
+ "almagesto": {
+  "nombre": "Almagesto",
+  "resumen": "Síntesis matemática de la astronomía griega con el ecuante y un catálogo de 1.022 estrellas, vigente 1.400 años."
+ },
+ "supernova-185": {
+  "nombre": "Supernova de 185",
+  "resumen": "Astrónomos chinos registran una «estrella invitada» durante ocho meses: la supernova más antigua anotada."
+ },
+ "cuenta-larga": {
+  "nombre": "Cuenta larga mesoamericana",
+  "resumen": "Calendario que cuenta los días desde una fecha de origen (3114 a. C.); la estela 2 de Chiapa de Corzo."
+ },
+ "atomismo": {
+  "nombre": "Atomismo",
+  "resumen": "Leucipo y Demócrito: todo está hecho de partículas indivisibles en movimiento en el vacío."
+ },
+ "cuatro-elementos": {
+  "nombre": "Teoría de los cuatro elementos",
+  "resumen": "Empédocles: tierra, agua, aire y fuego; Aristóteles la consagra y dura hasta la química moderna."
+ },
+ "fisica-aristotelica": {
+  "nombre": "Física aristotélica",
+  "resumen": "Los cuerpos buscan su lugar natural y el movimiento necesita un motor continuo; refutada por Galileo y Newton."
+ },
+ "neumatica-filon": {
+  "nombre": "Neumática de Filón",
+  "resumen": "Filón de Bizancio describe sifones, bombas y autómatas movidos por aire y agua."
+ },
+ "vacio-straton": {
+  "nombre": "Vacío intersticial",
+  "resumen": "Estratón defiende que existen pequeños vacíos entre las partículas de la materia, y lo intenta demostrar."
+ },
+ "de-rerum-natura": {
+  "nombre": "De la naturaleza de las cosas",
+  "resumen": "Poema de Lucrecio que expone el atomismo epicúreo; su redescubrimiento en 1417 influye en la ciencia moderna."
+ },
+ "asclepeion": {
+  "nombre": "Asclepeion",
+  "resumen": "Santuarios-sanatorio de Asclepio (Epidauro, Cos, Pérgamo) con baños, dieta, sueño terapéutico y registros de curaciones."
+ },
+ "juramento-hipocratico": {
+  "nombre": "Juramento hipocrático",
+  "resumen": "Compromiso ético del médico: no dañar, guardar secreto y no administrar venenos."
+ },
+ "charaka-samhita": {
+  "nombre": "Charaka Samhita",
+  "resumen": "Tratado ayurvédico de medicina interna, dieta y farmacología."
+ },
+ "huangdi-neijing": {
+  "nombre": "Canon interno del Emperador Amarillo",
+  "resumen": "Base de la medicina china: yin y yang, cinco fases, meridianos y diagnóstico por el pulso."
+ },
+ "de-medicina-celso": {
+  "nombre": "De medicina de Celso",
+  "resumen": "Enciclopedia médica latina con descripciones de cirugía de cataratas, hernias y los signos de la inflamación."
+ },
+ "instrumental-quirurgico": {
+  "nombre": "Instrumental quirúrgico romano",
+  "resumen": "Escalpelos, fórceps, espéculos y sondas de la casa del cirujano de Pompeya y de Rímini."
+ },
+ "anestesia-hua-tuo": {
+  "nombre": "Anestesia de Hua Tuo",
+  "resumen": "Hua Tuo opera bajo los efectos del mafeisan, un polvo narcótico disuelto en vino."
+ },
+ "shanghan-lun": {
+  "nombre": "Tratado de las fiebres",
+  "resumen": "Zhang Zhongjing clasifica las enfermedades febriles y sus remedios."
+ },
+ "plano-hipodamico": {
+  "nombre": "Trazado hipodámico",
+  "resumen": "Hipódamo de Mileto proyecta ciudades en cuadrícula con zonas para el ágora, los templos y las viviendas."
+ },
+ "persepolis": {
+  "nombre": "Persépolis",
+  "resumen": "Terraza palaciega con la sala de las cien columnas y el sistema de drenaje excavado en la roca."
+ },
+ "gran-muralla": {
+  "nombre": "Gran Muralla de Qin",
+  "resumen": "Qin Shi Huang une las murallas de los reinos combatientes con tierra apisonada; la de ladrillo es de los Ming."
+ },
+ "puente-arco-romano": {
+  "nombre": "Puente de arcos romano",
+  "resumen": "Puentes de varios arcos de medio punto sobre pilas con tajamares, como el Fabricio o el de Alcántara."
+ },
+ "teotihuacan": {
+  "nombre": "Teotihuacán",
+  "resumen": "Ciudad planificada de 100.000 habitantes con la Calzada de los Muertos y la Pirámide del Sol."
+ },
+ "templos-rupestres": {
+  "nombre": "Templos excavados en la roca",
+  "resumen": "Santuarios budistas tallados en acantilados, como Ajanta y Karla."
+ },
+ "tunel-eupalinos": {
+  "nombre": "Túnel de Eupalinos",
+  "resumen": "Acueducto de 1.036 m excavado en Samos desde las dos bocas, que se encuentran con un error de pocos metros."
+ },
+ "tunel-ezequias": {
+  "nombre": "Túnel de Siloé",
+  "resumen": "Túnel de 533 m excavado desde ambos extremos para llevar agua a Jerusalén."
+ },
+ "cloaca-maxima": {
+  "nombre": "Cloaca Máxima",
+  "resumen": "Gran colector de Roma, abovedado más tarde, aún en uso."
+ },
+ "presa-marib": {
+  "nombre": "Presa de Marib",
+  "resumen": "Presa de tierra y piedra de Saba (Yemen) que riega dos oasis durante más de mil años."
+ },
+ "dujiangyan": {
+  "nombre": "Dujiangyan",
+  "resumen": "Sistema de irrigación sin presa que divide el río Min con un espigón y un canal tallado: sigue funcionando."
+ },
+ "canal-ling": {
+  "nombre": "Canal de Ling",
+  "resumen": "Canal con esclusas primitivas que une las cuencas del Yangtsé y del río de las Perlas."
+ },
+ "pont-du-gard": {
+  "nombre": "Pont du Gard",
+  "resumen": "Tres pisos de arcos y 49 m de altura con una pendiente de 34 cm por kilómetro."
+ },
+ "molinos-barbegal": {
+  "nombre": "Molinos de Barbegal",
+  "resumen": "Dieciséis ruedas hidráulicas en cascada: el mayor complejo industrial de la Antigüedad."
+ },
+ "diolkos": {
+  "nombre": "Diolkos",
+  "resumen": "Vía pavimentada con surcos para arrastrar barcos a través del istmo de Corinto."
+ },
+ "camino-real-persa": {
+  "nombre": "Camino Real persa",
+  "resumen": "2.700 km de Sardes a Susa con 111 postas: los correos lo recorren en una semana."
+ },
+ "calzadas-qin": {
+  "nombre": "Calzadas de Qin",
+  "resumen": "Red de carreteras con ancho de eje unificado para los carros."
+ },
+ "naves-nemi": {
+  "nombre": "Naves de Nemi",
+  "resumen": "Dos naves de recreo de Calígula de más de 70 m con bombas de achique, plataformas giratorias y anclas de cepo."
+ },
+ "falcata": {
+  "nombre": "Falcata ibérica",
+  "resumen": "Espada curva de un filo con hoja de láminas de hierro forjadas, temida por los romanos."
+ },
+ "escorpion": {
+  "nombre": "Escorpión",
+  "resumen": "Pequeña catapulta de torsión que dispara virotes con gran precisión."
+ },
+ "carroballista": {
+  "nombre": "Carroballista",
+  "resumen": "Escorpión montado en un carro, la artillería de campaña de las legiones (columna de Trajano)."
+ },
+ "elefantes-guerra": {
+  "nombre": "Elefantes de guerra",
+  "resumen": "Los ejércitos de la India usan elefantes; en Gaugamela, Hidaspes y las guerras púnicas llegan al Mediterráneo."
+ },
+ "carros-hoces": {
+  "nombre": "Carros falcados",
+  "resumen": "Carros persas con cuchillas en las ruedas, usados en Cunaxa y Gaugamela."
+ },
+ "produccion-armas-qin": {
+  "nombre": "Producción normalizada de armas",
+  "resumen": "Ballestas y puntas de flecha Qin intercambiables, grabadas con el nombre de los responsables, como las del ejército de terracota."
+ },
+ "segadora-gala": {
+  "nombre": "Segadora gala (vallus)",
+  "resumen": "Caja con dientes empujada por un animal que arranca las espigas, descrita por Plinio."
+ },
+ "prensa-tornillo": {
+  "nombre": "Prensa de tornillo",
+  "resumen": "Prensas de aceite y vino con husillo de madera, descritas por Herón."
+ },
+ "prensa-viga": {
+  "nombre": "Prensa de viga",
+  "resumen": "Viga con contrapeso para prensar aceitunas y uvas."
+ },
+ "tratados-agronomia": {
+  "nombre": "Tratados de agronomía",
+  "resumen": "Catón, Varrón y Columela escriben manuales sobre cultivos, viñas, ganado y gestión de fincas."
+ },
+ "martinete-hidraulico": {
+  "nombre": "Martinete hidráulico chino",
+  "resumen": "Mazos movidos por agua para descascarillar grano."
+ },
+ "cultivo-hileras": {
+  "nombre": "Cultivo en hileras",
+  "resumen": "Los agrónomos chinos siembran en surcos para desherbar y ahorrar semilla."
+ },
+ "aulos": {
+  "nombre": "Aulós",
+  "resumen": "Instrumento griego de doble caña y dos tubos que se tocan a la vez."
+ },
+ "epitafio-seikilos": {
+  "nombre": "Epitafio de Seikilos",
+  "resumen": "La canción completa más antigua conservada, con letra y notación musical griega."
+ },
+ "mapa-mawangdui": {
+  "nombre": "Mapas de Mawangdui",
+  "resumen": "Mapas de seda con relieve, ríos, ciudades y guarniciones del sur de China."
+ },
+ "forma-urbis": {
+  "nombre": "Forma Urbis Romae",
+  "resumen": "Plano de mármol de Roma a escala 1:240 con cada edificio y escalera."
+ },
+ "periplo-eritreo": {
+  "nombre": "Periplo del mar Eritreo",
+  "resumen": "Guía comercial griega de los puertos del mar Rojo, Arabia y la India."
+ },
+ "viaje-piteas": {
+  "nombre": "Viaje de Piteas",
+  "resumen": "Piteas navega hasta Britania y Thule y relaciona las mareas con la Luna."
+ },
+ "historia-natural-plinio": {
+  "nombre": "Historia natural de Plinio",
+  "resumen": "Enciclopedia de 37 libros sobre astronomía, geografía, animales, plantas, medicina y minerales."
+ },
+ "de-lapidibus": {
+  "nombre": "Sobre las piedras",
+  "resumen": "Teofrasto clasifica minerales y rocas por su comportamiento al fuego: el primer tratado de mineralogía."
+ },
+ "bolos-mendes": {
+  "nombre": "Física y mística de Bolos de Mendes",
+  "resumen": "Recetas greco-egipcias para teñir metales y piedras que imitan el oro, la plata y la púrpura: el origen de la alquimia."
+ },
+ "papiros-leiden": {
+  "nombre": "Papiros de Leiden y Estocolmo",
+  "resumen": "Cerca de 250 recetas de aleaciones, tintes y piedras falsas: los textos químicos más antiguos conservados."
+ },
+ "zosimo": {
+  "nombre": "Tratados de Zósimo de Panópolis",
+  "resumen": "Describe aparatos de destilación y sublimación y cita a María la Judía."
+ },
+ "campanas-zeng": {
+  "nombre": "Campanas del marqués Yi de Zeng",
+  "resumen": "65 campanas de bronce afinadas que dan dos notas cada una según dónde se golpeen."
+ }
+}

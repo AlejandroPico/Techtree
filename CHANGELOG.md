@@ -1,5 +1,18 @@
 # Historial
 
+## 0.12.0 · 5 de diciembre de 2026
+
+- F1.4 · Edad del Hierro y Antigüedad clásica (1.200 a. C.–500): 95 avances nuevos en `tecnologias/50-antiguedad.tt`, que completan los 315 que ya había de este periodo, y 7 requisitos nuevos para avances existentes.
+  - Escritura: arameo, demótico, etrusco, zapoteca, brahmi, kharosthi, unificación Qin, tablillas de bambú, notas tironianas, puntuación alejandrina, runas, ogam, copto y tinta china.
+  - Saber e instituciones: Doce Tablas, Liceo, Museo y Biblioteca de Alejandría, Taxila, Nalanda, gramática de Pāṇini.
+  - Matemáticas, astronomía y física: Śulba-sūtras, Tales, tabla de cuerdas, Hipatia, Aryabhatiya, combinatoria de Piṅgala, el Arenario y el Método de Arquímedes, Nicómaco, ábaco romano; Gan De, Almagesto, supernova de 185, cuenta larga; atomismo, vacío de Estratón, neumática de Filón, Lucrecio y, como vías muertas, los cuatro elementos y la física aristotélica.
+  - Medicina: Asclepeion, juramento hipocrático, Charaka, Huangdi Neijing, Celso, instrumental de Pompeya, anestesia de Hua Tuo, Zhang Zhongjing.
+  - Ingeniería: trazado hipodámico, Persépolis, Gran Muralla de Qin, puentes romanos, Teotihuacán, templos rupestres; túneles de Eupalinos y Siloé, Cloaca Máxima, presa de Marib, Dujiangyan, canal de Ling, Pont du Gard, molinos de Barbegal; diolkos, Camino Real persa, calzadas Qin y naves de Nemi.
+  - Guerra: falcata, escorpión, carroballista, elefantes, carros falcados, producción normalizada de armas Qin.
+  - Economía y agricultura: trapezitas, préstamo a la gruesa, monopolio Han de la sal y el hierro, ruta del incienso, navegación monzónica; segadora gala, prensas de viga y de tornillo, agrónomos latinos, martinete hidráulico, cultivo en hileras.
+  - Además: aulós, epitafio de Seikilos, campanas de Zeng; mapas de Mawangdui, Forma Urbis, Periplo del mar Eritreo, Piteas; Plinio y Teofrasto; Bolos de Mendes, papiros de Leiden y Zósimo.
+- 5.325 avances, 8.586 requisitos.
+
 ## 0.11.0 · 5 de diciembre de 2026
 
 - F1.3 · Edad del Bronce (3.300–1.200 a. C.): 107 avances nuevos en `tecnologias/49-bronce.tt` y 9 requisitos nuevos para avances existentes.
