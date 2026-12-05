@@ -4,13 +4,13 @@
 
 Forma parte del mismo ecosistema que [Historicmap](https://github.com/AlejandroPico/Historicmap) y está pensado para servir de base de datos a otros proyectos (entre ellos, un futuro videojuego).
 
-## Estado (0.8.0)
+## Estado (0.9.0)
 
 | | |
 |---|---|
-| Avances | 4.804 |
-| Requisitos | 7.774 |
-| Ámbitos / subámbitos | 29 / 248 |
+| Avances | 4.986 |
+| Requisitos | 8.046 |
+| Ámbitos / subámbitos | 29 / 255 |
 | Vistas | cronograma, radial, cadena de requisitos, corrientes por época, corte en una fecha, mapa de ámbitos y matriz de dependencias |
 | Motor | probado con 1.000.000 de elementos sintéticos (`?stress=1000000`) |
 

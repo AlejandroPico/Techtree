@@ -47,7 +47,7 @@
   "aProject": "The project",
   "aVersion": "Version",
   "aUpdated": "Updated",
-  "aUpdatedOn": "28 November 2026",
+  "aUpdatedOn": "5 December 2026",
   "aContent": "Content",
   "aContentValue": "{n} advances · {e} links · {d} fields",
   "aSpan": "Span",
@@ -81,6 +81,7 @@
   "aV060": "The 777 lines, applications and measures from the game now have their own description with historical examples, and unrelated inherited requirements have been removed.",
   "aV070": "The game's lines no longer start in 1900: each one now grows from its historical forerunners, and new lanes show the types of warship, armoured vehicle, aircraft and military unit.",
   "aV080": "New eye-shaped button to switch views: besides the timeline, a radial view, the requirement chain of any advance, streams by era, a ring map of fields and a dependency matrix. Slice in time: pick a year and see what existed in each field.",
+  "aV090": "Prehistory in much greater depth: the great stone-tool industries and their tools, bone and antler, hunting, clothing, cave art, the first burials, sea crossings and early care for the sick.",
   "views": "View",
   "v.cronograma": "Timeline by field",
   "v.radial": "Radial view",
@@ -109,5 +110,6 @@
   "sliceSummary": "{n} known advances · {f} arrived in the last {y} years",
   "sliceEmpty": "Nothing yet",
   "sliceHint": "Drag the marker below to choose the date. In gold, what had just arrived. Click an advance to open its card.",
-  "sliceOpen": "Click to see this era of the field in the timeline"
+  "sliceOpen": "Click to see this era of the field in the timeline",
+  "aV080date": "28 November 2026"
 }

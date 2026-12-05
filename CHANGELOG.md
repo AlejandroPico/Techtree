@@ -1,5 +1,15 @@
 # Historial
 
+## 0.9.0 · 5 de diciembre de 2026
+
+- F1.1 · Prehistoria (hasta 10.000 a. C.): 182 avances nuevos en `tecnologias/47-prehistoria.tt` y 11 requisitos nuevos para avances que ya existían.
+  - Tecnocomplejos líticos: del Lomekwiense y el Olduvayense desarrollado a los Achelenses africano, europeo y superior, Clactoniense, Sangoense, Lupembiense, Edad de Piedra Media, Musteriense (retoque Quina, talla discoide), Ateriense, Stillbay, Howiesons Poort, Emiriense, Chatelperroniense, Auriñaciense, Gravetiense, Solutrense, Epigravetiense, Magdaleniense, Aziliense, Natufiense y Hoabinhiense.
+  - Utillaje: canto tallado, lasca de filo vivo, esferoide, triedro, hendedor, raedera, punta Levallois, raspador, buril, perforador, puntas de Châtelperron y la Gravette, hoja de laurel, punta de muesca, laminitas de dorso, microburil, hacha de filo pulido de Australia y Japón, microláminas por presión.
+  - Industria ósea, caza (Kathu Pan, Schöningen, despeñamiento, flechas envenenadas de Border Cave, bumerán, trampas de foso japonesas, pesca de altura en Timor), vestido (piojo de la ropa, lino teñido de Dzudzuana, calzado de Tianyuan, prendas de Sunguir), arte (Trinil, Nassarius, cáscaras de avestruz, signos neandertales, Hombre-león, venus, Chauvet, Altamira, Lascaux, Côa) y ritos (Sima de los Huesos, Qafzeh, Shanidar, Sunguir, Panga ya Saidi).
+  - Vida cotidiana: tubérculos de Border Cave, Ohalo II, harinas paleolíticas, almacenamiento en permafrost, cabañas de mamut, anillos de Bruniquel, travesías a Flores, Sahul y las Ryukyu, salidas de África, cuidados de enfermos (Dmanisi, Shanidar 1), odontología de Villabruna, bramadera, caracola de Marsoulas, huesos de Ishango y Dolní Věstonice.
+  - Vías muertas de la ciencia: eolitos y el fraude de Piltdown.
+- 4.986 avances, 8.046 requisitos, 255 subámbitos.
+
 ## 0.8.0 · 28 de noviembre de 2026
 
 - Visualizaciones: botón con forma de ojo (fijo, sea cual sea la vista) entre la lupa y la enciclopedia, con un desplegable para elegir la vista (se recuerda entre visitas y admite `#v=<vista>` en el enlace). Inspirado en el selector de vistas de Relitree, pero dentro de la barra de la esquina superior derecha.

@@ -47,7 +47,7 @@
   "aProject": "Il progetto",
   "aVersion": "Versione",
   "aUpdated": "Aggiornamento",
-  "aUpdatedOn": "28 novembre 2026",
+  "aUpdatedOn": "5 dicembre 2026",
   "aContent": "Contenuto",
   "aContentValue": "{n} progressi · {e} collegamenti · {d} ambiti",
   "aSpan": "Estensione",
@@ -81,6 +81,7 @@
   "aV060": "Le 777 linee, applicazioni e misure del gioco hanno ora una descrizione propria con esempi storici e sono stati tolti i requisiti ereditati non pertinenti.",
   "aV070": "Le linee del gioco non iniziano più nel 1900: ognuna parte dai suoi antecedenti storici, e nuove corsie mostrano i tipi di nave, blindato, aereo e unità militare.",
   "aV080": "Nuovo pulsante a forma di occhio per cambiare vista: oltre alla cronologia, una vista radiale, la catena dei requisiti, le correnti per epoca, una mappa degli ambiti ad anelli e una matrice delle dipendenze. Sezione in una data: scegli un anno e vedi cosa esisteva in ogni ambito.",
+  "aV090": "La Preistoria molto più densa: le grandi industrie litiche e i loro strumenti, osso e palco, caccia, abbigliamento, arte rupestre, le prime sepolture e traversate per mare.",
   "views": "Visualizzazione",
   "v.cronograma": "Cronologia per ambiti",
   "v.radial": "Vista radiale",
@@ -109,5 +110,6 @@
   "sliceSummary": "{n} progressi noti · {f} arrivati negli ultimi {y} anni",
   "sliceEmpty": "Ancora nulla",
   "sliceHint": "Trascina il segnaposto in basso per scegliere la data. In oro, ciò che era appena arrivato. Clic su un progresso per la scheda.",
-  "sliceOpen": "Clic per vedere questa epoca dell’ambito nella cronologia"
+  "sliceOpen": "Clic per vedere questa epoca dell’ambito nella cronologia",
+  "aV080date": "28 novembre 2026"
 }

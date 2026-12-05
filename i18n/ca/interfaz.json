@@ -47,7 +47,7 @@
   "aProject": "El projecte",
   "aVersion": "Versió",
   "aUpdated": "Actualització",
-  "aUpdatedOn": "28 de novembre de 2026",
+  "aUpdatedOn": "5 de desembre de 2026",
   "aContent": "Contingut",
   "aContentValue": "{n} avenços · {e} enllaços · {d} àmbits",
   "aSpan": "Abast",
@@ -81,6 +81,7 @@
   "aV060": "Les 777 línies, aplicacions i mesures del videojoc tenen ara una descripció pròpia amb exemples històrics, i s’han tret requisits heretats que no tocaven.",
   "aV070": "Les línies del videojoc ja no comencen el 1900: cadascuna arrenca dels seus antecedents històrics, i hi ha carrils nous amb els tipus de vaixell, blindat, aeronau i unitat militar.",
   "aV080": "Nou botó en forma d'ull per canviar de visualització: vista radial, cadena de requisits, corrents per època, mapa d'àmbits i matriu de dependències, a més del cronograma. Tall en una data: tria un any i mira què existia a cada àmbit.",
+  "aV090": "La Prehistòria, molt més densa: les grans indústries de la pedra, els seus estris, la caça, el vestit, l'art, els primers enterraments i les travessies per mar.",
   "views": "Visualització",
   "v.cronograma": "Cronograma per àmbits",
   "v.radial": "Vista radial",
@@ -109,5 +110,6 @@
   "sliceSummary": "{n} avenços coneguts · {f} arribats en els últims {y} anys",
   "sliceEmpty": "Encara res",
   "sliceHint": "Arrossega el marcador de sota per triar la data. En daurat, el que acabava d'arribar. Prem un avenç per veure'n la fitxa.",
-  "sliceOpen": "Prem per veure aquesta època de l'àmbit al cronograma"
+  "sliceOpen": "Prem per veure aquesta època de l'àmbit al cronograma",
+  "aV080date": "28 de novembre de 2026"
 }

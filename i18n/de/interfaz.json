@@ -47,7 +47,7 @@
   "aProject": "Das Projekt",
   "aVersion": "Version",
   "aUpdated": "Aktualisiert",
-  "aUpdatedOn": "28. November 2026",
+  "aUpdatedOn": "5. Dezember 2026",
   "aContent": "Inhalt",
   "aContentValue": "{n} Fortschritte · {e} Verbindungen · {d} Bereiche",
   "aSpan": "Zeitraum",
@@ -81,6 +81,7 @@
   "aV060": "Die 777 Linien, Anwendungen und Maßnahmen aus dem Spiel haben nun eine eigene Beschreibung mit historischen Beispielen; unpassende geerbte Voraussetzungen wurden entfernt.",
   "aV070": "Die Linien aus dem Spiel beginnen nicht mehr 1900: Jede wächst aus ihren historischen Vorläufern, und neue Spuren zeigen Kriegsschiff-, Panzer-, Flugzeug- und Einheitentypen.",
   "aV080": "Neue Schaltfläche mit Augensymbol zum Wechseln der Ansicht: neben der Zeitleiste eine Radialansicht, die Voraussetzungskette, Ströme nach Epochen, eine Ringkarte der Bereiche und eine Abhängigkeitsmatrix. Schnitt zu einem Datum: Jahr wählen und sehen, was es in jedem Bereich gab.",
+  "aV090": "Die Vorgeschichte viel dichter: die großen Steinwerkzeugindustrien und ihre Geräte, Knochen und Geweih, Jagd, Kleidung, Höhlenkunst, erste Bestattungen und Seeüberquerungen.",
   "views": "Ansicht",
   "v.cronograma": "Zeitleiste nach Bereichen",
   "v.radial": "Radialansicht",
@@ -109,5 +110,6 @@
   "sliceSummary": "{n} bekannte Fortschritte · {f} in den letzten {y} Jahren hinzugekommen",
   "sliceEmpty": "Noch nichts",
   "sliceHint": "Ziehe die Markierung unten, um das Datum zu wählen. Golden: was gerade neu war. Fortschritt anklicken für seine Karte.",
-  "sliceOpen": "Klicken, um diese Epoche des Bereichs in der Zeitleiste zu sehen"
+  "sliceOpen": "Klicken, um diese Epoche des Bereichs in der Zeitleiste zu sehen",
+  "aV080date": "28. November 2026"
 }
