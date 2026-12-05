@@ -1,0 +1,100 @@
+# F1.8 · Siglos XX y XXI (1914–2026): memorias, aceleradores de IA, modelos de lenguaje, isótopos, medicina reciente, física y espacio.
+@ electronica | Electrónica e informática | #5fa8d3
+@@ memorias | Memorias y almacenamiento
+sram | 1964 | I | Memoria SRAM | transistor-silicio | Biestable de seis transistores que guarda el bit mientras haya corriente, sin refresco: la memoria caché de los procesadores. | John Schmidt
+rom-mascara | 1965 | I | ROM de máscara | circuito-integrado | Memoria de solo lectura cuyo contenido se graba en la fabricación del chip; firmware de calculadoras y consolas. |
+lpddr | 2006 | I | LPDDR | ddr-sdram | DRAM de bajo consumo para teléfonos y portátiles; LPDDR5X supera los 8.500 MT/s. |
+gddr3 | 2004 | I | GDDR3 | ddr-sdram, gpu | Memoria gráfica de alta frecuencia diseñada para las tarjetas de vídeo. |
+gddr6 | 2018 | I | GDDR6 | gddr3 | Hasta 16 Gb/s por patilla para tarjetas gráficas y consolas. |
+gddr7 | 2024 | I | GDDR7 | gddr6 | Señalización PAM3 con tres niveles de tensión: 32 Gb/s por patilla. |
+ddr6-especificacion | 2025 | S | DDR6 en desarrollo | ddr5 | JEDEC trabaja en la especificación de DDR6 para la segunda mitad de la década; aún sin productos en el mercado. |
+optane | 2015 | X | Memoria 3D XPoint (Optane) | memoria-nand | Memoria no volátil de cambio de fase entre DRAM y flash; Intel la abandona en 2022 por falta de mercado. |
+cxl | 2019 | S | Compute Express Link | nvme | Enlace sobre PCIe que permite compartir memoria coherente entre procesadores y aceleradores. |
+@@ procesadores | Procesadores
+chiplets | 2019 | T | Chiplets | ryzen | Procesadores formados por varios chips pequeños en un mismo encapsulado; AMD Zen 2. |
+apple-m4 | 2024-05 | I | Apple M4 | apple-m1, transistor-gaa | Tercera generación de 3 nm de Apple con motor neuronal de 38 billones de operaciones por segundo. |
+@@ graficos | Gráficos y aceleradores
+nvidia-h100 | 2022-03 | I | NVIDIA H100 (Hopper) | gpu-centro-datos | Acelerador con motor transformer y precisión FP8: el chip que entrena los grandes modelos de lenguaje. |
+nvidia-blackwell | 2024-03 | I | NVIDIA Blackwell | nvidia-h100, chiplets | Dos chips unidos en un encapsulado con 208.000 millones de transistores y precisión FP4. |
+@@ ia | Inteligencia artificial
+gpt-3 | 2020-05 | I | GPT-3 | gpt-2 | 175.000 millones de parámetros: el modelo aprende tareas nuevas a partir de unos pocos ejemplos en el texto. | OpenAI
+chatgpt | 2022-11-30 | I | ChatGPT | gpt-3, aprendizaje-refuerzo-humano | Asistente conversacional que alcanza cien millones de usuarios en dos meses. | OpenAI
+aprendizaje-refuerzo-humano | 2022-03 | T | Aprendizaje por refuerzo con preferencias humanas | gpt-3 | Ajustar un modelo de lenguaje con valoraciones de personas para que siga instrucciones. |
+difusion-texto-imagen | 2022 | I | Generación de imágenes desde texto abierta | modelos-difusion | Stable Diffusion, Midjourney y DALL·E 2 popularizan la creación de imágenes a partir de una descripción. |
+modelos-multimodales | 2023-03 | I | Modelos multimodales | chatgpt | Modelos de lenguaje que también entienden imágenes, como GPT-4. |
+modelos-razonamiento | 2024-09 | T | Modelos de razonamiento | modelos-multimodales | Modelos que generan una cadena de pensamiento antes de responder y mejoran en matemáticas y programación. |
+agentes-ia | 2025 | T | Agentes de IA | modelos-razonamiento | Modelos que usan herramientas, navegan y programan durante horas para completar tareas largas. |
+@ nuclear | Física y energía nuclear | #8f6fd0
+@@ nuclear | Energía nuclear
+trazador-hevesy | 1923 | T | Trazadores radiactivos en biología | trazadores | Hevesy sigue el plomo radiactivo en plantas: nace el uso de isótopos para seguir procesos vivos. | George de Hevesy
+plutonio-238 | 1940-12 | D | Plutonio-238 | elemento-plutonio | Su calor de desintegración alimenta los generadores de las sondas Voyager, Cassini y los rovers marcianos. |
+estroncio-90 | 1945 | D | Estroncio-90 | fision | Producto de fisión que se fija en los huesos; su aparición en dientes de niños impulsa el tratado de prohibición de ensayos. |
+cesio-137 | 1945 | D | Cesio-137 | fision | Producto de fisión de 30 años de semivida, marcador de la contaminación de Chernóbil y Fukushima. |
+americio-241 | 1944 | D | Americio-241 | elemento-americio-curio | Fuente alfa de los detectores de humo iónicos. |
+fluor-18 | 1976 | T | Flúor-18 (FDG) | ciclotron, tomografia-positrones | Glucosa marcada que revela en la PET los tejidos que consumen más azúcar, como los tumores. |
+oxigeno-18-paleoclima | 1947 | C | Paleotermometría isotópica | espectrometro-masas | Urey demuestra que la proporción de oxígeno-18 en conchas y hielo registra la temperatura del pasado. | Harold Urey
+potasio-argon | 1960 | T | Datación por potasio-argón | espectrometro-masas, isotopos | Mide el argón-40 acumulado en rocas volcánicas: fecha los fósiles de Olduvai. |
+@ medicina | Medicina | #d97a8c
+@@ farmacos | Farmacología
+semaglutida | 2017-12 | I | Semaglutida | agonistas-glp1 | Agonista de GLP-1 semanal contra la diabetes y la obesidad, con pérdidas de peso del 15 %. |
+@@ genetica | Evolución y genética
+terapia-genica | 1990-09 | T | Terapia génica | adn-recombinante | Primer tratamiento: linfocitos con el gen ADA corregido para una niña con inmunodeficiencia. | French Anderson
+casgevy | 2023-11 | I | Primera terapia CRISPR aprobada | crispr, terapia-genica | Edición de células madre de la médula para la anemia falciforme y la talasemia. |
+@@ antigua | Medicina antigua y cirugía
+xenotrasplante | 2022-01 | T | Xenotrasplante de corazón de cerdo | trasplante-corazon, crispr | Un corazón de cerdo editado genéticamente late dos meses en un paciente humano. |
+@@ microbios | Microbiología y vacunas
+vacuna-ebola | 2019-12 | I | Vacuna contra el ébola | vacuna-hepatitis-b | Vector viral con una proteína del ébola, eficaz en el brote del Congo. |
+@ fisica | Física | #7a8fd0
+@@ cuantica | Física atómica y cuántica
+correccion-errores-umbral | 2024-12 | D | Corrección de errores bajo el umbral | ventaja-cuantica | Al aumentar el número de cúbits físicos, el error del cúbit lógico disminuye por primera vez. | Google
+@ astronomia | Astronomía y cosmos | #5e7fb8
+@@ astrofisica | Astrofísica y cosmología
+fondo-ondas-gravitacionales | 2023-06 | D | Fondo de ondas gravitacionales | ondas-gravitacionales | Las redes de cronometraje de púlsares detectan el zumbido de pares de agujeros negros supermasivos. |
+@ espacio | Cohetería y espacio | #6c7fc0
+@@ espacio | Astronáutica
+osiris-rex | 2023-09 | T | Muestra del asteroide Bennu | hayabusa | La cápsula de OSIRIS-REx trae a la Tierra 121 g del asteroide. |
+chandrayaan-3 | 2023-08-23 | T | Alunizaje cerca del polo sur | chandrayaan | La India posa un módulo y un vehículo cerca del polo sur lunar. |
+@ electronica | Electrónica e informática | #5fa8d3
+@@ redes | Redes
+wifi-6 | 2019 | I | Wi-Fi 6 y 7 | wifi | OFDMA y MIMO multiusuario para muchos dispositivos a la vez; Wi-Fi 7 (2024) combina varias bandas en un mismo enlace. |
+contenedores-software | 2013-03 | I | Contenedores de software | linux, computacion-nube | Docker empaqueta una aplicación con todo lo que necesita para ejecutarla igual en cualquier servidor. | Solomon Hykes
+cadena-bloques | 2015-07 | I | Contratos inteligentes en cadena de bloques | bitcoin | Ethereum permite ejecutar programas sobre un registro distribuido. | Vitalik Buterin
+@@ perifericos | Buses, periféricos y pantallas
+realidad-virtual | 2016-03 | I | Visores de realidad virtual de consumo | oled, giroscopo-mems | Oculus Rift y HTC Vive llevan la realidad virtual con seguimiento de la cabeza a los hogares. |
+@ energia | Energía y máquinas | #d7a24a
+@@ renovables | Energías renovables
+eolica-marina | 1991 | S | Parque eólico marino | aerogenerador-moderno | Vindeby (Dinamarca), con once aerogeneradores; hoy hay turbinas marinas de más de 15 MW. |
+celula-tandem | 2023 | I | Célula tándem de perovskita y silicio | perovskitas-solares, celula-silicio | Dos capas que aprovechan partes distintas del espectro superan el 33 % de rendimiento. |
+geotermia-mejorada | 2023 | T | Geotermia mejorada | fracturacion-hidraulica | Pozos horizontales fracturados en roca seca caliente: la planta piloto de Fervo en Nevada. |
+@ medicina | Medicina | #d97a8c
+@@ farmacos | Farmacología
+paxlovid | 2021-12 | I | Nirmatrelvir (Paxlovid) | antirretrovirales | Antiviral oral contra la covid-19 que bloquea una proteasa del virus. | Pfizer
+lecanemab | 2023-01 | I | Anticuerpos contra el amiloide | anticuerpos-monoclonales | Primer fármaco que ralentiza de forma modesta el alzhéimer temprano. |
+@@ diagnostico | Diagnóstico
+secuenciacion-nanoporos | 2014 | I | Secuenciación por nanoporos | secuenciacion-masiva | El ADN atraviesa un poro proteico y cada base altera la corriente: lecturas largas con un aparato de bolsillo. | Oxford Nanopore
+biopsia-liquida | 2016 | T | Biopsia líquida | secuenciacion-masiva | Detectar ADN tumoral circulante en una muestra de sangre. |
+@@ genetica | Evolución y genética
+organoides | 2009 | T | Organoides | celulas-madre-embrionarias | Células madre que se organizan en miniórganos tridimensionales, como el intestino. | Hans Clevers
+@ materiales | Materiales | #c9a46c
+@@ polimeros | Caucho, plásticos y nuevos materiales
+polimeros-conductores | 1977 | D | Polímeros conductores | polietileno | El poliacetileno dopado conduce la electricidad como un metal. | Alan Heeger, Alan MacDiarmid, Hideki Shirakawa
+nitinol | 1962 | M | Nitinol | aleacion-7075 | Aleación de níquel y titanio con memoria de forma: recupera su forma al calentarla. | William Buehler
+mof | 1999 | M | Redes metalorgánicas (MOF) | polimeros-conductores | Materiales cristalinos con enormes poros para capturar gases como el CO₂ o extraer agua del aire. | Omar Yaghi
+@ subsistencia | Agricultura, ganadería y alimentación | #8fb04f
+@@ agricultura | Agricultura
+revolucion-verde | 1966 | S | Revolución verde | trigo-enano, haber-bosch-industrial | Variedades de trigo y arroz de alto rendimiento con riego y fertilizantes duplican las cosechas en Asia. | Norman Borlaug
+@@ ganaderia | Ganadería
+carne-cultivada | 2013-08 | I | Carne cultivada | celulas-madre-embrionarias | Una hamburguesa de células musculares de vaca cultivadas; Singapur aprueba su venta en 2020. | Mark Post
+@ astronomia | Astronomía y cosmos | #5e7fb8
+@@ astrofisica | Astrofísica y cosmología
+energia-oscura | 1998 | D | Expansión acelerada del universo | supernova-1987a, expansion-universo | Las supernovas lejanas aparecen más débiles de lo esperado: la expansión se acelera. | Saul Perlmutter, Brian Schmidt, Adam Riess
+mision-gaia | 2013-12 | T | Misión Gaia | telescopio-espacial | Mide la posición y el movimiento de casi 2.000 millones de estrellas de la Vía Láctea. |
+@ espacio | Cohetería y espacio | #6c7fc0
+@@ espacio | Astronáutica
+parker-solar | 2018-08 | T | Sonda solar Parker | helios | Atraviesa la corona del Sol y se convierte en el objeto más rápido construido. |
+starship-captura | 2024-10-13 | T | Captura del propulsor de Starship | cohete-reutilizable, falcon-heavy | El primer propulsor de Starship vuelve a la torre de lanzamiento y lo atrapan sus brazos. | SpaceX
+# Avances ya existentes que pasan a depender de estos antecedentes
++ generador-radioisotopos | plutonio-238
++ tratado-prohibicion-parcial | estroncio-90
++ tomografia-positrones | trazador-hevesy
++ fosforo-32 | trazador-hevesy

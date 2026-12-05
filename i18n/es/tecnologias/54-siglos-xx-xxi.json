@@ -1,0 +1,234 @@
+{
+ "sram": {
+  "nombre": "Memoria SRAM",
+  "resumen": "Biestable de seis transistores que guarda el bit mientras haya corriente, sin refresco: la memoria caché de los procesadores."
+ },
+ "rom-mascara": {
+  "nombre": "ROM de máscara",
+  "resumen": "Memoria de solo lectura cuyo contenido se graba en la fabricación del chip; firmware de calculadoras y consolas."
+ },
+ "lpddr": {
+  "nombre": "LPDDR",
+  "resumen": "DRAM de bajo consumo para teléfonos y portátiles; LPDDR5X supera los 8.500 MT/s."
+ },
+ "gddr3": {
+  "nombre": "GDDR3",
+  "resumen": "Memoria gráfica de alta frecuencia diseñada para las tarjetas de vídeo."
+ },
+ "gddr6": {
+  "nombre": "GDDR6",
+  "resumen": "Hasta 16 Gb/s por patilla para tarjetas gráficas y consolas."
+ },
+ "gddr7": {
+  "nombre": "GDDR7",
+  "resumen": "Señalización PAM3 con tres niveles de tensión: 32 Gb/s por patilla."
+ },
+ "ddr6-especificacion": {
+  "nombre": "DDR6 en desarrollo",
+  "resumen": "JEDEC trabaja en la especificación de DDR6 para la segunda mitad de la década; aún sin productos en el mercado."
+ },
+ "optane": {
+  "nombre": "Memoria 3D XPoint (Optane)",
+  "resumen": "Memoria no volátil de cambio de fase entre DRAM y flash; Intel la abandona en 2022 por falta de mercado."
+ },
+ "cxl": {
+  "nombre": "Compute Express Link",
+  "resumen": "Enlace sobre PCIe que permite compartir memoria coherente entre procesadores y aceleradores."
+ },
+ "chiplets": {
+  "nombre": "Chiplets",
+  "resumen": "Procesadores formados por varios chips pequeños en un mismo encapsulado; AMD Zen 2."
+ },
+ "apple-m4": {
+  "nombre": "Apple M4",
+  "resumen": "Tercera generación de 3 nm de Apple con motor neuronal de 38 billones de operaciones por segundo."
+ },
+ "nvidia-h100": {
+  "nombre": "NVIDIA H100 (Hopper)",
+  "resumen": "Acelerador con motor transformer y precisión FP8: el chip que entrena los grandes modelos de lenguaje."
+ },
+ "nvidia-blackwell": {
+  "nombre": "NVIDIA Blackwell",
+  "resumen": "Dos chips unidos en un encapsulado con 208.000 millones de transistores y precisión FP4."
+ },
+ "gpt-3": {
+  "nombre": "GPT-3",
+  "resumen": "175.000 millones de parámetros: el modelo aprende tareas nuevas a partir de unos pocos ejemplos en el texto."
+ },
+ "chatgpt": {
+  "nombre": "ChatGPT",
+  "resumen": "Asistente conversacional que alcanza cien millones de usuarios en dos meses."
+ },
+ "aprendizaje-refuerzo-humano": {
+  "nombre": "Aprendizaje por refuerzo con preferencias humanas",
+  "resumen": "Ajustar un modelo de lenguaje con valoraciones de personas para que siga instrucciones."
+ },
+ "difusion-texto-imagen": {
+  "nombre": "Generación de imágenes desde texto abierta",
+  "resumen": "Stable Diffusion, Midjourney y DALL·E 2 popularizan la creación de imágenes a partir de una descripción."
+ },
+ "modelos-multimodales": {
+  "nombre": "Modelos multimodales",
+  "resumen": "Modelos de lenguaje que también entienden imágenes, como GPT-4."
+ },
+ "modelos-razonamiento": {
+  "nombre": "Modelos de razonamiento",
+  "resumen": "Modelos que generan una cadena de pensamiento antes de responder y mejoran en matemáticas y programación."
+ },
+ "agentes-ia": {
+  "nombre": "Agentes de IA",
+  "resumen": "Modelos que usan herramientas, navegan y programan durante horas para completar tareas largas."
+ },
+ "trazador-hevesy": {
+  "nombre": "Trazadores radiactivos en biología",
+  "resumen": "Hevesy sigue el plomo radiactivo en plantas: nace el uso de isótopos para seguir procesos vivos."
+ },
+ "plutonio-238": {
+  "nombre": "Plutonio-238",
+  "resumen": "Su calor de desintegración alimenta los generadores de las sondas Voyager, Cassini y los rovers marcianos."
+ },
+ "estroncio-90": {
+  "nombre": "Estroncio-90",
+  "resumen": "Producto de fisión que se fija en los huesos; su aparición en dientes de niños impulsa el tratado de prohibición de ensayos."
+ },
+ "cesio-137": {
+  "nombre": "Cesio-137",
+  "resumen": "Producto de fisión de 30 años de semivida, marcador de la contaminación de Chernóbil y Fukushima."
+ },
+ "americio-241": {
+  "nombre": "Americio-241",
+  "resumen": "Fuente alfa de los detectores de humo iónicos."
+ },
+ "fluor-18": {
+  "nombre": "Flúor-18 (FDG)",
+  "resumen": "Glucosa marcada que revela en la PET los tejidos que consumen más azúcar, como los tumores."
+ },
+ "oxigeno-18-paleoclima": {
+  "nombre": "Paleotermometría isotópica",
+  "resumen": "Urey demuestra que la proporción de oxígeno-18 en conchas y hielo registra la temperatura del pasado."
+ },
+ "potasio-argon": {
+  "nombre": "Datación por potasio-argón",
+  "resumen": "Mide el argón-40 acumulado en rocas volcánicas: fecha los fósiles de Olduvai."
+ },
+ "semaglutida": {
+  "nombre": "Semaglutida",
+  "resumen": "Agonista de GLP-1 semanal contra la diabetes y la obesidad, con pérdidas de peso del 15 %."
+ },
+ "terapia-genica": {
+  "nombre": "Terapia génica",
+  "resumen": "Primer tratamiento: linfocitos con el gen ADA corregido para una niña con inmunodeficiencia."
+ },
+ "casgevy": {
+  "nombre": "Primera terapia CRISPR aprobada",
+  "resumen": "Edición de células madre de la médula para la anemia falciforme y la talasemia."
+ },
+ "xenotrasplante": {
+  "nombre": "Xenotrasplante de corazón de cerdo",
+  "resumen": "Un corazón de cerdo editado genéticamente late dos meses en un paciente humano."
+ },
+ "vacuna-ebola": {
+  "nombre": "Vacuna contra el ébola",
+  "resumen": "Vector viral con una proteína del ébola, eficaz en el brote del Congo."
+ },
+ "correccion-errores-umbral": {
+  "nombre": "Corrección de errores bajo el umbral",
+  "resumen": "Al aumentar el número de cúbits físicos, el error del cúbit lógico disminuye por primera vez."
+ },
+ "fondo-ondas-gravitacionales": {
+  "nombre": "Fondo de ondas gravitacionales",
+  "resumen": "Las redes de cronometraje de púlsares detectan el zumbido de pares de agujeros negros supermasivos."
+ },
+ "osiris-rex": {
+  "nombre": "Muestra del asteroide Bennu",
+  "resumen": "La cápsula de OSIRIS-REx trae a la Tierra 121 g del asteroide."
+ },
+ "chandrayaan-3": {
+  "nombre": "Alunizaje cerca del polo sur",
+  "resumen": "La India posa un módulo y un vehículo cerca del polo sur lunar."
+ },
+ "wifi-6": {
+  "nombre": "Wi-Fi 6 y 7",
+  "resumen": "OFDMA y MIMO multiusuario para muchos dispositivos a la vez; Wi-Fi 7 (2024) combina varias bandas en un mismo enlace."
+ },
+ "contenedores-software": {
+  "nombre": "Contenedores de software",
+  "resumen": "Docker empaqueta una aplicación con todo lo que necesita para ejecutarla igual en cualquier servidor."
+ },
+ "cadena-bloques": {
+  "nombre": "Contratos inteligentes en cadena de bloques",
+  "resumen": "Ethereum permite ejecutar programas sobre un registro distribuido."
+ },
+ "realidad-virtual": {
+  "nombre": "Visores de realidad virtual de consumo",
+  "resumen": "Oculus Rift y HTC Vive llevan la realidad virtual con seguimiento de la cabeza a los hogares."
+ },
+ "eolica-marina": {
+  "nombre": "Parque eólico marino",
+  "resumen": "Vindeby (Dinamarca), con once aerogeneradores; hoy hay turbinas marinas de más de 15 MW."
+ },
+ "celula-tandem": {
+  "nombre": "Célula tándem de perovskita y silicio",
+  "resumen": "Dos capas que aprovechan partes distintas del espectro superan el 33 % de rendimiento."
+ },
+ "geotermia-mejorada": {
+  "nombre": "Geotermia mejorada",
+  "resumen": "Pozos horizontales fracturados en roca seca caliente: la planta piloto de Fervo en Nevada."
+ },
+ "paxlovid": {
+  "nombre": "Nirmatrelvir (Paxlovid)",
+  "resumen": "Antiviral oral contra la covid-19 que bloquea una proteasa del virus."
+ },
+ "lecanemab": {
+  "nombre": "Anticuerpos contra el amiloide",
+  "resumen": "Primer fármaco que ralentiza de forma modesta el alzhéimer temprano."
+ },
+ "secuenciacion-nanoporos": {
+  "nombre": "Secuenciación por nanoporos",
+  "resumen": "El ADN atraviesa un poro proteico y cada base altera la corriente: lecturas largas con un aparato de bolsillo."
+ },
+ "biopsia-liquida": {
+  "nombre": "Biopsia líquida",
+  "resumen": "Detectar ADN tumoral circulante en una muestra de sangre."
+ },
+ "organoides": {
+  "nombre": "Organoides",
+  "resumen": "Células madre que se organizan en miniórganos tridimensionales, como el intestino."
+ },
+ "polimeros-conductores": {
+  "nombre": "Polímeros conductores",
+  "resumen": "El poliacetileno dopado conduce la electricidad como un metal."
+ },
+ "nitinol": {
+  "nombre": "Nitinol",
+  "resumen": "Aleación de níquel y titanio con memoria de forma: recupera su forma al calentarla."
+ },
+ "mof": {
+  "nombre": "Redes metalorgánicas (MOF)",
+  "resumen": "Materiales cristalinos con enormes poros para capturar gases como el CO₂ o extraer agua del aire."
+ },
+ "revolucion-verde": {
+  "nombre": "Revolución verde",
+  "resumen": "Variedades de trigo y arroz de alto rendimiento con riego y fertilizantes duplican las cosechas en Asia."
+ },
+ "carne-cultivada": {
+  "nombre": "Carne cultivada",
+  "resumen": "Una hamburguesa de células musculares de vaca cultivadas; Singapur aprueba su venta en 2020."
+ },
+ "energia-oscura": {
+  "nombre": "Expansión acelerada del universo",
+  "resumen": "Las supernovas lejanas aparecen más débiles de lo esperado: la expansión se acelera."
+ },
+ "mision-gaia": {
+  "nombre": "Misión Gaia",
+  "resumen": "Mide la posición y el movimiento de casi 2.000 millones de estrellas de la Vía Láctea."
+ },
+ "parker-solar": {
+  "nombre": "Sonda solar Parker",
+  "resumen": "Atraviesa la corona del Sol y se convierte en el objeto más rápido construido."
+ },
+ "starship-captura": {
+  "nombre": "Captura del propulsor de Starship",
+  "resumen": "El primer propulsor de Starship vuelve a la torre de lanzamiento y lo atrapan sus brazos."
+ }
+}

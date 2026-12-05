@@ -1,5 +1,16 @@
 # Historial
 
+## 0.16.0 · 5 de diciembre de 2026
+
+- F1.8 · Siglos XX y XXI (1914–2026): 58 avances nuevos en `tecnologias/54-siglos-xx-xxi.tt`, que completan los 2.301 que ya había, y 4 requisitos nuevos. Con esta tanda termina F1, la densificación por épocas.
+  - Memorias: SRAM, ROM de máscara, LPDDR, GDDR3, GDDR6, GDDR7, DDR6 (en especificación), CXL y, como vía muerta, Optane.
+  - Procesadores y aceleradores: chiplets, Apple M4, NVIDIA H100 y Blackwell.
+  - Inteligencia artificial: GPT-3, aprendizaje por refuerzo con preferencias humanas, ChatGPT, generación de imágenes, modelos multimodales, modelos de razonamiento y agentes.
+  - Isótopos: trazadores de Hevesy, plutonio-238, estroncio-90, cesio-137, americio-241, flúor-18, paleotermometría con oxígeno-18 y datación potasio-argón.
+  - Medicina: semaglutida, terapia génica, primera terapia CRISPR, xenotrasplante de corazón, vacuna del ébola, Paxlovid, lecanemab, secuenciación por nanoporos, biopsia líquida, organoides.
+  - Además: Wi-Fi 6 y 7, contenedores de software, contratos en cadena de bloques, realidad virtual; eólica marina, células tándem, geotermia mejorada; polímeros conductores, nitinol, MOF; revolución verde, carne cultivada; energía oscura, Gaia, Parker, captura del propulsor de Starship, ventaja cuántica con corrección de errores bajo el umbral y fondo de ondas gravitacionales.
+- 5.599 avances, 8.973 requisitos.
+
 ## 0.15.0 · 5 de diciembre de 2026
 
 - F1.7 · Revoluciones industriales (1760–1914): 65 avances nuevos en `tecnologias/53-revolucion-industrial.tt`, que completan los 1.158 que ya había de este periodo, y 4 requisitos nuevos.
