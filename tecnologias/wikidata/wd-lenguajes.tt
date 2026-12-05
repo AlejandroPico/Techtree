@@ -1,0 +1,863 @@
+# Generado por tools/importar_wikidata.py. Capa importada de Wikidata, sin revisar.
+@ wikidata | Wikidata (sin revisar) | #7d8a96
+@@ wd-lenguajes | Lenguajes de programación
+wd-q34280 | 1942 | I | Plankalkül |  | Primer lenguaje de programación, que fue creado por Konrad Zuse | 
+wd-q28940832 | 1943 | I | ENIAC coding system |  | Lenguaje de programación | 
+wd-q28942158 | 1946 | I | ENIAC Short Code |  | Lenguaje de programación | 
+wd-q28942221 | 1946 | I | Von Neumann and Goldstine graphing system |  | Lenguaje de programación | 
+wd-q28942232 | 1948 | I | CPC Coding scheme |  | Lenguaje de programación | 
+wd-q28942234 | 1948 | I | Curry notation system |  | Lenguaje de programación | 
+wd-q620464 | ~1950 | I | G-code |  | Lenguaje de programación | 
+wd-q2566011 | 1950 | I | Short Code |  | Lenguaje de programación | 
+wd-q28942243 | 1950 | I | Birkbeck Assembler |  | Lenguaje de programación | 
+wd-q7563758 | 1951 | I | Sort Merge Generator |  | Lenguaje de programación | 
+wd-q28942263 | 1951 | I | Superplan |  | Lenguaje de programación | 
+wd-q28942349 | 1951 | I | ALGAE |  | Lenguaje de programación | 
+wd-q28942352 | 1951 | I | Intermediate Programming Language |  | Lenguaje de programación | 
+wd-q28942354 | 1951 | I | Regional Assembly Language |  | Lenguaje de programación | 
+wd-q28942355 | 1951 | I | Boehm unnamed coding system |  | Lenguaje de programación | 
+wd-q28942356 | 1951 | I | Klammerausdrücke |  | Lenguaje de programación | 
+wd-q28942358 | 1951 | I | OMNIBAC Symbolic Assembler |  | Lenguaje de programación | 
+wd-q28942360 | 1951 | I | Stanislaus |  | Lenguaje de programación | 
+wd-q28942363 | 1951 | I | Whirlwind assembler |  | Lenguaje de programación | 
+wd-q28942365 | 1951 | I | Rochester assembler |  | Lenguaje de programación | 
+wd-q4826226 | 1952 | I | autocode | compilador | Lenguajes de programación primigenios | 
+wd-q28942372 | 1952 | I | Editing Generator | compilador | Lenguaje de programación | 
+wd-q28942373 | 1952 | I | COMPOOL | compilador | Lenguaje de programación | 
+wd-q7475416 | 1953 | I | Speedcoding | compilador | Lenguaje de programación | 
+wd-q28942376 | 1953 | I | READ/PRINT | compilador | Lenguaje de programación | 
+wd-q4653791 | 1954 | I | ARITH-MATIC | compilador | Lenguaje de programación | 
+wd-q28942378 | 1954 | I | MATRIX MATH | compilador | Lenguaje de programación | 
+wd-q6487099 | 1954 | I | Laning and Zierler system | compilador | Lenguaje de programación | 
+wd-q1389173 | 1955 | I | FLOW-MATIC | compilador | Lenguaje de programación | 
+wd-q4057965 | 1955 | I | Address | compilador | Lenguaje de programación | 
+wd-q28942380 | 1955 | I | BACAIC | compilador | Lenguaje de programación | 
+wd-q28942382 | 1955 | I | Freiburger Code | compilador | Lenguaje de programación | 
+wd-q28942384 | 1955 | I | Sequentielle Formelübersetzung | compilador | Lenguaje de programación | 
+wd-q28942386 | 1955 | I | Internal Translator | compilador | Lenguaje de programación | 
+wd-q28942389 | 1955 | I | PRINT | compilador | Lenguaje de programación | 
+wd-q7118053 | 1955 | I | PACT | compilador | Lenguaje de programación | 
+wd-q776372 | 1956 | I | Information Processing Language | compilador | Lenguaje de programación | 
+wd-q1024000 | 1957 | I | COMIT | compilador | Lenguaje de programación | 
+wd-q5013384 | 1957 | I | COMTRAN | compilador | Lenguaje de programación | 
+wd-q16947404 | 1957 | I | MATH-MATIC | compilador | Lenguaje de programación | 
+wd-q5513190 | 1957 | I | GEORGE | compilador | Lenguaje de programación | 
+wd-q7865218 | 1958 | I | UNCOL | compilador | Proposed universal intermediate language for compilers | 
+wd-q188436 | 1959 | I | ALGOL | compilador | Lenguaje de programación | 
+wd-q840543 | 1959 | I | RPG | compilador | Lenguaje de programación | 
+wd-q4117854 | 1959 | I | MAD | compilador | Lenguaje de programación | 
+wd-q7474729 | 1959 | I | FACT | compilador | Lenguaje de programación | 
+wd-q1486554 | ~1960 | I | GPSS | compilador | General-purpose programming language | 
+wd-q2044321 | ~1960 | I | IBM PL/S | compilador | Lenguaje de programación | 
+wd-q3206154 | ~1960 | I | LSE | compilador | Lenguaje de programación | 
+wd-q1277803 | 1960 | I | JOVIAL | compilador | Lenguaje de programación | 
+wd-q4652259 | ~1960 | I | ALCOR | compilador | Computer language definition | 
+wd-q7390955 | ~1960 | I | SLIP | compilador | Lenguaje de programación | 
+wd-q6420637 | ~1960 | I | Klerer-May System | compilador | Lenguaje de programación | 
+wd-q136514021 | ~1960 | I | Sigma | compilador | Programming language | 
+wd-q4652354 | 1961 | I | ALGO | compilador | Lenguaje de programación | 
+wd-q212569 | 1962 | I | Simula | compilador | Lenguaje de programación | 
+wd-q337922 | 1962 | I | CORC | compilador | Lenguaje de programación | 
+wd-q522041 | 1962 | I | Snobol | compilador | Lenguaje de programación | 
+wd-q1547448 | 1962 | I | Text Editor and Corrector | compilador | Lenguaje de programación | 
+wd-q7390408 | 1962 | I | SIMSCRIPT | compilador | Simulation language | 
+wd-q96386891 | 1962 | I | Language H | compilador | Procedural programming language | 
+wd-q1754079 | 1963 | I | TMG | compilador | Lenguaje de programación | 
+wd-q2347334 | 1963 | I | Combined Programming Language | compilador | Lenguaje de programación | 
+wd-q974083 | 1963 | I | JOSS | compilador | Lenguaje de programación | 
+wd-q223433 | 1964 | I | PL/1 | compilador | Lenguaje de programación | 
+wd-q2072087 | 1964 | I | P′′ | compilador | Lenguaje de programación | 
+wd-q2842324 | 1964 | I | TRAC | compilador | Lenguaje de programación | 
+wd-q4117844 | 1964 | I | CORAL66 | compilador | Lenguaje de programación | 
+wd-q5013542 | 1964 | I | COWSEL | compilador | Lenguaje de programación | 
+wd-q7574230 | 1964 | I | Speakeasy | compilador | Lenguaje de programación | 
+wd-q5426889 | 1964 | I | FORMAC | compilador | Lenguaje de programación | 
+wd-q6460486 | 1964 | I | LYaPAS | compilador | Programming language | 
+wd-q6714477 | 1964 | I | MARK IV | compilador | Lenguaje de programación | 
+wd-q6716125 | 1964 | I | MIMIC | compilador | Lenguaje de programación | 
+wd-q526649 | 1965 | I | RPG II | compilador | Lenguaje de programación | 
+wd-q4117415 | 1965 | I | Atlas Autocode | compilador | Lenguaje de programación | 
+wd-q4652452 | 1965 | I | ALTRAN | compilador | Lenguaje de programación | 
+wd-q7669982 | 1965 | I | TELCOMP | compilador | Lenguaje de programación | 
+wd-q55657006 | 1965 | I | ALMIR-65 | compilador | Programming language | 
+wd-q1538458 | 1966 | I | ALGOL W | compilador | Lenguaje de programación | 
+wd-q1533797 | 1966 | I | ISWIM | compilador | Lenguaje de programación | 
+wd-q1882071 | 1966 | I | MUMPS | compilador | Lenguaje de programación | 
+wd-q2299300 | 1966 | I | Data Language/Interface | compilador | Lenguaje de programación | 
+wd-q1275955 | 1966 | I | Executive Systems Problem Oriented Language | compilador | Lenguaje de programación | 
+wd-q296187 | 1966 | I | APL | compilador | Lenguaje de programación | 
+wd-q5338206 | 1966 | I | Edinburgh IMP | compilador | Lenguaje de programación | 
+wd-q7119559 | 1966 | I | PL360 | compilador | Lenguaje de programación | 
+wd-q138387056 | 1966 | I | ASSIRIS | compilador | Assembly language for Iris 50 and Felix C platforms | 
+wd-q201436 | 1967 | I | Logo | compilador | Lenguaje de programación | 
+wd-q810009 | 1967 | I | BCPL | compilador | Lenguaje de programación multiparadigma | 
+wd-q4021505 | 1967 | I | XPL | compilador | Lenguaje de programación | 
+wd-q4386338 | 1967 | I | Interlisp | compilador | Lenguaje de programación | 
+wd-q4650409 | 1967 | I | ABSYS | compilador | Lenguaje de programación | 
+wd-q28942400 | 1967 | I | Space Programming Language | compilador | Lenguaje de programación | 
+wd-q1966202 | 1968 | I | FOCAL | compilador | Lenguaje de programación | 
+wd-q2044212 | 1968 | I | PILOT | compilador | Lenguaje de programación | 
+wd-q2626418 | 1968 | I | Refal | compilador | Lenguaje de programación | 
+wd-q3287251 | 1968 | I | MAPPER | compilador | Lenguaje de programación | 
+wd-q1146247 | 1968 | I | CICS | compilador | Lenguaje de programación | 
+wd-q4064746 | 1968 | I | Analitik | compilador | Programming language | 
+wd-q5012997 | 1968 | I | CMS-2 | compilador | Lenguaje de programación | 
+wd-q7475315 | 1968 | I | WATFIV | compilador | Lenguaje de programación | 
+wd-q7671308 | 1968 | I | TREE-META | compilador | Lenguaje de programación | 
+wd-q7671956 | 1968 | I | TTM | compilador | Lenguaje de programación | 
+wd-q797302 | 1969 | I | B | compilador | Lenguaje de programación | 
+wd-q7226597 | 1969 | I | Polymorphic Programming Language | compilador | Lenguaje de programación | 
+wd-q2205923 | 1969 | I | SETL | compilador | Lenguaje de programación | 
+wd-q2349274 | 1969 | I | Planner | compilador | Lenguaje de programación | 
+wd-q7672049 | 1969 | I | TUTOR | compilador | Lenguaje de programación | 
+wd-q275472 | 1970 | I | Forth | compilador | Lenguaje de programación | 
+wd-q2204794 | 1970 | I | SAIL | compilador | Lenguaje de programación | 
+wd-q2877155 | 1970 | I | BLISS | compilador | Lenguaje de programación | 
+wd-q1023623 | ~1970 | I | CHIP-8 | compilador | Lenguaje de programación | 
+wd-q37805571 | ~1970 | I | MATLAB | compilador | Lenguaje de programación | 
+wd-q4040754 | ~1970 | I | Hope | compilador | Functional programming language | 
+wd-q4652353 | 1970 | I | ALGOL 68C | compilador | Programming language | 
+wd-q4834657 | 1970 | I | BASIC-PLUS | compilador | Dialect of the BASIC Programming Language | 
+wd-q5205093 | 1970 | I | DIBOL | compilador | Lenguaje de programación | 
+wd-q21056537 | 1970 | I | ANSYS Parametric Design Language | compilador | Lenguaje de programación | 
+wd-q17148785 | ~1970 | I | Mouse | compilador | Programming language | 
+wd-q7475348 | ~1970 | I | ZOPL | compilador | Lenguaje de programación | 
+wd-q9161323 | ~1970 | I | Astek | compilador | Programming language | 
+wd-q7120003 | 1970 | I | POP-2 | compilador | Lenguaje de programación | 
+wd-q5227170 | ~1970 | I | Data General Business Basic | compilador | Specific programming language developed by Data General | 
+wd-q7119636 | ~1970 | I | PLEX | compilador | Lenguaje de programación | 
+wd-q4659444 | 1971 | I | A Sharp (Axiom) | compilador | Lenguaje de programación orientado a objetos y funcional | 
+wd-q4837581 | 1971 | I | Babbage | compilador | Lenguaje de programación | 
+wd-q6336852 | 1971 | I | KRL | compilador | Lenguaje de programación | 
+wd-q28938004 | 1971 | I | Sue | compilador | Lenguaje de programación | 
+wd-q5156377 | 1971 | I | Compiler Description Language | compilador | Lenguaje de programación | 
+wd-q6715155 | 1971 | I | MDL | compilador | Lenguaje de programación | 
+wd-q6778754 | 1971 | I | Mary | compilador | Lenguaje de programación | 
+wd-q7119550 | 1971 | I | PL-11 | compilador | Lenguaje de programación | 
+wd-q6716041 | 1971 | I | MIIS | compilador | Programming language | 
+wd-q7277848 | 1972 | I | RTL/2 | compilador | Lenguaje de programación | 
+wd-q2924087 | 1972 | I | Programming Language for Business | compilador | Lenguaje de programación | 
+wd-q1054365 | 1972 | I | INTERCAL | compilador | Lenguaje de programación | 
+wd-q4048691 | 1972 | I | SASL | compilador | Lenguaje de programación | 
+wd-q52185779 | 1972-01-01 | I | El-76 | compilador | Computer language | 
+wd-q2160963 | 1973 | I | PL/M | compilador | Lenguaje de programación | 
+wd-q1609529 | 1973 | I | Mizar | compilador | Lenguaje de programación | 
+wd-q860654 | 1973 | I | ML | compilador | Lenguaje de programación | 
+wd-q5010978 | 1973 | I | CGOL | compilador | Lenguaje de programación | 
+wd-q28126925 | 1973-12-26 | I | CS-4 | compilador | Lenguaje de programación | 
+wd-q7119554 | 1973 | I | PL/C | compilador | Lenguaje de programación | 
+wd-q114137083 | 1973-01-31 | I | MAGMA-Lisp | compilador | Extended Lisp to implement AI programming systems | 
+wd-q6458817 | 1973 | I | LIS | compilador | Lenguaje de programación | 
+wd-q1682561 | 1974 | I | MAI Basic Four | compilador | Lenguaje de programación | 
+wd-q1275046 | 1974 | I | ELAN | compilador | Lenguaje de programación | 
+wd-q3756259 | 1974 | I | GRASS | compilador | Lenguaje de programación | 
+wd-q17162806 | 1974 | I | PROSE | compilador | Lenguaje de programación | 
+wd-q7392398 | 1974 | I | SP/k | compilador | Lenguaje de programación | 
+wd-q6650398 | 1974 | I | Little Implementation Language | compilador | System programming language | 
+wd-q305876 | 1974 | I | Sed | compilador | Lenguaje de programación | 
+wd-q300897 | 1975 | I | bc | compilador | Utilidad UNIX que implementa un lenguaje aritmético de precisión arbitraria | 
+wd-q286196 | 1975 | I | Altair BASIC | compilador | Lenguaje de programación | 
+wd-q586622 | 1975 | I | Tiny BASIC | compilador | Lenguaje de programación | 
+wd-q775159 | 1975 | I | CLU | compilador | Lenguaje de programación | 
+wd-q1719128 | 1975 | I | PL/0 | compilador | Lenguaje de programación | 
+wd-q2428476 | 1975 | I | Modula | compilador | Lenguaje de programación | 
+wd-q1023991 | 1975 | I | COMAL | compilador | Lenguaje de programación | 
+wd-q1201810 | 1975 | I | Microsoft BASIC | compilador | Lenguaje de programación | 
+wd-q1057802 | 1975 | I | ABC | compilador | Lenguaje de programación | 
+wd-q4395116 | 1975 | I | Robic | compilador | Soviet programming language | 
+wd-q5159102 | 1975 | I | Concurrent Pascal | compilador | Programming language | 
+wd-q5986860 | 1975 | I | Id | compilador | Lenguaje de programación | 
+wd-q730272 | 1976 | I | Lisp Machine Lisp | compilador | Lenguaje de programación | 
+wd-q1042397 | 1976 | I | Mesa | compilador | Lenguaje de programación | 
+wd-q1283865 | 1976 | I | S | compilador | Lenguaje de programación | 
+wd-q3561750 | 1976 | I | Lucid | compilador | Lenguaje de programación | 
+wd-q646446 | 1976 | I | General Algebraic Modeling System | compilador | Lenguaje de programación | 
+wd-q3459179 | 1976 | I | SAM76 | compilador | Lenguaje de programación | 
+wd-q4115288 | 1976 | I | Ratfor | compilador | Lenguaje de programación | 
+wd-q7197427 | 1976 | I | Plus | compilador | Lenguaje de programación | 
+wd-q7475390 | 1976 | I | XPL0 | compilador | Lenguaje de programación | 
+wd-q7388824 | 1976 | I | SAS | compilador | Lenguaje de programación | 
+wd-q337272 | 1977 | I | Commodore BASIC | compilador | Lenguaje de programación | 
+wd-q292068 | 1977 | I | m4 | compilador | Lenguaje de programación | 
+wd-q588806 | 1977 | I | Integer BASIC | compilador | Lenguaje de programación | 
+wd-q621556 | 1977 | I | Applesoft BASIC | compilador | Floating-point BASIC interpreter | 
+wd-q7248484 | 1977 | I | Programming Computable Functions | compilador | Lenguaje de programación | 
+wd-q1665857 | 1977 | I | Interactive Data Language | compilador | Lenguaje de programación | 
+wd-q1474061 | 1977 | I | FP | compilador | Lenguaje de programación | 
+wd-q2043979 | 1977 | I | PEARL | compilador | Lenguaje de programación | 
+wd-q1156474 | 1977 | I | Icon | compilador | Lenguaje de programación | 
+wd-q4017069 | 1977 | I | WSFN | compilador | Lenguaje de programación | 
+wd-q5406088 | 1977 | I | Euclid | compilador | Lenguaje de programación | 
+wd-q28942559 | 1977 | I | Yellow | compilador | Lenguaje de programación | 
+wd-q39059565 | 1977 | I | Level I BASIC | compilador | Programming language | 
+wd-q213970 | 1977 | I | AWK | compilador | Lenguaje de programación | 
+wd-q176984 | 1978 | I | UCSD Pascal | compilador | Lenguaje de programación | 
+wd-q725401 | 1978 | I | VisiCalc | compilador | Lenguaje de programación | 
+wd-q777358 | 1978 | I | Modula-2 | compilador | Lenguaje de programación | 
+wd-q667290 | 1978 | I | HAL/S | compilador | Lenguaje de programación | 
+wd-q1064516 | 1978 | I | C Shell | compilador | Lenguaje de programación | 
+wd-q11715091 | 1978 | I | JaM | compilador | Interpreted graphic language | 
+wd-q5968955 | 1978 | I | IBM RPG III | compilador | Lenguaje de programación | 
+wd-q753604 | 1979 | I | Atari BASIC | compilador | BASIC interpreter | 
+wd-q685820 | 1979 | I | REXX | compilador | Lenguaje de programación | 
+wd-q2384396 | 1979 | I | TI BASIC | compilador | Lenguaje de programación | 
+wd-q844595 | 1979 | I | Bourne Shell | compilador | Lenguaje de programación | 
+wd-q4927494 | 1979 | I | BlooP and FlooP | compilador | Lenguaje de programación | 
+wd-q56284468 | 1979 | I | SLAM | compilador | Simulation language from 1979 | 
+wd-q7475278 | 1979 | I | Text Executive Programming Language | compilador | Lenguaje de programación | 
+wd-q262003 | ~1980 | I | Newsqueak | compilador | Lenguaje de programación | 
+wd-q642207 | 1980 | I | CHILL | compilador | Lenguaje de programación | 
+wd-q464622 | ~1980 | I | Lustre | compilador | Lenguaje de programación | 
+wd-q1023897 | 1980 | I | CMU Common Lisp | compilador | Lenguaje de programación | 
+wd-q6297370 | ~1980 | I | Joyce | compilador | Lenguaje de programación | 
+wd-q3575311 | 1980 | I | ZetaLisp | compilador | Lenguaje de programación | 
+wd-q486926 | ~1980 | I | Esterel | compilador | Synchronous programming language for the development of complex reactive systems | 
+wd-q4050536 | 1980 | I | T++ | compilador | Programming language | 
+wd-q3481158 | ~1980 | I | Fjölnir | compilador | Lenguaje de programación | 
+wd-q3622471 | ~1980 | I | Argus | compilador | Lenguaje de programación | 
+wd-q12179525 | 1980 | I | S/SL | compilador | Programming language | 
+wd-q7391044 | 1980 | I | SMALL | compilador | Lenguaje de programación | 
+wd-q7390335 | ~1980 | I | SIGNAL | compilador | Lenguaje de programación | 
+wd-q5159095 | 1980 | I | Concurrent Euclid | compilador | Lenguaje de programación | 
+wd-q5492884 | 1980 | I | Franz Lisp | compilador | Dialect of the Lisp programming language | 
+wd-q5370400 | ~1980 | I | Emerald | compilador | Lenguaje de programación | 
+wd-q174841 | 1981 | I | IBM Personal Computer BASIC | compilador | Lenguaje de programación | 
+wd-q204693 | 1981 | I | Karel el Robot | compilador | Lenguaje de programación | 
+wd-q375533 | 1981 | I | Kent Recursive Calculator | compilador | Lenguaje de programación | 
+wd-q429801 | 1981 | I | BBC BASIC | compilador | Lenguaje de programación | 
+wd-q1756018 | 1981 | I | Microsoft Macro Assembler | compilador | Lenguaje de programación | 
+wd-q7023815 | 1981 | I | Nial | compilador | Lenguaje de programación | 
+wd-q24641054 | 1981 | I | PROSA | compilador | Lenguaje de programación | 
+wd-q28942571 | 1981 | I | IBM Advanced BASIC | compilador | Lenguaje de programación | 
+wd-q139380 | 1982 | I | Maple | compilador | Computer algebra system | 
+wd-q490481 | 1982 | I | Turing | compilador | Lenguaje de programación | 
+wd-q661979 | 1982 | I | Atari Microsoft BASIC | compilador | Lenguaje de programación | 
+wd-q7236198 | 1982 | I | PowerHouse | compilador | Lenguaje de programación | 
+wd-q1427564 | 1982 | I | Flavors | compilador | Lenguaje de programación | 
+wd-q2391203 | 1982 | I | DataFlex | compilador | Software | 
+wd-q2575010 | 1982 | I | SQL*Plus | compilador | Interactive and batch query tool installed with Oracle Database installations | 
+wd-q16963315 | 1982 | I | Xerox Escape Sequence | compilador | Printer page description language | 
+wd-q7672623 | 1982 | I | T | compilador | Lenguaje de programación | 
+wd-q25345964 | 1982 | I | Janus | compilador | Lenguaje de programación | 
+wd-q77799695 | 1982 | I | Zedra | compilador | Programming language | 
+wd-q6647840 | 1982 | I | Lithe | compilador | Lenguaje de programación | 
+wd-q265039 | 1983 | I | MSX BASIC | compilador | Lenguaje de programación | 
+wd-q343587 | 1983 | I | Action! | compilador | Lenguaje de programación | 
+wd-q489525 | 1983 | I | True BASIC | compilador | Lenguaje de programación | 
+wd-q465747 | 1983 | I | BASIC A+ | compilador | Implementation of the BASIC programming language | 
+wd-q473201 | 1983-11-20 | I | Turbo Pascal | compilador | Lenguaje de programación | 
+wd-q7248516 | 1983 | I | Prograph | compilador | Lenguaje de programación | 
+wd-q2367280 | 1983 | I | Superbase database | compilador | Lenguaje de programación | 
+wd-q1049202 | 1983 | I | GW-BASIC | compilador | Lenguaje de programación | 
+wd-q838062 | 1983 | I | Occam | compilador | Lenguaje de programación | 
+wd-q597330 | 1983 | I | Standard ML | compilador | Lenguaje de programación | 
+wd-q2560076 | 1983-12-22 | I | Abbreviated Test Language for All Systems | compilador | Lenguaje de programación | 
+wd-q204222 | 1983 | I | Korn Shell | compilador | Lenguaje de programación | 
+wd-q7390483 | 1983 | I | SISAL | compilador | Lenguaje de programación | 
+wd-q20665106 | 1983-02 | I | Ada 83 | compilador | Lenguaje de programación | 
+wd-q121773774 | 1983 | I | Microsoft C | compilador | Microsoft’s programming language and compiler for C and C++ | 
+wd-q5127798 | 1983 | I | Clascal | compilador | Object-oriented programming language | 
+wd-q121462451 | 1983-06 | I | BASIC-I | compilador | Simple BASIC module for Sord M5 | 
+wd-q121461913 | 1983-04 | I | BASIC-G | compilador | Game creation module for Sord M5 | 
+wd-q380523 | 1983 | I | ABAP | compilador | Lenguaje de programación | 
+wd-q169478 | 1984 | I | MATLAB | compilador | Sistema de cómputo numérico | 
+wd-q188531 | 1984 | I | Objective-C | compilador | Lenguaje de programación orientado a objetos | 
+wd-q753868 | 1984 | I | Visual FoxPro | compilador | Lenguaje de programación | 
+wd-q1753474 | 1984 | I | Locomotive BASIC | compilador | Lenguaje de programación | 
+wd-q1942241 | 1984 | I | Modula-2+ | compilador | Lenguaje de programación | 
+wd-q2143563 | 1984 | I | Uniface | compilador | Lenguaje de programación | 
+wd-q849146 | 1984 | I | Common Lisp | compilador | Lenguaje de programación | 
+wd-q953642 | 1984 | I | GAUSS | compilador | Lenguaje de programación | 
+wd-q960361 | 1984 | I | RPL | compilador | Lenguaje de programación | 
+wd-q1131652 | 1984 | I | Rocq | compilador | Lenguaje de programación | 
+wd-q238349 | 1984 | I | 4th Dimension | compilador | Software | 
+wd-q3890214 | 1984 | I | CycL | compilador | Lenguaje de programación | 
+wd-q1700602 | 1984 | I | Open Programming Language | compilador | Lenguaje de programación | 
+wd-q11964041 | 1984 | I | Concurrent C | compilador | Lenguaje de programación | 
+wd-q19845290 | 1984 | I | HC-BASIC | compilador | Lenguaje de programación | 
+wd-q6506135 | 1984 | I | Lazy ML | compilador | Lenguaje de programación | 
+wd-q6709560 | 1984 | I | Lynx | compilador | Lenguaje de programación | 
+wd-q7105278 | 1984 | I | Orwell | compilador | Lenguaje de programación | 
+wd-q7120399 | 1984 | I | PROMAL | compilador | Lenguaje de programación | 
+wd-q121462477 | 1984-06 | I | BASIC-F | compilador | Mathematical module for Sord M5 | 
+wd-q7074992 | 1984 | I | ObjVlisp | compilador | Lenguaje de programación | 
+wd-q165372 | 1985 | I | CLIPS | compilador | Lenguaje de programación | 
+wd-q834358 | 1985 | I | Clipper | compilador | Lenguaje de programación | 
+wd-q780803 | 1985 | I | Miranda | compilador | Lenguaje de programación | 
+wd-q1461865 | 1985 | I | Linda | compilador | Lenguaje de programación | 
+wd-q1779923 | 1985 | I | Paradox | compilador | Sistema de gestión de bases de datos | 
+wd-q1056057 | 1985 | I | Quick BASIC | compilador | Lenguaje de programación | 
+wd-q1204300 | 1985 | I | Stata | compilador | Lenguaje de programación | 
+wd-q1334586 | 1985 | I | Emacs Lisp | compilador | Dialecto del lenguaje de programación Lisp | 
+wd-q1118153 | 1985 | I | Caml | compilador | Dialecto de la familia de los meta lenguajes de programación | 
+wd-q295250 | 1985 | I | AMPL | compilador | Lenguage de programación algebraica | 
+wd-q3359573 | 1985 | I | PARI/GP | compilador | Lenguaje de programación | 
+wd-q3627876 | 1985 | I | Atari ST BASIC | compilador | Software | 
+wd-q3831444 | 1985 | I | Lexico | compilador | Resaltada | 
+wd-q4081244 | 1985 | I | Vilnius BASIC | compilador | Lenguaje de programación | 
+wd-q5094657 | 1985 | I | Chez Scheme | compilador | R6RS Scheme compiler and run-time | 
+wd-q5011170 | 1985 | I | CHIP | compilador | Programming language | 
+wd-q25339766 | 1985 | I | STELLA | compilador | Lenguaje de programación | 
+wd-q137288634 | 1985 | I | NPR | compilador | Proprietary programming language | 
+wd-q633894 | 1986 | I | Object Pascal | compilador | Evolución del lenguaje de programación Pascal | 
+wd-q677161 | 1986 | I | GAP | compilador | Lenguaje de programación | 
+wd-q782397 | 1986-01 | I | Autolisp | compilador | Lenguaje de programación | 
+wd-q1485336 | 1986 | I | Gfa-BASIC | compilador | Lenguaje de programación | 
+wd-q2816938 | 1986 | I | IBM Informix-4GL | compilador | Lenguaje de programación | 
+wd-q3273110 | 1986 | I | MOLOG | compilador | Programming language | 
+wd-q1095608 | 1986 | I | Clarion | compilador | Lenguaje de programación | 
+wd-q1133580 | 1986 | I | Mathcad | compilador | Lenguaje de programación | 
+wd-q6451756 | 1986 | I | Kyma | compilador | Lenguaje de programación | 
+wd-q259347 | 1986 | I | Csound | compilador | Lenguaje de programación | 
+wd-q1172264 | 1986 | I | Datalog | compilador | Declarative logic programming language | 
+wd-q5169369 | 1986 | I | CorVision | compilador | Lenguaje de programación | 
+wd-q5414185 | 1986 | I | EusLisp Robot Programming Language | compilador | Lisp-based programming system | 
+wd-q5675045 | 1986 | I | Hartmann pipeline | compilador | Lenguaje de programación | 
+wd-q6024222 | 1986 | I | gawk | compilador | Lenguaje de programación | 
+wd-q7074171 | 1986 | I | Oaklisp | compilador | Lenguaje de programación | 
+wd-q377986 | 1987 | I | Clean | compilador | Lenguaje de programación | 
+wd-q296959 | 1987 | I | ARexx | compilador | Implementation of the REXX language for Commodore Amiga computers | 
+wd-q1864529 | 1987 | I | Self | compilador | Lenguaje de programación | 
+wd-q3334275 | 1987 | I | NCL | compilador | Programming language | 
+wd-q1323362 | 1987 | I | Oberon | compilador | Lenguaje de programación | 
+wd-q1306585 | 1987 | I | Turbo BASIC | compilador | Lenguaje de programación | 
+wd-q4117140 | 1987 | I | Rapira | compilador | Lenguaje de programación | 
+wd-q2665141 | 1987 | I | SWI-Prolog | compilador | Lenguaje de programación | 
+wd-q58329 | 1987 | I | HyperTalk | compilador | Lenguaje de programación | 
+wd-q836102 | 1987 | I | SCUMM | compilador | Script y motor de videojuego | 
+wd-q223679 | 1988 | I | GNU Octave | compilador | Lenguaje de programación | 
+wd-q277710 | 1988 | I | A+ | compilador | Lenguaje de programación | 
+wd-q81294 | 1988-06-23 | I | Mathematica | compilador | Programa de software computacional | 
+wd-q238106 | 1988 | I | 4DOS | compilador | Lenguaje de programación | 
+wd-q288844 | 1988 | I | ACUCOBOL | compilador | Lenguaje de programación | 
+wd-q2437099 | 1988 | I | Object REXX | compilador | Lenguaje de programación | 
+wd-q3100720 | 1988 | I | GeneXus | compilador | Herramienta de desarrollo de software | 
+wd-q1169476 | 1988 | I | STOS BASIC | compilador | Lenguaje de programación | 
+wd-q5288 | 1988 | I | Tcl | compilador | Lenguaje de script | 
+wd-q15241057 | 1988 | I | Wolfram | compilador | Lenguaje de programación | 
+wd-q3493345 | 1988 | I | SPARK | compilador | Lenguaje de programación | 
+wd-q4050562 | 1988 | I | TADS | compilador | Lenguaje de programación | 
+wd-q60790863 | 1988 | I | BNR Prolog | compilador | Constraint logic programming language | 
+wd-q7390284 | 1988 | I | SICStus Prolog | compilador | Prolog implementation | 
+wd-q7475904 | 1988 | I | UNITY | compilador | Lenguaje de programación | 
+wd-q28942577 | 1988 | I | RPG/400 | compilador | Lenguaje de programación | 
+wd-q6964898 | 1988 | I | Napier88 | compilador | Lenguaje de programación | 
+wd-q7191049 | 1988 | I | PicoLisp | compilador | Lenguaje de programación | 
+wd-q169412 | 1989 | I | Zebra | compilador | Lenguaje de programación | 
+wd-q369244 | 1989 | I | SolidThinking Embed | compilador | Lenguaje de programación | 
+wd-q664867 | 1989 | I | Lingo | compilador | Lenguaje de programación | 
+wd-q1648571 | 1989 | I | PowerBASIC | compilador | Lenguaje de programación | 
+wd-q1798284 | 1989 | I | LPC | compilador | Lenguaje de programación | 
+wd-q1928222 | 1989 | I | Modula-3 | compilador | Lenguaje de programación | 
+wd-q2593394 | 1989 | I | WordBASIC | compilador | Lenguaje de programación | 
+wd-q1050629 | 1989 | I | Rc shell | compilador | Lenguaje de programación | 
+wd-q15276568 | 1989 | I | flow chart language | compilador | Lenguaje de programación | 
+wd-q7452449 | 1989 | I | SequenceL | compilador | Lenguaje de programación | 
+wd-q4651947 | 1989 | I | AIMMS | compilador | Lenguaje de programación | 
+wd-q5426589 | 1989 | I | FL | compilador | Lenguaje de programación | 
+wd-q16875113 | 1989 | I | ObjVProlog | compilador | Lenguaje de programación | 
+wd-q3943413 | 1989 | I | SAM BASIC | compilador | Lenguaje de programación | 
+wd-q7621223 | 1989 | I | Strand | compilador | Symbolic language for parallel computing | 
+wd-q10318621 | 1989 | I | Oak | compilador | Programming language | 
+wd-q20828869 | 1989 | I | RBASIC | compilador | Lenguaje de programación | 
+wd-q9026871 | 1989 | I | Magik | compilador | Lenguaje de programación | 
+wd-q28942582 | 1989 | I | Turbo Pascal OOP | compilador | Lenguaje de programación | 
+wd-q295232 | 1990 | I | AMOS | compilador | Lenguaje de programación | 
+wd-q602012 | 1990 | I | Sather | compilador | Lenguaje de programación | 
+wd-q1549370 | 1990 | I | Aldor | compilador | Lenguaje de programación | 
+wd-q2597563 | 1990 | I | XProfan | compilador | Lenguaje de programación | 
+wd-q972868 | 1990 | I | Accent | compilador | Lenguaje de programación | 
+wd-q1194352 | 1990-05 | I | Turbo C++ | compilador | Lenguaje de programación | 
+wd-q1103475 | ~1990 | I | Cluster | compilador | Programming language | 
+wd-q383994 | 1990 | I | J | compilador | Lenguaje de programación | 
+wd-q1104016 | ~1990 | I | coarray Fortran | compilador | Lenguaje de programación | 
+wd-q4650692 | 1990 | I | ACL2 | compilador | Lenguaje de programación | 
+wd-q4834591 | 1990 | I | BANCStar programming language | compilador | Lenguaje de programación | 
+wd-q5016377 | 1990 | I | Cadence SKILL | compilador | Lenguaje de programación | 
+wd-q6155940 | 1990 | I | Janus | compilador | Programming language | 
+wd-q7389181 | 1990 | I | SCM | compilador | Implementation of the Scheme programming language | 
+wd-q5405195 | 1990 | I | EuLisp | compilador | Lenguaje de programación | 
+wd-q7075040 | 1990 | I | Object Oberon | compilador | Lenguaje de programación | 
+wd-q6717087 | 1990 | I | MOO | compilador | Lenguaje de programación | 
+wd-q5397186 | ~1990 | I | Escher | compilador | Lenguaje de programación | 
+wd-q141642778 | 1990 | I | XProfan | compilador | BASIC-like programming language for Windows, originally released as Profan in 1990 by Roland G. Hülsmann. | 
+wd-q2378 | 1991 | I | Visual Basic | compilador | Lenguaje de programación dirigido por eventos y objetos | 
+wd-q381247 | 1991 | I | QBASIC | compilador | Lenguaje de programación | 
+wd-q827233 | 1991 | I | NewLISP | compilador | Lenguaje de programación | 
+wd-q2507721 | 1991 | I | FoxPro 2 | compilador | Lenguaje de programación | 
+wd-q3251260 | 1991 | I | Oberon-2 | compilador | Lenguaje de programación | 
+wd-q1208217 | 1991 | I | Oz | compilador | Lenguaje de programación | 
+wd-q5164373 | 1991 | I | Constraint Handling Rules | compilador | Lenguaje de programación | 
+wd-q7102251 | 1991 | I | Oriel | compilador | Lenguaje de programación | 
+wd-q4692057 | 1991 | I | AgentSheets | compilador | Lenguaje de programación | 
+wd-q48987595 | 1991 | I | Darwin | compilador | Programming language | 
+wd-q5327483 | 1991 | I | Ease | compilador | Lenguaje de programación | 
+wd-q5514022 | 1991 | I | GNU E | compilador | Lenguaje de programación | 
+wd-q1477376 | 1991 | I | KiXtart | compilador | Lenguaje de programación | 
+wd-q41574 | 1992 | I | PL/SQL | compilador | Lenguaje de programación | 
+wd-q830842 | 1992 | I | BETA | compilador | Lenguaje de programación | 
+wd-q1823021 | 1992 | I | Liberty BASIC | compilador | Lenguaje de programación | 
+wd-q2007031 | 1992 | I | TTCN | compilador | Programming language used for testing of communication protocols and web services | 
+wd-q2957843 | 1992 | I | Charity | compilador | Lenguaje de programación | 
+wd-q3294091 | 1992 | I | Gödel | compilador | Lenguaje de programación | 
+wd-q1268744 | 1992 | I | Dylan | compilador | Lenguaje de programación | 
+wd-q4751143 | 1992-01-16 | I | Analytica | compilador | Lenguaje de programación | 
+wd-q3408297 | 1992 | I | ProvideX | compilador | Lenguaje de programación | 
+wd-q3564719 | 1992 | I | WLanguage | compilador | Lenguaje de programación | 
+wd-q5322693 | 1992 | I | ECLiPSe | compilador | Constraint logic programming system | 
+wd-q7427136 | 1992 | I | Cecil | compilador | Lenguaje de programación | 
+wd-q7450966 | 1992 | I | SenseTalk | compilador | Lenguaje de programación | 
+wd-q10352265 | 1992-07 | I | Powerscript | compilador | Programming language | 
+wd-q5555121 | 1992 | I | Gforth | compilador | Free implementation of the Forth programming language | 
+wd-q244627 | 1993 | I | Brainfuck | compilador | Lenguaje de programación | 
+wd-q207316 | 1993 | I | Lua | compilador | Lenguaje de programación interpretado | 
+wd-q285756 | 1993 | I | Incr Tcl | compilador | Lenguaje de programación | 
+wd-q471181 | 1993 | I | Amiga E | compilador | Lenguaje de programación | 
+wd-q814269 | 1993 | I | Befunge | compilador | Lenguaje de programación | 
+wd-q539268 | 1993 | I | Inform | compilador | Lenguaje de programación | 
+wd-q667566 | 1993 | I | Visual Basic for Applications | compilador | Lenguaje de programación | 
+wd-q1577753 | 1993 | I | NewtonScript | compilador | Lenguaje de programación | 
+wd-q1486208 | 1993 | I | GNU Guile | compilador | Intérprete de Scheme | 
+wd-q1886145 | 1993 | I | Piet | compilador | Lenguaje de programación | 
+wd-q3332038 | 1993 | I | ZPL | compilador | Lenguaje de programación | 
+wd-q3091025 | 1993 | I | High Performance Fortran | compilador | Lenguaje de programación | 
+wd-q1374139 | 1993 | I | EUPHORIA | compilador | Lenguaje de programación | 
+wd-q4042031 | 1993 | I | K | compilador | Lenguaje de programación | 
+wd-q7475431 | 1993 | I | SuperPascal | compilador | Lenguaje de programación | 
+wd-q11038887 | 1993 | I | Baltazar | compilador | Lenguaje de programación | 
+wd-q17092771 | 1993 | I | Itk | compilador | Lenguaje de programación | 
+wd-q21051492 | 1993 | I | FileMaker Script | compilador | Lenguaje de programación | 
+wd-q6953575 | 1993 | I | NESL | compilador | Lenguaje de programación | 
+wd-q7075164 | 1993 | I | Obliq | compilador | Lenguaje de programación | 
+wd-q129137 | 1993 | I | AppleScript | compilador | Lenguaje de programación | 
+wd-q2293248 | 1993 | I | FALSE | compilador | Lenguaje de programación | 
+wd-q7275797 | 1994 | I | RAPID | compilador | Lenguaje de programación | 
+wd-q1572341 | 1994 | I | Pike | compilador | Lenguaje de programación | 
+wd-q1653355 | 1994 | I | ICon-L | compilador | Lenguaje de programación | 
+wd-q2569373 | 1994 | I | Cilk | compilador | Lenguaje de programación | 
+wd-q1265836 | 1994 | I | MetaPost | compilador | Lenguaje de programación | 
+wd-q6351981 | 1994 | I | Kaleidoscope | compilador | Constraint programming language embedding constraints into an imperative object-oriented language | 
+wd-q7388480 | 1994 | I | SAC programming language | compilador | Lenguaje de programación | 
+wd-q4039486 | 1994 | I | Global Arrays | compilador | Lenguaje de programación | 
+wd-q4047892 | 1994 | I | RSL | compilador | Lenguaje de programación | 
+wd-q20665104 | 1994-12-21 | I | Ada 95 | compilador | Lenguaje de programación | 
+wd-q7418253 | 1994 | I | Scientific Vector Language | compilador | Lenguaje de programación | 
+wd-q9555609 | 1994 | I | AdvPL | compilador | Lenguaje de programación | 
+wd-q5125133 | 1994 | I | Claire | compilador | Lenguaje de programación | 
+wd-q7072910 | 1994 | I | ORCA/Modula-2 | compilador | Lenguaje de programación | 
+wd-q5236137 | 1994 | I | Robot Battle | compilador | Lenguaje de programación | 
+wd-q300841 | 1995 | I | mIRC scripting language | compilador | Lenguaje de programación | 
+wd-q206040 | 1995-04-08 | I | Mercury | compilador | Lenguaje de programación | 
+wd-q544927 | 1995 | I | Limbo | compilador | Lenguaje de programación | 
+wd-q7277404 | 1995 | I | ROOP | compilador | Lenguaje de programación | 
+wd-q1775182 | 1995 | I | Leda | compilador | Lenguaje de programación | 
+wd-q2259392 | 1995 | I | Jess | compilador | Lenguaje de programación | 
+wd-q3218363 | 1995 | I | Lasso | compilador | Lenguaje de programación | 
+wd-q1254148 | 1995 | I | Racket | compilador | Lenguaje de programación | 
+wd-q1335388 | 1995 | I | Alice | compilador | Lenguaje de programación | 
+wd-q947171 | 1995 | I | ROOT | compilador | Lenguaje de programación | 
+wd-q2368856 | 1995 | I | Curry | compilador | Lenguaje de programación | 
+wd-q4037189 | 1995 | I | Delphi | compilador | Programming language (dialect of Object Pascal, used in Embarcadero Delphi) | 
+wd-q4363942 | 1995 | I | Pythagoras | compilador | Programming language | 
+wd-q7824141 | 1995 | I | ToonTalk | compilador | Lenguaje de programación | 
+wd-q7506340 | 1995 | I | Simple | compilador | Lenguaje de programación | 
+wd-q344266 | 1996 | I | Active Server Pages | compilador | Lenguaje de programación | 
+wd-q46441 | 1996-12-17 | I | hojas de estilo en cascada | compilador | Lenguaje declarativo para dar estilos a páginas web | 
+wd-q553514 | 1996 | I | JScript | compilador | Lenguaje de programación | 
+wd-q762464 | 1996 | I | Squeak | compilador | Lenguaje de programación | 
+wd-q1571077 | 1996 | I | Netwide Assembler | compilador | Lenguaje de programación | 
+wd-q2671999 | 1996 | I | DRAKON | compilador | Lenguaje de programación | 
+wd-q2904782 | 1996 | I | Cool | compilador | Lenguaje de programación | 
+wd-q3174329 | 1996 | I | Yorick | compilador | Lenguaje de programación | 
+wd-q1044290 | 1996 | I | Etoys | compilador | Lenguaje de programación | 
+wd-q973097 | 1996 | I | Microsoft Visual J++ | compilador | Lenguaje de programación | 
+wd-q1401466 | 1996 | I | Pure data | compilador | Lenguaje de programación | 
+wd-q2299598 | 1996 | I | SuperCollider | compilador | Lenguaje de programación | 
+wd-q6294583 | 1996 | I | Joule | compilador | Lenguaje de programación | 
+wd-q4046690 | 1996 | I | Perl Data Language | compilador | Lenguaje de programación | 
+wd-q13743 | 1996 | I | VBScript | compilador | Lenguaje interpretado por el Windows Scripting Host de Microsoft | 
+wd-q212587 | 1996 | I | Ocaml | compilador | Lenguaje de programación | 
+wd-q3475961 | 1996 | I | Scol | compilador | Lenguaje de programación | 
+wd-q3786912 | 1996 | I | Hot Soup Processor | compilador | Lenguaje de programación | 
+wd-q4048876 | 1996 | I | SQL/PSM | compilador | Lenguaje de programación | 
+wd-q5086385 | 1996 | I | Charm | compilador | Lenguaje de programación | 
+wd-q2351180 | 1996-01 | I | GNU Prolog | compilador | General-purpose implementation of the Prolog language | 
+wd-q10350148 | 1996 | I | Pizza | compilador | Lenguaje de programación | 
+wd-q14378091 | 1996 | I | Xojo | compilador | Entorno de desarrollo y lenguaje de programación | 
+wd-q65065977 | 1996 | I | 1C: Enterprise script | compilador | Programming language | 
+wd-q6107617 | 1996 | I | JADE | compilador | Lenguaje de programación | 
+wd-q6998311 | 1996 | I | NetREXX | compilador | Lenguaje de programación | 
+wd-q2122062 | 1996 | I | QuakeC | compilador | Lenguaje de programación | 
+wd-q3026464 | 1996 | I | MIVA Script | compilador | Lenguaje de programación | 
+wd-q344108 | 1997 | I | Active Oberon | compilador | Lenguaje de programación | 
+wd-q385325 | 1997 | I | Modelica | compilador | Lenguaje de programación | 
+wd-q1753410 | 1997 | I | XBase++ | compilador | Lenguaje de programación | 
+wd-q2658244 | 1997 | I | E | compilador | Lenguaje de programación | 
+wd-q1121719 | 1997 | I | Component Pascal | compilador | Lenguaje de programación | 
+wd-q1359171 | 1997 | I | REBOL | compilador | Lenguaje de programación | 
+wd-q4733507 | 1997 | I | Alma-0 | compilador | Lenguaje de programación | 
+wd-q3516674 | 1997 | I | Tea | compilador | Lenguaje de programación | 
+wd-q3902685 | 1997 | I | Pico | compilador | Lenguaje de programación | 
+wd-q3501043 | 1997 | I | Parser | compilador | Lenguaje de programación | 
+wd-q3651101 | 1997 | I | Maxscript | compilador | Scripting language for Autodesk 3ds Max's three-dimensional modeling package | 
+wd-q4047113 | 1997 | I | Pnuts | compilador | Lenguaje de programación | 
+wd-q4928808 | 1997 | I | Blue | compilador | Lenguaje de programación | 
+wd-q5016025 | 1997 | I | Caché ObjectScript | compilador | Lenguaje de programación | 
+wd-q25100572 | 1997 | I | XLNT | compilador | Scripting language | 
+wd-q5974027 | 1997 | I | ISLISP | compilador | Lenguaje de programación | 
+wd-q6045242 | 1997 | I | Interactive C | compilador | Lenguaje de programación | 
+wd-q6458803 | 1997 | I | LISA | compilador | Lenguaje de programación | 
+wd-q6825695 | 1997 | I | MexScript | compilador | Lenguaje de programación | 
+wd-q6898824 | 1997 | I | Mondrian | compilador | Lenguaje de programación | 
+wd-q234657 | 1998 | I | ActionScript | compilador | Lenguaje de programación | 
+wd-q722867 | 1998-02-09 | I | Kawa | compilador | Lenguaje de programación | 
+wd-q517956 | 1998 | I | Malbolge | compilador | Lenguaje de programación esotérico | 
+wd-q764898 | 1998 | I | TinyScheme | compilador | Lightweight Scheme dialect with a focus on memory footprint and running as an embedded scripting interface. | 
+wd-q798688 | 1998 | I | DIV Games Studio | compilador | Programming language | 
+wd-q7248259 | 1998 | I | Profile Scripting Language | compilador | Lenguaje de programación | 
+wd-q2118858 | 1998 | I | PureBasic | compilador | Lenguaje de programación | 
+wd-q3304832 | 1998-02 | I | Maya Embedded Language | compilador | Lenguaje de programación | 
+wd-q2535515 | 1998 | I | Vvvv | compilador | Lenguaje de programación | 
+wd-q3258085 | 1998 | I | Logtalk | compilador | Lenguaje de programación | 
+wd-q924660 | 1998-04-30 | I | WMLScript | compilador | Lenguaje de programación | 
+wd-q1144631 | 1998 | I | Curl | compilador | Lenguaje de programación | 
+wd-q1191442 | 1998 | I | UnrealScript | compilador | Lenguaje de programación | 
+wd-q2115 | 1998 | I | Extensible Markup Language | compilador | Lenguaje de marcas desarrollado por el W3C para el almacenamiento de datos | 
+wd-q4049912 | 1998 | I | Spice | compilador | Programming language | 
+wd-q2044345 | 1998-10-30 | I | PL/PgSQL | compilador | Lenguaje de programación | 
+wd-q5593683 | 1998 | I | Grammatical Framework | compilador | Programming language | 
+wd-q16340 | 1999 | I | XPath | compilador | Lenguaje que permite construir expresiones que recorren y procesan un documento XML | 
+wd-q32110 | 1999 | I | Extensible Stylesheet Language Transformations | compilador | Estándar de la organización W3C que presenta una forma de transformar documentos XML | 
+wd-q670180 | 1999-06-28 | I | Unlambda | compilador | Lenguaje de programación | 
+wd-q648124 | 1999 | I | Gambas | compilador | Entorno de desarrollo integrado | 
+wd-q672307 | 1999 | I | NetLogo | compilador | Lenguaje de programación | 
+wd-q726218 | 1999 | I | XML User Interface Language | compilador | Aplicación de XML a la descripción de la interfaz de usuario en el navegador Mozilla | 
+wd-q812964 | 1999 | I | BeanShell | compilador | Lenguaje de programación | 
+wd-q7388255 | 1999 | I | S2 | compilador | Lenguaje de programación | 
+wd-q1807379 | 1999 | I | Game Maker Language | compilador | Lenguaje de programación | 
+wd-q1929075 | 1999 | I | Pawn | compilador | Programming language | 
+wd-q2095090 | 1999 | I | Unified Parallel C | compilador | Lenguaje de programación | 
+wd-q2904843 | 1999 | I | Bistro | compilador | Lenguaje de programación | 
+wd-q2544816 | 1999 | I | Compilador Harbour | compilador | Lenguaje de programación | 
+wd-q18415077 | 1999 | I | Pliant | compilador | Lenguaje de programación | 
+wd-q60971197 | 1999 | I | fasm | compilador | Lenguaje de programación | 
+wd-q7670997 | 1999 | I | TOM | compilador | Lenguaje de programación | 
+wd-q28955120 | 1999-04-23 | I | TLA+ | compilador | Lenguaje de programación | 
+wd-q5264253 | 1999 | I | Design By Numbers | compilador | Lenguaje de programación | 
+wd-q6980172 | 1999 | I | Nato.0+55+3d | compilador | Lenguaje de programación | 
+wd-q784845 | 1999-01 | I | AutoIt | compilador | Software | 
+wd-q283456 | 2000-07-20 | I | CHICKEN | compilador | Scheme-based programming language implementation | 
+wd-q143419 | 2000-10 | I | Blitz BASIC | compilador | Lenguaje de programación | 
+wd-q219959 | 2000 | I | Zonnon | compilador | Lenguaje de programación | 
+wd-q263544 | 2000 | I | Common Intermediate Language | compilador | Lenguaje de programación | 
+wd-q278791 | 2000 | I | DarkBASIC | compilador | BASIC dialect | 
+wd-q1859276 | 2000 | I | XL | compilador | Lenguaje de programación | 
+wd-q3068804 | 2000 | I | Ferite | compilador | Lenguaje de programación | 
+wd-q1136926 | 2000-06-16 | I | Alice | compilador | Programming language | 
+wd-q16616746 | 2000 | I | Pascal Script | compilador | Scripting language based on Object Pascal | 
+wd-q385970 | 2000-07-19 | I | Apache Ant | compilador | Utilidad para la creación automatizada de programas informáticos ejecutables a partir de textos fuente | 
+wd-q5012660 | 2000-01 | I | CLACL | compilador | Lenguaje de programación | 
+wd-q4052151 | 2000-05-05 | I | URQ | compilador | Programming language | 
+wd-q3503881 | 2000 | I | Suneido | compilador | Lenguaje de programación | 
+wd-q3526013 | 2000 | I | Thue | compilador | Esoteric programming language | 
+wd-q4053333 | 2000 | I | XOTcl | compilador | Lenguaje de programación | 
+wd-q7475378 | 2000 | I | Yoix | compilador | Lenguaje de programación | 
+wd-q6268991 | 2000 | I | Join Java | compilador | Lenguaje de programación | 
+wd-q5322691 | 2000 | I | ECL | compilador | Lenguaje de programación | 
+wd-q5940583 | 2000 | I | Hume | compilador | Lenguaje de programación | 
+wd-q368880 | 2001 | I | XL | compilador | XML programming language | 
+wd-q319268 | 2001-12-08 | I | D | compilador | Lenguaje de programación de propósito general | 
+wd-q735604 | 2001 | I | AspectJ | compilador | Lenguaje de programación | 
+wd-q7262807 | 2001 | I | PyUnit | compilador | Lenguaje de programación | 
+wd-q2293187 | 2001 | I | XHarbour | compilador | Lenguaje de programación | 
+wd-q3068282 | 2001-07-11 | I | LiveCode | compilador | Lenguaje de programación | 
+wd-q1265107 | 2001 | I | Lenguaje de programación Joy | compilador | Lenguaje de programación | 
+wd-q1053535 | 2001 | I | Processing | compilador | Lenguaje de programación | 
+wd-q50077 | 2001 | I | Visual Basic .NET | compilador | Lenguaje de programación orientado a objetos que se puede considerar una evolución de Visual Basic implementada sobre el framework .NET | 
+wd-q5065901 | 2001-10-01 | I | Ch | compilador | Lenguaje de programación | 
+wd-q4050034 | 2001 | I | StarLogo | compilador | Lenguaje de programación | 
+wd-q4049196 | 2001-10-12 | I | Scriptol | compilador | Object-oriented programming language that allows users to declare an XML document as a class | 
+wd-q4677478 | 2001 | I | ActiveVFP | compilador | Lenguaje de programación | 
+wd-q11274357 | 2001 | I | Nadeshiko | compilador | Programming language | 
+wd-q7424115 | 2001 | I | Tom | compilador | Lenguaje de programación | 
+wd-q28942597 | 2001 | I | RPG IV | compilador | Lenguaje de programación | 
+wd-q28942599 | 2001 | I | GDScript | compilador | Lenguaje de programación | 
+wd-q6304189 | 2001-11 | I | Judoscript | compilador | Lenguaje de programación | 
+wd-q5519874 | 2001 | I | Juego Orientada Asamblea Lisp | compilador | Lenguaje de programación | 
+wd-q7028507 | 2001 | I | Nickle | compilador | Lenguaje de programación | 
+wd-q1649380 | 2001 | I | JASS | compilador | Scripting language provided with an event-driven API | 
+wd-q5008636 | 2001 | I | CAL Actor Language | compilador | Lenguaje de programación | 
+wd-q359122 | 2002 | I | chef | compilador | Esoteric programming language | 
+wd-q79598 | 2002 | I | Cyclone | compilador | Lenguaje de programación | 
+wd-q584620 | 2002-06-18 | I | NWScript | compilador | Lenguaje de programación | 
+wd-q756175 | 2002 | I | Io | compilador | Lenguaje de programación | 
+wd-q1571870 | 2002-11 | I | Hollywood | compilador | Lenguaje de programación | 
+wd-q2364913 | 2002 | I | Managed Extensions for C++ | compilador | Now-deprecated set of language extensions for C++ | 
+wd-q2357042 | 2002-07-01 | I | Strongtalk | compilador | Lenguaje de programación | 
+wd-q1160312 | 2002 | I | J Sharp | compilador | Lenguaje de programación | 
+wd-q1387402 | 2002 | I | SystemVerilog | compilador | Lenguaje de programación | 
+wd-q1398550 | 2002 | I | FAUST | compilador | Lenguaje de programación | 
+wd-q4047211 | 2002 | I | Polyphonic C# | compilador | Lenguaje de programación | 
+wd-q239406 | 2002-10-16 | I | Standard ML of New Jersey | compilador | Lenguaje de programación | 
+wd-q50378369 | 2002 | I | GNU epsilon | compilador | Purely-functional, strongly-typed, omega-order programming language | 
+wd-q850484 | 2002 | I | ChucK | compilador | Lenguaje de programación | 
+wd-q10876607 | 2002 | I | ChinesePython | compilador | Programming language | 
+wd-q7095747 | 2002 | I | GnuCOBOL | compilador | Compilador de COBOL | 
+wd-q5587589 | 2002 | I | Gosu | compilador | Lenguaje de programación | 
+wd-q378222 | 2003-04-01 | I | Whitespace | compilador | Lenguaje de programación | 
+wd-q275131 | 2003 | I | Scratch | compilador | Lenguaje de programación visual por bloques | 
+wd-q580448 | 2003 | I | Falcon | compilador | Lenguaje de programación | 
+wd-q537288 | 2003 | I | Wiring | compilador | Lenguaje de programación | 
+wd-q7265638 | 2003 | I | Q | compilador | Proprietary array programming language from Kx Systems, with "atoms", "lists", and "functions" | 
+wd-q1540659 | 2003 | I | GrGen | compilador | Lenguaje de programación | 
+wd-q2005972 | 2003 | I | JAL | compilador | Lenguaje de programación | 
+wd-q2084386 | 2003 | I | Urbi | compilador | Lenguaje de programación | 
+wd-q2626413 | 2003 | I | Nemerle | compilador | Lenguaje de programación | 
+wd-q3242457 | 2003 | I | Lisaac | compilador | Lenguaje de programación | 
+wd-q1391724 | 2003 | I | Lenguaje Factor | compilador | Lenguaje de programación | 
+wd-q892948 | 2003 | I | Boo | compilador | Lenguaje de programación | 
+wd-q970424 | 2003 | I | Sawzall | compilador | Lenguaje de programación | 
+wd-q994269 | 2003 | I | P Sharp | compilador | Lenguaje de programación | 
+wd-q4043398 | 2003 | I | MC# | compilador | Concurrent programming language based on C# | 
+wd-q504453 | 2003 | I | Groovy | compilador | Lenguaje de programación | 
+wd-q131136950 | 2003 | I | Nix | compilador | Domain-specific language for building and managing packages | 
+wd-q3459625 | 2003 | I | Simul | compilador | Lenguaje de programación | 
+wd-q4044417 | 2003 | I | Mobile BASIC | compilador | Proprietary dialect of the BASIC programming language that can be used to program Java-enabled mobile phones | 
+wd-q4930559 | 2003 | I | Bluespec, Inc. | compilador | Company behind Bluespec HDL | 
+wd-q787631 | 2003-04 | I | WS-BPEL | compilador | Language for specifying actions within business processes with web services | 
+wd-q1200182 | 2003-09-06 | I | Squirrel | compilador | Lenguaje de programación | 
+wd-q6007984 | 2003 | I | Impulse C | compilador | Lenguaje de programación | 
+wd-q2366 | 2003 | I | AngelScript | compilador | Lenguaje de programación | 
+wd-q195929 | 2004 | I | FreeBASIC | compilador | Lenguaje de programación | 
+wd-q779317 | 2004 | I | Asymptote | compilador | Aplicación informática | 
+wd-q779819 | 2004 | I | GLSL | compilador | Lenguaje de programación | 
+wd-q460584 | 2004-01-20 | I | Scala | compilador | Lenguaje de programación | 
+wd-q1717800 | 2004 | I | Spec# | compilador | Lenguaje de programación | 
+wd-q1852616 | 2004 | I | X10 | compilador | Lenguaje de programación | 
+wd-q3061422 | 2004 | I | EventScripts | compilador | Lenguaje de programación | 
+wd-q1049708 | 2004 | I | A Sharp | compilador | Lenguaje de programación Ada | 
+wd-q5382927 | 2004 | I | Epigram | compilador | Lenguaje de programación | 
+wd-q22095795 | 2004 | I | EC | compilador | Lenguaje de programación | 
+wd-q7100142 | 2004 | I | Orc | compilador | Lenguaje de programación | 
+wd-q6652643 | 2004 | I | Little b | compilador | Lenguaje de programación | 
+wd-q4037648 | 2004 | I | DuAL | compilador | Programming language | 
+wd-q3415803 | 2004-12-12 | I | RUR-PLE | compilador | Lenguaje de programación | 
+wd-q7475887 | 2004 | I | Subtext | compilador | Lenguaje de programación | 
+wd-q1196014 | 2004-07-24 | I | Ren'Py | compilador | Motor con licencia MIT para la creación de novelas visuales | 
+wd-q11088328 | 2004 | I | Easy Programming Language | compilador | Chinese programming language | 
+wd-q7907577 | 2004 | I | VSXu | compilador | Lenguaje de programación | 
+wd-q6208245 | 2004 | I | Joe-E | compilador | Lenguaje de programación | 
+wd-q1196084 | 2004-03 | I | MXML | compilador | Lenguaje de programación | 
+wd-q1396106 | 2004 | I | Sleep | compilador | Lenguaje de programación | 
+wd-q99522573 | 2004 | I | Emoticon | compilador | Esoteric programming language using emoticons | 
+wd-q285886 | 2005 | I | Haxe | compilador | Lenguaje de programación | 
+wd-q648619 | 2005 | I | F# | compilador | Lenguaje de programación | 
+wd-q2699404 | 2005 | I | famton | compilador | Lenguaje de programación | 
+wd-q3241663 | 2005-10-22 | I | Linotte | compilador | Lenguaje de programación | 
+wd-q910482 | 2005 | I | Oxygene | compilador | Lenguaje de programación | 
+wd-q943176 | 2005 | I | Sing# | compilador | Lenguaje de programación | 
+wd-q1186348 | 2005 | I | Seed7 | compilador | Lenguaje de programación | 
+wd-q6007730 | 2005 | I | Impromptu | compilador | Lenguaje de programación | 
+wd-q3337877 | 2005 | I | Neko | compilador | Lenguaje de programación | 
+wd-q3508980 | 2005 | I | Simple Yet Powerful Scripting Language | compilador | Lenguaje de programación | 
+wd-q3782995 | 2005 | I | Handel-C | compilador | Lenguaje de programación | 
+wd-q11765028 | 2005 | I | Lenguaje MetaQuotes | compilador | Lenguaje de programación | 
+wd-q7665653 | 2005 | I | XC | compilador | Lenguaje de programación | 
+wd-q7876482 | 2005 | I | Ubercode | compilador | Lenguaje de programación | 
+wd-q135249058 | 2005 | I | ZScript | compilador | Programming language | 
+wd-q5477411 | 2005 | I | FpgaC | compilador | Lenguaje de programación | 
+wd-q7119633 | 2005 | I | PLEXIL | compilador | Lenguaje de programación | 
+wd-q575650 | 2006-07-23 | I | Rust | compilador | Lenguaje de programación | 
+wd-q621618 | 2006 | I | ATS | compilador | Lenguaje de programación | 
+wd-q608565 | 2006 | I | Cobra | compilador | Lenguaje de programación | 
+wd-q1439015 | 2006 | I | Fortress | compilador | Lenguaje de programación | 
+wd-q1785511 | 2006 | I | Not eXactly C | compilador | Lenguaje de programación | 
+wd-q1572865 | 2006-11-28 | I | Sass | compilador | Lenguaje de hojas de estilo | 
+wd-q2941568 | 2006 | I | Cat | compilador | Lenguaje de programación | 
+wd-q3140351 | 2006 | I | Hop | compilador | Lenguaje de programación | 
+wd-q840410 | 2006-11-14 | I | PowerShell | compilador | Interfaz de línea de comandos de Microsoft | 
+wd-q3354460 | 2006 | I | OptimJ | compilador | Lenguaje de programación | 
+wd-q4047012 | 2006 | I | Pixilang | compilador | Lenguaje de programación | 
+wd-q4741415 | 2006 | I | AmbientTalk | compilador | Lenguaje de programación | 
+wd-q16321601 | 2006 | I | /// | compilador | Programming language | 
+wd-q109307476 | 2006-12-29 | I | Treetop | compilador | Ruby parsing expression grammar language | 
+wd-q28938017 | 2006 | I | Links | compilador | Lenguaje de programación | 
+wd-q7019813 | 2006 | I | Newspeak | compilador | Lenguaje de programación | 
+wd-q7075672 | 2006 | I | Occam-π | compilador | Lenguaje de programación | 
+wd-q1138939 | 2006 | I | Vala | compilador | Lenguaje de programación | 
+wd-q6864985 | 2006-06 | I | MiniD | compilador | Lenguaje de programación | 
+wd-q20479 | 2007 | I | Agda | compilador | Lenguaje de programación | 
+wd-q51798 | 2007 | I | Clojure | compilador | Lenguaje de programación | 
+wd-q513238 | 2007 | I | LOLCODE | compilador | Lenguaje de programación | 
+wd-q1865057 | 2007 | I | Lite-C | compilador | Lenguaje de programación | 
+wd-q975594 | 2007-07-28 | I | Cython | compilador | Lenguaje de programación | 
+wd-q15408477 | 2007 | I | Idris | compilador | Lenguaje de programación | 
+wd-q6410762 | 2007 | I | Kinetic Rule Language | compilador | Lenguaje de programación | 
+wd-q7247810 | 2007 | I | Production Rule Representation | compilador | OMG standard for production rules used in production systems | 
+wd-q850661 | 2007 | I | XQuery | compilador | Lenguaje de programación | 
+wd-q4042096 | 2007 | I | Katahdin | compilador | Programming language | 
+wd-q4046509 | 2007 | I | PascalABC.NET | compilador | Lenguaje de programación | 
+wd-q4817198 | 2007 | I | Atom | compilador | Lenguaje de programación | 
+wd-q7067717 | 2007 | I | Nu | compilador | Lenguaje de programación | 
+wd-q10921015 | 2007 | I | ZhPy | compilador | Lenguaje de programación | 
+wd-q37822576 | 2007-03-09 | I | Ada 2005 | compilador | Lenguage de programación | 
+wd-q5597529 | 2007 | I | Grasshopper 3D | compilador | Lenguaje de programación | 
+wd-q17326337 | 2007 | I | GolfScript | compilador | Lenguaje de programación | 
+wd-q109315314 | 2007 | I | Apex | compilador | Lenguaje de programación desarrollado por Salesforce | 
+wd-q4545417 | 2007 | I | .QL | compilador | Lenguaje de programación | 
+wd-q258778 | 2008-06 | I | XAML | compilador | Lenguaje de programación | 
+wd-q369096 | 2008 | I | Pharo | compilador | Lenguaje de programación | 
+wd-q609804 | 2008 | I | JavaFX Script | compilador | Lenguaje de programación | 
+wd-q767018 | 2008-10-23 | I | Microsoft Small Basic | compilador | Lenguaje de programación | 
+wd-q7261054 | 2008 | I | Pure | compilador | Lenguaje de programación | 
+wd-q1443431 | 2008 | I | Objective-J | compilador | Lenguaje de programación | 
+wd-q1537488 | 2008 | I | M | compilador | Lenguaje de programación | 
+wd-q2438046 | 2008 | I | Arc | compilador | Lenguaje de programación | 
+wd-q3312016 | 2008 | I | Micro Lua DS | compilador | Lenguaje de programación | 
+wd-q3154072 | 2008-11-06 | I | Ioke | compilador | Lenguaje de programación | 
+wd-q1106293 | 2008 | I | Genie | compilador | Lenguaje de programación | 
+wd-q7118490 | 2008 | I | PCASTL | compilador | Lenguaje de programación | 
+wd-q17097207 | 2008 | I | LFE | compilador | Lenguaje de programación | 
+wd-q4943501 | 2008 | I | Boomerang | compilador | Lenguaje de programación | 
+wd-q3406362 | 2008 | I | Processing.js | compilador | Lenguaje de programación | 
+wd-q3858763 | 2008 | I | Mirah | compilador | Lenguaje de programación | 
+wd-q20080327 | 2008 | I | Nim | compilador | Lenguaje de programación | 
+wd-q18965699 | 2008-12 | I | Cilk++ | compilador | Parallel programming language | 
+wd-q54871 | 2008-01-15 | I | SPARQL | compilador | Lenguaje estandarizado para la consulta de grafos RDF | 
+wd-q16958879 | 2008 | I | Umple | compilador | Lenguaje de programación | 
+wd-q6147158 | 2008 | I | Tink | compilador | Lenguaje de programación | 
+wd-q11240120 | 2008 | I | Pxem | compilador | Esoteric programming language | 
+wd-q1547213 | 2009 | I | OpenGL ES Shading Language | compilador | Lenguaje de programación | 
+wd-q2502073 | 2009 | I | Noop | compilador | Lenguaje de programación | 
+wd-q1106819 | 2009-12-13 | I | CoffeeScript | compilador | Lenguaje de programación | 
+wd-q961543 | 2009 | I | Lenguaje QML | compilador | QML es un lenguaje basado en Javascript. Es usado para crear IU en móviles y forma parte de QT Quick. | 
+wd-q16632358 | 2009 | I | Caméléon | compilador | Lenguaje de programación | 
+wd-q3496255 | 2009 | I | Kodu Game Lab | compilador | Educational programming language | 
+wd-q1788197 | 2009-03-04 | I | Nyquist | compilador | Lenguaje de programación | 
+wd-q86358817 | 2009-05-02 | I | MiniZinc | compilador | Constraint modeling language | 
+wd-q4036051 | 2009 | I | Chapel | compilador | Lenguaje de programación | 
+wd-q2613697 | 2009-08-23 | I | Julia | compilador | Lenguaje de programación homoicónico | 
+wd-q3561128 | 2009 | I | Visual T# | compilador | Lenguaje de programación | 
+wd-q3787780 | 2009 | I | Hybris | compilador | Lenguaje de programación | 
+wd-q5013335 | 2009 | I | COLA | compilador | Lenguaje de programación | 
+wd-q4830701 | 2009 | I | Axum | compilador | Lenguaje de programación | 
+wd-q7133637 | 2009 | I | ParaSail | compilador | Lenguaje de programación | 
+wd-q135290356 | 2009 | I | VScript | compilador | Programming language | 
+wd-q48989398 | 2009 | I | Dafny | compilador | Programming language | 
+wd-q89101295 | 2009 | I | Vintage BASIC | compilador | BASIC programming language | 
+wd-q5423621 | 2009 | I | F-Script | compilador | Lenguaje de programación | 
+wd-q5607337 | 2009 | I | Gremlin | compilador | Lenguaje de programación | 
+wd-q5583799 | 2009-08 | I | Google Apps Script | compilador | Lenguaje de programación pensado para aplicaciones de servidor ligeras | 
+wd-q535220 | 2010 | I | Grace | compilador | Lenguaje de programación | 
+wd-q1895587 | 2010 | I | Alef | compilador | Lenguaje de programación | 
+wd-q25461692 | 2010 | I | SuperNova | compilador | Programming language | 
+wd-q3374941 | 2010 | I | Cilk Plus | compilador | Lenguaje de programación | 
+wd-q23653623 | 2010-06 | I | Whiley | compilador | Lenguaje de programación | 
+wd-q6043516 | 2010 | I | Intel Parallel Building Blocks | compilador | Lenguaje de programación | 
+wd-q6426496 | 2010 | I | Kojo | compilador | Lenguaje de programación | 
+wd-q7095834 | 2010 | I | OpenMx | compilador | Lenguaje de programación | 
+wd-q93482 | 2011 | I | Ceylon | compilador | Lenguaje de programación orientado a objetos, desarrollado por Red Hat | 
+wd-q1691738 | 2011 | I | Xtend | compilador | Lenguaje de programación | 
+wd-q3217187 | 2011 | I | Red | compilador | Lenguaje de programación | 
+wd-q1002996 | 2011 | I | Snap! | compilador | Lenguaje de programación | 
+wd-q1040272 | 2011 | I | Monkey X | compilador | Lenguaje de programación | 
+wd-q3816639 | 2011-07-22 | I | Kotlin | compilador | Lenguaje de programación de propósito general | 
+wd-q406009 | 2011-10-10 | I | Dart | compilador | Lenguaje de programación | 
+wd-q5362035 | 2011-01-09 | I | Elixir | compilador | Lenguaje de programación | 
+wd-q3353033 | 2011 | I | Opa | compilador | Lenguaje de programación | 
+wd-q15833022 | 2011 | I | Luna | compilador | Lenguaje de programación | 
+wd-q16963446 | 2011 | I | LiveScript | compilador | Lenguaje de programación | 
+wd-q7494104 | 2011 | I | Shen | compilador | Lenguaje de programación | 
+wd-q7629737 | 2011 | I | Stylus | compilador | Lenguaje de programación | 
+wd-q14914644 | 2011-07-21 | I | TouchDevelop | compilador | Lenguaje de programación | 
+wd-q7607505 | 2011-05-31 | I | Stencyl | compilador | Lenguaje de programación | 
+wd-q65122282 | 2011-10-08 | I | JS++ | compilador | Web programming language | 
+wd-q28136610 | 2011 | I | EarSketch | compilador | Lenguaje de programación | 
+wd-q5427382 | 2011-10 | I | FXML | compilador | Lenguaje de programación | 
+wd-q7265978 | 2012 | I | Qalb | compilador | Lenguaje de programación | 
+wd-q2008191 | 2012 | I | OTX | compilador | Lenguaje de programación | 
+wd-q138779924 | 2012-03-17 | I | Virgil | compilador | Fast and lightweight systems programming language | 
+wd-q115959735 | 2012-08-21 | I | jq | compilador | Programming language for JSON | 
+wd-q5366250 | 2012 | I | Elm | compilador | Lenguaje de programación | 
+wd-q17020459 | 2012 | I | Halide | compilador | Lenguaje de programación | 
+wd-q18202981 | 2012 | I | Blockly | compilador | Lenguaje de programación | 
+wd-q11226532 | 2012 | I | JSX | compilador | Statically-typed, object-oriented programming language developed by DeNA | 
+wd-q22681958 | 2012 | I | Golo | compilador | Lenguaje de programación | 
+wd-q20665174 | 2012-12 | I | Ada 2012 | compilador | Lenguaje de programación | 
+wd-q30599811 | 2012-07-30 | I | Bogus | compilador | Ruby API library | 
+wd-q108126686 | 2012 | I | Imba | compilador | Programming language | 
+wd-q28346709 | 2012 | I | PLASMA | compilador | Programming language and bytecode format for 6502 processors | 
+wd-q30599213 | 2012 | I | P | compilador | Programming language | 
+wd-q28960864 | 2012-07 | I | Discipulus | compilador | Lenguaje de programación | 
+wd-q28452212 | 2013 | I | Cuneiform | compilador | Lenguaje de programación | 
+wd-q65082796 | 2013 | I | PureScript | compilador | Strongly typed language that compiles to JavaScript | 
+wd-q114898694 | 2013-03-21 | I | SPARQL 1.1 | compilador | Set of specifications that provide languages and protocols to query and manipulate RDF graph content on the Web or in an RDF store | 
+wd-q17143156 | 2013 | I | P* | compilador | Lenguaje de programación | 
+wd-q18029891 | 2013 | I | Wyvern | compilador | Lenguaje de programación | 
+wd-q22661291 | 2013 | I | Hy | compilador | Lenguaje de programación | 
+wd-q12606786 | 2013 | I | Entry | compilador | Programming language | 
+wd-q25215425 | 2013 | I | P4 | compilador | Lenguaje de programación | 
+wd-q57016392 | 2013 | I | Snap4Arduino | compilador | Snap4Arduino is a modification of the Snap! visual programming language that lets you interact with Arduino boards | 
+wd-q6509476 | 2013 | I | Lean | compilador | Demostrador de teoremas | 
+wd-q56291707 | 2014-07-10 | I | Common Workflow Language | compilador | Open standards project | 
+wd-q28448452 | 2014 | I | PQL | compilador | Lenguaje de programación | 
+wd-q25345930 | 2014 | I | Citrine | compilador | Lenguaje de programación | 
+wd-q18711761 | 2014-12 | I | Ur | compilador | Lenguaje de programación | 
+wd-q15971618 | 2014 | I | Hack | compilador | Lenguaje de programación | 
+wd-q18207148 | 2014 | I | Flowgorithm | compilador | Lenguaje de programación | 
+wd-q21921428 | 2014 | I | Crystal | compilador | Lenguaje de programación | 
+wd-q24909565 | 2014 | I | Solidity | compilador | Lenguaje de programación | 
+wd-q105029395 | 2014-09-28 | I | Microalg | compilador | Programming language | 
+wd-q25384242 | 2014 | I | RCML | compilador | Programming language | 
+wd-q29018770 | 2014 | I | VIPLE | compilador | Programming language environment | 
+wd-q51159967 | 2014 | I | Futhark | compilador | Programming language | 
+wd-q64683329 | 2014 | I | Pyret | compilador | Education-focused programming language | 
+wd-q2052676 | 2015-12-25 | I | Raku | compilador | Lenguaje de programación | 
+wd-q21072640 | 2015-01-29 | I | Lucee | compilador | Lenguaje de programación | 
+wd-q116885321 | 2015 | I | ReScript | compilador | Programming language that compiles to JavaScript | 
+wd-q20155677 | 2015 | I | WebAssembly | compilador | Estándar web | 
+wd-q21055605 | 2015 | I | Pixie | compilador | Lenguaje de programación | 
+wd-q75578288 | 2015-04-16 | I | wollok | compilador | Lenguaje de programación educativo | 
+wd-q51885456 | 2015 | I | Zig | compilador | Lenguaje de programación | 
+wd-q25462748 | 2016 | I | Ring | compilador | Dynamically typed, general-purpose programming language | 
+wd-q66370905 | 2016-06-13 | I | Gleam | compilador | Functional, concurrent programming language | 
+wd-q55642732 | 2016 | I | XOD | compilador | Programming language | 
+wd-q16863097 | 2016-11-26 | I | Svelte | compilador | JavaScript framework | 
+wd-q104901822 | 2016 | I | Flix | compilador | Programming language | 
+wd-q64840933 | 2016-07 | I | Odin | compilador | Programming language | 
+wd-q63565848 | 2016-03 | I | Reason | compilador | Syntax extension and toolchain for OCaml | 
+wd-q102344338 | 2017 | I | AQASM | compilador | Lenguaje de programación | 
+wd-q76184475 | 2017 | I | Guix Workflow Language | compilador | Workflow management extension for Guix | 
+wd-q45322975 | 2017-12-11 | I | Q# | compilador | Programming language | 
+wd-q111974596 | 2017 | I | Publicodes | compilador | Declarative language for modeling complex business domains | 
+wd-q51160183 | 2017 | I | Ballerina | compilador | Programming language | 
+wd-q85802202 | 2017 | I | Source | compilador | Family of JavaScript sub-languages | 
+wd-q94279981 | 2018-01-04 | I | Dragon | compilador | Dynamic programming language | 
+wd-q115175876 | 2018 | I | SurgeScript | compilador | Free game engine | 
+wd-q124321922 | 2018-03-04 | I | LIPS | compilador | Scheme implementation in JavaScript | 
+wd-q61632937 | 2018-02 | I | V | compilador | General-purpose programming language inspired by Go, Kotlin, Oberon, Python, Rust, and Swift | 
+wd-q109379986 | 2018-07-21 | I | Rockstar | compilador | Esoteric progamming language | 
+wd-q103695637 | 2019-05-10 | I | Nushell | compilador | Shell with a focus on operating on structured data in the command line | 
+wd-q104870483 | 2019 | I | Project Verona | compilador | Experimental programming language | 
+wd-q108770579 | 2019 | I | wenyan‑lang | compilador | Esoteric programming language based on Classic Chinese | 
+wd-q132680722 | 2019 | I | Move | compilador | A statically typed programming language for creating smart contracts. | 
+wd-q63243349 | 2019 | I | Bosque | compilador | Programming language | 
+wd-q101629075 | 2020 | I | Silq | compilador | Quantum programming language | 
+wd-q113157814 | 2020-04-27 | I | Carbon | compilador | Lenguaje de programación | 
+wd-q124804711 | 2020 | I | BQN | compilador | Array-oriented programming language | 
+wd-q132291162 | 2020-05-27 | I | Hyperscript | compilador | Event-driven scripting language for front end web development, inspired by HyperTalk | 
+wd-q141410220 | 2021 | I | KamilaLisp | compilador | An experimental programming language that incorporates features from both Lisp and APL | 
+wd-q142341309 | 2022 | I | FatScript | compilador | Interpreted programming language for console applications | 
+wd-q116868764 | 2022 | I | Mavka | compilador | Programming language | 
+wd-q135911106 | 2022-01-04 | I | Delégua | compilador | Portuguese-based programming language | 
+wd-q115942237 | 2023 | I | Verse | compilador | Programming language | 
+wd-q118152673 | 2023 | I | Mojo | compilador | Lenguaje de programación | 
+wd-q124418541 | 2024-02-01 | I | Pkl | compilador | Programming language for producing configuration | 
+wd-q132262426 | 2025-01-25 | I | Varphi Language | compilador | Programming language that enables efficient development of Turing programs. | 
+wd-q138860059 | 2025 | I | Fremio | compilador | Personalized online photobox web application | 
+wd-q141486149 | 2025 | I | Mewar Programming Language | compilador | Beginner-focused programming language | 
+wd-q142140188 | 2025 | I | SlowLang | compilador | Esoteric programming language that enforces a typing-speed limit | 
+wd-q142336438 | 2025-07-19 | I | Clean Language | compilador | Lenguaje de programación diseñado para humanos e IA, compilado a WebAssembly | 
+wd-q140197852 | 2026 | I | DJPROCODE | compilador | Compiled multi-paradigm programming language | 
+wd-q140643910 | 2026 | I | Kiste | compilador | German-language programming language | 
+wd-q141713684 | 2026 | I | Hale | compilador | General-purpose programming language | 

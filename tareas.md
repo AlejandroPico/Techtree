@@ -4,9 +4,8 @@ Pizarra de trabajo. Las fases terminadas se eliminan de aquí y quedan en [CHANG
 
 ## Fases pendientes
 
-Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.599 (×6,4); F1 (densificación por épocas) terminada. Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
+Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.599 avances revisados (×6,4) y 12.866 importados de Wikidata sin revisar (total ×21); F1 y F1b terminadas. Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
 
-- **F1b · Capa importada de Wikidata (opcional, pendiente de decisión).** Sondeo del 15-11-2026: 3.097 elementos con descubridor/inventor y fecha (sin cuerpos celestes), 8.079 exoplanetas fechados y unos 38.000 objetos de la clase «herramienta» con fecha de creación. Entrarían sin requisitos y marcados «sin revisar».
 - **F2 · Fichas completas.** Imagen por avance (Wikimedia Commons, con licencia y autor), referencias por avance, rango de incertidumbre de las fechas, lugar, e invenciones independientes en varias regiones (hoy cada avance tiene una sola fecha).
 - **F3 · Enciclopedia.** Artículos largos por avance, con diagramas interactivos y animaciones; páginas de ámbito, de periodo y de persona; lectura en voz alta ya disponible.
 - **F4 · Escala (segunda parte).** Hecha la carga progresiva de textos. Falta: Datos en teselas por tiempo y ámbito con carga progresiva, índice de búsqueda precompilado y disposición calculada en la compilación. Importación asistida desde Wikidata, marcada como «sin revisar» hasta su verificación.
@@ -16,6 +15,7 @@ Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1
 
 ## Comprobaciones pendientes
 
+- Capa de Wikidata: revisar por lotes (traducir descripciones en inglés, asignar ámbito propio y requisitos reales) y pasar a revisados los avances que lo merezcan.
 - Vistas alternativas: probarlas en móvil y con `?stress=` (están pensadas para el corpus real; con millones de elementos la radial dibuja en 2D y puede ir lenta).
 - Ampliar los resúmenes demasiado breves (unos 730 de menos de 24 caracteres).
 

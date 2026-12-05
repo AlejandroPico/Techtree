@@ -1,0 +1,810 @@
+{
+ "wd-q1429789": {
+  "nombre": "Nokia 7650",
+  "resumen": "Nokia 7650"
+ },
+ "wd-q844842": {
+  "nombre": "Nokia 3230",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q223895": {
+  "nombre": "Nokia N95",
+  "resumen": "2007 smartphone model"
+ },
+ "wd-q3849": {
+  "nombre": "Sony Ericsson M600",
+  "resumen": "Teléfono móvil smartphone"
+ },
+ "wd-q11238243": {
+  "nombre": "P702i",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q2714518": {
+  "nombre": "Neo1973",
+  "resumen": "Smartphone running Openmoko software"
+ },
+ "wd-q3494758": {
+  "nombre": "Nokia N95 8GB",
+  "resumen": "2007 smartphone model"
+ },
+ "wd-q621427": {
+  "nombre": "iPhone",
+  "resumen": "1ª generación del teléfono inteligente de gama alta desarrollado por Apple Inc."
+ },
+ "wd-q11195362": {
+  "nombre": "D705i smartphone",
+  "resumen": "Mitsubishi Japanese smartphone"
+ },
+ "wd-q2472968": {
+  "nombre": "Neo FreeRunner",
+  "resumen": "2008 smartphone model"
+ },
+ "wd-q2020127": {
+  "nombre": "BlackBerry Storm",
+  "resumen": "Discontinued touchscreen smartphone"
+ },
+ "wd-q842330": {
+  "nombre": "Nokia 5800 XpressMusic",
+  "resumen": "2008 smartphone by Nokia"
+ },
+ "wd-q11238082": {
+  "nombre": "P-01A",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q1822495": {
+  "nombre": "HTC Snap",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q300859": {
+  "nombre": "iPhone 3GS",
+  "resumen": "Teléfono inteligente de gama alta desarrollado por (Apple Inc)"
+ },
+ "wd-q11247919": {
+  "nombre": "T001",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q16240914": {
+  "nombre": "BlackBerry Storm 2",
+  "resumen": "Touchscreen smartphone"
+ },
+ "wd-q11238120": {
+  "nombre": "P-07A",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11247923": {
+  "nombre": "T002",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11238128": {
+  "nombre": "P-09A",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198658": {
+  "nombre": "F-05B",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q2905283": {
+  "nombre": "BlackBerry Torch 9800",
+  "resumen": "Smartphone by Research in Motion"
+ },
+ "wd-q699268": {
+  "nombre": "HTC Desire Z",
+  "resumen": "Smartphone model"
+ },
+ "wd-q727286": {
+  "nombre": "Nokia N8",
+  "resumen": "2010 smartphone model manufactured by Nokia"
+ },
+ "wd-q263558": {
+  "nombre": "HTC HD Mini",
+  "resumen": "Smartphone"
+ },
+ "wd-q11228695": {
+  "nombre": "L-01B smartphone",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11238102": {
+  "nombre": "P-03C",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11247834": {
+  "nombre": "T-01C",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198650": {
+  "nombre": "F-03D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198659": {
+  "nombre": "F-05C smartphone",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q2699495": {
+  "nombre": "Nokia 701",
+  "resumen": "2011 smartphone model"
+ },
+ "wd-q762020": {
+  "nombre": "Sony Ericsson Xperia Play",
+  "resumen": "Teléfono inteligente de gama alta"
+ },
+ "wd-q1139503": {
+  "nombre": "Nokia Lumia 710",
+  "resumen": "Mid-range Windows Mobile smartphone designed and built by Nokia"
+ },
+ "wd-q869349": {
+  "nombre": "Xiaomi Mi 1",
+  "resumen": "Smartphone model"
+ },
+ "wd-q49046": {
+  "nombre": "Galaxy Nexus",
+  "resumen": "Modelo de teléfono inteligente desarrollado por Google y Samsung"
+ },
+ "wd-q154851": {
+  "nombre": "Samsung Galaxy S II",
+  "resumen": "Modelo de teléfono inteligente"
+ },
+ "wd-q11238123": {
+  "nombre": "P-07C",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198697": {
+  "nombre": "F-12C",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11234151": {
+  "nombre": "N-01D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11228719": {
+  "nombre": "L-10C",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11238088": {
+  "nombre": "P-01D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q12476484": {
+  "nombre": "BlackBerry Torch 9810",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q12476485": {
+  "nombre": "BlackBerry Torch 9850/9860",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q11238095": {
+  "nombre": "P-02D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198681": {
+  "nombre": "F-09D smartphone",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198668": {
+  "nombre": "F-07D smartphone",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198674": {
+  "nombre": "F-08D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198651": {
+  "nombre": "F-03E",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198656": {
+  "nombre": "F-04E smartphone",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q2355401": {
+  "nombre": "Xiaomi Mi 2",
+  "resumen": "2012 Android smartphone"
+ },
+ "wd-q2844656": {
+  "nombre": "Nokia Lumia 510",
+  "resumen": "Windows smartphone"
+ },
+ "wd-q490473": {
+  "nombre": "Samsung Galaxy S III Mini",
+  "resumen": "Modelo de smartphone de Samsung"
+ },
+ "wd-q261079": {
+  "nombre": "Sony Xperia U",
+  "resumen": "Smartphone model"
+ },
+ "wd-q280885": {
+  "nombre": "Nokia Lumia 900",
+  "resumen": "Smartphone by Nokia, typically running Windows Phone 7"
+ },
+ "wd-q696371": {
+  "nombre": "HTC One X",
+  "resumen": "Android smartphone designed and manufactured by HTC"
+ },
+ "wd-q280681": {
+  "nombre": "Nokia Lumia 810",
+  "resumen": "Smartphone"
+ },
+ "wd-q250825": {
+  "nombre": "Samsung Galaxy Note II",
+  "resumen": "Tabletófono Android"
+ },
+ "wd-q11234168": {
+  "nombre": "N-03E",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11199191": {
+  "nombre": "FJL21",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11228998": {
+  "nombre": "LGL21",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11234181": {
+  "nombre": "N-05D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11234176": {
+  "nombre": "N-04D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11234202": {
+  "nombre": "N-08D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11234196": {
+  "nombre": "N-07D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198690": {
+  "nombre": "F-10D",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11228698": {
+  "nombre": "L-01E",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11253963": {
+  "nombre": "WX06K",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q11198646": {
+  "nombre": "F-02E smartphone",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q3925176": {
+  "nombre": "Nokia Lumia 505",
+  "resumen": "Smartphone model"
+ },
+ "wd-q3922240": {
+  "nombre": "BlackBerry Z10",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q5389828": {
+  "nombre": "Samsung Galaxy Grand",
+  "resumen": "2013 Android smartphone"
+ },
+ "wd-q5812783": {
+  "nombre": "Samsung Galaxy S4",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q15956482": {
+  "nombre": "Xiaomi Mi 2S",
+  "resumen": "Android smartphone model"
+ },
+ "wd-q15263467": {
+  "nombre": "Samsung Galaxy Grand 2",
+  "resumen": "2014 Android smartphone"
+ },
+ "wd-q21041244": {
+  "nombre": "Fairphone 1",
+  "resumen": "Teléfono móvil ético de Fairphone"
+ },
+ "wd-q13416758": {
+  "nombre": "Samsung Galaxy S4 Mini",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q15915756": {
+  "nombre": "Xiaomi Mi 3",
+  "resumen": "2013 Android smartphone model"
+ },
+ "wd-q11234177": {
+  "nombre": "N-04E",
+  "resumen": "Japanese smartphone"
+ },
+ "wd-q13775482": {
+  "nombre": "Nokia Lumia 1020",
+  "resumen": "Teléfono inteligente de Nokia"
+ },
+ "wd-q55707711": {
+  "nombre": "Redmi",
+  "resumen": "Smartphone model"
+ },
+ "wd-q137112610": {
+  "nombre": "BlackBerry Porsche Design P'9983",
+  "resumen": "Smartphone by BlackBerry"
+ },
+ "wd-q18822831": {
+  "nombre": "Redmi 1S",
+  "resumen": "Smartphone model"
+ },
+ "wd-q15637095": {
+  "nombre": "Samsung Galaxy J",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q17651342": {
+  "nombre": "Xiaomi Redmi Note",
+  "resumen": "Modelo de smartphone"
+ },
+ "wd-q15299648": {
+  "nombre": "Nokia X",
+  "resumen": "Android smartphone model"
+ },
+ "wd-q18117310": {
+  "nombre": "Pyongyang Touch",
+  "resumen": "North Korean smartphone"
+ },
+ "wd-q25405499": {
+  "nombre": "Elephone P800",
+  "resumen": "Smart phone"
+ },
+ "wd-q21000819": {
+  "nombre": "Fairphone 2",
+  "resumen": "Teléfono inteligente modular, fácilmente reparable y amigable con el ambiente."
+ },
+ "wd-q19405892": {
+  "nombre": "Microsoft Lumia 435",
+  "resumen": "Windows mobile smartphone designed and built by Microsoft Mobile"
+ },
+ "wd-q20714642": {
+  "nombre": "Bq Aquaris E4.5",
+  "resumen": "Modelo de teléfono inteligente"
+ },
+ "wd-q21041375": {
+  "nombre": "Xiaomi Mi 4c",
+  "resumen": "Xiaomi smartphone"
+ },
+ "wd-q20680193": {
+  "nombre": "Redmi 2",
+  "resumen": "Smartphone model"
+ },
+ "wd-q19953693": {
+  "nombre": "Microsoft Lumia 430",
+  "resumen": "Mobile phone developed by Microsoft Mobile, introduced in March 2015"
+ },
+ "wd-q21572981": {
+  "nombre": "Elephone P8000",
+  "resumen": "Smart phone"
+ },
+ "wd-q21279769": {
+  "nombre": "OnePlus X",
+  "resumen": "Chinese smartphone"
+ },
+ "wd-q21013354": {
+  "nombre": "BlackBerry Priv",
+  "resumen": "Fantástico"
+ },
+ "wd-q19406379": {
+  "nombre": "Microsoft Lumia 640",
+  "resumen": "Windows Phone smartphone"
+ },
+ "wd-q21031158": {
+  "nombre": "Nexus 5X",
+  "resumen": "Android smartphone model"
+ },
+ "wd-q22908209": {
+  "nombre": "Redmi Note Prime",
+  "resumen": "Smartphone"
+ },
+ "wd-q64549854": {
+  "nombre": "Redmi 2A",
+  "resumen": "Smartphone model"
+ },
+ "wd-q22341441": {
+  "nombre": "Xiaomi Redmi Note 3",
+  "resumen": "Smartphone model"
+ },
+ "wd-q23309966": {
+  "nombre": "iPhone SE8 generación",
+  "resumen": "Teléfono inteligente de gama alta desarrollado por Apple Inc."
+ },
+ "wd-q27504636": {
+  "nombre": "Xiaomi Redmi Note 4",
+  "resumen": "Smartphone model"
+ },
+ "wd-q26831164": {
+  "nombre": "iPhone 7",
+  "resumen": "Teléfono inteligente de gama alta desarrollado por Apple Inc."
+ },
+ "wd-q26833946": {
+  "nombre": "IPhone 7 Plus",
+  "resumen": "Teléfono inteligente de gama alta desarrollado por Apple Inc."
+ },
+ "wd-q56401617": {
+  "nombre": "Redmi 4A",
+  "resumen": "Smartphone model"
+ },
+ "wd-q64550550": {
+  "nombre": "Redmi 4 Prime",
+  "resumen": "Smartphone model"
+ },
+ "wd-q45319445": {
+  "nombre": "Samsung Galaxy C5 2017",
+  "resumen": "Android-based smartphone produced, released and marketed by Samsung Electronics"
+ },
+ "wd-q22909843": {
+  "nombre": "Redmi 3",
+  "resumen": "Modelo de smartphone"
+ },
+ "wd-q56401769": {
+  "nombre": "Honor 7 Lite",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q28864618": {
+  "nombre": "Samsung Galaxy S8",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q28187447": {
+  "nombre": "Lenovo Z2 Plus",
+  "resumen": "A smartphone made by lenovo"
+ },
+ "wd-q39060647": {
+  "nombre": "Xiaomi Mi A1",
+  "resumen": "Smartphone"
+ },
+ "wd-q55393594": {
+  "nombre": "Samsung Galaxy Xcover 4",
+  "resumen": "Android smartphone produced by Samsung Electronics"
+ },
+ "wd-q47007022": {
+  "nombre": "Redmi Note 5A",
+  "resumen": "Smartphone model"
+ },
+ "wd-q64550623": {
+  "nombre": "Redmi Y1",
+  "resumen": "Smartphone model"
+ },
+ "wd-q42266831": {
+  "nombre": "Nokia 7",
+  "resumen": "2017 smartphone model"
+ },
+ "wd-q48911273": {
+  "nombre": "Redmi 5A",
+  "resumen": "2017 Redmi smartphone"
+ },
+ "wd-q30326193": {
+  "nombre": "Huawei Honor 8 Pro",
+  "resumen": "Smartphone model manufactured by Huawei"
+ },
+ "wd-q64550302": {
+  "nombre": "Redmi Note 4X",
+  "resumen": "Smartphone model"
+ },
+ "wd-q31174212": {
+  "nombre": "Redmi 4X",
+  "resumen": "Smartphone model"
+ },
+ "wd-q64550522": {
+  "nombre": "Redmi 4",
+  "resumen": "Smartphone model"
+ },
+ "wd-q137612124": {
+  "nombre": "Samsung Galaxy J7 (2018)",
+  "resumen": "2018 mid-range smartphone by Samsung Electronics"
+ },
+ "wd-q54864577": {
+  "nombre": "Xiaomi Mi 8",
+  "resumen": "Smartphone Android de Xiaomi"
+ },
+ "wd-q64828693": {
+  "nombre": "Nokia 8.1",
+  "resumen": "2018 smartphone model"
+ },
+ "wd-q56084807": {
+  "nombre": "Xiaomi Mi A2",
+  "resumen": "Celular de la linea MI A"
+ },
+ "wd-q59354573": {
+  "nombre": "Yandex Smartphone",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q51885191": {
+  "nombre": "Xperia XZ2 Premium",
+  "resumen": "2018 Android smartphone"
+ },
+ "wd-q60199034": {
+  "nombre": "Xiaomi Pocophone F1",
+  "resumen": "Smartphone developed by Xiaomi"
+ },
+ "wd-q53233711": {
+  "nombre": "Nokia 7 Plus",
+  "resumen": "2018 smartphone model"
+ },
+ "wd-q60754786": {
+  "nombre": "Redmi Note 6 Pro",
+  "resumen": "Smartphone model developed by Xiaomi"
+ },
+ "wd-q56272051": {
+  "nombre": "Redmi 6A",
+  "resumen": "Smartphone model"
+ },
+ "wd-q64550744": {
+  "nombre": "Redmi 6",
+  "resumen": "Smartphone model"
+ },
+ "wd-q48936585": {
+  "nombre": "Redmi Note 5",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q126959400": {
+  "nombre": "Phurun Hanul H-1",
+  "resumen": "Smartphone from North Korea"
+ },
+ "wd-q64550838": {
+  "nombre": "Redmi Go",
+  "resumen": "Android smartphone model released in 2019"
+ },
+ "wd-q67216142": {
+  "nombre": "iPhone 11 Pro",
+  "resumen": "Teléfono inteligente de gama alta desarrollado por Apple Inc."
+ },
+ "wd-q67876968": {
+  "nombre": "Samsung Galaxy A90 5G",
+  "resumen": "Teléfono inteligente fabricado por Samsung Electronics"
+ },
+ "wd-q64361981": {
+  "nombre": "Xiaomi 9T Pro",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q64550917": {
+  "nombre": "Redmi 7A",
+  "resumen": "Smartphone model"
+ },
+ "wd-q66322741": {
+  "nombre": "Black Shark 2",
+  "resumen": "Smartphone model manufactured by Xiaomi"
+ },
+ "wd-q62109613": {
+  "nombre": "vivo X27",
+  "resumen": "Android smartphone series"
+ },
+ "wd-q60776480": {
+  "nombre": "Redmi Note 7 Pro",
+  "resumen": "Android smartphone model released in 2019"
+ },
+ "wd-q63111068": {
+  "nombre": "Redmi 7",
+  "resumen": "Smartphone model manufactured by Xiaomi"
+ },
+ "wd-q64819686": {
+  "nombre": "Samsung Galaxy A50",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q65062493": {
+  "nombre": "Samsung Galaxy A10",
+  "resumen": "Teléfono inteligente hecho por Samsung"
+ },
+ "wd-q61913556": {
+  "nombre": "Sony Xperia 1",
+  "resumen": "Android-based smartphone by Sony"
+ },
+ "wd-q63859786": {
+  "nombre": "Redmi K20",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q59137975": {
+  "nombre": "Samsung Galaxy A9 (2018)",
+  "resumen": "2019 Android smartphone"
+ },
+ "wd-q65042989": {
+  "nombre": "Huawei Honor 20",
+  "resumen": "Smartphone model manufactured by Huawei"
+ },
+ "wd-q73171196": {
+  "nombre": "Redmi Note 8",
+  "resumen": "Smartphone developed by Redmi"
+ },
+ "wd-q61721774": {
+  "nombre": "Xiaomi Mi 9",
+  "resumen": "Smartphone Android"
+ },
+ "wd-q60021939": {
+  "nombre": "Samsung Galaxy S10",
+  "resumen": "Serie de teléfonos inteligentes Android que incluye S10e, S10, S10+ y S10 5G"
+ },
+ "wd-q68163697": {
+  "nombre": "Redmi Note 8 Pro",
+  "resumen": "Android smartphone model developed by Xiaomi"
+ },
+ "wd-q63858911": {
+  "nombre": "OnePlus 7",
+  "resumen": "Smartphone produced by OnePlus"
+ },
+ "wd-q65241342": {
+  "nombre": "Nokia 4.2",
+  "resumen": "2019 Android smartphone model"
+ },
+ "wd-q64550884": {
+  "nombre": "Redmi Y3",
+  "resumen": "Android smartphone model"
+ },
+ "wd-q91110557": {
+  "nombre": "Honor 8S",
+  "resumen": "2019 Android smartphone model"
+ },
+ "wd-q106153383": {
+  "nombre": "Redmi Note 8T",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q84882182": {
+  "nombre": "Samsung Galaxy Z Flip",
+  "resumen": "Teléfono plegable Android"
+ },
+ "wd-q97349752": {
+  "nombre": "Samsung Galaxy M31",
+  "resumen": "Teléfono inteligente Android fabricado por Samsung Electronics"
+ },
+ "wd-q94988341": {
+  "nombre": "Redmi K30 Pro",
+  "resumen": "Smartphones manufactured by Xiaomi"
+ },
+ "wd-q98034074": {
+  "nombre": "Samsung Galaxy A51 5G",
+  "resumen": "Smartphone"
+ },
+ "wd-q98148416": {
+  "nombre": "Samsung Galaxy M21",
+  "resumen": "Android smartphone"
+ },
+ "wd-q96608989": {
+  "nombre": "iPhone 12",
+  "resumen": "Teléfono inteligente de gama alta desarrollado por Apple Inc."
+ },
+ "wd-q78585853": {
+  "nombre": "Samsung Galaxy S20",
+  "resumen": "Serie de teléfonos inteligentes que incluye S20, S20+ y S20 Ultra"
+ },
+ "wd-q84458425": {
+  "nombre": "Samsung Galaxy S20+",
+  "resumen": "Smartphone"
+ },
+ "wd-q98279800": {
+  "nombre": "Xiaomi Mi 10 Ultra",
+  "resumen": "Android smartphone"
+ },
+ "wd-q99440161": {
+  "nombre": "LG Wing",
+  "resumen": "2020 Android phablet manufactured by LG Electronics"
+ },
+ "wd-q116941443": {
+  "nombre": "Oppo A53 (2020)",
+  "resumen": "Budget smartphones manufactured by OPPO"
+ },
+ "wd-q104531763": {
+  "nombre": "Xiaomi Mi 11",
+  "resumen": "Smartphone model developed by Xiaomi"
+ },
+ "wd-q108073268": {
+  "nombre": "Honor 50",
+  "resumen": "Modelo de teléfono inteligente de Honor"
+ },
+ "wd-q109264735": {
+  "nombre": "Oppo A54",
+  "resumen": "Android smartphone developed by OPPO"
+ },
+ "wd-q104859286": {
+  "nombre": "Redmi K40",
+  "resumen": "Smartphones manufactured by Xiaomi"
+ },
+ "wd-q109264762": {
+  "nombre": "Xiaomi 11T",
+  "resumen": "Smartphones manufactured by Xiaomi"
+ },
+ "wd-q109568361": {
+  "nombre": "Nokia 1.4",
+  "resumen": "Nokia entry-level smartphone"
+ },
+ "wd-q108118280": {
+  "nombre": "iPhone 13",
+  "resumen": "Teléfono inteligente de gama alta desarrollado por Apple Inc."
+ },
+ "wd-q109264770": {
+  "nombre": "Meizu 18",
+  "resumen": "Smartphone series developed by Meizu"
+ },
+ "wd-q105176473": {
+  "nombre": "Samsung Galaxy S21 Ultra",
+  "resumen": "High-end Android smartphone by Samsung Electronics"
+ },
+ "wd-q105763874": {
+  "nombre": "Redmi Note 10",
+  "resumen": "Android-based smartphones manufactured by Xiaomi Inc"
+ },
+ "wd-q113486831": {
+  "nombre": "Samsung Galaxy Z Fold 4",
+  "resumen": "Foldable Android smartphone by Samsung"
+ },
+ "wd-q113486834": {
+  "nombre": "Samsung Galaxy Z Flip 4",
+  "resumen": "Foldable Android smartphone by Samsung"
+ },
+ "wd-q113327891": {
+  "nombre": "ROG Phone 6",
+  "resumen": "Android-based smartphones manufactured by Asus"
+ },
+ "wd-q111754633": {
+  "nombre": "Samsung Galaxy S22 Ultra",
+  "resumen": "2022 flagship smartphone by Samsung Electronics"
+ },
+ "wd-q118593938": {
+  "nombre": "Samsung Galaxy S22+",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q118593984": {
+  "nombre": "Samsung Galaxy S22",
+  "resumen": "2022 Android smartphone"
+ },
+ "wd-q110879371": {
+  "nombre": "Redmi Note 11",
+  "resumen": "Android-based smartphones manufactured by Xiaomi Inc"
+ },
+ "wd-q122046850": {
+  "nombre": "Huawei Mate 60",
+  "resumen": "Teléfono inteligente"
+ },
+ "wd-q116556239": {
+  "nombre": "Samsung Galaxy S23 Ultra",
+  "resumen": "Modelo de teléfono móvil"
+ },
+ "wd-q116629964": {
+  "nombre": "Samsung Galaxy S23+",
+  "resumen": "Smartphone model, part of the Samsung Galaxy S23 series"
+ },
+ "wd-q118586112": {
+  "nombre": "Samsung Galaxy S23",
+  "resumen": "Smartphone model, part of the Samsung Galaxy S23 series"
+ },
+ "wd-q131345481": {
+  "nombre": "Huawei Mate 70",
+  "resumen": "Mobile phone"
+ },
+ "wd-q125449394": {
+  "nombre": "Redmi Turbo 3",
+  "resumen": "2024 smartphone model by Xiaomi"
+ },
+ "wd-q124813453": {
+  "nombre": "Samsung Galaxy A35 5G",
+  "resumen": "2024 Android-based smartphone by Samsung"
+ },
+ "wd-q127785388": {
+  "nombre": "Samsung Galaxy Xcover 7",
+  "resumen": "2024 Android smartphone"
+ },
+ "wd-q137427237": {
+  "nombre": "Zinwa Q25",
+  "resumen": "2025 smartphone built from BlackBerry Classic hardware"
+ },
+ "wd-q136203050": {
+  "nombre": "iPhone 17 Pro Max",
+  "resumen": "19ᵗʰ generation of the iPhone (Pro version, 2025)"
+ },
+ "wd-q137382448": {
+  "nombre": "Huawei Mate 80",
+  "resumen": "Mobile phone"
+ },
+ "wd-q137793862": {
+  "nombre": "Samsung Galaxy S26 Ultra",
+  "resumen": "Samsung smartphone"
+ },
+ "wd-q137645204": {
+  "nombre": "Honor Power2",
+  "resumen": "Smartphone model by Honor"
+ },
+ "wd-q140421681": {
+  "nombre": "iPhone 18 Pro",
+  "resumen": "20.ª generación del iPhone (versión Pro)"
+ },
+ "wd-q141393905": {
+  "nombre": "iPhone 18 Pro Max",
+  "resumen": "20ᵗʰ generation of the iPhone (Pro version, 2026)"
+ }
+}

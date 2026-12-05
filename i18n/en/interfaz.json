@@ -89,6 +89,7 @@
   "aV0140": "The Early Modern period completed: new explorations and survey instruments, clinical medicine, physics from Pascal to Euler, great observatories, engraving, the first submarine, new weapons, banknotes and insurance, and American crops in Europe.",
   "aV0150": "The industrial revolutions completed: every chemical element on its own card, Watt’s engine step by step, new machine tools, lighting, telegraph and telephone, railways, photography, vaccines and refrigeration.",
   "aV0160": "The 20th and 21st centuries up to date: memories from SRAM to GDDR7, AI accelerators and language models up to agents, medical and dating isotopes, the latest gene therapies and drugs, new materials, energy and space missions.",
+  "aV0170": "New layer imported from Wikidata with almost 13,000 unreviewed advances: inventions and discoveries, aircraft models, ship classes, exoplanets, programming languages and more. Toggle it from “Layers”; each card links to Wikidata.",
   "views": "View",
   "v.cronograma": "Timeline by field",
   "v.radial": "Radial view",
@@ -118,5 +119,9 @@
   "sliceEmpty": "Nothing yet",
   "sliceHint": "Drag the marker below to choose the date. In gold, what had just arrived. Click an advance to open its card.",
   "sliceOpen": "Click to see this era of the field in the timeline",
-  "aV080date": "28 November 2026"
+  "aV080date": "28 November 2026",
+  "wikidata": "Wikidata layer",
+  "wikidataHelp": "Advances imported automatically from Wikidata, not yet reviewed",
+  "unreviewed": "Unreviewed · imported from Wikidata",
+  "viewOnWikidata": "View on Wikidata"
 }

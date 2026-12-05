@@ -1,0 +1,3442 @@
+{
+ "wd-q34280": {
+  "nombre": "Plankalkül",
+  "resumen": "Primer lenguaje de programación, que fue creado por Konrad Zuse"
+ },
+ "wd-q28940832": {
+  "nombre": "ENIAC coding system",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942158": {
+  "nombre": "ENIAC Short Code",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942221": {
+  "nombre": "Von Neumann and Goldstine graphing system",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942232": {
+  "nombre": "CPC Coding scheme",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942234": {
+  "nombre": "Curry notation system",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q620464": {
+  "nombre": "G-code",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2566011": {
+  "nombre": "Short Code",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942243": {
+  "nombre": "Birkbeck Assembler",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7563758": {
+  "nombre": "Sort Merge Generator",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942263": {
+  "nombre": "Superplan",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942349": {
+  "nombre": "ALGAE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942352": {
+  "nombre": "Intermediate Programming Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942354": {
+  "nombre": "Regional Assembly Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942355": {
+  "nombre": "Boehm unnamed coding system",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942356": {
+  "nombre": "Klammerausdrücke",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942358": {
+  "nombre": "OMNIBAC Symbolic Assembler",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942360": {
+  "nombre": "Stanislaus",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942363": {
+  "nombre": "Whirlwind assembler",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942365": {
+  "nombre": "Rochester assembler",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4826226": {
+  "nombre": "autocode",
+  "resumen": "Lenguajes de programación primigenios"
+ },
+ "wd-q28942372": {
+  "nombre": "Editing Generator",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942373": {
+  "nombre": "COMPOOL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7475416": {
+  "nombre": "Speedcoding",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942376": {
+  "nombre": "READ/PRINT",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4653791": {
+  "nombre": "ARITH-MATIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942378": {
+  "nombre": "MATRIX MATH",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6487099": {
+  "nombre": "Laning and Zierler system",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1389173": {
+  "nombre": "FLOW-MATIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4057965": {
+  "nombre": "Address",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942380": {
+  "nombre": "BACAIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942382": {
+  "nombre": "Freiburger Code",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942384": {
+  "nombre": "Sequentielle Formelübersetzung",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942386": {
+  "nombre": "Internal Translator",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942389": {
+  "nombre": "PRINT",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7118053": {
+  "nombre": "PACT",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q776372": {
+  "nombre": "Information Processing Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1024000": {
+  "nombre": "COMIT",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5013384": {
+  "nombre": "COMTRAN",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q16947404": {
+  "nombre": "MATH-MATIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5513190": {
+  "nombre": "GEORGE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7865218": {
+  "nombre": "UNCOL",
+  "resumen": "Proposed universal intermediate language for compilers"
+ },
+ "wd-q188436": {
+  "nombre": "ALGOL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q840543": {
+  "nombre": "RPG",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4117854": {
+  "nombre": "MAD",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7474729": {
+  "nombre": "FACT",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1486554": {
+  "nombre": "GPSS",
+  "resumen": "General-purpose programming language"
+ },
+ "wd-q2044321": {
+  "nombre": "IBM PL/S",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3206154": {
+  "nombre": "LSE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1277803": {
+  "nombre": "JOVIAL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4652259": {
+  "nombre": "ALCOR",
+  "resumen": "Computer language definition"
+ },
+ "wd-q7390955": {
+  "nombre": "SLIP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6420637": {
+  "nombre": "Klerer-May System",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q136514021": {
+  "nombre": "Sigma",
+  "resumen": "Programming language"
+ },
+ "wd-q4652354": {
+  "nombre": "ALGO",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q212569": {
+  "nombre": "Simula",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q337922": {
+  "nombre": "CORC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q522041": {
+  "nombre": "Snobol",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1547448": {
+  "nombre": "Text Editor and Corrector",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7390408": {
+  "nombre": "SIMSCRIPT",
+  "resumen": "Simulation language"
+ },
+ "wd-q96386891": {
+  "nombre": "Language H",
+  "resumen": "Procedural programming language"
+ },
+ "wd-q1754079": {
+  "nombre": "TMG",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2347334": {
+  "nombre": "Combined Programming Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q974083": {
+  "nombre": "JOSS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q223433": {
+  "nombre": "PL/1",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2072087": {
+  "nombre": "P′′",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2842324": {
+  "nombre": "TRAC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4117844": {
+  "nombre": "CORAL66",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5013542": {
+  "nombre": "COWSEL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7574230": {
+  "nombre": "Speakeasy",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5426889": {
+  "nombre": "FORMAC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6460486": {
+  "nombre": "LYaPAS",
+  "resumen": "Programming language"
+ },
+ "wd-q6714477": {
+  "nombre": "MARK IV",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6716125": {
+  "nombre": "MIMIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q526649": {
+  "nombre": "RPG II",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4117415": {
+  "nombre": "Atlas Autocode",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4652452": {
+  "nombre": "ALTRAN",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7669982": {
+  "nombre": "TELCOMP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q55657006": {
+  "nombre": "ALMIR-65",
+  "resumen": "Programming language"
+ },
+ "wd-q1538458": {
+  "nombre": "ALGOL W",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1533797": {
+  "nombre": "ISWIM",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1882071": {
+  "nombre": "MUMPS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2299300": {
+  "nombre": "Data Language/Interface",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1275955": {
+  "nombre": "Executive Systems Problem Oriented Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q296187": {
+  "nombre": "APL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5338206": {
+  "nombre": "Edinburgh IMP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7119559": {
+  "nombre": "PL360",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q138387056": {
+  "nombre": "ASSIRIS",
+  "resumen": "Assembly language for Iris 50 and Felix C platforms"
+ },
+ "wd-q201436": {
+  "nombre": "Logo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q810009": {
+  "nombre": "BCPL",
+  "resumen": "Lenguaje de programación multiparadigma"
+ },
+ "wd-q4021505": {
+  "nombre": "XPL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4386338": {
+  "nombre": "Interlisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4650409": {
+  "nombre": "ABSYS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942400": {
+  "nombre": "Space Programming Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1966202": {
+  "nombre": "FOCAL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2044212": {
+  "nombre": "PILOT",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2626418": {
+  "nombre": "Refal",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3287251": {
+  "nombre": "MAPPER",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1146247": {
+  "nombre": "CICS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4064746": {
+  "nombre": "Analitik",
+  "resumen": "Programming language"
+ },
+ "wd-q5012997": {
+  "nombre": "CMS-2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7475315": {
+  "nombre": "WATFIV",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7671308": {
+  "nombre": "TREE-META",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7671956": {
+  "nombre": "TTM",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q797302": {
+  "nombre": "B",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7226597": {
+  "nombre": "Polymorphic Programming Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2205923": {
+  "nombre": "SETL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2349274": {
+  "nombre": "Planner",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7672049": {
+  "nombre": "TUTOR",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q275472": {
+  "nombre": "Forth",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2204794": {
+  "nombre": "SAIL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2877155": {
+  "nombre": "BLISS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1023623": {
+  "nombre": "CHIP-8",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q37805571": {
+  "nombre": "MATLAB",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4040754": {
+  "nombre": "Hope",
+  "resumen": "Functional programming language"
+ },
+ "wd-q4652353": {
+  "nombre": "ALGOL 68C",
+  "resumen": "Programming language"
+ },
+ "wd-q4834657": {
+  "nombre": "BASIC-PLUS",
+  "resumen": "Dialect of the BASIC Programming Language"
+ },
+ "wd-q5205093": {
+  "nombre": "DIBOL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q21056537": {
+  "nombre": "ANSYS Parametric Design Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q17148785": {
+  "nombre": "Mouse",
+  "resumen": "Programming language"
+ },
+ "wd-q7475348": {
+  "nombre": "ZOPL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q9161323": {
+  "nombre": "Astek",
+  "resumen": "Programming language"
+ },
+ "wd-q7120003": {
+  "nombre": "POP-2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5227170": {
+  "nombre": "Data General Business Basic",
+  "resumen": "Specific programming language developed by Data General"
+ },
+ "wd-q7119636": {
+  "nombre": "PLEX",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4659444": {
+  "nombre": "A Sharp (Axiom)",
+  "resumen": "Lenguaje de programación orientado a objetos y funcional"
+ },
+ "wd-q4837581": {
+  "nombre": "Babbage",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6336852": {
+  "nombre": "KRL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28938004": {
+  "nombre": "Sue",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5156377": {
+  "nombre": "Compiler Description Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6715155": {
+  "nombre": "MDL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6778754": {
+  "nombre": "Mary",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7119550": {
+  "nombre": "PL-11",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6716041": {
+  "nombre": "MIIS",
+  "resumen": "Programming language"
+ },
+ "wd-q7277848": {
+  "nombre": "RTL/2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2924087": {
+  "nombre": "Programming Language for Business",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1054365": {
+  "nombre": "INTERCAL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4048691": {
+  "nombre": "SASL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q52185779": {
+  "nombre": "El-76",
+  "resumen": "Computer language"
+ },
+ "wd-q2160963": {
+  "nombre": "PL/M",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1609529": {
+  "nombre": "Mizar",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q860654": {
+  "nombre": "ML",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5010978": {
+  "nombre": "CGOL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28126925": {
+  "nombre": "CS-4",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7119554": {
+  "nombre": "PL/C",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q114137083": {
+  "nombre": "MAGMA-Lisp",
+  "resumen": "Extended Lisp to implement AI programming systems"
+ },
+ "wd-q6458817": {
+  "nombre": "LIS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1682561": {
+  "nombre": "MAI Basic Four",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1275046": {
+  "nombre": "ELAN",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3756259": {
+  "nombre": "GRASS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q17162806": {
+  "nombre": "PROSE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7392398": {
+  "nombre": "SP/k",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6650398": {
+  "nombre": "Little Implementation Language",
+  "resumen": "System programming language"
+ },
+ "wd-q305876": {
+  "nombre": "Sed",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q300897": {
+  "nombre": "bc",
+  "resumen": "Utilidad UNIX que implementa un lenguaje aritmético de precisión arbitraria"
+ },
+ "wd-q286196": {
+  "nombre": "Altair BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q586622": {
+  "nombre": "Tiny BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q775159": {
+  "nombre": "CLU",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1719128": {
+  "nombre": "PL/0",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2428476": {
+  "nombre": "Modula",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1023991": {
+  "nombre": "COMAL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1201810": {
+  "nombre": "Microsoft BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1057802": {
+  "nombre": "ABC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4395116": {
+  "nombre": "Robic",
+  "resumen": "Soviet programming language"
+ },
+ "wd-q5159102": {
+  "nombre": "Concurrent Pascal",
+  "resumen": "Programming language"
+ },
+ "wd-q5986860": {
+  "nombre": "Id",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q730272": {
+  "nombre": "Lisp Machine Lisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1042397": {
+  "nombre": "Mesa",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1283865": {
+  "nombre": "S",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3561750": {
+  "nombre": "Lucid",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q646446": {
+  "nombre": "General Algebraic Modeling System",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3459179": {
+  "nombre": "SAM76",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4115288": {
+  "nombre": "Ratfor",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7197427": {
+  "nombre": "Plus",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7475390": {
+  "nombre": "XPL0",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7388824": {
+  "nombre": "SAS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q337272": {
+  "nombre": "Commodore BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q292068": {
+  "nombre": "m4",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q588806": {
+  "nombre": "Integer BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q621556": {
+  "nombre": "Applesoft BASIC",
+  "resumen": "Floating-point BASIC interpreter"
+ },
+ "wd-q7248484": {
+  "nombre": "Programming Computable Functions",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1665857": {
+  "nombre": "Interactive Data Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1474061": {
+  "nombre": "FP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2043979": {
+  "nombre": "PEARL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1156474": {
+  "nombre": "Icon",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4017069": {
+  "nombre": "WSFN",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5406088": {
+  "nombre": "Euclid",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942559": {
+  "nombre": "Yellow",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q39059565": {
+  "nombre": "Level I BASIC",
+  "resumen": "Programming language"
+ },
+ "wd-q213970": {
+  "nombre": "AWK",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q176984": {
+  "nombre": "UCSD Pascal",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q725401": {
+  "nombre": "VisiCalc",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q777358": {
+  "nombre": "Modula-2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q667290": {
+  "nombre": "HAL/S",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1064516": {
+  "nombre": "C Shell",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q11715091": {
+  "nombre": "JaM",
+  "resumen": "Interpreted graphic language"
+ },
+ "wd-q5968955": {
+  "nombre": "IBM RPG III",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q753604": {
+  "nombre": "Atari BASIC",
+  "resumen": "BASIC interpreter"
+ },
+ "wd-q685820": {
+  "nombre": "REXX",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2384396": {
+  "nombre": "TI BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q844595": {
+  "nombre": "Bourne Shell",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4927494": {
+  "nombre": "BlooP and FlooP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q56284468": {
+  "nombre": "SLAM",
+  "resumen": "Simulation language from 1979"
+ },
+ "wd-q7475278": {
+  "nombre": "Text Executive Programming Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q262003": {
+  "nombre": "Newsqueak",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q642207": {
+  "nombre": "CHILL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q464622": {
+  "nombre": "Lustre",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1023897": {
+  "nombre": "CMU Common Lisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6297370": {
+  "nombre": "Joyce",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3575311": {
+  "nombre": "ZetaLisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q486926": {
+  "nombre": "Esterel",
+  "resumen": "Synchronous programming language for the development of complex reactive systems"
+ },
+ "wd-q4050536": {
+  "nombre": "T++",
+  "resumen": "Programming language"
+ },
+ "wd-q3481158": {
+  "nombre": "Fjölnir",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3622471": {
+  "nombre": "Argus",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q12179525": {
+  "nombre": "S/SL",
+  "resumen": "Programming language"
+ },
+ "wd-q7391044": {
+  "nombre": "SMALL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7390335": {
+  "nombre": "SIGNAL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5159095": {
+  "nombre": "Concurrent Euclid",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5492884": {
+  "nombre": "Franz Lisp",
+  "resumen": "Dialect of the Lisp programming language"
+ },
+ "wd-q5370400": {
+  "nombre": "Emerald",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q174841": {
+  "nombre": "IBM Personal Computer BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q204693": {
+  "nombre": "Karel el Robot",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q375533": {
+  "nombre": "Kent Recursive Calculator",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q429801": {
+  "nombre": "BBC BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1756018": {
+  "nombre": "Microsoft Macro Assembler",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7023815": {
+  "nombre": "Nial",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q24641054": {
+  "nombre": "PROSA",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942571": {
+  "nombre": "IBM Advanced BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q139380": {
+  "nombre": "Maple",
+  "resumen": "Computer algebra system"
+ },
+ "wd-q490481": {
+  "nombre": "Turing",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q661979": {
+  "nombre": "Atari Microsoft BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7236198": {
+  "nombre": "PowerHouse",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1427564": {
+  "nombre": "Flavors",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2391203": {
+  "nombre": "DataFlex",
+  "resumen": "Software"
+ },
+ "wd-q2575010": {
+  "nombre": "SQL*Plus",
+  "resumen": "Interactive and batch query tool installed with Oracle Database installations"
+ },
+ "wd-q16963315": {
+  "nombre": "Xerox Escape Sequence",
+  "resumen": "Printer page description language"
+ },
+ "wd-q7672623": {
+  "nombre": "T",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q25345964": {
+  "nombre": "Janus",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q77799695": {
+  "nombre": "Zedra",
+  "resumen": "Programming language"
+ },
+ "wd-q6647840": {
+  "nombre": "Lithe",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q265039": {
+  "nombre": "MSX BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q343587": {
+  "nombre": "Action!",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q489525": {
+  "nombre": "True BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q465747": {
+  "nombre": "BASIC A+",
+  "resumen": "Implementation of the BASIC programming language"
+ },
+ "wd-q473201": {
+  "nombre": "Turbo Pascal",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7248516": {
+  "nombre": "Prograph",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2367280": {
+  "nombre": "Superbase database",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1049202": {
+  "nombre": "GW-BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q838062": {
+  "nombre": "Occam",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q597330": {
+  "nombre": "Standard ML",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2560076": {
+  "nombre": "Abbreviated Test Language for All Systems",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q204222": {
+  "nombre": "Korn Shell",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7390483": {
+  "nombre": "SISAL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q20665106": {
+  "nombre": "Ada 83",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q121773774": {
+  "nombre": "Microsoft C",
+  "resumen": "Microsoft’s programming language and compiler for C and C++"
+ },
+ "wd-q5127798": {
+  "nombre": "Clascal",
+  "resumen": "Object-oriented programming language"
+ },
+ "wd-q121462451": {
+  "nombre": "BASIC-I",
+  "resumen": "Simple BASIC module for Sord M5"
+ },
+ "wd-q121461913": {
+  "nombre": "BASIC-G",
+  "resumen": "Game creation module for Sord M5"
+ },
+ "wd-q380523": {
+  "nombre": "ABAP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q169478": {
+  "nombre": "MATLAB",
+  "resumen": "Sistema de cómputo numérico"
+ },
+ "wd-q188531": {
+  "nombre": "Objective-C",
+  "resumen": "Lenguaje de programación orientado a objetos"
+ },
+ "wd-q753868": {
+  "nombre": "Visual FoxPro",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1753474": {
+  "nombre": "Locomotive BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1942241": {
+  "nombre": "Modula-2+",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2143563": {
+  "nombre": "Uniface",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q849146": {
+  "nombre": "Common Lisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q953642": {
+  "nombre": "GAUSS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q960361": {
+  "nombre": "RPL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1131652": {
+  "nombre": "Rocq",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q238349": {
+  "nombre": "4th Dimension",
+  "resumen": "Software"
+ },
+ "wd-q3890214": {
+  "nombre": "CycL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1700602": {
+  "nombre": "Open Programming Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q11964041": {
+  "nombre": "Concurrent C",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q19845290": {
+  "nombre": "HC-BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6506135": {
+  "nombre": "Lazy ML",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6709560": {
+  "nombre": "Lynx",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7105278": {
+  "nombre": "Orwell",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7120399": {
+  "nombre": "PROMAL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q121462477": {
+  "nombre": "BASIC-F",
+  "resumen": "Mathematical module for Sord M5"
+ },
+ "wd-q7074992": {
+  "nombre": "ObjVlisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q165372": {
+  "nombre": "CLIPS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q834358": {
+  "nombre": "Clipper",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q780803": {
+  "nombre": "Miranda",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1461865": {
+  "nombre": "Linda",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1779923": {
+  "nombre": "Paradox",
+  "resumen": "Sistema de gestión de bases de datos"
+ },
+ "wd-q1056057": {
+  "nombre": "Quick BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1204300": {
+  "nombre": "Stata",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1334586": {
+  "nombre": "Emacs Lisp",
+  "resumen": "Dialecto del lenguaje de programación Lisp"
+ },
+ "wd-q1118153": {
+  "nombre": "Caml",
+  "resumen": "Dialecto de la familia de los meta lenguajes de programación"
+ },
+ "wd-q295250": {
+  "nombre": "AMPL",
+  "resumen": "Lenguage de programación algebraica"
+ },
+ "wd-q3359573": {
+  "nombre": "PARI/GP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3627876": {
+  "nombre": "Atari ST BASIC",
+  "resumen": "Software"
+ },
+ "wd-q3831444": {
+  "nombre": "Lexico",
+  "resumen": "Resaltada"
+ },
+ "wd-q4081244": {
+  "nombre": "Vilnius BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5094657": {
+  "nombre": "Chez Scheme",
+  "resumen": "R6RS Scheme compiler and run-time"
+ },
+ "wd-q5011170": {
+  "nombre": "CHIP",
+  "resumen": "Programming language"
+ },
+ "wd-q25339766": {
+  "nombre": "STELLA",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q137288634": {
+  "nombre": "NPR",
+  "resumen": "Proprietary programming language"
+ },
+ "wd-q633894": {
+  "nombre": "Object Pascal",
+  "resumen": "Evolución del lenguaje de programación Pascal"
+ },
+ "wd-q677161": {
+  "nombre": "GAP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q782397": {
+  "nombre": "Autolisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1485336": {
+  "nombre": "Gfa-BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2816938": {
+  "nombre": "IBM Informix-4GL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3273110": {
+  "nombre": "MOLOG",
+  "resumen": "Programming language"
+ },
+ "wd-q1095608": {
+  "nombre": "Clarion",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1133580": {
+  "nombre": "Mathcad",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6451756": {
+  "nombre": "Kyma",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q259347": {
+  "nombre": "Csound",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1172264": {
+  "nombre": "Datalog",
+  "resumen": "Declarative logic programming language"
+ },
+ "wd-q5169369": {
+  "nombre": "CorVision",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5414185": {
+  "nombre": "EusLisp Robot Programming Language",
+  "resumen": "Lisp-based programming system"
+ },
+ "wd-q5675045": {
+  "nombre": "Hartmann pipeline",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6024222": {
+  "nombre": "gawk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7074171": {
+  "nombre": "Oaklisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q377986": {
+  "nombre": "Clean",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q296959": {
+  "nombre": "ARexx",
+  "resumen": "Implementation of the REXX language for Commodore Amiga computers"
+ },
+ "wd-q1864529": {
+  "nombre": "Self",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3334275": {
+  "nombre": "NCL",
+  "resumen": "Programming language"
+ },
+ "wd-q1323362": {
+  "nombre": "Oberon",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1306585": {
+  "nombre": "Turbo BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4117140": {
+  "nombre": "Rapira",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2665141": {
+  "nombre": "SWI-Prolog",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q58329": {
+  "nombre": "HyperTalk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q836102": {
+  "nombre": "SCUMM",
+  "resumen": "Script y motor de videojuego"
+ },
+ "wd-q223679": {
+  "nombre": "GNU Octave",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q277710": {
+  "nombre": "A+",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q81294": {
+  "nombre": "Mathematica",
+  "resumen": "Programa de software computacional"
+ },
+ "wd-q238106": {
+  "nombre": "4DOS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q288844": {
+  "nombre": "ACUCOBOL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2437099": {
+  "nombre": "Object REXX",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3100720": {
+  "nombre": "GeneXus",
+  "resumen": "Herramienta de desarrollo de software"
+ },
+ "wd-q1169476": {
+  "nombre": "STOS BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5288": {
+  "nombre": "Tcl",
+  "resumen": "Lenguaje de script"
+ },
+ "wd-q15241057": {
+  "nombre": "Wolfram",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3493345": {
+  "nombre": "SPARK",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4050562": {
+  "nombre": "TADS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q60790863": {
+  "nombre": "BNR Prolog",
+  "resumen": "Constraint logic programming language"
+ },
+ "wd-q7390284": {
+  "nombre": "SICStus Prolog",
+  "resumen": "Prolog implementation"
+ },
+ "wd-q7475904": {
+  "nombre": "UNITY",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942577": {
+  "nombre": "RPG/400",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6964898": {
+  "nombre": "Napier88",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7191049": {
+  "nombre": "PicoLisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q169412": {
+  "nombre": "Zebra",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q369244": {
+  "nombre": "SolidThinking Embed",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q664867": {
+  "nombre": "Lingo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1648571": {
+  "nombre": "PowerBASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1798284": {
+  "nombre": "LPC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1928222": {
+  "nombre": "Modula-3",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2593394": {
+  "nombre": "WordBASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1050629": {
+  "nombre": "Rc shell",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q15276568": {
+  "nombre": "flow chart language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7452449": {
+  "nombre": "SequenceL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4651947": {
+  "nombre": "AIMMS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5426589": {
+  "nombre": "FL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q16875113": {
+  "nombre": "ObjVProlog",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3943413": {
+  "nombre": "SAM BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7621223": {
+  "nombre": "Strand",
+  "resumen": "Symbolic language for parallel computing"
+ },
+ "wd-q10318621": {
+  "nombre": "Oak",
+  "resumen": "Programming language"
+ },
+ "wd-q20828869": {
+  "nombre": "RBASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q9026871": {
+  "nombre": "Magik",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942582": {
+  "nombre": "Turbo Pascal OOP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q295232": {
+  "nombre": "AMOS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q602012": {
+  "nombre": "Sather",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1549370": {
+  "nombre": "Aldor",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2597563": {
+  "nombre": "XProfan",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q972868": {
+  "nombre": "Accent",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1194352": {
+  "nombre": "Turbo C++",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1103475": {
+  "nombre": "Cluster",
+  "resumen": "Programming language"
+ },
+ "wd-q383994": {
+  "nombre": "J",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1104016": {
+  "nombre": "coarray Fortran",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4650692": {
+  "nombre": "ACL2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4834591": {
+  "nombre": "BANCStar programming language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5016377": {
+  "nombre": "Cadence SKILL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6155940": {
+  "nombre": "Janus",
+  "resumen": "Programming language"
+ },
+ "wd-q7389181": {
+  "nombre": "SCM",
+  "resumen": "Implementation of the Scheme programming language"
+ },
+ "wd-q5405195": {
+  "nombre": "EuLisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7075040": {
+  "nombre": "Object Oberon",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6717087": {
+  "nombre": "MOO",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5397186": {
+  "nombre": "Escher",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q141642778": {
+  "nombre": "XProfan",
+  "resumen": "BASIC-like programming language for Windows, originally released as Profan in 1990 by Roland G. Hülsmann."
+ },
+ "wd-q2378": {
+  "nombre": "Visual Basic",
+  "resumen": "Lenguaje de programación dirigido por eventos y objetos"
+ },
+ "wd-q381247": {
+  "nombre": "QBASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q827233": {
+  "nombre": "NewLISP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2507721": {
+  "nombre": "FoxPro 2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3251260": {
+  "nombre": "Oberon-2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1208217": {
+  "nombre": "Oz",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5164373": {
+  "nombre": "Constraint Handling Rules",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7102251": {
+  "nombre": "Oriel",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4692057": {
+  "nombre": "AgentSheets",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q48987595": {
+  "nombre": "Darwin",
+  "resumen": "Programming language"
+ },
+ "wd-q5327483": {
+  "nombre": "Ease",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5514022": {
+  "nombre": "GNU E",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1477376": {
+  "nombre": "KiXtart",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q41574": {
+  "nombre": "PL/SQL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q830842": {
+  "nombre": "BETA",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1823021": {
+  "nombre": "Liberty BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2007031": {
+  "nombre": "TTCN",
+  "resumen": "Programming language used for testing of communication protocols and web services"
+ },
+ "wd-q2957843": {
+  "nombre": "Charity",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3294091": {
+  "nombre": "Gödel",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1268744": {
+  "nombre": "Dylan",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4751143": {
+  "nombre": "Analytica",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3408297": {
+  "nombre": "ProvideX",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3564719": {
+  "nombre": "WLanguage",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5322693": {
+  "nombre": "ECLiPSe",
+  "resumen": "Constraint logic programming system"
+ },
+ "wd-q7427136": {
+  "nombre": "Cecil",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7450966": {
+  "nombre": "SenseTalk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q10352265": {
+  "nombre": "Powerscript",
+  "resumen": "Programming language"
+ },
+ "wd-q5555121": {
+  "nombre": "Gforth",
+  "resumen": "Free implementation of the Forth programming language"
+ },
+ "wd-q244627": {
+  "nombre": "Brainfuck",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q207316": {
+  "nombre": "Lua",
+  "resumen": "Lenguaje de programación interpretado"
+ },
+ "wd-q285756": {
+  "nombre": "Incr Tcl",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q471181": {
+  "nombre": "Amiga E",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q814269": {
+  "nombre": "Befunge",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q539268": {
+  "nombre": "Inform",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q667566": {
+  "nombre": "Visual Basic for Applications",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1577753": {
+  "nombre": "NewtonScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1486208": {
+  "nombre": "GNU Guile",
+  "resumen": "Intérprete de Scheme"
+ },
+ "wd-q1886145": {
+  "nombre": "Piet",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3332038": {
+  "nombre": "ZPL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3091025": {
+  "nombre": "High Performance Fortran",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1374139": {
+  "nombre": "EUPHORIA",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4042031": {
+  "nombre": "K",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7475431": {
+  "nombre": "SuperPascal",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q11038887": {
+  "nombre": "Baltazar",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q17092771": {
+  "nombre": "Itk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q21051492": {
+  "nombre": "FileMaker Script",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6953575": {
+  "nombre": "NESL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7075164": {
+  "nombre": "Obliq",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q129137": {
+  "nombre": "AppleScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2293248": {
+  "nombre": "FALSE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7275797": {
+  "nombre": "RAPID",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1572341": {
+  "nombre": "Pike",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1653355": {
+  "nombre": "ICon-L",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2569373": {
+  "nombre": "Cilk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1265836": {
+  "nombre": "MetaPost",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6351981": {
+  "nombre": "Kaleidoscope",
+  "resumen": "Constraint programming language embedding constraints into an imperative object-oriented language"
+ },
+ "wd-q7388480": {
+  "nombre": "SAC programming language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4039486": {
+  "nombre": "Global Arrays",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4047892": {
+  "nombre": "RSL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q20665104": {
+  "nombre": "Ada 95",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7418253": {
+  "nombre": "Scientific Vector Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q9555609": {
+  "nombre": "AdvPL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5125133": {
+  "nombre": "Claire",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7072910": {
+  "nombre": "ORCA/Modula-2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5236137": {
+  "nombre": "Robot Battle",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q300841": {
+  "nombre": "mIRC scripting language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q206040": {
+  "nombre": "Mercury",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q544927": {
+  "nombre": "Limbo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7277404": {
+  "nombre": "ROOP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1775182": {
+  "nombre": "Leda",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2259392": {
+  "nombre": "Jess",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3218363": {
+  "nombre": "Lasso",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1254148": {
+  "nombre": "Racket",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1335388": {
+  "nombre": "Alice",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q947171": {
+  "nombre": "ROOT",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2368856": {
+  "nombre": "Curry",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4037189": {
+  "nombre": "Delphi",
+  "resumen": "Programming language (dialect of Object Pascal, used in Embarcadero Delphi)"
+ },
+ "wd-q4363942": {
+  "nombre": "Pythagoras",
+  "resumen": "Programming language"
+ },
+ "wd-q7824141": {
+  "nombre": "ToonTalk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7506340": {
+  "nombre": "Simple",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q344266": {
+  "nombre": "Active Server Pages",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q46441": {
+  "nombre": "hojas de estilo en cascada",
+  "resumen": "Lenguaje declarativo para dar estilos a páginas web"
+ },
+ "wd-q553514": {
+  "nombre": "JScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q762464": {
+  "nombre": "Squeak",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1571077": {
+  "nombre": "Netwide Assembler",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2671999": {
+  "nombre": "DRAKON",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2904782": {
+  "nombre": "Cool",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3174329": {
+  "nombre": "Yorick",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1044290": {
+  "nombre": "Etoys",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q973097": {
+  "nombre": "Microsoft Visual J++",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1401466": {
+  "nombre": "Pure data",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2299598": {
+  "nombre": "SuperCollider",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6294583": {
+  "nombre": "Joule",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4046690": {
+  "nombre": "Perl Data Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q13743": {
+  "nombre": "VBScript",
+  "resumen": "Lenguaje interpretado por el Windows Scripting Host de Microsoft"
+ },
+ "wd-q212587": {
+  "nombre": "Ocaml",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3475961": {
+  "nombre": "Scol",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3786912": {
+  "nombre": "Hot Soup Processor",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4048876": {
+  "nombre": "SQL/PSM",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5086385": {
+  "nombre": "Charm",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2351180": {
+  "nombre": "GNU Prolog",
+  "resumen": "General-purpose implementation of the Prolog language"
+ },
+ "wd-q10350148": {
+  "nombre": "Pizza",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q14378091": {
+  "nombre": "Xojo",
+  "resumen": "Entorno de desarrollo y lenguaje de programación"
+ },
+ "wd-q65065977": {
+  "nombre": "1C: Enterprise script",
+  "resumen": "Programming language"
+ },
+ "wd-q6107617": {
+  "nombre": "JADE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6998311": {
+  "nombre": "NetREXX",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2122062": {
+  "nombre": "QuakeC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3026464": {
+  "nombre": "MIVA Script",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q344108": {
+  "nombre": "Active Oberon",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q385325": {
+  "nombre": "Modelica",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1753410": {
+  "nombre": "XBase++",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2658244": {
+  "nombre": "E",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1121719": {
+  "nombre": "Component Pascal",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1359171": {
+  "nombre": "REBOL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4733507": {
+  "nombre": "Alma-0",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3516674": {
+  "nombre": "Tea",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3902685": {
+  "nombre": "Pico",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3501043": {
+  "nombre": "Parser",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3651101": {
+  "nombre": "Maxscript",
+  "resumen": "Scripting language for Autodesk 3ds Max's three-dimensional modeling package"
+ },
+ "wd-q4047113": {
+  "nombre": "Pnuts",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4928808": {
+  "nombre": "Blue",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5016025": {
+  "nombre": "Caché ObjectScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q25100572": {
+  "nombre": "XLNT",
+  "resumen": "Scripting language"
+ },
+ "wd-q5974027": {
+  "nombre": "ISLISP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6045242": {
+  "nombre": "Interactive C",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6458803": {
+  "nombre": "LISA",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6825695": {
+  "nombre": "MexScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6898824": {
+  "nombre": "Mondrian",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q234657": {
+  "nombre": "ActionScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q722867": {
+  "nombre": "Kawa",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q517956": {
+  "nombre": "Malbolge",
+  "resumen": "Lenguaje de programación esotérico"
+ },
+ "wd-q764898": {
+  "nombre": "TinyScheme",
+  "resumen": "Lightweight Scheme dialect with a focus on memory footprint and running as an embedded scripting interface."
+ },
+ "wd-q798688": {
+  "nombre": "DIV Games Studio",
+  "resumen": "Programming language"
+ },
+ "wd-q7248259": {
+  "nombre": "Profile Scripting Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2118858": {
+  "nombre": "PureBasic",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3304832": {
+  "nombre": "Maya Embedded Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2535515": {
+  "nombre": "Vvvv",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3258085": {
+  "nombre": "Logtalk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q924660": {
+  "nombre": "WMLScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1144631": {
+  "nombre": "Curl",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1191442": {
+  "nombre": "UnrealScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2115": {
+  "nombre": "Extensible Markup Language",
+  "resumen": "Lenguaje de marcas desarrollado por el W3C para el almacenamiento de datos"
+ },
+ "wd-q4049912": {
+  "nombre": "Spice",
+  "resumen": "Programming language"
+ },
+ "wd-q2044345": {
+  "nombre": "PL/PgSQL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5593683": {
+  "nombre": "Grammatical Framework",
+  "resumen": "Programming language"
+ },
+ "wd-q16340": {
+  "nombre": "XPath",
+  "resumen": "Lenguaje que permite construir expresiones que recorren y procesan un documento XML"
+ },
+ "wd-q32110": {
+  "nombre": "Extensible Stylesheet Language Transformations",
+  "resumen": "Estándar de la organización W3C que presenta una forma de transformar documentos XML"
+ },
+ "wd-q670180": {
+  "nombre": "Unlambda",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q648124": {
+  "nombre": "Gambas",
+  "resumen": "Entorno de desarrollo integrado"
+ },
+ "wd-q672307": {
+  "nombre": "NetLogo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q726218": {
+  "nombre": "XML User Interface Language",
+  "resumen": "Aplicación de XML a la descripción de la interfaz de usuario en el navegador Mozilla"
+ },
+ "wd-q812964": {
+  "nombre": "BeanShell",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7388255": {
+  "nombre": "S2",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1807379": {
+  "nombre": "Game Maker Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1929075": {
+  "nombre": "Pawn",
+  "resumen": "Programming language"
+ },
+ "wd-q2095090": {
+  "nombre": "Unified Parallel C",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2904843": {
+  "nombre": "Bistro",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2544816": {
+  "nombre": "Compilador Harbour",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q18415077": {
+  "nombre": "Pliant",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q60971197": {
+  "nombre": "fasm",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7670997": {
+  "nombre": "TOM",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28955120": {
+  "nombre": "TLA+",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5264253": {
+  "nombre": "Design By Numbers",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6980172": {
+  "nombre": "Nato.0+55+3d",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q784845": {
+  "nombre": "AutoIt",
+  "resumen": "Software"
+ },
+ "wd-q283456": {
+  "nombre": "CHICKEN",
+  "resumen": "Scheme-based programming language implementation"
+ },
+ "wd-q143419": {
+  "nombre": "Blitz BASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q219959": {
+  "nombre": "Zonnon",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q263544": {
+  "nombre": "Common Intermediate Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q278791": {
+  "nombre": "DarkBASIC",
+  "resumen": "BASIC dialect"
+ },
+ "wd-q1859276": {
+  "nombre": "XL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3068804": {
+  "nombre": "Ferite",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1136926": {
+  "nombre": "Alice",
+  "resumen": "Programming language"
+ },
+ "wd-q16616746": {
+  "nombre": "Pascal Script",
+  "resumen": "Scripting language based on Object Pascal"
+ },
+ "wd-q385970": {
+  "nombre": "Apache Ant",
+  "resumen": "Utilidad para la creación automatizada de programas informáticos ejecutables a partir de textos fuente"
+ },
+ "wd-q5012660": {
+  "nombre": "CLACL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4052151": {
+  "nombre": "URQ",
+  "resumen": "Programming language"
+ },
+ "wd-q3503881": {
+  "nombre": "Suneido",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3526013": {
+  "nombre": "Thue",
+  "resumen": "Esoteric programming language"
+ },
+ "wd-q4053333": {
+  "nombre": "XOTcl",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7475378": {
+  "nombre": "Yoix",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6268991": {
+  "nombre": "Join Java",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5322691": {
+  "nombre": "ECL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5940583": {
+  "nombre": "Hume",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q368880": {
+  "nombre": "XL",
+  "resumen": "XML programming language"
+ },
+ "wd-q319268": {
+  "nombre": "D",
+  "resumen": "Lenguaje de programación de propósito general"
+ },
+ "wd-q735604": {
+  "nombre": "AspectJ",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7262807": {
+  "nombre": "PyUnit",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2293187": {
+  "nombre": "XHarbour",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3068282": {
+  "nombre": "LiveCode",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1265107": {
+  "nombre": "Lenguaje de programación Joy",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1053535": {
+  "nombre": "Processing",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q50077": {
+  "nombre": "Visual Basic .NET",
+  "resumen": "Lenguaje de programación orientado a objetos que se puede considerar una evolución de Visual Basic implementada sobre el framework .NET"
+ },
+ "wd-q5065901": {
+  "nombre": "Ch",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4050034": {
+  "nombre": "StarLogo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4049196": {
+  "nombre": "Scriptol",
+  "resumen": "Object-oriented programming language that allows users to declare an XML document as a class"
+ },
+ "wd-q4677478": {
+  "nombre": "ActiveVFP",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q11274357": {
+  "nombre": "Nadeshiko",
+  "resumen": "Programming language"
+ },
+ "wd-q7424115": {
+  "nombre": "Tom",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942597": {
+  "nombre": "RPG IV",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28942599": {
+  "nombre": "GDScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6304189": {
+  "nombre": "Judoscript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5519874": {
+  "nombre": "Juego Orientada Asamblea Lisp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7028507": {
+  "nombre": "Nickle",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1649380": {
+  "nombre": "JASS",
+  "resumen": "Scripting language provided with an event-driven API"
+ },
+ "wd-q5008636": {
+  "nombre": "CAL Actor Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q359122": {
+  "nombre": "chef",
+  "resumen": "Esoteric programming language"
+ },
+ "wd-q79598": {
+  "nombre": "Cyclone",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q584620": {
+  "nombre": "NWScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q756175": {
+  "nombre": "Io",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1571870": {
+  "nombre": "Hollywood",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2364913": {
+  "nombre": "Managed Extensions for C++",
+  "resumen": "Now-deprecated set of language extensions for C++"
+ },
+ "wd-q2357042": {
+  "nombre": "Strongtalk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1160312": {
+  "nombre": "J Sharp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1387402": {
+  "nombre": "SystemVerilog",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1398550": {
+  "nombre": "FAUST",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4047211": {
+  "nombre": "Polyphonic C#",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q239406": {
+  "nombre": "Standard ML of New Jersey",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q50378369": {
+  "nombre": "GNU epsilon",
+  "resumen": "Purely-functional, strongly-typed, omega-order programming language"
+ },
+ "wd-q850484": {
+  "nombre": "ChucK",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q10876607": {
+  "nombre": "ChinesePython",
+  "resumen": "Programming language"
+ },
+ "wd-q7095747": {
+  "nombre": "GnuCOBOL",
+  "resumen": "Compilador de COBOL"
+ },
+ "wd-q5587589": {
+  "nombre": "Gosu",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q378222": {
+  "nombre": "Whitespace",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q275131": {
+  "nombre": "Scratch",
+  "resumen": "Lenguaje de programación visual por bloques"
+ },
+ "wd-q580448": {
+  "nombre": "Falcon",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q537288": {
+  "nombre": "Wiring",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7265638": {
+  "nombre": "Q",
+  "resumen": "Proprietary array programming language from Kx Systems, with \"atoms\", \"lists\", and \"functions\""
+ },
+ "wd-q1540659": {
+  "nombre": "GrGen",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2005972": {
+  "nombre": "JAL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2084386": {
+  "nombre": "Urbi",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2626413": {
+  "nombre": "Nemerle",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3242457": {
+  "nombre": "Lisaac",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1391724": {
+  "nombre": "Lenguaje Factor",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q892948": {
+  "nombre": "Boo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q970424": {
+  "nombre": "Sawzall",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q994269": {
+  "nombre": "P Sharp",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4043398": {
+  "nombre": "MC#",
+  "resumen": "Concurrent programming language based on C#"
+ },
+ "wd-q504453": {
+  "nombre": "Groovy",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q131136950": {
+  "nombre": "Nix",
+  "resumen": "Domain-specific language for building and managing packages"
+ },
+ "wd-q3459625": {
+  "nombre": "Simul",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4044417": {
+  "nombre": "Mobile BASIC",
+  "resumen": "Proprietary dialect of the BASIC programming language that can be used to program Java-enabled mobile phones"
+ },
+ "wd-q4930559": {
+  "nombre": "Bluespec, Inc.",
+  "resumen": "Company behind Bluespec HDL"
+ },
+ "wd-q787631": {
+  "nombre": "WS-BPEL",
+  "resumen": "Language for specifying actions within business processes with web services"
+ },
+ "wd-q1200182": {
+  "nombre": "Squirrel",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6007984": {
+  "nombre": "Impulse C",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2366": {
+  "nombre": "AngelScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q195929": {
+  "nombre": "FreeBASIC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q779317": {
+  "nombre": "Asymptote",
+  "resumen": "Aplicación informática"
+ },
+ "wd-q779819": {
+  "nombre": "GLSL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q460584": {
+  "nombre": "Scala",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1717800": {
+  "nombre": "Spec#",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1852616": {
+  "nombre": "X10",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3061422": {
+  "nombre": "EventScripts",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1049708": {
+  "nombre": "A Sharp",
+  "resumen": "Lenguaje de programación Ada"
+ },
+ "wd-q5382927": {
+  "nombre": "Epigram",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q22095795": {
+  "nombre": "EC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7100142": {
+  "nombre": "Orc",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6652643": {
+  "nombre": "Little b",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4037648": {
+  "nombre": "DuAL",
+  "resumen": "Programming language"
+ },
+ "wd-q3415803": {
+  "nombre": "RUR-PLE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7475887": {
+  "nombre": "Subtext",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1196014": {
+  "nombre": "Ren'Py",
+  "resumen": "Motor con licencia MIT para la creación de novelas visuales"
+ },
+ "wd-q11088328": {
+  "nombre": "Easy Programming Language",
+  "resumen": "Chinese programming language"
+ },
+ "wd-q7907577": {
+  "nombre": "VSXu",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6208245": {
+  "nombre": "Joe-E",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1196084": {
+  "nombre": "MXML",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1396106": {
+  "nombre": "Sleep",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q99522573": {
+  "nombre": "Emoticon",
+  "resumen": "Esoteric programming language using emoticons"
+ },
+ "wd-q285886": {
+  "nombre": "Haxe",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q648619": {
+  "nombre": "F#",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2699404": {
+  "nombre": "famton",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3241663": {
+  "nombre": "Linotte",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q910482": {
+  "nombre": "Oxygene",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q943176": {
+  "nombre": "Sing#",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1186348": {
+  "nombre": "Seed7",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6007730": {
+  "nombre": "Impromptu",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3337877": {
+  "nombre": "Neko",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3508980": {
+  "nombre": "Simple Yet Powerful Scripting Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3782995": {
+  "nombre": "Handel-C",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q11765028": {
+  "nombre": "Lenguaje MetaQuotes",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7665653": {
+  "nombre": "XC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7876482": {
+  "nombre": "Ubercode",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q135249058": {
+  "nombre": "ZScript",
+  "resumen": "Programming language"
+ },
+ "wd-q5477411": {
+  "nombre": "FpgaC",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7119633": {
+  "nombre": "PLEXIL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q575650": {
+  "nombre": "Rust",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q621618": {
+  "nombre": "ATS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q608565": {
+  "nombre": "Cobra",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1439015": {
+  "nombre": "Fortress",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1785511": {
+  "nombre": "Not eXactly C",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1572865": {
+  "nombre": "Sass",
+  "resumen": "Lenguaje de hojas de estilo"
+ },
+ "wd-q2941568": {
+  "nombre": "Cat",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3140351": {
+  "nombre": "Hop",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q840410": {
+  "nombre": "PowerShell",
+  "resumen": "Interfaz de línea de comandos de Microsoft"
+ },
+ "wd-q3354460": {
+  "nombre": "OptimJ",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4047012": {
+  "nombre": "Pixilang",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4741415": {
+  "nombre": "AmbientTalk",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q16321601": {
+  "nombre": "///",
+  "resumen": "Programming language"
+ },
+ "wd-q109307476": {
+  "nombre": "Treetop",
+  "resumen": "Ruby parsing expression grammar language"
+ },
+ "wd-q28938017": {
+  "nombre": "Links",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7019813": {
+  "nombre": "Newspeak",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7075672": {
+  "nombre": "Occam-π",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1138939": {
+  "nombre": "Vala",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6864985": {
+  "nombre": "MiniD",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q20479": {
+  "nombre": "Agda",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q51798": {
+  "nombre": "Clojure",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q513238": {
+  "nombre": "LOLCODE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1865057": {
+  "nombre": "Lite-C",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q975594": {
+  "nombre": "Cython",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q15408477": {
+  "nombre": "Idris",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6410762": {
+  "nombre": "Kinetic Rule Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7247810": {
+  "nombre": "Production Rule Representation",
+  "resumen": "OMG standard for production rules used in production systems"
+ },
+ "wd-q850661": {
+  "nombre": "XQuery",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4042096": {
+  "nombre": "Katahdin",
+  "resumen": "Programming language"
+ },
+ "wd-q4046509": {
+  "nombre": "PascalABC.NET",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4817198": {
+  "nombre": "Atom",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7067717": {
+  "nombre": "Nu",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q10921015": {
+  "nombre": "ZhPy",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q37822576": {
+  "nombre": "Ada 2005",
+  "resumen": "Lenguage de programación"
+ },
+ "wd-q5597529": {
+  "nombre": "Grasshopper 3D",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q17326337": {
+  "nombre": "GolfScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q109315314": {
+  "nombre": "Apex",
+  "resumen": "Lenguaje de programación desarrollado por Salesforce"
+ },
+ "wd-q4545417": {
+  "nombre": ".QL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q258778": {
+  "nombre": "XAML",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q369096": {
+  "nombre": "Pharo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q609804": {
+  "nombre": "JavaFX Script",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q767018": {
+  "nombre": "Microsoft Small Basic",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7261054": {
+  "nombre": "Pure",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1443431": {
+  "nombre": "Objective-J",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1537488": {
+  "nombre": "M",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2438046": {
+  "nombre": "Arc",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3312016": {
+  "nombre": "Micro Lua DS",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3154072": {
+  "nombre": "Ioke",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1106293": {
+  "nombre": "Genie",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7118490": {
+  "nombre": "PCASTL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q17097207": {
+  "nombre": "LFE",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4943501": {
+  "nombre": "Boomerang",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3406362": {
+  "nombre": "Processing.js",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3858763": {
+  "nombre": "Mirah",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q20080327": {
+  "nombre": "Nim",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q18965699": {
+  "nombre": "Cilk++",
+  "resumen": "Parallel programming language"
+ },
+ "wd-q54871": {
+  "nombre": "SPARQL",
+  "resumen": "Lenguaje estandarizado para la consulta de grafos RDF"
+ },
+ "wd-q16958879": {
+  "nombre": "Umple",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6147158": {
+  "nombre": "Tink",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q11240120": {
+  "nombre": "Pxem",
+  "resumen": "Esoteric programming language"
+ },
+ "wd-q1547213": {
+  "nombre": "OpenGL ES Shading Language",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2502073": {
+  "nombre": "Noop",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1106819": {
+  "nombre": "CoffeeScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q961543": {
+  "nombre": "Lenguaje QML",
+  "resumen": "QML es un lenguaje basado en Javascript. Es usado para crear IU en móviles y forma parte de QT Quick."
+ },
+ "wd-q16632358": {
+  "nombre": "Caméléon",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3496255": {
+  "nombre": "Kodu Game Lab",
+  "resumen": "Educational programming language"
+ },
+ "wd-q1788197": {
+  "nombre": "Nyquist",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q86358817": {
+  "nombre": "MiniZinc",
+  "resumen": "Constraint modeling language"
+ },
+ "wd-q4036051": {
+  "nombre": "Chapel",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2613697": {
+  "nombre": "Julia",
+  "resumen": "Lenguaje de programación homoicónico"
+ },
+ "wd-q3561128": {
+  "nombre": "Visual T#",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3787780": {
+  "nombre": "Hybris",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5013335": {
+  "nombre": "COLA",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q4830701": {
+  "nombre": "Axum",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7133637": {
+  "nombre": "ParaSail",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q135290356": {
+  "nombre": "VScript",
+  "resumen": "Programming language"
+ },
+ "wd-q48989398": {
+  "nombre": "Dafny",
+  "resumen": "Programming language"
+ },
+ "wd-q89101295": {
+  "nombre": "Vintage BASIC",
+  "resumen": "BASIC programming language"
+ },
+ "wd-q5423621": {
+  "nombre": "F-Script",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5607337": {
+  "nombre": "Gremlin",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5583799": {
+  "nombre": "Google Apps Script",
+  "resumen": "Lenguaje de programación pensado para aplicaciones de servidor ligeras"
+ },
+ "wd-q535220": {
+  "nombre": "Grace",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1895587": {
+  "nombre": "Alef",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q25461692": {
+  "nombre": "SuperNova",
+  "resumen": "Programming language"
+ },
+ "wd-q3374941": {
+  "nombre": "Cilk Plus",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q23653623": {
+  "nombre": "Whiley",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6043516": {
+  "nombre": "Intel Parallel Building Blocks",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q6426496": {
+  "nombre": "Kojo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7095834": {
+  "nombre": "OpenMx",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q93482": {
+  "nombre": "Ceylon",
+  "resumen": "Lenguaje de programación orientado a objetos, desarrollado por Red Hat"
+ },
+ "wd-q1691738": {
+  "nombre": "Xtend",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3217187": {
+  "nombre": "Red",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1002996": {
+  "nombre": "Snap!",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q1040272": {
+  "nombre": "Monkey X",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3816639": {
+  "nombre": "Kotlin",
+  "resumen": "Lenguaje de programación de propósito general"
+ },
+ "wd-q406009": {
+  "nombre": "Dart",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5362035": {
+  "nombre": "Elixir",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q3353033": {
+  "nombre": "Opa",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q15833022": {
+  "nombre": "Luna",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q16963446": {
+  "nombre": "LiveScript",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7494104": {
+  "nombre": "Shen",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7629737": {
+  "nombre": "Stylus",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q14914644": {
+  "nombre": "TouchDevelop",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7607505": {
+  "nombre": "Stencyl",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q65122282": {
+  "nombre": "JS++",
+  "resumen": "Web programming language"
+ },
+ "wd-q28136610": {
+  "nombre": "EarSketch",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q5427382": {
+  "nombre": "FXML",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q7265978": {
+  "nombre": "Qalb",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q2008191": {
+  "nombre": "OTX",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q138779924": {
+  "nombre": "Virgil",
+  "resumen": "Fast and lightweight systems programming language"
+ },
+ "wd-q115959735": {
+  "nombre": "jq",
+  "resumen": "Programming language for JSON"
+ },
+ "wd-q5366250": {
+  "nombre": "Elm",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q17020459": {
+  "nombre": "Halide",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q18202981": {
+  "nombre": "Blockly",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q11226532": {
+  "nombre": "JSX",
+  "resumen": "Statically-typed, object-oriented programming language developed by DeNA"
+ },
+ "wd-q22681958": {
+  "nombre": "Golo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q20665174": {
+  "nombre": "Ada 2012",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q30599811": {
+  "nombre": "Bogus",
+  "resumen": "Ruby API library"
+ },
+ "wd-q108126686": {
+  "nombre": "Imba",
+  "resumen": "Programming language"
+ },
+ "wd-q28346709": {
+  "nombre": "PLASMA",
+  "resumen": "Programming language and bytecode format for 6502 processors"
+ },
+ "wd-q30599213": {
+  "nombre": "P",
+  "resumen": "Programming language"
+ },
+ "wd-q28960864": {
+  "nombre": "Discipulus",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q28452212": {
+  "nombre": "Cuneiform",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q65082796": {
+  "nombre": "PureScript",
+  "resumen": "Strongly typed language that compiles to JavaScript"
+ },
+ "wd-q114898694": {
+  "nombre": "SPARQL 1.1",
+  "resumen": "Set of specifications that provide languages and protocols to query and manipulate RDF graph content on the Web or in an RDF store"
+ },
+ "wd-q17143156": {
+  "nombre": "P*",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q18029891": {
+  "nombre": "Wyvern",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q22661291": {
+  "nombre": "Hy",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q12606786": {
+  "nombre": "Entry",
+  "resumen": "Programming language"
+ },
+ "wd-q25215425": {
+  "nombre": "P4",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q57016392": {
+  "nombre": "Snap4Arduino",
+  "resumen": "Snap4Arduino is a modification of the Snap! visual programming language that lets you interact with Arduino boards"
+ },
+ "wd-q6509476": {
+  "nombre": "Lean",
+  "resumen": "Demostrador de teoremas"
+ },
+ "wd-q56291707": {
+  "nombre": "Common Workflow Language",
+  "resumen": "Open standards project"
+ },
+ "wd-q28448452": {
+  "nombre": "PQL",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q25345930": {
+  "nombre": "Citrine",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q18711761": {
+  "nombre": "Ur",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q15971618": {
+  "nombre": "Hack",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q18207148": {
+  "nombre": "Flowgorithm",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q21921428": {
+  "nombre": "Crystal",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q24909565": {
+  "nombre": "Solidity",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q105029395": {
+  "nombre": "Microalg",
+  "resumen": "Programming language"
+ },
+ "wd-q25384242": {
+  "nombre": "RCML",
+  "resumen": "Programming language"
+ },
+ "wd-q29018770": {
+  "nombre": "VIPLE",
+  "resumen": "Programming language environment"
+ },
+ "wd-q51159967": {
+  "nombre": "Futhark",
+  "resumen": "Programming language"
+ },
+ "wd-q64683329": {
+  "nombre": "Pyret",
+  "resumen": "Education-focused programming language"
+ },
+ "wd-q2052676": {
+  "nombre": "Raku",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q21072640": {
+  "nombre": "Lucee",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q116885321": {
+  "nombre": "ReScript",
+  "resumen": "Programming language that compiles to JavaScript"
+ },
+ "wd-q20155677": {
+  "nombre": "WebAssembly",
+  "resumen": "Estándar web"
+ },
+ "wd-q21055605": {
+  "nombre": "Pixie",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q75578288": {
+  "nombre": "wollok",
+  "resumen": "Lenguaje de programación educativo"
+ },
+ "wd-q51885456": {
+  "nombre": "Zig",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q25462748": {
+  "nombre": "Ring",
+  "resumen": "Dynamically typed, general-purpose programming language"
+ },
+ "wd-q66370905": {
+  "nombre": "Gleam",
+  "resumen": "Functional, concurrent programming language"
+ },
+ "wd-q55642732": {
+  "nombre": "XOD",
+  "resumen": "Programming language"
+ },
+ "wd-q16863097": {
+  "nombre": "Svelte",
+  "resumen": "JavaScript framework"
+ },
+ "wd-q104901822": {
+  "nombre": "Flix",
+  "resumen": "Programming language"
+ },
+ "wd-q64840933": {
+  "nombre": "Odin",
+  "resumen": "Programming language"
+ },
+ "wd-q63565848": {
+  "nombre": "Reason",
+  "resumen": "Syntax extension and toolchain for OCaml"
+ },
+ "wd-q102344338": {
+  "nombre": "AQASM",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q76184475": {
+  "nombre": "Guix Workflow Language",
+  "resumen": "Workflow management extension for Guix"
+ },
+ "wd-q45322975": {
+  "nombre": "Q#",
+  "resumen": "Programming language"
+ },
+ "wd-q111974596": {
+  "nombre": "Publicodes",
+  "resumen": "Declarative language for modeling complex business domains"
+ },
+ "wd-q51160183": {
+  "nombre": "Ballerina",
+  "resumen": "Programming language"
+ },
+ "wd-q85802202": {
+  "nombre": "Source",
+  "resumen": "Family of JavaScript sub-languages"
+ },
+ "wd-q94279981": {
+  "nombre": "Dragon",
+  "resumen": "Dynamic programming language"
+ },
+ "wd-q115175876": {
+  "nombre": "SurgeScript",
+  "resumen": "Free game engine"
+ },
+ "wd-q124321922": {
+  "nombre": "LIPS",
+  "resumen": "Scheme implementation in JavaScript"
+ },
+ "wd-q61632937": {
+  "nombre": "V",
+  "resumen": "General-purpose programming language inspired by Go, Kotlin, Oberon, Python, Rust, and Swift"
+ },
+ "wd-q109379986": {
+  "nombre": "Rockstar",
+  "resumen": "Esoteric progamming language"
+ },
+ "wd-q103695637": {
+  "nombre": "Nushell",
+  "resumen": "Shell with a focus on operating on structured data in the command line"
+ },
+ "wd-q104870483": {
+  "nombre": "Project Verona",
+  "resumen": "Experimental programming language"
+ },
+ "wd-q108770579": {
+  "nombre": "wenyan‑lang",
+  "resumen": "Esoteric programming language based on Classic Chinese"
+ },
+ "wd-q132680722": {
+  "nombre": "Move",
+  "resumen": "A statically typed programming language for creating smart contracts."
+ },
+ "wd-q63243349": {
+  "nombre": "Bosque",
+  "resumen": "Programming language"
+ },
+ "wd-q101629075": {
+  "nombre": "Silq",
+  "resumen": "Quantum programming language"
+ },
+ "wd-q113157814": {
+  "nombre": "Carbon",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q124804711": {
+  "nombre": "BQN",
+  "resumen": "Array-oriented programming language"
+ },
+ "wd-q132291162": {
+  "nombre": "Hyperscript",
+  "resumen": "Event-driven scripting language for front end web development, inspired by HyperTalk"
+ },
+ "wd-q141410220": {
+  "nombre": "KamilaLisp",
+  "resumen": "An experimental programming language that incorporates features from both Lisp and APL"
+ },
+ "wd-q142341309": {
+  "nombre": "FatScript",
+  "resumen": "Interpreted programming language for console applications"
+ },
+ "wd-q116868764": {
+  "nombre": "Mavka",
+  "resumen": "Programming language"
+ },
+ "wd-q135911106": {
+  "nombre": "Delégua",
+  "resumen": "Portuguese-based programming language"
+ },
+ "wd-q115942237": {
+  "nombre": "Verse",
+  "resumen": "Programming language"
+ },
+ "wd-q118152673": {
+  "nombre": "Mojo",
+  "resumen": "Lenguaje de programación"
+ },
+ "wd-q124418541": {
+  "nombre": "Pkl",
+  "resumen": "Programming language for producing configuration"
+ },
+ "wd-q132262426": {
+  "nombre": "Varphi Language",
+  "resumen": "Programming language that enables efficient development of Turing programs."
+ },
+ "wd-q138860059": {
+  "nombre": "Fremio",
+  "resumen": "Personalized online photobox web application"
+ },
+ "wd-q141486149": {
+  "nombre": "Mewar Programming Language",
+  "resumen": "Beginner-focused programming language"
+ },
+ "wd-q142140188": {
+  "nombre": "SlowLang",
+  "resumen": "Esoteric programming language that enforces a typing-speed limit"
+ },
+ "wd-q142336438": {
+  "nombre": "Clean Language",
+  "resumen": "Lenguaje de programación diseñado para humanos e IA, compilado a WebAssembly"
+ },
+ "wd-q140197852": {
+  "nombre": "DJPROCODE",
+  "resumen": "Compiled multi-paradigm programming language"
+ },
+ "wd-q140643910": {
+  "nombre": "Kiste",
+  "resumen": "German-language programming language"
+ },
+ "wd-q141713684": {
+  "nombre": "Hale",
+  "resumen": "General-purpose programming language"
+ }
+}

@@ -89,6 +89,7 @@
   "aV0140": "Die Frühe Neuzeit vervollständigt: Entdeckungen und Messinstrumente, klinische Medizin, Physik von Pascal bis Euler, Sternwarten, Kupferstich, erstes U-Boot, neue Waffen, Banknoten und Versicherungen, amerikanische Pflanzen in Europa.",
   "aV0150": "Die industriellen Revolutionen vervollständigt: jedes chemische Element mit eigener Karte, Watts Maschine Schritt für Schritt, Werkzeugmaschinen, Beleuchtung, Telegraf und Telefon, Eisenbahn, Fotografie und Impfstoffe.",
   "aV0160": "Das 20. und 21. Jahrhundert aktuell: Speicher, KI-Beschleuniger und Sprachmodelle, Isotope, neue Gentherapien und Medikamente, neue Materialien, Energien und Raumfahrtmissionen.",
+  "aV0170": "Neue aus Wikidata importierte Ebene mit fast 13.000 ungeprüften Einträgen; sie lässt sich unter „Ebenen“ ein- und ausblenden, jede Karte verlinkt auf Wikidata.",
   "views": "Ansicht",
   "v.cronograma": "Zeitleiste nach Bereichen",
   "v.radial": "Radialansicht",
@@ -118,5 +119,9 @@
   "sliceEmpty": "Noch nichts",
   "sliceHint": "Ziehe die Markierung unten, um das Datum zu wählen. Golden: was gerade neu war. Fortschritt anklicken für seine Karte.",
   "sliceOpen": "Klicken, um diese Epoche des Bereichs in der Zeitleiste zu sehen",
-  "aV080date": "28. November 2026"
+  "aV080date": "28. November 2026",
+  "wikidata": "Wikidata-Ebene",
+  "wikidataHelp": "Automatisch aus Wikidata importierte, noch nicht geprüfte Einträge",
+  "unreviewed": "Ungeprüft · aus Wikidata importiert",
+  "viewOnWikidata": "Auf Wikidata ansehen"
 }

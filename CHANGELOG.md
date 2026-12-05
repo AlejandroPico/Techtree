@@ -1,5 +1,15 @@
 # Historial
 
+## 0.17.0 · 5 de diciembre de 2026
+
+- F1b · Capa importada de Wikidata, marcada «sin revisar»: 12.866 avances en un ámbito propio, «Wikidata (sin revisar)», con diez subámbitos: inventos y descubrimientos con inventor o descubridor y fecha (2,6 mil), modelos de avión por fecha de primer vuelo (2,5 mil), clases de buque (2 mil), exoplanetas (3,4 mil), lenguajes de programación, sistemas operativos, modelos de automóvil, teléfonos móviles, clases de locomotora y armas de fuego.
+  - `tools/importar_wikidata.py` consulta el servicio SPARQL público de Wikidata y regenera `tecnologias/wikidata/*.tt`. Descarta objetos astronómicos, piezas de museo, escándalos y conjuntos de datos, los elementos ya revisados y los nombres que ya existen en el árbol propio.
+  - Ids `wd-q<número>`: la compilación los marca como no revisados (campo `unreviewed` en el índice, el JSON y la base SQLite). Cada capa enlaza solo con un avance de base anterior (el avión, el automóvil, el compilador…); nunca un avance revisado depende de uno sin revisar.
+  - Nueva capa en «Capas» para mostrarla u ocultarla (se recuerda); sus tarjetas son más tenues, la ficha lleva el aviso «Sin revisar» con enlace a Wikidata y la búsqueda las marca. Las vistas alternativas respetan la capa.
+  - El eje temporal no se ensancha por la capa: sus carriles se limitan a 8 filas y las tarjetas se separan al estirar el tiempo. Sus miles de enlaces de base solo se dibujan al seleccionar un avance.
+  - Tests: las raíces documentadas y la unidad del árbol se comprueban solo sobre lo revisado, y un test nuevo garantiza que la capa nunca es requisito de un avance revisado.
+- 18.465 avances (5.599 revisados), 19.254 requisitos, 30 ámbitos y 265 subámbitos.
+
 ## 0.16.0 · 5 de diciembre de 2026
 
 - F1.8 · Siglos XX y XXI (1914–2026): 58 avances nuevos en `tecnologias/54-siglos-xx-xxi.tt`, que completan los 2.301 que ya había, y 4 requisitos nuevos. Con esta tanda termina F1, la densificación por épocas.

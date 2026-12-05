@@ -142,3 +142,8 @@ dialog a{color:var(--gold);text-underline-offset:4px}
   .tech-card{top:auto;bottom:calc(var(--dock-height) + 8px);max-height:46dvh}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.tech-unreviewed{display:flex;align-items:center;gap:7px;margin:0 0 10px;font-size:12px;color:var(--muted)}
+.tech-unreviewed svg{width:14px;height:14px}
+.tech-unreviewed{flex-wrap:wrap}.tech-unreviewed a{display:inline-flex;align-items:center;gap:4px;margin-left:auto;color:var(--gold);text-decoration:none;white-space:nowrap}
+.tech-unreviewed a:hover{text-decoration:underline}

@@ -21,7 +21,7 @@ class DataTest(unittest.TestCase):
 
     def test_only_documented_roots(self):
         """Solo los primeros gestos técnicos pueden carecer de requisitos; todo lo demás viene de algo."""
-        roots = {n['id'] for n in self.data['nodes'] if not n['requires']}
+        roots = {n['id'] for n in self.data['nodes'] if not n['requires'] and not n['unreviewed']}
         self.assertEqual(roots, {'percusion-dura', 'uso-fuego', 'cuerda', 'cuerda-primitiva', 'ambar'})
 
     def test_every_node_is_complete(self):
@@ -38,13 +38,14 @@ class DataTest(unittest.TestCase):
 
     def test_single_tree(self):
         """Todo el árbol forma una sola pieza: ningún ámbito queda aislado del resto."""
-        parent = {i: i for i in self.by}
+        parent = {i: i for i, n in self.by.items() if not n['unreviewed']}
         def find(x):
             while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
             return x
         for n in self.data['nodes']:
+            if n['unreviewed']: continue
             for r in n['requires']: parent[find(n['id'])] = find(r)
-        self.assertEqual(len({find(i) for i in self.by}), 1)
+        self.assertEqual(len({find(i) for i in parent}), 1)
 
     def test_imported_families_are_stitched(self):
         """Cada familia importada de Blue Marble Crisis tiene al menos un enlace con el árbol propio."""
@@ -63,6 +64,14 @@ class DataTest(unittest.TestCase):
         self.assertEqual(db.execute('SELECT count(*) FROM technology').fetchone()[0], len(self.data['nodes']))
         self.assertEqual(db.execute('SELECT count(*) FROM requirement').fetchone()[0], sum(len(n['requires']) for n in self.data['nodes']))
         self.assertEqual(db.execute("SELECT name FROM technology WHERE id='bombilla'").fetchone()[0], self.by['bombilla']['name'])
+
+
+    def test_unreviewed_layer(self):
+        """La capa de Wikidata se distingue por su prefijo y nunca es requisito de un avance revisado."""
+        for n in self.data['nodes']:
+            self.assertEqual(n['unreviewed'], n['id'].startswith('wd-'), n['id'])
+            if not n['unreviewed']:
+                self.assertFalse([r for r in n['requires'] if r.startswith('wd-')], n['id'])
 
 
 if __name__ == '__main__':

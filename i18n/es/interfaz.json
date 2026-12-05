@@ -89,6 +89,7 @@
   "aV0140": "La Edad Moderna completada: nuevas exploraciones e instrumentos de medida, la medicina clínica, la física de Pascal a Euler, los grandes observatorios, el grabado, el primer submarino, nuevas armas, los billetes y los seguros, y los cultivos americanos en Europa.",
   "aV0150": "Las revoluciones industriales completadas: cada elemento químico con su propia tarjeta, la máquina de Watt paso a paso, nuevas máquinas herramienta, alumbrado, telégrafo y teléfono, ferrocarriles, fotografía, vacunas y la cadena del frío.",
   "aV0160": "Los siglos XX y XXI al día: todas las memorias de SRAM a GDDR7, los aceleradores de IA y los modelos de lenguaje hasta los agentes, los isótopos médicos y de datación, las últimas terapias génicas y fármacos, nuevos materiales, energías y misiones espaciales.",
+  "aV0170": "Nueva capa importada de Wikidata con casi 13.000 avances sin revisar: inventos y descubrimientos con su autor, modelos de avión, clases de buque, exoplanetas, lenguajes de programación, sistemas operativos, automóviles, móviles, locomotoras y armas. Se activa o se oculta desde «Capas» y cada ficha enlaza con Wikidata.",
   "views": "Visualización",
   "v.cronograma": "Cronograma por ámbitos",
   "v.radial": "Vista radial",
@@ -118,5 +119,9 @@
   "sliceEmpty": "Nada todavía",
   "sliceHint": "Arrastra el marcador de abajo para elegir la fecha. En dorado, lo que acababa de llegar. Pulsa un avance para ver su ficha.",
   "sliceOpen": "Pulsa para ver esta época del ámbito en el cronograma",
-  "aV080date": "28 de noviembre de 2026"
+  "aV080date": "28 de noviembre de 2026",
+  "wikidata": "Capa de Wikidata",
+  "wikidataHelp": "Avances importados automáticamente de Wikidata, aún sin revisar",
+  "unreviewed": "Sin revisar · importado de Wikidata",
+  "viewOnWikidata": "Ver en Wikidata"
 }

@@ -89,6 +89,7 @@
   "aV0140": "L’époque moderne complétée : explorations et instruments, médecine clinique, physique de Pascal à Euler, observatoires, gravure, premier sous-marin, nouvelles armes, billets et assurances, cultures américaines en Europe.",
   "aV0150": "Les révolutions industrielles complétées : chaque élément chimique avec sa fiche, la machine de Watt pas à pas, machines-outils, éclairage, télégraphe et téléphone, chemins de fer, photographie et vaccins.",
   "aV0160": "Les XXe et XXIe siècles à jour : mémoires, accélérateurs et modèles de langage, isotopes, thérapies géniques et médicaments récents, nouveaux matériaux, énergies et missions spatiales.",
+  "aV0170": "Nouvelle couche importée de Wikidata avec près de 13 000 avancées non vérifiées ; elle s’active depuis « Couches » et chaque fiche renvoie à Wikidata.",
   "views": "Visualisation",
   "v.cronograma": "Chronologie par domaines",
   "v.radial": "Vue radiale",
@@ -118,5 +119,9 @@
   "sliceEmpty": "Rien encore",
   "sliceHint": "Faites glisser le repère en bas pour choisir la date. En doré, ce qui venait d’arriver. Cliquez une avancée pour sa fiche.",
   "sliceOpen": "Cliquez pour voir cette époque du domaine dans la chronologie",
-  "aV080date": "28 novembre 2026"
+  "aV080date": "28 novembre 2026",
+  "wikidata": "Couche Wikidata",
+  "wikidataHelp": "Avancées importées automatiquement de Wikidata, non encore vérifiées",
+  "unreviewed": "Non vérifié · importé de Wikidata",
+  "viewOnWikidata": "Voir sur Wikidata"
 }

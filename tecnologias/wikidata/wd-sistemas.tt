@@ -1,0 +1,478 @@
+# Generado por tools/importar_wikidata.py. Capa importada de Wikidata, sin revisar.
+@ wikidata | Wikidata (sin revisar) | #7d8a96
+@@ wd-sistemas | Sistemas operativos
+wd-q3093244 | 1956 | S | GM-NAA I/O |  | Primer sistema operativo de la historia de la informática | 
+wd-q1152431 | 1957 | S | BESYS |  | Sistema operativo | 
+wd-q7895756 | 1958 | S | University of Michigan Executive System |  | Sistema operativo | 
+wd-q7390171 | 1959 | S | SHARE Operating System |  | Sistema operativo | 
+wd-q582845 | 1960 | S | GEORGE |  | Sistema operativo | 
+wd-q7907539 | 1960 | S | VS/9 |  | Sistema operativo | 
+wd-q1121396 | 1961 | S | Compatible Time-Sharing System | tiempo-compartido | Sistema operativo | 
+wd-q1501565 | 1962 | S | GCOS | tiempo-compartido | Sistema operativo | 
+wd-q4892120 | 1964 | S | Berkeley Timesharing System | tiempo-compartido | Sistema operativo | 
+wd-q4836225 | 1965-10-01 | S | BOS/360 | tiempo-compartido | Sistema operativo | 
+wd-q3487917 | 1966-06 | S | DOS/360 | tiempo-compartido | Sistema operativo | 
+wd-q15924637 | 1966 | S | MS/8 | tiempo-compartido | Sistema operativo | 
+wd-q7894085 | 1966 | S | Universal Time-Sharing System | tiempo-compartido | Sistema operativo | 
+wd-q6837755 | 1967 | S | Michigan Terminal System | tiempo-compartido | Sistema operativo | 
+wd-q7072951 | 1967 | S | ORVYL and WYLBUR | tiempo-compartido | Sistema operativo | 
+wd-q7073066 | 1967 | S | OS 2200 | tiempo-compartido | Sistema operativo | 
+wd-q3146515 | 1968 | S | IBM Airline Control Program | tiempo-compartido | Sistema operativo | 
+wd-q10387650 | 1969 | S | Unics | tiempo-compartido | Operating system | 
+wd-q8043904 | 1969 | S | Xerox Operating System | tiempo-compartido | Sistema operativo | 
+wd-q2366908 | 1970 | S | RSTS/E | tiempo-compartido | Sistema operativo | 
+wd-q3512353 | 1970 | S | TRSDOS | tiempo-compartido | Sistema operativo | 
+wd-q4035589 | 1970 | S | CDC Kronos | tiempo-compartido | Sistema operativo | 
+wd-q4052546 | 1970-01 | S | ICL VME | tiempo-compartido | Sistema operativo | 
+wd-q4050618 | ~1970 | S | TSX-Plus | tiempo-compartido | Sistema operativo | 
+wd-q305216 | 1970 | S | RT-11 | tiempo-compartido | Sistema operativo | 
+wd-q7072964 | 1971 | S | OS/8 | tiempo-compartido | Sistema operativo | 
+wd-q4047826 | 1972 | S | RDOS | tiempo-compartido | Sistema operativo | 
+wd-q629795 | 1972 | S | MUSIC/SP | tiempo-compartido | Sistema operativo | 
+wd-q944135 | 1972 | S | Conversational Monitor System | tiempo-compartido | Previously Cambridge Monitor System, an IBM mainframe operating system, also known as VM/CMS and CP/CMS | 
+wd-q1481861 | 1973-01 | S | TOPS-20 | tiempo-compartido | Sistema operativo | 
+wd-q3695205 | 1974 | S | Cosmos (Olivetti) | tiempo-compartido | Sistema operativo | 
+wd-q6717061 | 1974 | S | MONECS | tiempo-compartido | Sistema operativo | 
+wd-q3547270 | 1975-05 | S | Version 6 Unix | tiempo-compartido | 6th Edition of Research Unix alias UNIX Time-Sharing System | 
+wd-q8066486 | 1976 | S | Zapple Monitor | tiempo-compartido | Sistema operativo | 
+wd-q27009413 | 1976 | S | Special Real Time Operating System | tiempo-compartido | Real-time operating system for IBM mainframes | 
+wd-q479882 | 1977-10-25 | S | OpenVMS | tiempo-compartido | Sistema operativo | 
+wd-q34264 | 1977 | S | Berkeley Software Distribution | tiempo-compartido | Sistema operativo derivado del sistema Unix | 
+wd-q16531649 | 1977 | S | UCSD p-System | tiempo-compartido | Operating system designed to run UCSD Pascal | 
+wd-q2140719 | 1978-01 | S | TRIPOS | tiempo-compartido | Sistema operativo | 
+wd-q913744 | 1978 | S | HDOS | tiempo-compartido | Sistema operativo | 
+wd-q1797809 | 1979 | S | Eumel | tiempo-compartido | Sistema operativo | 
+wd-q2008085 | 1979 | S | OS-9 | tiempo-compartido | Sistema operativo | 
+wd-q3317219 | 1979 | S | MP/M | tiempo-compartido | Sistema operativo | 
+wd-q3066702 | 1979-06 | S | UNIX/32V | tiempo-compartido | Sistema operativo | 
+wd-q427593 | 1979 | S | Idris | tiempo-compartido | Sistema operativo | 
+wd-q1550345 | 1980 | S | 86-DOS | tiempo-compartido | Sistema operativo | 
+wd-q17136341 | 1980 | S | NOS/VE | tiempo-compartido | Sistema operativo | 
+wd-q2706791 | 1981 | S | CP/M-86 | tiempo-compartido | Versión del sistema operativo CP/M | 
+wd-q4046962 | 1981 | S | Pilot | tiempo-compartido | Sistema operativo | 
+wd-q863568 | 1981-08 | S | IBM PC DOS | tiempo-compartido | Sistema operativo | 
+wd-q7876034 | 1981-05 | S | UTS | tiempo-compartido | Sistema operativo | 
+wd-q473800 | 1981 | S | Amoeba | tiempo-compartido | Sistema operativo distribuido de investigación, basado en una arquitectura de micronúcleo; nombre completo: Amoeba distributed operating system | 
+wd-q3100483 | 1982 | S | Genera | tiempo-compartido | Sistema operativo | 
+wd-q1208460 | 1982 | S | SunOS | tiempo-compartido | Sistema operativo | 
+wd-q676052 | 1982 | S | QNX | tiempo-compartido | Sistema operativo | 
+wd-q462519 | 1983-12-16 | S | Visi On | tiempo-compartido | Sistema operativo | 
+wd-q380473 | 1983 | S | Coherent | tiempo-compartido | Sistema operativo | 
+wd-q44571 | 1983-09-27 | S | GNU | tiempo-compartido | Sistema operativo | 
+wd-q691990 | 1983 | S | Novell NetWare | tiempo-compartido | Sistema operativo | 
+wd-q7064566 | 1983 | S | Novell S-Net | tiempo-compartido | Sistema operativo | 
+wd-q128210132 | 1983 | S | EXOS | tiempo-compartido | Sistema operativo | 
+wd-q3447656 | 1984 | S | 68K/OS | tiempo-compartido | Sistema operativo | 
+wd-q731220 | 1984 | S | VINES | tiempo-compartido | Sistema operativo | 
+wd-q1361960 | 1984 | S | SINIX | tiempo-compartido | Sistema operativo | 
+wd-q7131535 | 1984 | S | Panos | tiempo-compartido | Sistema operativo | 
+wd-q13522376 | 1984-01-24 | S | Mac OS Classic | tiempo-compartido | Sistema operativo para Macintosh hasta 2001 | 
+wd-q1574899 | 1985 | S | Atari TOS | tiempo-compartido | Sistema operativo | 
+wd-q4293107 | 1985 | S | MicroDOS | tiempo-compartido | Operating system for I8080-compatibles, derivative of CP/M | 
+wd-q4891880 | 1985-03 | S | IBM TopView | tiempo-compartido | Sistema operativo | 
+wd-q5205892 | 1985 | S | DOS Plus | tiempo-compartido | Discontinued computer operating system for x86 processors | 
+wd-q380526 | 1985-07-23 | S | AmigaOS | tiempo-compartido | Sistema operativo para las computadoras personales Amiga | 
+wd-q1172217 | 1985-03 | S | DG/UX | tiempo-compartido | Sistema operativo | 
+wd-q1406 | 1985-11-20 | S | Microsoft Windows | tiempo-compartido | Familia de sistemas operativos para computadoras desarrollado por Microsoft | 
+wd-q7395272 | 1985 | S | TI‐RTOS | tiempo-compartido | Sistema operativo | 
+wd-q2560413 | 1986 | S | FlexOS | tiempo-compartido | Sistema operativo | 
+wd-q269856 | 1986-02 | S | Advanced Interactive Executive | tiempo-compartido | Sistema operativo de IBM | 
+wd-q1999119 | 1987 | S | Oberon | tiempo-compartido | Sistema operativo | 
+wd-q485021 | 1987-12-09 | S | Windows 2.0 | tiempo-compartido | Sistema operativo | 
+wd-q1202514 | 1987 | S | RISC OS | tiempo-compartido | Sistema operativo | 
+wd-q757165 | 1987 | S | VxWorks | tiempo-compartido | Sistema operativo | 
+wd-q888073 | 1987 | S | LAN Manager | tiempo-compartido | Discontinued Microsoft networking operating system | 
+wd-q4047860 | 1988 | S | RISC iX | tiempo-compartido | Sistema operativo | 
+wd-q420785 | 1988-04 | S | System 6 | tiempo-compartido | Sistema operativo | 
+wd-q1140097 | 1988-02 | S | A/UX | tiempo-compartido | Implementación del sistema operativo Unix | 
+wd-q1209367 | 1988-05-27 | S | Windows 2.1 | tiempo-compartido | Sistema operativo | 
+wd-q15637561 | 1988 | S | IBM i | tiempo-compartido | Sistema operativo | 
+wd-q627611 | 1988 | S | IRIX | tiempo-compartido | Sistema operativo | 
+wd-q5013512 | 1989 | S | COSIX | tiempo-compartido | Operating system | 
+wd-q1755887 | 1989 | S | SCO OpenServer | tiempo-compartido | Sistema operativo | 
+wd-q45170588 | 1989 | S | ROM-DOS | tiempo-compartido | Operating system | 
+wd-q7671762 | 1989 | S | TSX-32 | tiempo-compartido | Sistema operativo | 
+wd-q1210707 | 1990 | S | GEOS | tiempo-compartido | Sistema operativo | 
+wd-q737508 | 1990-05-22 | S | Windows 3.x | tiempo-compartido | Sistema operativo | 
+wd-q142275814 | 1990 | S | Intent | tiempo-compartido | Real-time operating system developed by Tao Systems | 
+wd-q420384 | 1991-05-13 | S | System 7 | tiempo-compartido | Sistema operativo | 
+wd-q1148740 | 1991 | S | Windows Cairo | tiempo-compartido | Sistema operativo | 
+wd-q5513970 | 1991 | S | GNO/ME | tiempo-compartido | Sistema operativo | 
+wd-q1148628 | 1992 | S | UnixWare | tiempo-compartido | Sistema operativo | 
+wd-q228413 | 1992-03-12 | S | 386BSD | tiempo-compartido | Sistema operativo | 
+wd-q55532085 | 1992 | S | Boot-root | tiempo-compartido | First Linux distribution | 
+wd-q204214 | 1992-01 | S | Tru64 | tiempo-compartido | Sistema operativo | 
+wd-q2040193 | 1992-02 | S | MCC Interim Linux | tiempo-compartido | Sistema operativo | 
+wd-q1420363 | 1992-12-08 | S | Yggdrasil Linux | tiempo-compartido | Sistema operativo | 
+wd-q58436 | 1993-07-16 | S | Slackware | tiempo-compartido | Distribución GNU/Linux | 
+wd-q748319 | 1993-07-27 | S | Windows NT 3.1 | tiempo-compartido | Sistema operativo | 
+wd-q34236 | 1993-11-01 | S | FreeBSD | tiempo-compartido | Sistema operativo libre | 
+wd-q5968682 | 1993 | S | IBM 4690 OS | tiempo-compartido | Sistema operativo | 
+wd-q7544115 | 1993 | S | Smarterphone | tiempo-compartido | Sistema operativo | 
+wd-q1131259 | 1994-03 | S | Copland | tiempo-compartido | Sistema operativo | 
+wd-q771202 | 1994-09-21 | S | Windows NT 3.5 | tiempo-compartido | Sistema operativo | 
+wd-q1314632 | 1994 | S | Windows IoT | tiempo-compartido | Sistema operativo | 
+wd-q310075 | 1994 | S | Jurix | tiempo-compartido | Distribución Linux | 
+wd-q3415794 | 1995 | S | RTX | tiempo-compartido | Sistema operativo | 
+wd-q62563 | 1995-10 | S | BeOS | tiempo-compartido | Sistema operativo | 
+wd-q296818 | 1995 | S | AROS | tiempo-compartido | Sistema operativo | 
+wd-q34215 | 1995-10-18 | S | OpenBSD | tiempo-compartido | Sistema operativo libre tipo Unix multiplataforma, basado en 4.4BSD | 
+wd-q220182 | 1995 | S | Red Hat Linux | tiempo-compartido | Antiguo sistema operativo basado en Linux | 
+wd-q226113 | 1995 | S | Conectiva | tiempo-compartido | Former company and Linux distribution | 
+wd-q1684163 | 1996 | S | JavaOS | tiempo-compartido | Sistema operativo | 
+wd-q4036948 | 1996 | S | DX-DOS | tiempo-compartido | Sistema operativo | 
+wd-q274582 | 1996 | S | Palm OS | tiempo-compartido | Sistema operativo móvil | 
+wd-q488244 | 1996 | S | Windows CE | tiempo-compartido | Sistema operativo | 
+wd-q488978 | 1996-07-31 | S | Windows NT 4.0 | tiempo-compartido | Sistema operativo | 
+wd-q1348118 | 1996-02 | S | MkLinux | tiempo-compartido | Sistema operativo | 
+wd-q1064344 | 1996-05-03 | S | Windows Nashville | tiempo-compartido | Sistema operativo | 
+wd-q726395 | 1996 | S | SkyOS | tiempo-compartido | Sistema operativo | 
+wd-q4020349 | 1997-06-11 | S | Windows 97 | tiempo-compartido | Cancelled version of Windows planned for release in 1997 | 
+wd-q1343889 | 1997-07-26 | S | Mac OS 8 | tiempo-compartido | Sistema operativo | 
+wd-q4904810 | 1997 | S | Bifrost | tiempo-compartido | Sistema operativo | 
+wd-q1789786 | 1997 | S | Trustix | tiempo-compartido | Sistema operativo | 
+wd-q1385958 | 1998 | S | Windows Embedded Automotive | tiempo-compartido | Sistema operativo | 
+wd-q4041744 | 1998 | S | Junos | tiempo-compartido | Sistema operativo | 
+wd-q473751 | 1998-01-12 | S | FreeDOS | tiempo-compartido | Sistema operativo | 
+wd-q285237 | 1998-09 | S | ECos | tiempo-compartido | Sistema operativo | 
+wd-q1204934 | 1998-12 | S | Coyote Linux | tiempo-compartido | Sistema operativo | 
+wd-q16675432 | 1998-02 | S | SambaEdu | tiempo-compartido | Free software for education server | 
+wd-q5444395 | 1998-08-31 | S | Fermi Linux | tiempo-compartido | Sistema operativo | 
+wd-q1892375 | 1998-06-16 | S | Turbolinux | tiempo-compartido | Sistema operativo | 
+wd-q1681330 | 1998 | S | PLD Linux | tiempo-compartido | Linux distribution | 
+wd-q3486724 | 1998-12 | S | Slis | tiempo-compartido | Sistema operativo | 
+wd-q483318 | 1998-06-05 | S | Symbian OS | tiempo-compartido | Sistema operativo | 
+wd-q173005 | 1998-07-23 | S | Mandriva | tiempo-compartido | Sistema operativo | 
+wd-q4298989 | 1999-05-21 | S | Armed Forces mobile system | tiempo-compartido | Sistema operativo | 
+wd-q719621 | 1999-03-16 | S | macOS Server | tiempo-compartido | Sistema operativo | 
+wd-q880016 | 1999-01-19 | S | BlackBerry OS | tiempo-compartido | Sistema operativo | 
+wd-q904519 | 1999-10-23 | S | Mac OS 9 | tiempo-compartido | Sistema operativo | 
+wd-q1331667 | 1999-05-20 | S | Subconjunto de kernel de Linux integrable (ELKS) | tiempo-compartido | Sistema operativo | 
+wd-q29858629 | 1999-11-23 | S | SabineOS | tiempo-compartido | An operating system created by Rebecca Bettencourt | 
+wd-q18646887 | 1999 | S | Altimit OS | tiempo-compartido | Sistema operativo | 
+wd-q7276408 | 1999 | S | REX OS | tiempo-compartido | Sistema operativo | 
+wd-q926297 | 1999-06 | S | LinuxTLE | tiempo-compartido | Sistema operativo | 
+wd-q594397 | 1999-08 | S | Red Flag Linux | tiempo-compartido | Sistema operativo | 
+wd-q1132520 | 1999-11-15 | S | Corel Linux | tiempo-compartido | Sistema operativo | 
+wd-q133517339 | 1999 | S | nOS | tiempo-compartido | Online operating system developed by Alien Internet Services | 
+wd-q107693921 | 1999-05-05 | S | Microsoft Windows 98 Second Edition | tiempo-compartido | Operating system produced by Microsoft | 
+wd-q1722492 | 2000 | S | KallistiOS | tiempo-compartido | Sistema operativo | 
+wd-q1934217 | 2000 | S | TinyOS | tiempo-compartido | Sistema operativo | 
+wd-q1153304 | 2000-03-22 | S | Finnix | tiempo-compartido | Sistema operativo | 
+wd-q290794 | 2000-04 | S | fli4l | tiempo-compartido | Sistema operativo | 
+wd-q471030 | 2000-02 | S | AmigaDE | tiempo-compartido | Distribution of Intent operating system by Amiga Inc. | 
+wd-q21207 | 2000-04-19 | S | Windows Mobile | tiempo-compartido | Sistema operativo móvil compacto desarrollado por Microsoft, y diseñado para su uso en teléfonos inteligentes y otros dispositivos móviles | 
+wd-q587135 | 2000-05-16 | S | MenuetOS | tiempo-compartido | Sistema operativo | 
+wd-q840623 | 2000-06-01 | S | Miracle Linux | tiempo-compartido | Sistema operativo | 
+wd-q646795 | 2000-08-01 | S | MorphOS | tiempo-compartido | Sistema operativo | 
+wd-q864899 | 2000-10-16 | S | Ututo | tiempo-compartido | Sistema operativo | 
+wd-q2992499 | 2000-05 | S | Familiar Linux | tiempo-compartido | Sistema operativo | 
+wd-q1367557 | 2000-02-01 | S | ALT Linux | tiempo-compartido | Sistema operativo | 
+wd-q102410 | 2000-09-30 | S | Knoppix | tiempo-compartido | Distribución de GNU/Linux basada en Debian | 
+wd-q610861 | ~2000 | S | Knopperdisk | tiempo-compartido | Linux distribution | 
+wd-q939969 | 2000 | S | Lycoris | tiempo-compartido | Linux distribution | 
+wd-q2496511 | 2001-03-30 | S | UNIX System Services | tiempo-compartido | Sistema operativo | 
+wd-q1143754 | 2001 | S | Rockbox | tiempo-compartido | Sistema operativo personalizado para reproductores multimedia digitales | 
+wd-q14116 | 2001-03-24 | S | macOS | tiempo-compartido | Sistema operativo para equipos de Apple | 
+wd-q4032939 | 2001 | S | ALT Linux | tiempo-compartido | Sistema operativo | 
+wd-q863516 | 2001-09 | S | B.R.E.W. | tiempo-compartido | Application development platform for mobile phones that was originally developed by Qualcomm Corp | 
+wd-q596710 | 2001 | S | Xandros | tiempo-compartido | Sistema operativo | 
+wd-q568234 | 2001-08 | S | Linspire | tiempo-compartido | Sistema operativo | 
+wd-q4337337 | 2002 | S | OS2000 | tiempo-compartido | Sistema operativo | 
+wd-q215448 | 2002 | S | Haiku | tiempo-compartido | Sistema operativo | 
+wd-q1322715 | 2002 | S | Linux para PlayStation 2 | tiempo-compartido | Sistema operativo | 
+wd-q48267 | 2002 | S | Fedora Linux | tiempo-compartido | Distribución de Linux | 
+wd-q170378 | 2002-03-31 | S | Gentoo Linux | tiempo-compartido | Distribución GNU/Linux | 
+wd-q16531915 | 2002 | S | Windows Longhorn | tiempo-compartido | Operating system that was released in 2002 | 
+wd-q7667807 | 2002 | S | T-Kernel | tiempo-compartido | Sistema operativo | 
+wd-q429168 | 2002-07 | S | Syllable Desktop | tiempo-compartido | Sistema operativo | 
+wd-q11788376 | 2002 | S | NND | tiempo-compartido | Polish Linux distribution | 
+wd-q1405638 | 2002-05-21 | S | GnuLinEx | tiempo-compartido | Sistema operativo | 
+wd-q779967 | 2002-03-20 | S | GoboLinux | tiempo-compartido | Sistema operativo | 
+wd-q804187 | 2002 | S | blackPanther OS | tiempo-compartido | Linux distribution | 
+wd-q796216 | 2002 | S | BLAG Linux and GNU | tiempo-compartido | Sistema operativo | 
+wd-q951291 | 2002-03 | S | Lunar Linux | tiempo-compartido | Sistema operativo | 
+wd-q4044344 | 2003 | S | Miraculix | tiempo-compartido | Sistema operativo | 
+wd-q192546 | 2003-06-26 | S | Damn Small Linux | tiempo-compartido | Sistema operativo | 
+wd-q240116 | 2003 | S | Puppy Linux | tiempo-compartido | Sistema operativo | 
+wd-q11246 | 2003-04-24 | S | Windows Server 2003 | tiempo-compartido | Versión de Microsoft Windows | 
+wd-q21998874 | 2003 | S | NixOS | tiempo-compartido | Sistema operativo | 
+wd-q2472205 | 2003 | S | Baltix | tiempo-compartido | Sistema operativo | 
+wd-q307859 | 2003-09-25 | S | EMoviX | tiempo-compartido | Multimedia playback-oriented GNU/Linux distribution | 
+wd-q324583 | 2003-10 | S | PCLinuxOS | tiempo-compartido | Distribución del sistema operativo GNU/Linux | 
+wd-q823184 | 2003-05 | S | MEPIS | tiempo-compartido | Sistema operativo | 
+wd-q3786996 | 2004 | S | House | tiempo-compartido | Sistema operativo | 
+wd-q4037601 | 2004-02-02 | S | DreamShell | tiempo-compartido | Sistema operativo | 
+wd-q2530463 | 2004-09-09 | S | Desktop Light Linux | tiempo-compartido | Sistema operativo | 
+wd-q1290448 | 2004 | S | KolibriOS | tiempo-compartido | Sistema operativo escrito en lenguaje ensamblador | 
+wd-q1366936 | 2004-12-12 | S | PlayStation Portable system software | tiempo-compartido | Sistema operativo | 
+wd-q1257507 | 2004-02-27 | S | FreeSBIE | tiempo-compartido | Sistema operativo | 
+wd-q751067 | 2004-07-12 | S | DragonFly BSD | tiempo-compartido | Sistema operativo | 
+wd-q381 | 2004-10-20 | S | Ubuntu | tiempo-compartido | Sistema operativo de código abierto desarrollado a partir del núcleo Linux | 
+wd-q1588573 | 2004 | S | Trisquel GNU/Linux | tiempo-compartido | Sistema operativo | 
+wd-q3191808 | 2004 | S | Kaella | tiempo-compartido | Linux distribution | 
+wd-q1552589 | 2004-02-23 | S | Guadalinex | tiempo-compartido | Sistema operativo | 
+wd-q1140401 | 2004-01-06 | S | OpenWrt | tiempo-compartido | Sistema operativo | 
+wd-q129145 | 2004-02-28 | S | Deepin | tiempo-compartido | Distribución GNU/Linux basada en Debian | 
+wd-q781680 | 2004-11-24 | S | AUSTRUMI | tiempo-compartido | Sistema operativo | 
+wd-q839735 | 2004-05-10 | S | Scientific Linux | tiempo-compartido | Sistema operativo | 
+wd-q305340 | 2004-11-02 | S | Frugalware | tiempo-compartido | Sistema operativo | 
+wd-q4746072 | 2005 | S | AmiKit | tiempo-compartido | Sistema operativo | 
+wd-q245793 | 2005-04-25 | S | Windows XP Professional x64 Edition | tiempo-compartido | Sistema operativo | 
+wd-q693478 | 2005 | S | Mac OS X v10.4 | tiempo-compartido | Sistema operativo | 
+wd-q848728 | 2005 | S | Online OS | tiempo-compartido | Sistema operativo | 
+wd-q1197839 | 2005-03 | S | Novell Open Enterprise Server | tiempo-compartido | Sistema operativo | 
+wd-q11250 | 2005-04-08 | S | Kubuntu | tiempo-compartido | Distribución Linux que utiliza KDE como entorno de escritorio | 
+wd-q19961543 | 2005 | S | TempleOS | tiempo-compartido | Sistema operativo | 
+wd-q7277604 | 2005 | S | RPath Linux | tiempo-compartido | Former American software company | 
+wd-q16960316 | 2005 | S | AdJ | tiempo-compartido | Distribución de OpenBSD | 
+wd-q8024431 | 2005-05-09 | S | Windows Mobile 5.0 | tiempo-compartido | Sistema operativo | 
+wd-q10484318 | 2005-09 | S | Enlisy | tiempo-compartido | Linux distribution | 
+wd-q4250964 | 2005-02-10 | S | BlankOn | tiempo-compartido | Sistema operativo | 
+wd-q1325811 | 2005 | S | Pardus | tiempo-compartido | Distribución Linux | 
+wd-q3106495 | 2005-06-22 | S | Pentoo | tiempo-compartido | Sistema operativo | 
+wd-q3247444 | 2005 | S | NepaLinux | tiempo-compartido | Sistema operativo | 
+wd-q1152232 | 2005-01-22 | S | DD-WRT | tiempo-compartido | Distribución Linux para modelos de router inalámbrico y puntos de acceso inalámbrico | 
+wd-q640467 | 2005-11-28 | S | Sabayon Linux | tiempo-compartido | Sistema operativo | 
+wd-q191317 | 2005-03-25 | S | Zenwalk Linux | tiempo-compartido | Sistema operativo | 
+wd-q1267596 | 2005 | S | Vyatta | tiempo-compartido | Linux distribution | 
+wd-q930714 | 2005-01-24 | S | Elive | tiempo-compartido | Sistema operativo GNU/Linux | 
+wd-q2629271 | 2006-11-30 | S | Windows Vista Starter | tiempo-compartido | Sistema operativo | 
+wd-q3505049 | 2006 | S | MikeOS | tiempo-compartido | Sistema operativo | 
+wd-q3257946 | 2006-12-02 | S | software de sistema Wii | tiempo-compartido | Sistema operativo | 
+wd-q4914650 | 2006-04 | S | BioSLAX | tiempo-compartido | Sistema operativo | 
+wd-q4033826 | 2006 | S | Alpine Linux | tiempo-compartido | Sistema operativo | 
+wd-q46094 | 2006-10-26 | S | Oracle Linux | tiempo-compartido | Distribución Linux basada en Red Hat Enterprise Linux | 
+wd-q1152115 | 2006-11-01 | S | Windows Embedded CE 6.0 | tiempo-compartido | Sistema operativo | 
+wd-q925362 | 2006-11-17 | S | Software de sistema de PlayStation 3 | tiempo-compartido | Sistema operativo | 
+wd-q7277800 | 2006 | S | RT-Thread | tiempo-compartido | Sistema operativo | 
+wd-q34182 | 2006-04-29 | S | PC-BSD | tiempo-compartido | Sistema operativo orientado a los escritorios y basado en FreeBSD | 
+wd-q72688 | 2006-06-23 | S | Xubuntu | tiempo-compartido | Distribución Linux basada en Ubuntu | 
+wd-q10268567 | 2006 | S | Draco GNU/Linux | tiempo-compartido | Linux distro | 
+wd-q4895399 | 2006-09-12 | S | Linkat | tiempo-compartido | Sistema operativo | 
+wd-q2109608 | 2006-04-24 | S | Freespire | tiempo-compartido | Sistema operativo | 
+wd-q1632996 | 2006 | S | Ubuntu Server | tiempo-compartido | Ubuntu-based Linux distribution for servers | 
+wd-q622279 | 2006-09-11 | S | Aptosid | tiempo-compartido | Linux distribution | 
+wd-q581676 | 2006-08 | S | 64 Studio | tiempo-compartido | Distribución Linux libre basada en Debian | 
+wd-q305901 | 2006 | S | gNewSense | tiempo-compartido | Sistema operativo | 
+wd-q780726 | 2006-01-01 | S | Splashtop | tiempo-compartido | Linux distribution | 
+wd-q1978306 | 2007-08-06 | S | MidnightBSD | tiempo-compartido | Sistema operativo | 
+wd-q2002261 | 2007 | S | Webconverger | tiempo-compartido | Sistema operativo | 
+wd-q9138512 | 2007 | S | Absolute Linux | tiempo-compartido | Sistema operativo | 
+wd-q222996 | 2007-10-26 | S | Mac OS X v10.5 | tiempo-compartido | Sistema operativo | 
+wd-q2373943 | 2007 | S | Sabily | tiempo-compartido | Sistema operativo | 
+wd-q124296575 | 2007 | S | openmamba | tiempo-compartido | Linux distribution | 
+wd-q306004 | 2007-11-01 | S | GOS | tiempo-compartido | Sistema operativo | 
+wd-q4048618 | 2008-11-20 | S | Russian Fedora Remix | tiempo-compartido | Sistema operativo | 
+wd-q11233 | 2008-12-12 | S | Windows Server 2008 | tiempo-compartido | Versión de Microsoft Windows | 
+wd-q344376 | 2008-04-15 | S | proxmox | tiempo-compartido | Sistema operativo | 
+wd-q6442477 | 2008-10-21 | S | Kuki Linux | tiempo-compartido | Sistema operativo | 
+wd-q11774632 | 2008 | S | DerrickOS | tiempo-compartido | Sistema operativo | 
+wd-q23310070 | 2008 | S | Android Apple Pie | tiempo-compartido | First version of the Android operating system | 
+wd-q7095758 | 2008 | S | OpenComRTOS | tiempo-compartido | Sistema operativo | 
+wd-q7039149 | 2008-11-01 | S | Nintendo DSi system software | tiempo-compartido | Sistema operativo | 
+wd-q11983 | 2008-11 | S | CrunchBang Linux | tiempo-compartido | Distribución informática | 
+wd-q5523200 | 2008-07-14 | S | Gargoyle | tiempo-compartido | Sistema operativo | 
+wd-q19310966 | 2008 | S | Void Linux | tiempo-compartido | Es una distribución Linux independiente que utiliza el gestor de paquetes XBPS | 
+wd-q42879146 | 2008-07-25 | S | Ubuntu Satanic Edition | tiempo-compartido | Ubuntu distribution | 
+wd-q3090978 | 2008 | S | Funtoo Linux | tiempo-compartido | Gentoo-based Linux distribution | 
+wd-q2457713 | 2008-12 | S | Chakra project | tiempo-compartido | Sistema operativo | 
+wd-q2649553 | 2008-12-09 | S | Musix | tiempo-compartido | Sistema operativo | 
+wd-q250918 | 2008 | S | Tomato | tiempo-compartido | Linux-based firmware for gateway routers | 
+wd-q1202945 | 2008-07-04 | S | Easy Peasy | tiempo-compartido | Sistema operativo | 
+wd-q1151758 | 2009-01-05 | S | Tiny Core Linux | tiempo-compartido | Sistema operativo | 
+wd-q2625341 | 2009-07-01 | S | Zorin OS | tiempo-compartido | Sistema operativo de Linux basado en Ubuntu | 
+wd-q8033733 | 2009 | S | Woof | tiempo-compartido | Sistema operativo | 
+wd-q381215 | 2009-08-28 | S | Mac OS X v10.6 | tiempo-compartido | Sistema operativo | 
+wd-q11215 | 2009-07-21 | S | Windows 7 | tiempo-compartido | Sistema operativo para computadoras personales de Microsoft lanzado en 2009 | 
+wd-q961486 | 2009-01 | S | Windows Essential Business Server | tiempo-compartido | Sistema operativo | 
+wd-q322659 | 2009-03-13 | S | Dragora | tiempo-compartido | Sistema operativo basado en GNU/Linux | 
+wd-q20741039 | 2009-09-15 | S | Android Donut | tiempo-compartido | Sistema operativo | 
+wd-q15621504 | 2009-10-23 | S | Android Eclair | tiempo-compartido | Sistema operativo | 
+wd-q23310067 | 2009 | S | Android 1.1 | tiempo-compartido | Version of the Android operating system | 
+wd-q15621498 | 2009-04-27 | S | Android Cupcake | tiempo-compartido | Sistema operativo, propiedad de Android y Google | 
+wd-q17320061 | 2009 | S | Astra Linux | tiempo-compartido | Sistena operativo | 
+wd-q4352139 | 2009 | S | OpenMediaVault | tiempo-compartido | Sistema operativo | 
+wd-q5960443 | 2009 | S | Kongoni | tiempo-compartido | Sistema operativo | 
+wd-q4811777 | 2009-02-25 | S | Asturix | tiempo-compartido | Sistema operativo | 
+wd-q3308694 | 2009-10-26 | S | Parabola GNU/Linux-libre | tiempo-compartido | Sistema operativo | 
+wd-q3191877 | 2009-09-01 | S | KahelOS | tiempo-compartido | Linux distribution | 
+wd-q5247754 | 2009-02 | S | DebWRT | tiempo-compartido | Sistema operativo | 
+wd-q138546872 | 2009 | S | WattOS | tiempo-compartido | Sistema operativo | 
+wd-q972574 | 2009-09-16 | S | Salix OS | tiempo-compartido | Sistema operativo | 
+wd-q974188 | 2009 | S | Nova | tiempo-compartido | Distribución GNU/Linux | 
+wd-q181077 | 2009-01-01 | S | Jolicloud | tiempo-compartido | Linux distribution | 
+wd-q191297 | 2009-07-15 | S | Zentyal | tiempo-compartido | Sistema operativo | 
+wd-q2846916 | 2010-12-06 | S | Android Gingerbread | tiempo-compartido | Sistema operativo basado en linux | 
+wd-q242157 | 2010-02-14 | S | Bada | tiempo-compartido | Sistema operativo | 
+wd-q1190822 | 2010-03-12 | S | GhostBSD | tiempo-compartido | Sistema operativo | 
+wd-q877084 | 2010-03-19 | S | Android-x86 | tiempo-compartido | Sistema operativo | 
+wd-q7314062 | 2010 | S | Replicant | tiempo-compartido | Sistema operativo | 
+wd-q1187721 | 2010-08-16 | S | MIUI | tiempo-compartido | Capa de personalización | 
+wd-q7073018 | 2010 | S | OSIAN | tiempo-compartido | Sistema operativo | 
+wd-q22021703 | 2010-05-20 | S | Android Froyo | tiempo-compartido | Sistema operativo | 
+wd-q4048537 | 2010-12-01 | S | ROSA Linux | tiempo-compartido | Sistema operativo | 
+wd-q12065614 | 2010-05-09 | S | Peppermint Linux OS | tiempo-compartido | Sistema operativo | 
+wd-q16122861 | 2010-01 | S | CloudLinux | tiempo-compartido | Sistema operativo | 
+wd-q241874 | 2010-05-26 | S | MeeGo | tiempo-compartido | Sistema operativo móvil libre basado en Linux | 
+wd-q926712 | 2010-01-10 | S | ArchBang | tiempo-compartido | Unix-like sistema operativo | 
+wd-q1129541 | 2010 | S | Mageia | tiempo-compartido | Distribución de Linux | 
+wd-q1052013 | 2010-09-09 | S | BackBox | tiempo-compartido | Sistema operativo | 
+wd-q3138061 | 2011-02-26 | S | Menú de Nintendo 3DS | tiempo-compartido | Sistema operativo | 
+wd-q2846918 | 2011-02-22 | S | Android Honeycomb | tiempo-compartido | Sistema operativo | 
+wd-q2846919 | 2011-10-19 | S | Android Ice Cream Sandwich | tiempo-compartido | Sistema operativo móvil | 
+wd-q832919 | 2011-03-03 | S | Bodhi Linux | tiempo-compartido | Distribución Linux | 
+wd-q1321517 | 2011-03-31 | S | elementary OS | tiempo-compartido | Sistema operativo | 
+wd-q743909 | 2011-06-20 | S | Porteus | tiempo-compartido | Sistema operativo | 
+wd-q476915 | 2011-07-20 | S | Mac OS X v10.7 | tiempo-compartido | Sistema operativo | 
+wd-q1103710 | 2011-12-17 | S | PlayStation Vita system software | tiempo-compartido | Sistema operativo | 
+wd-q15847453 | 2011 | S | Siduction | tiempo-compartido | Linux distribution | 
+wd-q7095893 | 2011 | S | OpenTag | tiempo-compartido | Sistema operativo | 
+wd-q13408126 | 2011-05 | S | Emmabuntüs | tiempo-compartido | Sistema operativo | 
+wd-q15952914 | 2011-10-20 | S | OpenELEC | tiempo-compartido | Sistema operativo | 
+wd-q2119623 | 2011-07-28 | S | AliOS | tiempo-compartido | Sistema operativo | 
+wd-q766079 | 2011 | S | Lightweight Portable Security | tiempo-compartido | Sistema operativo | 
+wd-q4040805 | 2012-07-30 | S | EMUI | tiempo-compartido | Mobile operating system interface by Huawei | 
+wd-q17620102 | 2012-11-26 | S | Linux Lite | tiempo-compartido | Sistema operativo | 
+wd-q17424 | 2012-10-26 | S | Windows RT | tiempo-compartido | Sistema operativo | 
+wd-q5046 | 2012-10-26 | S | Windows 8 | tiempo-compartido | Sistema operativo para computadoras personales de Microsoft lanzado en 2012 | 
+wd-q10847178 | 2012 | S | Flyme | tiempo-compartido | Mobile operating system based on Android | 
+wd-q56298445 | 2012 | S | AICP | tiempo-compartido | Mobile operating system based on Android | 
+wd-q16655648 | 2012-10-20 | S | LibreCMC | tiempo-compartido | Sistema operativo | 
+wd-q15628543 | 2012-11-18 | S | Wii U system software | tiempo-compartido | Sistema operativo | 
+wd-q13402878 | 2012-10-18 | S | Ubuntu GNOME | tiempo-compartido | Sistema operativo | 
+wd-q17082258 | 2012 | S | Solydxk | tiempo-compartido | Debian-based operating system | 
+wd-q10853309 | 2012-02-29 | S | Whonix | tiempo-compartido | Sistema operativo | 
+wd-q15971793 | 2012-03-05 | S | YunoHost | tiempo-compartido | Sistema operativo | 
+wd-q12728133 | 2012-01-01 | S | Fantoo | tiempo-compartido | Linux distribution | 
+wd-q131587685 | 2012 | S | Qasedak distro | tiempo-compartido | Iranian Linux distribution | 
+wd-q131587746 | 2012 | S | Pyabr | tiempo-compartido | Linux distribution | 
+wd-q609306 | 2012-01-05 | S | Tizen | tiempo-compartido | Sistema operativo móvil | 
+wd-q2846924 | 2012-06-28 | S | Android Jelly Bean | tiempo-compartido | Sistema operativo móvil | 
+wd-q34825 | 2012-10-29 | S | Windows Phone 8 | tiempo-compartido | Sistema operativo | 
+wd-q79531 | 2012-06-15 | S | Chrome OS | tiempo-compartido | Sistema operativo basado en Linux desarrollado por Google | 
+wd-q3618804 | 2013-01-01 | S | AntiX | tiempo-compartido | Sistema operativo | 
+wd-q2846920 | 2013-10-01 | S | Android KitKat | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q3569290 | 2013-10-17 | S | Windows 8.1 | tiempo-compartido | Sistema operativo para computadoras personales de Microsoft lanzado en 2013 | 
+wd-q23679993 | 2013-07-04 | S | Q4OS | tiempo-compartido | Sistema operativo basado en Debian Linux | 
+wd-q879989 | 2013-01-30 | S | BlackBerry 10 | tiempo-compartido | Sistema operativo | 
+wd-q13426234 | 2013-10-22 | S | OS X Mavericks | tiempo-compartido | Décima versión principal de OS X para ordenadores, portátiles y servidores Mac | 
+wd-q15575251 | 2013 | S | VyOS | tiempo-compartido | Sistema operativo | 
+wd-q28955182 | 2013-04-11 | S | Glass OS | tiempo-compartido | Sistema operativo | 
+wd-q15222398 | 2013-10-18 | S | Windows Server 2012 R2 | tiempo-compartido | Sistema operativo | 
+wd-q25025335 | 2013-12-24 | S | Armbian | tiempo-compartido | Sistema operativo | 
+wd-q15984850 | 2013-10-03 | S | Container Linux | tiempo-compartido | Sistema operativo | 
+wd-q24038596 | 2013 | S | KaOS Gnu/Linux | tiempo-compartido | Distribución holandesa de Linux para ordenadores personales y estaciones de trabajo | 
+wd-q8364850 | 2013-03-13 | S | Kali Linux | tiempo-compartido | Sistema operativo | 
+wd-q15980209 | 2013-11-22 | S | OpenMandriva | tiempo-compartido | Sistema operativo | 
+wd-q19768087 | 2013-04-10 | S | Parrot Security OS | tiempo-compartido | Sistema operativo | 
+wd-q12226408 | 2013-04-25 | S | Ubuntu Kylin | tiempo-compartido | Sistema operativo | 
+wd-q15985381 | 2013-09 | S | HandyLinux | tiempo-compartido | Sistema operativo | 
+wd-q2595413 | 2013-02-21 | S | Ubuntu Touch | tiempo-compartido | Sistema operativo | 
+wd-q122978028 | 2013 | S | OpenIPC | tiempo-compartido | Free OS for CCTV cams | 
+wd-q550303 | 2013-02-21 | S | Firefox OS | tiempo-compartido | Sistema operativo | 
+wd-q96631869 | 2013-10-20 | S | Linux Kodachi | tiempo-compartido | Linux distribution based on Xubuntu | 
+wd-q17107792 | 2014-10-16 | S | OS X Yosemite | tiempo-compartido | Sistema operativo | 
+wd-q112623395 | 2014 | S | DivestOS | tiempo-compartido | Sistema operativo móvil basado en Android | 
+wd-q22049114 | 2014 | S | Remix OS | tiempo-compartido | Sistema operativo | 
+wd-q18155010 | 2014-06-01 | S | PrivatOS | tiempo-compartido | Sistema operativo | 
+wd-q17298682 | 2014-06-25 | S | Android TV | tiempo-compartido | Sistema operativo para televisión inteligente desarrollado por Google | 
+wd-q15814161 | 2014 | S | Nokia X Software Platform | tiempo-compartido | Sistema operativo | 
+wd-q16796217 | 2014 | S | Nokia Fastlane | tiempo-compartido | Sistema operativo | 
+wd-q56321053 | 2014-10-31 | S | Fuzix OS | tiempo-compartido | Operating system | 
+wd-q17305518 | 2014-11-03 | S | Android Lollipop | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q16723295 | 2014-02-19 | S | Yandex.Kit | tiempo-compartido | Sistema operativo | 
+wd-q19867217 | 2014-11-25 | S | Bitrig | tiempo-compartido | Sistema operativo | 
+wd-q18915790 | 2014-10-23 | S | Ubuntu MATE | tiempo-compartido | Sistema operativo | 
+wd-q5596708 | 2014-02-20 | S | Granular Linux | tiempo-compartido | Sistema operativo | 
+wd-q28127271 | 2014-03-24 | S | MX Linux | tiempo-compartido | Sistema operativo | 
+wd-q23680076 | 2014 | S | Kali Linux NetHunter | tiempo-compartido | Mobile penetration testing platform for Android devices | 
+wd-q15282750 | 2014-04-14 | S | Windows Phone 8.1 | tiempo-compartido | Sistema operativo | 
+wd-q18350852 | 2014-09-01 | S | LuneOS | tiempo-compartido | Sistema operativo móvil | 
+wd-q646983 | 2014-07 | S | Red Star OS | tiempo-compartido | Sistema operativo norcoreano | 
+wd-q18012472 | 2015-04-24 | S | watchOS | tiempo-compartido | Sistema operativo del Apple Watch | 
+wd-q23665359 | 2015-04-20 | S | Redox | tiempo-compartido | Sistema operativo | 
+wd-q105077097 | 2015-08-18 | S | Loongnix | tiempo-compartido | Sistema operativo | 
+wd-q21041344 | 2015-03 | S | OxygenOS | tiempo-compartido | Mobile user interface by OnePlus | 
+wd-q20056454 | 2015 | S | OS X El Capitan | tiempo-compartido | Sistema operativo | 
+wd-q19463513 | 2015-02 | S | Kaspersky OS | tiempo-compartido | Sistema operativo | 
+wd-q18845397 | 2015-02-12 | S | Windows 10 Mobile | tiempo-compartido | Sistema operativo | 
+wd-q40890714 | 2015 | S | PowerNex | tiempo-compartido | Operating system | 
+wd-q19862344 | 2015-07-20 | S | Android Marshmallow | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q27024590 | 2015-04 | S | PrimTux | tiempo-compartido | Educational Linux distribution | 
+wd-q22013701 | 2015-12-27 | S | Solus | tiempo-compartido | Sistema operativo basado en Linux | 
+wd-q19348696 | 2015-01-02 | S | OPNsense | tiempo-compartido | Cortafuegos de código abierto | 
+wd-q86726244 | 2015 | S | Clear Linux | tiempo-compartido | Linux distribution | 
+wd-q42851482 | 2016 | S | Nura | tiempo-compartido | Sistema operativo basado en Alpine Linux | 
+wd-q22909895 | 2016-02-17 | S | Zephyr | tiempo-compartido | Sistema operativo | 
+wd-q52056988 | 2016-06-08 | S | KDE neon | tiempo-compartido | Distribución GNU/Linux desarrollada por KDE basada en Ubuntu | 
+wd-q22095865 | 2016-09-20 | S | macOS Sierra | tiempo-compartido | Sistema operativo | 
+wd-q62554938 | 2016-10-27 | S | bridgeOS | tiempo-compartido | Sistema operativo embebido desarrollado por Apple Inc. | 
+wd-q118538850 | 2016 | S | axle OS | tiempo-compartido | Hobbyist operating system | 
+wd-q19754851 | 2016-09-29 | S | Windows Server 2016 | tiempo-compartido | Sistema operativo | 
+wd-q22274379 | 2016-08-22 | S | Android Nougat | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q25383266 | 2016-08-01 | S | Windows 10 Version 1607 | tiempo-compartido | Sistema operativo | 
+wd-q26267190 | 2016-08-15 | S | Google Fuchsia | tiempo-compartido | Sistema operativo orientado a sistemas embebido y ARM | 
+wd-q39056505 | 2016 | S | BackSlash Linux | tiempo-compartido | Linux distribution | 
+wd-q34614003 | 2016-04-13 | S | Uruk GNU | tiempo-compartido | GNU/Linux distribution | 
+wd-q26335456 | 2016-05 | S | LEDE | tiempo-compartido | Sistema operativo | 
+wd-q22908412 | 2016 | S | Fira OS | tiempo-compartido | Sistema operativo | 
+wd-q93440972 | 2016 | S | Batocera.linux | tiempo-compartido | Linux distribution for retro game emulation | 
+wd-q59538357 | 2017-04-15 | S | Hyperbola GNU/Linux-libre | tiempo-compartido | Linux distribution | 
+wd-q104681163 | 2017 | S | Bliss OS | tiempo-compartido | Android distribution for PCs and phones | 
+wd-q113931872 | 2017 | S | LineageOS for microG | tiempo-compartido | Mobile operating system preinstalled with microG libraries | 
+wd-q29000531 | 2017-07-20 | S | Android Oreo | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q65066507 | 2017 | S | Android Automotive | tiempo-compartido | Versión del sistema operativo Android para los sistemas de infoentretenimiento de los coches | 
+wd-q28829422 | 2017-07-01 | S | Samsung Experience | tiempo-compartido | Capa de personalización de los dispositivos Samsung (2017-2018) | 
+wd-q48774201 | 2017-03-01 | S | KaiOS | tiempo-compartido | Sistema operativo para móviles | 
+wd-q41514172 | 2017-02-24 | S | ArchLabs | tiempo-compartido | Distribución GNU/Linux basada en Arch Linux | 
+wd-q89536315 | 2017 | S | Atomic-OS | tiempo-compartido | Mobile operating system based on Android | 
+wd-q89597573 | 2017 | S | ColtOS | tiempo-compartido | Mobile operating system based on LineageOS | 
+wd-q85743223 | 2017 | S | Artix Linux | tiempo-compartido | Distribución Linux basada en Arch, sin usar Systemd | 
+wd-q109356494 | 2017-11 | S | RED OS | tiempo-compartido | Linux distribution | 
+wd-q110607509 | 2017-06 | S | Essence | tiempo-compartido | Operating system | 
+wd-q54807273 | 2018-09-24 | S | macOS Mojave | tiempo-compartido | Sistema operativo privativo | 
+wd-q52432834 | 2018-04-16 | S | Azure Sphere | tiempo-compartido | Linux-based microcontroller system | 
+wd-q89530276 | 2018 | S | StatiXOS | tiempo-compartido | Mobile operating system based on Android | 
+wd-q64351129 | 2019-06-03 | S | MacOS Catalina | tiempo-compartido | Sistema operativo de Apple | 
+wd-q108460711 | 2019-06-18 | S | GNU Anastasis | tiempo-compartido | Key backup and recovery | 
+wd-q117462198 | 2019-12-04 | S | Ubuntu Cinnamon | tiempo-compartido | Linux distribution base on Ubuntu using the Cinnamon desktop environment | 
+wd-q62059755 | 2019-07-20 | S | Android 10 | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q80933428 | 2019 | S | UnionTech Operative System | tiempo-compartido | Linux distribution | 
+wd-q107370012 | 2019-06-23 | S | KISS Linux | tiempo-compartido | Linux distribution (2019 - 2024) | 
+wd-q121027163 | 2019 | S | Nobara (operating system) | tiempo-compartido | Distribución de GNU/Linux basada en Fedora | 
+wd-q96583789 | 2020-11-12 | S | macOS Big Sur | tiempo-compartido | Versión 11.0 de Sistema Operativo para computadoras marca Apple, lanzado en 2020 | 
+wd-q106405442 | 2020-12 | S | Asahi Linux | tiempo-compartido | Linux distribution for Apple Silicon based Macintosh computers | 
+wd-q12483555 | 2020-03-26 | S | Garuda Linux | tiempo-compartido | Linux distribution | 
+wd-q105543963 | 2020-09-05 | S | CalyxOS | tiempo-compartido | Privacy and security focused mobile operating system | 
+wd-q105721245 | 2020 | S | Azure Linux | tiempo-compartido | Microsoft open source operating system | 
+wd-q99615161 | 2020 | S | Mobian | tiempo-compartido | Mobile Linux distribution | 
+wd-q102254658 | 2020 | S | Pi-KVM | tiempo-compartido | Raspberry Pi-based KVM over IP | 
+wd-q85684089 | 2020-02-19 | S | Android 11 | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q107140155 | 2021-06-28 | S | macOS Monterey | tiempo-compartido | 18a versión principal del sistema operativo macOS | 
+wd-q106601457 | 2021-03-30 | S | AlmaLinux | tiempo-compartido | Distribución Gnu/Linux basada en Red Hat Enterprise Linux | 
+wd-q104102686 | 2021-04-30 | S | Rocky Linux | tiempo-compartido | Sistema operativo diseñado para ser 100% compatible error por error con Red Hat Enterprise Linux | 
+wd-q126383087 | 2021 | S | Parch Linux | tiempo-compartido | Arch Linux based distribution | 
+wd-q53889171 | 2021-03-28 | S | Windows 10X | tiempo-compartido | Version modular de Windows OS | 
+wd-q105607376 | 2021-02-18 | S | Android 12 | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q118875186 | 2021 | S | Chimera Linux | tiempo-compartido | Linux distribution | 
+wd-q109455637 | 2021-08-02 | S | Windows 365 | tiempo-compartido | Cloud-edition of Windows | 
+wd-q107269746 | 2021-10-05 | S | Windows 11 | tiempo-compartido | Sistema operativo para computadoras personales de Microsoft lanzado en 2021 | 
+wd-q123294077 | 2021 | S | Windows Polaris | tiempo-compartido | Codename for a Microsoft software project | 
+wd-q112257668 | 2022-10-24 | S | MacOS Ventura | tiempo-compartido | 19th major version of the macOS operating system | 
+wd-q110890424 | 2022-08-15 | S | Android 13 | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q113495629 | 2022-08-06 | S | Ubuntu Sway Remix | tiempo-compartido | Free open source operating system based on Ubuntu and using the Sway window manager | 
+wd-q119104560 | 2023-09-26 | S | macOS Sonoma | tiempo-compartido | Vigésima versión principal del sistema operativo macOS | 
+wd-q123102639 | 2023-10-26 | S | HyperOS | tiempo-compartido | Capa de personalización del sistema operativo Android | 
+wd-q113588976 | 2023-10-04 | S | Android 14 | tiempo-compartido | Sistema operativo móvil desarrollado por Google | 
+wd-q131445915 | 2023-03-13 | S | Kali Purple | tiempo-compartido | Kali flavor focused on defensive security | 
+wd-q138680377 | 2023-03-31 | S | Advanced XPerience OS | tiempo-compartido | Android-CustomOS | 
+wd-q119105052 | 2024 | S | visionOS | tiempo-compartido | Sistema operativo para Apple Vision Pro | 
+wd-q136377409 | 2024-10-23 | S | MagicOS 9 | tiempo-compartido | Sistema operativo móvil | 
+wd-q124368037 | 2024-11-01 | S | Windows Server 2025 | tiempo-compartido | 11th major version of Windows Server, released in 2024 | 
+wd-q133571906 | 2025 | S | EU OS | tiempo-compartido | Sistema operativo | 
+wd-q136387166 | 2025-10-15 | S | MagicOS 10 | tiempo-compartido | Sistema operativo móvil | 
+wd-q141968869 | 2026-05-12 | S | OreoOS | tiempo-compartido | MicroPython-based operating system for the Oreo Badge, an open-hardware ESP32-S3 conference badge | 
+wd-q139501276 | 2026 | S | AdiOS | tiempo-compartido | Sovereign AI operating system written in Rust by AdiOS Platform Pvt Ltd | 
+wd-q139800451 | 2026 | S | RunnerOn | tiempo-compartido | South Korean running mobile application | 
+wd-q142070757 | 2026 | S | AstraOS | tiempo-compartido | Operating system with its own kernel (astraos.page) | 

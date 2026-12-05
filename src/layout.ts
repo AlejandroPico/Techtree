@@ -22,7 +22,8 @@ export function computeLayout(tree: Tree): Layout {
   const { nodes, subs } = tree, n = nodes.length, br = breaks(tree.presentYear + 1), bins = br.length - 1;
   const binOf = (year: number) => { let lo = 0, hi = bins - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (br[m] <= year) lo = m; else hi = m - 1; } return lo; };
   const count = new Uint32Array(bins * subs.length), nodeBin = new Int32Array(n);
-  for (const t of nodes) { const b = binOf(Math.max(START_YEAR, Math.min(tree.presentYear, t.t))); nodeBin[t.i] = b; count[b * subs.length + t.subIndex]++; }
+  // La capa de Wikidata (sin revisar) no ensancha el tiempo: se apila en más filas dentro de su carril.
+  for (const t of nodes) { const b = binOf(Math.max(START_YEAR, Math.min(tree.presentYear, t.t))); nodeBin[t.i] = b; if (!t.unreviewed) count[b * subs.length + t.subIndex]++; }
   const years = Float64Array.from(br), xs = new Float64Array(br.length);
   for (let b = 0; b < bins; b++) {
     let max = 0; for (let s = 0; s < subs.length; s++) max = Math.max(max, count[b * subs.length + s]);
@@ -31,7 +32,7 @@ export function computeLayout(tree: Tree): Layout {
   const span = (b: number) => xs[b + 1] - xs[b];
   const rawX = (year: number) => { const y = Math.max(years[0], Math.min(years[bins], year)), b = Math.min(bins - 1, binOf(y)); return xs[b] + (y - years[b]) / (years[b + 1] - years[b]) * span(b); };
   // Un avance debe quedar a la derecha de lo que requiere: se ensanchan los tramos donde una tarjeta taparía a su sucesora.
-  if (n < 200000) for (let pass = 0; pass < 2; pass++) for (const t of nodes) for (const r of t.req) {
+  if (n < 200000) for (let pass = 0; pass < 2; pass++) for (const t of nodes) if (!t.unreviewed) for (const r of t.req) {
     const a = nodes[r]; if (a.t >= t.t) continue; const gap = rawX(t.t) - rawX(a.t), need = CARD_W + GAP_X; if (gap >= need) continue;
     const b0 = nodeBin[r], b1 = nodeBin[t.i], k = Math.min(3, need / gap), w: number[] = []; for (let b = 0; b < bins; b++) w.push(span(b) * (b >= b0 && b <= b1 ? k : 1));
     for (let b = 0; b < bins; b++) xs[b + 1] = xs[b] + w[b];
@@ -48,7 +49,10 @@ export function computeLayout(tree: Tree): Layout {
     if (domain !== lastDomain) { if (lastDomain >= 0) cursor += DOMAIN_GAP; bands.push({ domain, y: cursor, h: 0 }); lastDomain = domain; }
     const ids = perSub[s].sort((a, b) => x[a] - x[b] || a - b), rowEnd: number[] = [];
     for (const i of ids) {
-      let row = rowEnd.findIndex(end => end + GAP_X <= x[i]); if (row < 0) { row = rowEnd.length; rowEnd.push(0); }
+      let row = rowEnd.findIndex(end => end + GAP_X <= x[i]);
+      // La capa sin revisar se limita a 8 filas y se solapa; al estirar el tiempo las tarjetas se separan.
+      if (row < 0 && nodes[i].unreviewed && rowEnd.length >= 8) row = rowEnd.indexOf(Math.min(...rowEnd));
+      if (row < 0) { row = rowEnd.length; rowEnd.push(0); }
       rowEnd[row] = x[i] + CARD_W; y[i] = cursor + LANE_PAD + row * (CARD_H + GAP_Y);
     }
     const h = LANE_PAD * 2 + Math.max(1, rowEnd.length) * (CARD_H + GAP_Y) - GAP_Y;

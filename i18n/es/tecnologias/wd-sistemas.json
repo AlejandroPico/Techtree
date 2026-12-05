@@ -1,0 +1,1902 @@
+{
+ "wd-q3093244": {
+  "nombre": "GM-NAA I/O",
+  "resumen": "Primer sistema operativo de la historia de la informática"
+ },
+ "wd-q1152431": {
+  "nombre": "BESYS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7895756": {
+  "nombre": "University of Michigan Executive System",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7390171": {
+  "nombre": "SHARE Operating System",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q582845": {
+  "nombre": "GEORGE",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7907539": {
+  "nombre": "VS/9",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1121396": {
+  "nombre": "Compatible Time-Sharing System",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1501565": {
+  "nombre": "GCOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4892120": {
+  "nombre": "Berkeley Timesharing System",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4836225": {
+  "nombre": "BOS/360",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3487917": {
+  "nombre": "DOS/360",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15924637": {
+  "nombre": "MS/8",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7894085": {
+  "nombre": "Universal Time-Sharing System",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q6837755": {
+  "nombre": "Michigan Terminal System",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7072951": {
+  "nombre": "ORVYL and WYLBUR",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7073066": {
+  "nombre": "OS 2200",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3146515": {
+  "nombre": "IBM Airline Control Program",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q10387650": {
+  "nombre": "Unics",
+  "resumen": "Operating system"
+ },
+ "wd-q8043904": {
+  "nombre": "Xerox Operating System",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2366908": {
+  "nombre": "RSTS/E",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3512353": {
+  "nombre": "TRSDOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4035589": {
+  "nombre": "CDC Kronos",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4052546": {
+  "nombre": "ICL VME",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4050618": {
+  "nombre": "TSX-Plus",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q305216": {
+  "nombre": "RT-11",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7072964": {
+  "nombre": "OS/8",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4047826": {
+  "nombre": "RDOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q629795": {
+  "nombre": "MUSIC/SP",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q944135": {
+  "nombre": "Conversational Monitor System",
+  "resumen": "Previously Cambridge Monitor System, an IBM mainframe operating system, also known as VM/CMS and CP/CMS"
+ },
+ "wd-q1481861": {
+  "nombre": "TOPS-20",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3695205": {
+  "nombre": "Cosmos (Olivetti)",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q6717061": {
+  "nombre": "MONECS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3547270": {
+  "nombre": "Version 6 Unix",
+  "resumen": "6th Edition of Research Unix alias UNIX Time-Sharing System"
+ },
+ "wd-q8066486": {
+  "nombre": "Zapple Monitor",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q27009413": {
+  "nombre": "Special Real Time Operating System",
+  "resumen": "Real-time operating system for IBM mainframes"
+ },
+ "wd-q479882": {
+  "nombre": "OpenVMS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q34264": {
+  "nombre": "Berkeley Software Distribution",
+  "resumen": "Sistema operativo derivado del sistema Unix"
+ },
+ "wd-q16531649": {
+  "nombre": "UCSD p-System",
+  "resumen": "Operating system designed to run UCSD Pascal"
+ },
+ "wd-q2140719": {
+  "nombre": "TRIPOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q913744": {
+  "nombre": "HDOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1797809": {
+  "nombre": "Eumel",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2008085": {
+  "nombre": "OS-9",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3317219": {
+  "nombre": "MP/M",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3066702": {
+  "nombre": "UNIX/32V",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q427593": {
+  "nombre": "Idris",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1550345": {
+  "nombre": "86-DOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q17136341": {
+  "nombre": "NOS/VE",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2706791": {
+  "nombre": "CP/M-86",
+  "resumen": "Versión del sistema operativo CP/M"
+ },
+ "wd-q4046962": {
+  "nombre": "Pilot",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q863568": {
+  "nombre": "IBM PC DOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7876034": {
+  "nombre": "UTS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q473800": {
+  "nombre": "Amoeba",
+  "resumen": "Sistema operativo distribuido de investigación, basado en una arquitectura de micronúcleo; nombre completo: Amoeba distributed operating system"
+ },
+ "wd-q3100483": {
+  "nombre": "Genera",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1208460": {
+  "nombre": "SunOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q676052": {
+  "nombre": "QNX",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q462519": {
+  "nombre": "Visi On",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q380473": {
+  "nombre": "Coherent",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q44571": {
+  "nombre": "GNU",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q691990": {
+  "nombre": "Novell NetWare",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7064566": {
+  "nombre": "Novell S-Net",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q128210132": {
+  "nombre": "EXOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3447656": {
+  "nombre": "68K/OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q731220": {
+  "nombre": "VINES",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1361960": {
+  "nombre": "SINIX",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7131535": {
+  "nombre": "Panos",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q13522376": {
+  "nombre": "Mac OS Classic",
+  "resumen": "Sistema operativo para Macintosh hasta 2001"
+ },
+ "wd-q1574899": {
+  "nombre": "Atari TOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4293107": {
+  "nombre": "MicroDOS",
+  "resumen": "Operating system for I8080-compatibles, derivative of CP/M"
+ },
+ "wd-q4891880": {
+  "nombre": "IBM TopView",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q5205892": {
+  "nombre": "DOS Plus",
+  "resumen": "Discontinued computer operating system for x86 processors"
+ },
+ "wd-q380526": {
+  "nombre": "AmigaOS",
+  "resumen": "Sistema operativo para las computadoras personales Amiga"
+ },
+ "wd-q1172217": {
+  "nombre": "DG/UX",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1406": {
+  "nombre": "Microsoft Windows",
+  "resumen": "Familia de sistemas operativos para computadoras desarrollado por Microsoft"
+ },
+ "wd-q7395272": {
+  "nombre": "TI‐RTOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2560413": {
+  "nombre": "FlexOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q269856": {
+  "nombre": "Advanced Interactive Executive",
+  "resumen": "Sistema operativo de IBM"
+ },
+ "wd-q1999119": {
+  "nombre": "Oberon",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q485021": {
+  "nombre": "Windows 2.0",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1202514": {
+  "nombre": "RISC OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q757165": {
+  "nombre": "VxWorks",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q888073": {
+  "nombre": "LAN Manager",
+  "resumen": "Discontinued Microsoft networking operating system"
+ },
+ "wd-q4047860": {
+  "nombre": "RISC iX",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q420785": {
+  "nombre": "System 6",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1140097": {
+  "nombre": "A/UX",
+  "resumen": "Implementación del sistema operativo Unix"
+ },
+ "wd-q1209367": {
+  "nombre": "Windows 2.1",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15637561": {
+  "nombre": "IBM i",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q627611": {
+  "nombre": "IRIX",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q5013512": {
+  "nombre": "COSIX",
+  "resumen": "Operating system"
+ },
+ "wd-q1755887": {
+  "nombre": "SCO OpenServer",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q45170588": {
+  "nombre": "ROM-DOS",
+  "resumen": "Operating system"
+ },
+ "wd-q7671762": {
+  "nombre": "TSX-32",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1210707": {
+  "nombre": "GEOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q737508": {
+  "nombre": "Windows 3.x",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q142275814": {
+  "nombre": "Intent",
+  "resumen": "Real-time operating system developed by Tao Systems"
+ },
+ "wd-q420384": {
+  "nombre": "System 7",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1148740": {
+  "nombre": "Windows Cairo",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q5513970": {
+  "nombre": "GNO/ME",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1148628": {
+  "nombre": "UnixWare",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q228413": {
+  "nombre": "386BSD",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q55532085": {
+  "nombre": "Boot-root",
+  "resumen": "First Linux distribution"
+ },
+ "wd-q204214": {
+  "nombre": "Tru64",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2040193": {
+  "nombre": "MCC Interim Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1420363": {
+  "nombre": "Yggdrasil Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q58436": {
+  "nombre": "Slackware",
+  "resumen": "Distribución GNU/Linux"
+ },
+ "wd-q748319": {
+  "nombre": "Windows NT 3.1",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q34236": {
+  "nombre": "FreeBSD",
+  "resumen": "Sistema operativo libre"
+ },
+ "wd-q5968682": {
+  "nombre": "IBM 4690 OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7544115": {
+  "nombre": "Smarterphone",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1131259": {
+  "nombre": "Copland",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q771202": {
+  "nombre": "Windows NT 3.5",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1314632": {
+  "nombre": "Windows IoT",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q310075": {
+  "nombre": "Jurix",
+  "resumen": "Distribución Linux"
+ },
+ "wd-q3415794": {
+  "nombre": "RTX",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q62563": {
+  "nombre": "BeOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q296818": {
+  "nombre": "AROS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q34215": {
+  "nombre": "OpenBSD",
+  "resumen": "Sistema operativo libre tipo Unix multiplataforma, basado en 4.4BSD"
+ },
+ "wd-q220182": {
+  "nombre": "Red Hat Linux",
+  "resumen": "Antiguo sistema operativo basado en Linux"
+ },
+ "wd-q226113": {
+  "nombre": "Conectiva",
+  "resumen": "Former company and Linux distribution"
+ },
+ "wd-q1684163": {
+  "nombre": "JavaOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4036948": {
+  "nombre": "DX-DOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q274582": {
+  "nombre": "Palm OS",
+  "resumen": "Sistema operativo móvil"
+ },
+ "wd-q488244": {
+  "nombre": "Windows CE",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q488978": {
+  "nombre": "Windows NT 4.0",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1348118": {
+  "nombre": "MkLinux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1064344": {
+  "nombre": "Windows Nashville",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q726395": {
+  "nombre": "SkyOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4020349": {
+  "nombre": "Windows 97",
+  "resumen": "Cancelled version of Windows planned for release in 1997"
+ },
+ "wd-q1343889": {
+  "nombre": "Mac OS 8",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4904810": {
+  "nombre": "Bifrost",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1789786": {
+  "nombre": "Trustix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1385958": {
+  "nombre": "Windows Embedded Automotive",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4041744": {
+  "nombre": "Junos",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q473751": {
+  "nombre": "FreeDOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q285237": {
+  "nombre": "ECos",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1204934": {
+  "nombre": "Coyote Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q16675432": {
+  "nombre": "SambaEdu",
+  "resumen": "Free software for education server"
+ },
+ "wd-q5444395": {
+  "nombre": "Fermi Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1892375": {
+  "nombre": "Turbolinux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1681330": {
+  "nombre": "PLD Linux",
+  "resumen": "Linux distribution"
+ },
+ "wd-q3486724": {
+  "nombre": "Slis",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q483318": {
+  "nombre": "Symbian OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q173005": {
+  "nombre": "Mandriva",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4298989": {
+  "nombre": "Armed Forces mobile system",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q719621": {
+  "nombre": "macOS Server",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q880016": {
+  "nombre": "BlackBerry OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q904519": {
+  "nombre": "Mac OS 9",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1331667": {
+  "nombre": "Subconjunto de kernel de Linux integrable (ELKS)",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q29858629": {
+  "nombre": "SabineOS",
+  "resumen": "An operating system created by Rebecca Bettencourt"
+ },
+ "wd-q18646887": {
+  "nombre": "Altimit OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7276408": {
+  "nombre": "REX OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q926297": {
+  "nombre": "LinuxTLE",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q594397": {
+  "nombre": "Red Flag Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1132520": {
+  "nombre": "Corel Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q133517339": {
+  "nombre": "nOS",
+  "resumen": "Online operating system developed by Alien Internet Services"
+ },
+ "wd-q107693921": {
+  "nombre": "Microsoft Windows 98 Second Edition",
+  "resumen": "Operating system produced by Microsoft"
+ },
+ "wd-q1722492": {
+  "nombre": "KallistiOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1934217": {
+  "nombre": "TinyOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1153304": {
+  "nombre": "Finnix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q290794": {
+  "nombre": "fli4l",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q471030": {
+  "nombre": "AmigaDE",
+  "resumen": "Distribution of Intent operating system by Amiga Inc."
+ },
+ "wd-q21207": {
+  "nombre": "Windows Mobile",
+  "resumen": "Sistema operativo móvil compacto desarrollado por Microsoft, y diseñado para su uso en teléfonos inteligentes y otros dispositivos móviles"
+ },
+ "wd-q587135": {
+  "nombre": "MenuetOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q840623": {
+  "nombre": "Miracle Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q646795": {
+  "nombre": "MorphOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q864899": {
+  "nombre": "Ututo",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2992499": {
+  "nombre": "Familiar Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1367557": {
+  "nombre": "ALT Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q102410": {
+  "nombre": "Knoppix",
+  "resumen": "Distribución de GNU/Linux basada en Debian"
+ },
+ "wd-q610861": {
+  "nombre": "Knopperdisk",
+  "resumen": "Linux distribution"
+ },
+ "wd-q939969": {
+  "nombre": "Lycoris",
+  "resumen": "Linux distribution"
+ },
+ "wd-q2496511": {
+  "nombre": "UNIX System Services",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1143754": {
+  "nombre": "Rockbox",
+  "resumen": "Sistema operativo personalizado para reproductores multimedia digitales"
+ },
+ "wd-q14116": {
+  "nombre": "macOS",
+  "resumen": "Sistema operativo para equipos de Apple"
+ },
+ "wd-q4032939": {
+  "nombre": "ALT Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q863516": {
+  "nombre": "B.R.E.W.",
+  "resumen": "Application development platform for mobile phones that was originally developed by Qualcomm Corp"
+ },
+ "wd-q596710": {
+  "nombre": "Xandros",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q568234": {
+  "nombre": "Linspire",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4337337": {
+  "nombre": "OS2000",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q215448": {
+  "nombre": "Haiku",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1322715": {
+  "nombre": "Linux para PlayStation 2",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q48267": {
+  "nombre": "Fedora Linux",
+  "resumen": "Distribución de Linux"
+ },
+ "wd-q170378": {
+  "nombre": "Gentoo Linux",
+  "resumen": "Distribución GNU/Linux"
+ },
+ "wd-q16531915": {
+  "nombre": "Windows Longhorn",
+  "resumen": "Operating system that was released in 2002"
+ },
+ "wd-q7667807": {
+  "nombre": "T-Kernel",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q429168": {
+  "nombre": "Syllable Desktop",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q11788376": {
+  "nombre": "NND",
+  "resumen": "Polish Linux distribution"
+ },
+ "wd-q1405638": {
+  "nombre": "GnuLinEx",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q779967": {
+  "nombre": "GoboLinux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q804187": {
+  "nombre": "blackPanther OS",
+  "resumen": "Linux distribution"
+ },
+ "wd-q796216": {
+  "nombre": "BLAG Linux and GNU",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q951291": {
+  "nombre": "Lunar Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4044344": {
+  "nombre": "Miraculix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q192546": {
+  "nombre": "Damn Small Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q240116": {
+  "nombre": "Puppy Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q11246": {
+  "nombre": "Windows Server 2003",
+  "resumen": "Versión de Microsoft Windows"
+ },
+ "wd-q21998874": {
+  "nombre": "NixOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2472205": {
+  "nombre": "Baltix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q307859": {
+  "nombre": "EMoviX",
+  "resumen": "Multimedia playback-oriented GNU/Linux distribution"
+ },
+ "wd-q324583": {
+  "nombre": "PCLinuxOS",
+  "resumen": "Distribución del sistema operativo GNU/Linux"
+ },
+ "wd-q823184": {
+  "nombre": "MEPIS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3786996": {
+  "nombre": "House",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4037601": {
+  "nombre": "DreamShell",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2530463": {
+  "nombre": "Desktop Light Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1290448": {
+  "nombre": "KolibriOS",
+  "resumen": "Sistema operativo escrito en lenguaje ensamblador"
+ },
+ "wd-q1366936": {
+  "nombre": "PlayStation Portable system software",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1257507": {
+  "nombre": "FreeSBIE",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q751067": {
+  "nombre": "DragonFly BSD",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q381": {
+  "nombre": "Ubuntu",
+  "resumen": "Sistema operativo de código abierto desarrollado a partir del núcleo Linux"
+ },
+ "wd-q1588573": {
+  "nombre": "Trisquel GNU/Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3191808": {
+  "nombre": "Kaella",
+  "resumen": "Linux distribution"
+ },
+ "wd-q1552589": {
+  "nombre": "Guadalinex",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1140401": {
+  "nombre": "OpenWrt",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q129145": {
+  "nombre": "Deepin",
+  "resumen": "Distribución GNU/Linux basada en Debian"
+ },
+ "wd-q781680": {
+  "nombre": "AUSTRUMI",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q839735": {
+  "nombre": "Scientific Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q305340": {
+  "nombre": "Frugalware",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4746072": {
+  "nombre": "AmiKit",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q245793": {
+  "nombre": "Windows XP Professional x64 Edition",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q693478": {
+  "nombre": "Mac OS X v10.4",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q848728": {
+  "nombre": "Online OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1197839": {
+  "nombre": "Novell Open Enterprise Server",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q11250": {
+  "nombre": "Kubuntu",
+  "resumen": "Distribución Linux que utiliza KDE como entorno de escritorio"
+ },
+ "wd-q19961543": {
+  "nombre": "TempleOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7277604": {
+  "nombre": "RPath Linux",
+  "resumen": "Former American software company"
+ },
+ "wd-q16960316": {
+  "nombre": "AdJ",
+  "resumen": "Distribución de OpenBSD"
+ },
+ "wd-q8024431": {
+  "nombre": "Windows Mobile 5.0",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q10484318": {
+  "nombre": "Enlisy",
+  "resumen": "Linux distribution"
+ },
+ "wd-q4250964": {
+  "nombre": "BlankOn",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1325811": {
+  "nombre": "Pardus",
+  "resumen": "Distribución Linux"
+ },
+ "wd-q3106495": {
+  "nombre": "Pentoo",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3247444": {
+  "nombre": "NepaLinux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1152232": {
+  "nombre": "DD-WRT",
+  "resumen": "Distribución Linux para modelos de router inalámbrico y puntos de acceso inalámbrico"
+ },
+ "wd-q640467": {
+  "nombre": "Sabayon Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q191317": {
+  "nombre": "Zenwalk Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1267596": {
+  "nombre": "Vyatta",
+  "resumen": "Linux distribution"
+ },
+ "wd-q930714": {
+  "nombre": "Elive",
+  "resumen": "Sistema operativo GNU/Linux"
+ },
+ "wd-q2629271": {
+  "nombre": "Windows Vista Starter",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3505049": {
+  "nombre": "MikeOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3257946": {
+  "nombre": "software de sistema Wii",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4914650": {
+  "nombre": "BioSLAX",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4033826": {
+  "nombre": "Alpine Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q46094": {
+  "nombre": "Oracle Linux",
+  "resumen": "Distribución Linux basada en Red Hat Enterprise Linux"
+ },
+ "wd-q1152115": {
+  "nombre": "Windows Embedded CE 6.0",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q925362": {
+  "nombre": "Software de sistema de PlayStation 3",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7277800": {
+  "nombre": "RT-Thread",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q34182": {
+  "nombre": "PC-BSD",
+  "resumen": "Sistema operativo orientado a los escritorios y basado en FreeBSD"
+ },
+ "wd-q72688": {
+  "nombre": "Xubuntu",
+  "resumen": "Distribución Linux basada en Ubuntu"
+ },
+ "wd-q10268567": {
+  "nombre": "Draco GNU/Linux",
+  "resumen": "Linux distro"
+ },
+ "wd-q4895399": {
+  "nombre": "Linkat",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2109608": {
+  "nombre": "Freespire",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1632996": {
+  "nombre": "Ubuntu Server",
+  "resumen": "Ubuntu-based Linux distribution for servers"
+ },
+ "wd-q622279": {
+  "nombre": "Aptosid",
+  "resumen": "Linux distribution"
+ },
+ "wd-q581676": {
+  "nombre": "64 Studio",
+  "resumen": "Distribución Linux libre basada en Debian"
+ },
+ "wd-q305901": {
+  "nombre": "gNewSense",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q780726": {
+  "nombre": "Splashtop",
+  "resumen": "Linux distribution"
+ },
+ "wd-q1978306": {
+  "nombre": "MidnightBSD",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2002261": {
+  "nombre": "Webconverger",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q9138512": {
+  "nombre": "Absolute Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q222996": {
+  "nombre": "Mac OS X v10.5",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2373943": {
+  "nombre": "Sabily",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q124296575": {
+  "nombre": "openmamba",
+  "resumen": "Linux distribution"
+ },
+ "wd-q306004": {
+  "nombre": "GOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4048618": {
+  "nombre": "Russian Fedora Remix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q11233": {
+  "nombre": "Windows Server 2008",
+  "resumen": "Versión de Microsoft Windows"
+ },
+ "wd-q344376": {
+  "nombre": "proxmox",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q6442477": {
+  "nombre": "Kuki Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q11774632": {
+  "nombre": "DerrickOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q23310070": {
+  "nombre": "Android Apple Pie",
+  "resumen": "First version of the Android operating system"
+ },
+ "wd-q7095758": {
+  "nombre": "OpenComRTOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7039149": {
+  "nombre": "Nintendo DSi system software",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q11983": {
+  "nombre": "CrunchBang Linux",
+  "resumen": "Distribución informática"
+ },
+ "wd-q5523200": {
+  "nombre": "Gargoyle",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q19310966": {
+  "nombre": "Void Linux",
+  "resumen": "Es una distribución Linux independiente que utiliza el gestor de paquetes XBPS"
+ },
+ "wd-q42879146": {
+  "nombre": "Ubuntu Satanic Edition",
+  "resumen": "Ubuntu distribution"
+ },
+ "wd-q3090978": {
+  "nombre": "Funtoo Linux",
+  "resumen": "Gentoo-based Linux distribution"
+ },
+ "wd-q2457713": {
+  "nombre": "Chakra project",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2649553": {
+  "nombre": "Musix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q250918": {
+  "nombre": "Tomato",
+  "resumen": "Linux-based firmware for gateway routers"
+ },
+ "wd-q1202945": {
+  "nombre": "Easy Peasy",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1151758": {
+  "nombre": "Tiny Core Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2625341": {
+  "nombre": "Zorin OS",
+  "resumen": "Sistema operativo de Linux basado en Ubuntu"
+ },
+ "wd-q8033733": {
+  "nombre": "Woof",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q381215": {
+  "nombre": "Mac OS X v10.6",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q11215": {
+  "nombre": "Windows 7",
+  "resumen": "Sistema operativo para computadoras personales de Microsoft lanzado en 2009"
+ },
+ "wd-q961486": {
+  "nombre": "Windows Essential Business Server",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q322659": {
+  "nombre": "Dragora",
+  "resumen": "Sistema operativo basado en GNU/Linux"
+ },
+ "wd-q20741039": {
+  "nombre": "Android Donut",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15621504": {
+  "nombre": "Android Eclair",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q23310067": {
+  "nombre": "Android 1.1",
+  "resumen": "Version of the Android operating system"
+ },
+ "wd-q15621498": {
+  "nombre": "Android Cupcake",
+  "resumen": "Sistema operativo, propiedad de Android y Google"
+ },
+ "wd-q17320061": {
+  "nombre": "Astra Linux",
+  "resumen": "Sistena operativo"
+ },
+ "wd-q4352139": {
+  "nombre": "OpenMediaVault",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q5960443": {
+  "nombre": "Kongoni",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4811777": {
+  "nombre": "Asturix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3308694": {
+  "nombre": "Parabola GNU/Linux-libre",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3191877": {
+  "nombre": "KahelOS",
+  "resumen": "Linux distribution"
+ },
+ "wd-q5247754": {
+  "nombre": "DebWRT",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q138546872": {
+  "nombre": "WattOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q972574": {
+  "nombre": "Salix OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q974188": {
+  "nombre": "Nova",
+  "resumen": "Distribución GNU/Linux"
+ },
+ "wd-q181077": {
+  "nombre": "Jolicloud",
+  "resumen": "Linux distribution"
+ },
+ "wd-q191297": {
+  "nombre": "Zentyal",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2846916": {
+  "nombre": "Android Gingerbread",
+  "resumen": "Sistema operativo basado en linux"
+ },
+ "wd-q242157": {
+  "nombre": "Bada",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1190822": {
+  "nombre": "GhostBSD",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q877084": {
+  "nombre": "Android-x86",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q7314062": {
+  "nombre": "Replicant",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1187721": {
+  "nombre": "MIUI",
+  "resumen": "Capa de personalización"
+ },
+ "wd-q7073018": {
+  "nombre": "OSIAN",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q22021703": {
+  "nombre": "Android Froyo",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4048537": {
+  "nombre": "ROSA Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q12065614": {
+  "nombre": "Peppermint Linux OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q16122861": {
+  "nombre": "CloudLinux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q241874": {
+  "nombre": "MeeGo",
+  "resumen": "Sistema operativo móvil libre basado en Linux"
+ },
+ "wd-q926712": {
+  "nombre": "ArchBang",
+  "resumen": "Unix-like sistema operativo"
+ },
+ "wd-q1129541": {
+  "nombre": "Mageia",
+  "resumen": "Distribución de Linux"
+ },
+ "wd-q1052013": {
+  "nombre": "BackBox",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q3138061": {
+  "nombre": "Menú de Nintendo 3DS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2846918": {
+  "nombre": "Android Honeycomb",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2846919": {
+  "nombre": "Android Ice Cream Sandwich",
+  "resumen": "Sistema operativo móvil"
+ },
+ "wd-q832919": {
+  "nombre": "Bodhi Linux",
+  "resumen": "Distribución Linux"
+ },
+ "wd-q1321517": {
+  "nombre": "elementary OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q743909": {
+  "nombre": "Porteus",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q476915": {
+  "nombre": "Mac OS X v10.7",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q1103710": {
+  "nombre": "PlayStation Vita system software",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15847453": {
+  "nombre": "Siduction",
+  "resumen": "Linux distribution"
+ },
+ "wd-q7095893": {
+  "nombre": "OpenTag",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q13408126": {
+  "nombre": "Emmabuntüs",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15952914": {
+  "nombre": "OpenELEC",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2119623": {
+  "nombre": "AliOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q766079": {
+  "nombre": "Lightweight Portable Security",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q4040805": {
+  "nombre": "EMUI",
+  "resumen": "Mobile operating system interface by Huawei"
+ },
+ "wd-q17620102": {
+  "nombre": "Linux Lite",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q17424": {
+  "nombre": "Windows RT",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q5046": {
+  "nombre": "Windows 8",
+  "resumen": "Sistema operativo para computadoras personales de Microsoft lanzado en 2012"
+ },
+ "wd-q10847178": {
+  "nombre": "Flyme",
+  "resumen": "Mobile operating system based on Android"
+ },
+ "wd-q56298445": {
+  "nombre": "AICP",
+  "resumen": "Mobile operating system based on Android"
+ },
+ "wd-q16655648": {
+  "nombre": "LibreCMC",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15628543": {
+  "nombre": "Wii U system software",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q13402878": {
+  "nombre": "Ubuntu GNOME",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q17082258": {
+  "nombre": "Solydxk",
+  "resumen": "Debian-based operating system"
+ },
+ "wd-q10853309": {
+  "nombre": "Whonix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15971793": {
+  "nombre": "YunoHost",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q12728133": {
+  "nombre": "Fantoo",
+  "resumen": "Linux distribution"
+ },
+ "wd-q131587685": {
+  "nombre": "Qasedak distro",
+  "resumen": "Iranian Linux distribution"
+ },
+ "wd-q131587746": {
+  "nombre": "Pyabr",
+  "resumen": "Linux distribution"
+ },
+ "wd-q609306": {
+  "nombre": "Tizen",
+  "resumen": "Sistema operativo móvil"
+ },
+ "wd-q2846924": {
+  "nombre": "Android Jelly Bean",
+  "resumen": "Sistema operativo móvil"
+ },
+ "wd-q34825": {
+  "nombre": "Windows Phone 8",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q79531": {
+  "nombre": "Chrome OS",
+  "resumen": "Sistema operativo basado en Linux desarrollado por Google"
+ },
+ "wd-q3618804": {
+  "nombre": "AntiX",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2846920": {
+  "nombre": "Android KitKat",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q3569290": {
+  "nombre": "Windows 8.1",
+  "resumen": "Sistema operativo para computadoras personales de Microsoft lanzado en 2013"
+ },
+ "wd-q23679993": {
+  "nombre": "Q4OS",
+  "resumen": "Sistema operativo basado en Debian Linux"
+ },
+ "wd-q879989": {
+  "nombre": "BlackBerry 10",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q13426234": {
+  "nombre": "OS X Mavericks",
+  "resumen": "Décima versión principal de OS X para ordenadores, portátiles y servidores Mac"
+ },
+ "wd-q15575251": {
+  "nombre": "VyOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q28955182": {
+  "nombre": "Glass OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15222398": {
+  "nombre": "Windows Server 2012 R2",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q25025335": {
+  "nombre": "Armbian",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15984850": {
+  "nombre": "Container Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q24038596": {
+  "nombre": "KaOS Gnu/Linux",
+  "resumen": "Distribución holandesa de Linux para ordenadores personales y estaciones de trabajo"
+ },
+ "wd-q8364850": {
+  "nombre": "Kali Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15980209": {
+  "nombre": "OpenMandriva",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q19768087": {
+  "nombre": "Parrot Security OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q12226408": {
+  "nombre": "Ubuntu Kylin",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q15985381": {
+  "nombre": "HandyLinux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q2595413": {
+  "nombre": "Ubuntu Touch",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q122978028": {
+  "nombre": "OpenIPC",
+  "resumen": "Free OS for CCTV cams"
+ },
+ "wd-q550303": {
+  "nombre": "Firefox OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q96631869": {
+  "nombre": "Linux Kodachi",
+  "resumen": "Linux distribution based on Xubuntu"
+ },
+ "wd-q17107792": {
+  "nombre": "OS X Yosemite",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q112623395": {
+  "nombre": "DivestOS",
+  "resumen": "Sistema operativo móvil basado en Android"
+ },
+ "wd-q22049114": {
+  "nombre": "Remix OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q18155010": {
+  "nombre": "PrivatOS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q17298682": {
+  "nombre": "Android TV",
+  "resumen": "Sistema operativo para televisión inteligente desarrollado por Google"
+ },
+ "wd-q15814161": {
+  "nombre": "Nokia X Software Platform",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q16796217": {
+  "nombre": "Nokia Fastlane",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q56321053": {
+  "nombre": "Fuzix OS",
+  "resumen": "Operating system"
+ },
+ "wd-q17305518": {
+  "nombre": "Android Lollipop",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q16723295": {
+  "nombre": "Yandex.Kit",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q19867217": {
+  "nombre": "Bitrig",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q18915790": {
+  "nombre": "Ubuntu MATE",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q5596708": {
+  "nombre": "Granular Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q28127271": {
+  "nombre": "MX Linux",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q23680076": {
+  "nombre": "Kali Linux NetHunter",
+  "resumen": "Mobile penetration testing platform for Android devices"
+ },
+ "wd-q15282750": {
+  "nombre": "Windows Phone 8.1",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q18350852": {
+  "nombre": "LuneOS",
+  "resumen": "Sistema operativo móvil"
+ },
+ "wd-q646983": {
+  "nombre": "Red Star OS",
+  "resumen": "Sistema operativo norcoreano"
+ },
+ "wd-q18012472": {
+  "nombre": "watchOS",
+  "resumen": "Sistema operativo del Apple Watch"
+ },
+ "wd-q23665359": {
+  "nombre": "Redox",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q105077097": {
+  "nombre": "Loongnix",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q21041344": {
+  "nombre": "OxygenOS",
+  "resumen": "Mobile user interface by OnePlus"
+ },
+ "wd-q20056454": {
+  "nombre": "OS X El Capitan",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q19463513": {
+  "nombre": "Kaspersky OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q18845397": {
+  "nombre": "Windows 10 Mobile",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q40890714": {
+  "nombre": "PowerNex",
+  "resumen": "Operating system"
+ },
+ "wd-q19862344": {
+  "nombre": "Android Marshmallow",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q27024590": {
+  "nombre": "PrimTux",
+  "resumen": "Educational Linux distribution"
+ },
+ "wd-q22013701": {
+  "nombre": "Solus",
+  "resumen": "Sistema operativo basado en Linux"
+ },
+ "wd-q19348696": {
+  "nombre": "OPNsense",
+  "resumen": "Cortafuegos de código abierto"
+ },
+ "wd-q86726244": {
+  "nombre": "Clear Linux",
+  "resumen": "Linux distribution"
+ },
+ "wd-q42851482": {
+  "nombre": "Nura",
+  "resumen": "Sistema operativo basado en Alpine Linux"
+ },
+ "wd-q22909895": {
+  "nombre": "Zephyr",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q52056988": {
+  "nombre": "KDE neon",
+  "resumen": "Distribución GNU/Linux desarrollada por KDE basada en Ubuntu"
+ },
+ "wd-q22095865": {
+  "nombre": "macOS Sierra",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q62554938": {
+  "nombre": "bridgeOS",
+  "resumen": "Sistema operativo embebido desarrollado por Apple Inc."
+ },
+ "wd-q118538850": {
+  "nombre": "axle OS",
+  "resumen": "Hobbyist operating system"
+ },
+ "wd-q19754851": {
+  "nombre": "Windows Server 2016",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q22274379": {
+  "nombre": "Android Nougat",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q25383266": {
+  "nombre": "Windows 10 Version 1607",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q26267190": {
+  "nombre": "Google Fuchsia",
+  "resumen": "Sistema operativo orientado a sistemas embebido y ARM"
+ },
+ "wd-q39056505": {
+  "nombre": "BackSlash Linux",
+  "resumen": "Linux distribution"
+ },
+ "wd-q34614003": {
+  "nombre": "Uruk GNU",
+  "resumen": "GNU/Linux distribution"
+ },
+ "wd-q26335456": {
+  "nombre": "LEDE",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q22908412": {
+  "nombre": "Fira OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q93440972": {
+  "nombre": "Batocera.linux",
+  "resumen": "Linux distribution for retro game emulation"
+ },
+ "wd-q59538357": {
+  "nombre": "Hyperbola GNU/Linux-libre",
+  "resumen": "Linux distribution"
+ },
+ "wd-q104681163": {
+  "nombre": "Bliss OS",
+  "resumen": "Android distribution for PCs and phones"
+ },
+ "wd-q113931872": {
+  "nombre": "LineageOS for microG",
+  "resumen": "Mobile operating system preinstalled with microG libraries"
+ },
+ "wd-q29000531": {
+  "nombre": "Android Oreo",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q65066507": {
+  "nombre": "Android Automotive",
+  "resumen": "Versión del sistema operativo Android para los sistemas de infoentretenimiento de los coches"
+ },
+ "wd-q28829422": {
+  "nombre": "Samsung Experience",
+  "resumen": "Capa de personalización de los dispositivos Samsung (2017-2018)"
+ },
+ "wd-q48774201": {
+  "nombre": "KaiOS",
+  "resumen": "Sistema operativo para móviles"
+ },
+ "wd-q41514172": {
+  "nombre": "ArchLabs",
+  "resumen": "Distribución GNU/Linux basada en Arch Linux"
+ },
+ "wd-q89536315": {
+  "nombre": "Atomic-OS",
+  "resumen": "Mobile operating system based on Android"
+ },
+ "wd-q89597573": {
+  "nombre": "ColtOS",
+  "resumen": "Mobile operating system based on LineageOS"
+ },
+ "wd-q85743223": {
+  "nombre": "Artix Linux",
+  "resumen": "Distribución Linux basada en Arch, sin usar Systemd"
+ },
+ "wd-q109356494": {
+  "nombre": "RED OS",
+  "resumen": "Linux distribution"
+ },
+ "wd-q110607509": {
+  "nombre": "Essence",
+  "resumen": "Operating system"
+ },
+ "wd-q54807273": {
+  "nombre": "macOS Mojave",
+  "resumen": "Sistema operativo privativo"
+ },
+ "wd-q52432834": {
+  "nombre": "Azure Sphere",
+  "resumen": "Linux-based microcontroller system"
+ },
+ "wd-q89530276": {
+  "nombre": "StatiXOS",
+  "resumen": "Mobile operating system based on Android"
+ },
+ "wd-q64351129": {
+  "nombre": "MacOS Catalina",
+  "resumen": "Sistema operativo de Apple"
+ },
+ "wd-q108460711": {
+  "nombre": "GNU Anastasis",
+  "resumen": "Key backup and recovery"
+ },
+ "wd-q117462198": {
+  "nombre": "Ubuntu Cinnamon",
+  "resumen": "Linux distribution base on Ubuntu using the Cinnamon desktop environment"
+ },
+ "wd-q62059755": {
+  "nombre": "Android 10",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q80933428": {
+  "nombre": "UnionTech Operative System",
+  "resumen": "Linux distribution"
+ },
+ "wd-q107370012": {
+  "nombre": "KISS Linux",
+  "resumen": "Linux distribution (2019 - 2024)"
+ },
+ "wd-q121027163": {
+  "nombre": "Nobara (operating system)",
+  "resumen": "Distribución de GNU/Linux basada en Fedora"
+ },
+ "wd-q96583789": {
+  "nombre": "macOS Big Sur",
+  "resumen": "Versión 11.0 de Sistema Operativo para computadoras marca Apple, lanzado en 2020"
+ },
+ "wd-q106405442": {
+  "nombre": "Asahi Linux",
+  "resumen": "Linux distribution for Apple Silicon based Macintosh computers"
+ },
+ "wd-q12483555": {
+  "nombre": "Garuda Linux",
+  "resumen": "Linux distribution"
+ },
+ "wd-q105543963": {
+  "nombre": "CalyxOS",
+  "resumen": "Privacy and security focused mobile operating system"
+ },
+ "wd-q105721245": {
+  "nombre": "Azure Linux",
+  "resumen": "Microsoft open source operating system"
+ },
+ "wd-q99615161": {
+  "nombre": "Mobian",
+  "resumen": "Mobile Linux distribution"
+ },
+ "wd-q102254658": {
+  "nombre": "Pi-KVM",
+  "resumen": "Raspberry Pi-based KVM over IP"
+ },
+ "wd-q85684089": {
+  "nombre": "Android 11",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q107140155": {
+  "nombre": "macOS Monterey",
+  "resumen": "18a versión principal del sistema operativo macOS"
+ },
+ "wd-q106601457": {
+  "nombre": "AlmaLinux",
+  "resumen": "Distribución Gnu/Linux basada en Red Hat Enterprise Linux"
+ },
+ "wd-q104102686": {
+  "nombre": "Rocky Linux",
+  "resumen": "Sistema operativo diseñado para ser 100% compatible error por error con Red Hat Enterprise Linux"
+ },
+ "wd-q126383087": {
+  "nombre": "Parch Linux",
+  "resumen": "Arch Linux based distribution"
+ },
+ "wd-q53889171": {
+  "nombre": "Windows 10X",
+  "resumen": "Version modular de Windows OS"
+ },
+ "wd-q105607376": {
+  "nombre": "Android 12",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q118875186": {
+  "nombre": "Chimera Linux",
+  "resumen": "Linux distribution"
+ },
+ "wd-q109455637": {
+  "nombre": "Windows 365",
+  "resumen": "Cloud-edition of Windows"
+ },
+ "wd-q107269746": {
+  "nombre": "Windows 11",
+  "resumen": "Sistema operativo para computadoras personales de Microsoft lanzado en 2021"
+ },
+ "wd-q123294077": {
+  "nombre": "Windows Polaris",
+  "resumen": "Codename for a Microsoft software project"
+ },
+ "wd-q112257668": {
+  "nombre": "MacOS Ventura",
+  "resumen": "19th major version of the macOS operating system"
+ },
+ "wd-q110890424": {
+  "nombre": "Android 13",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q113495629": {
+  "nombre": "Ubuntu Sway Remix",
+  "resumen": "Free open source operating system based on Ubuntu and using the Sway window manager"
+ },
+ "wd-q119104560": {
+  "nombre": "macOS Sonoma",
+  "resumen": "Vigésima versión principal del sistema operativo macOS"
+ },
+ "wd-q123102639": {
+  "nombre": "HyperOS",
+  "resumen": "Capa de personalización del sistema operativo Android"
+ },
+ "wd-q113588976": {
+  "nombre": "Android 14",
+  "resumen": "Sistema operativo móvil desarrollado por Google"
+ },
+ "wd-q131445915": {
+  "nombre": "Kali Purple",
+  "resumen": "Kali flavor focused on defensive security"
+ },
+ "wd-q138680377": {
+  "nombre": "Advanced XPerience OS",
+  "resumen": "Android-CustomOS"
+ },
+ "wd-q119105052": {
+  "nombre": "visionOS",
+  "resumen": "Sistema operativo para Apple Vision Pro"
+ },
+ "wd-q136377409": {
+  "nombre": "MagicOS 9",
+  "resumen": "Sistema operativo móvil"
+ },
+ "wd-q124368037": {
+  "nombre": "Windows Server 2025",
+  "resumen": "11th major version of Windows Server, released in 2024"
+ },
+ "wd-q133571906": {
+  "nombre": "EU OS",
+  "resumen": "Sistema operativo"
+ },
+ "wd-q136387166": {
+  "nombre": "MagicOS 10",
+  "resumen": "Sistema operativo móvil"
+ },
+ "wd-q141968869": {
+  "nombre": "OreoOS",
+  "resumen": "MicroPython-based operating system for the Oreo Badge, an open-hardware ESP32-S3 conference badge"
+ },
+ "wd-q139501276": {
+  "nombre": "AdiOS",
+  "resumen": "Sovereign AI operating system written in Rust by AdiOS Platform Pvt Ltd"
+ },
+ "wd-q139800451": {
+  "nombre": "RunnerOn",
+  "resumen": "South Korean running mobile application"
+ },
+ "wd-q142070757": {
+  "nombre": "AstraOS",
+  "resumen": "Operating system with its own kernel (astraos.page)"
+ }
+}

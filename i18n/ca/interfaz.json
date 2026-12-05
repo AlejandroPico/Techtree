@@ -89,6 +89,7 @@
   "aV0140": "L'Edat Moderna completada: exploracions, instruments, medicina clínica, física, observatoris, gravat, el primer submarí, noves armes, bitllets i assegurances, i els cultius americans a Europa.",
   "aV0150": "Les revolucions industrials completades: cada element químic amb la seva targeta, la màquina de Watt pas a pas, màquines eina, enllumenat, telègraf i telèfon, ferrocarrils, fotografia i vacunes.",
   "aV0160": "Els segles XX i XXI al dia: memòries, acceleradors i models de llenguatge, isòtops, teràpies gèniques i fàrmacs recents, nous materials, energies i missions espacials.",
+  "aV0170": "Nova capa importada de Wikidata amb gairebé 13.000 avenços sense revisar; s'activa o s'amaga des de «Capes» i cada fitxa enllaça amb Wikidata.",
   "views": "Visualització",
   "v.cronograma": "Cronograma per àmbits",
   "v.radial": "Vista radial",
@@ -118,5 +119,9 @@
   "sliceEmpty": "Encara res",
   "sliceHint": "Arrossega el marcador de sota per triar la data. En daurat, el que acabava d'arribar. Prem un avenç per veure'n la fitxa.",
   "sliceOpen": "Prem per veure aquesta època de l'àmbit al cronograma",
-  "aV080date": "28 de novembre de 2026"
+  "aV080date": "28 de novembre de 2026",
+  "wikidata": "Capa de Wikidata",
+  "wikidataHelp": "Avenços importats automàticament de Wikidata, encara sense revisar",
+  "unreviewed": "Sense revisar · importat de Wikidata",
+  "viewOnWikidata": "Veure a Wikidata"
 }

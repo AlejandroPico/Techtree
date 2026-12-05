@@ -2,6 +2,7 @@
 """Compila tecnologias/*.tt en los datos que consumen la web y otros proyectos.
 
 Entrada
+  tecnologias/wikidata/*.tt capa importada de Wikidata (tools/importar_wikidata.py); ids wd-q…, marcados «sin revisar»
   tecnologias/*.tt          fuente canónica (estructura + texto en español), una tecnología por línea:
       @ id-ambito | Nombre del ámbito | #color
       @@ id-subambito | Nombre del subámbito
@@ -33,7 +34,7 @@ KIND_ORDER = list(KINDS.values())
 
 def parse():
     domains, subs, nodes, errors, extra = [], [], [], [], []
-    for path in sorted(SRC.glob('*.tt')):
+    for path in sorted(SRC.glob('*.tt')) + sorted((SRC / 'wikidata').glob('*.tt')):  # wikidata/: capa importada sin revisar
         dom = sub = None
         for n, raw in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
             line = raw.strip()
@@ -62,7 +63,7 @@ def parse():
             if p[2] not in KINDS: errors.append(f'{where}: tipo inválido {p[2]}'); continue
             nodes.append({'id': p[0], 'year': int(m.group(1)), 'date': ys if m.group(2) else '', 'approx': approx, 'kind': KINDS[p[2]], 'name': p[3],
                           'requires': [r.strip() for r in p[4].split(',') if r.strip()], 'summary': p[5], 'people': p[6],
-                          'domain': dom['id'], 'sub': sub['id'], '_w': where, '_f': path.stem})
+                          'domain': dom['id'], 'sub': sub['id'], 'unreviewed': p[0].startswith('wd-'), '_w': where, '_f': path.stem})
     by = {n['id']: n for n in nodes}
     for i, reqs, where in extra:
         if i not in by: errors.append(f'{where}: «+ {i}» no corresponde a ningún avance'); continue
@@ -123,7 +124,8 @@ def main():
         'domains': [{'id': d['id'], 'color': d['color']} for d in domains], 'subs': [{'id': s['id'], 'domain': order[s['domain']]} for s in subs],
         'id': [n['id'] for n in nodes], 'year': [n['year'] for n in nodes], 'date': {str(i): n['date'] for i, n in enumerate(nodes) if n['date']},
         'approx': [i for i, n in enumerate(nodes) if n['approx']], 'kind': [KIND_ORDER.index(n['kind']) for n in nodes],
-        'sub': [sub_index[n['sub']] for n in nodes], 'req': [[node_index[r] for r in n['requires']] for n in nodes], 'people': {str(i): n['people'] for i, n in enumerate(nodes) if n['people']}})
+        'sub': [sub_index[n['sub']] for n in nodes], 'req': [[node_index[r] for r in n['requires']] for n in nodes], 'people': {str(i): n['people'] for i, n in enumerate(nodes) if n['people']},
+        'unreviewed': [i for i, n in enumerate(nodes) if n['unreviewed']]})
 
     # 3. Textos por idioma: nombres en un archivo, resúmenes por ámbito. Lo no traducido cae al español.
     for lang_dir in sorted(p for p in I18N.iterdir() if (p / 'ambitos.json').exists()):
@@ -146,16 +148,17 @@ def main():
       CREATE TABLE subdomain(id TEXT PRIMARY KEY,domain_id TEXT NOT NULL REFERENCES domain(id),name TEXT NOT NULL,position INTEGER NOT NULL);
       CREATE TABLE technology(id TEXT PRIMARY KEY,name TEXT NOT NULL,year INTEGER NOT NULL,date TEXT NOT NULL,approximate INTEGER NOT NULL,
         kind TEXT NOT NULL,domain_id TEXT NOT NULL REFERENCES domain(id),subdomain_id TEXT NOT NULL REFERENCES subdomain(id),
-        summary TEXT NOT NULL,people TEXT NOT NULL);
+        summary TEXT NOT NULL,people TEXT NOT NULL,unreviewed INTEGER NOT NULL);
       CREATE TABLE requirement(technology_id TEXT NOT NULL REFERENCES technology(id),requires_id TEXT NOT NULL REFERENCES technology(id),
         PRIMARY KEY(technology_id,requires_id)) WITHOUT ROWID;
       CREATE INDEX technology_year ON technology(year); CREATE INDEX requirement_reverse ON requirement(requires_id);
     ''')
     c.executemany('INSERT INTO domain VALUES(?,?,?,?)', [(d['id'], d['name'], d['color'], i) for i, d in enumerate(domains)])
     c.executemany('INSERT INTO subdomain VALUES(?,?,?,?)', [(s['id'], s['domain'], s['name'], i) for i, s in enumerate(subs)])
-    c.executemany('INSERT INTO technology VALUES(?,?,?,?,?,?,?,?,?,?)', [(n['id'], n['name'], n['year'], n['date'], int(n['approx']), n['kind'], n['domain'], n['sub'], n['summary'], n['people']) for n in nodes])
+    c.executemany('INSERT INTO technology VALUES(?,?,?,?,?,?,?,?,?,?,?)', [(n['id'], n['name'], n['year'], n['date'], int(n['approx']), n['kind'], n['domain'], n['sub'], n['summary'], n['people'], int(n['unreviewed'])) for n in nodes])
     c.executemany('INSERT INTO requirement VALUES(?,?)', [(n['id'], r) for n in nodes for r in n['requires']])
     c.commit(); c.execute('VACUUM'); c.close(); (OUT / 'techtree.db').write_bytes(tmp.read_bytes()); shutil.rmtree(tmp.parent, ignore_errors=True)
+    print(f"{sum(1 for n in nodes if n['unreviewed'])} de Wikidata sin revisar · ", end='')
     print(f"{len(nodes)} tecnologías · {sum(len(n['requires']) for n in nodes)} requisitos · {len(subs)} subámbitos · {len(domains)} ámbitos")
 
 

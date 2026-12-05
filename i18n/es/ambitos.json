@@ -28,6 +28,7 @@
  "inteligencia": "Inteligencia y contrainteligencia",
  "nbq": "Defensa NBQ",
  "politica": "Política y sociedad",
+ "wikidata": "Wikidata (sin revisar)",
  "litica/talla": "Talla de la piedra",
  "litica/fuego": "Fuego",
  "litica/utiles": "Útiles compuestos, hueso y fibra",
@@ -282,5 +283,15 @@
  "politica/medidas": "Medidas de gobierno",
  "politica/soc-servicios": "Servicios sociales",
  "politica/soc-informacion": "Operaciones de información",
- "politica/soc-derechos": "Derechos civiles"
+ "politica/soc-derechos": "Derechos civiles",
+ "wikidata/wd-armas": "Armas de fuego",
+ "wikidata/wd-automoviles": "Modelos de automóvil",
+ "wikidata/wd-aviones": "Modelos de avión (primer vuelo)",
+ "wikidata/wd-buques": "Clases de buque",
+ "wikidata/wd-exoplanetas": "Exoplanetas",
+ "wikidata/wd-inventos": "Inventos y descubrimientos",
+ "wikidata/wd-lenguajes": "Lenguajes de programación",
+ "wikidata/wd-locomotoras": "Clases de locomotora",
+ "wikidata/wd-moviles": "Modelos de teléfono móvil",
+ "wikidata/wd-sistemas": "Sistemas operativos"
 }

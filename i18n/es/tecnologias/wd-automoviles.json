@@ -1,0 +1,2382 @@
+{
+ "wd-q185469": {
+  "nombre": "Holden Coupe 60",
+  "resumen": "Car model"
+ },
+ "wd-q326248": {
+  "nombre": "Automóvil patentado Benz número 1",
+  "resumen": "Modelo de automóvil construido por Carl Benz"
+ },
+ "wd-q1573667": {
+  "nombre": "Hammel",
+  "resumen": "Car model"
+ },
+ "wd-q5357439": {
+  "nombre": "Electric Motive Power",
+  "resumen": "Electric car manufactured in 1897"
+ },
+ "wd-q4920232": {
+  "nombre": "Black",
+  "resumen": "Automobile"
+ },
+ "wd-q1787785": {
+  "nombre": "Präsident",
+  "resumen": "Car model"
+ },
+ "wd-q15690792": {
+  "nombre": "Porsche P1",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q16320550": {
+  "nombre": "Orient Electric",
+  "resumen": "1898 automobile prototype"
+ },
+ "wd-q5137275": {
+  "nombre": "Clément-Panhard",
+  "resumen": "French car model"
+ },
+ "wd-q16998240": {
+  "nombre": "Kent’s Pacemaker",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q822725": {
+  "nombre": "Studebaker Electric",
+  "resumen": "Car model"
+ },
+ "wd-q109560022": {
+  "nombre": "Castro 14 HP",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q4868788": {
+  "nombre": "Bates",
+  "resumen": "Automobile manufactured by the Bates Automobile Company"
+ },
+ "wd-q140919536": {
+  "nombre": "Piccolo",
+  "resumen": "German car brand"
+ },
+ "wd-q4790375": {
+  "nombre": "Ariel",
+  "resumen": "American automobile made by the Ariel Motor Car Company from 1905 to 1906"
+ },
+ "wd-q5526267": {
+  "nombre": "Gas-au-lec",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1690846": {
+  "nombre": "Oldsmobile Model H Flying Roadster",
+  "resumen": "Car model"
+ },
+ "wd-q5411133": {
+  "nombre": "Eureka",
+  "resumen": "American automobile made from 1907 to 1909"
+ },
+ "wd-q5423652": {
+  "nombre": "F.A.L.",
+  "resumen": "French automobile manufactured in 1907"
+ },
+ "wd-q1330266": {
+  "nombre": "Russo-Balt vehicles",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q17102324": {
+  "nombre": "Lion-Peugeot Types VY and VY2",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q4920611": {
+  "nombre": "Black Crow",
+  "resumen": "Automobile manufactured from 1909-1911 by the Crow Motor Car Company in Elkhart, Indiana"
+ },
+ "wd-q5716940": {
+  "nombre": "Henry",
+  "resumen": "Automobile"
+ },
+ "wd-q4766211": {
+  "nombre": "Ann Arbor Convertible Car",
+  "resumen": "Automobile manufactured in Michigan from 1911 to 1912"
+ },
+ "wd-q141499910": {
+  "nombre": "Locomobile Model 48",
+  "resumen": "Early 20th century American luxury car"
+ },
+ "wd-q1340552": {
+  "nombre": "Oldsmobile Series 40",
+  "resumen": "Car model"
+ },
+ "wd-q7144752": {
+  "nombre": "Pathfinder",
+  "resumen": "1912 automobile model"
+ },
+ "wd-q906805": {
+  "nombre": "Korvensuu",
+  "resumen": "First Finnish automobile model"
+ },
+ "wd-q6545967": {
+  "nombre": "Light",
+  "resumen": "Automobile built by Light Motor Car Company"
+ },
+ "wd-q1310003": {
+  "nombre": "Oldsmobile Model 43",
+  "resumen": "Car model"
+ },
+ "wd-q5628912": {
+  "nombre": "HAL",
+  "resumen": "1916 automobile"
+ },
+ "wd-q568071": {
+  "nombre": "Essex",
+  "resumen": "Marca de automóvil propiedad de la compañía Hudson"
+ },
+ "wd-q5094422": {
+  "nombre": "Chevrolet Series FB",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1647218": {
+  "nombre": "Rumpler Tropfenwagen",
+  "resumen": "Coche alemán producido entre 1921 y 1925"
+ },
+ "wd-q1653075": {
+  "nombre": "Xtra",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q16825529": {
+  "nombre": "Adria",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q25808496": {
+  "nombre": "Fulmen",
+  "resumen": "1921 car model designed by Ernesto Rodríguez Iranzo"
+ },
+ "wd-q8025725": {
+  "nombre": "Winnipeg (automobile)",
+  "resumen": "Canadian automobile"
+ },
+ "wd-q4650108": {
+  "nombre": "ABC",
+  "resumen": "1922 automobile"
+ },
+ "wd-q1071111": {
+  "nombre": "Chevrolet Copper-Cooled",
+  "resumen": "Compact car"
+ },
+ "wd-q1071289": {
+  "nombre": "Chevrolet Superior",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q20072137": {
+  "nombre": "Voisin Laboratoire",
+  "resumen": "French racing automobile"
+ },
+ "wd-q25808511": {
+  "nombre": "GD",
+  "resumen": "Modelos de automóvil: car"
+ },
+ "wd-q10467805": {
+  "nombre": "Delage Type 15 S 8",
+  "resumen": "Racing car model so named after the reference of its 1498 cm³ 8-cylinder in-line engine"
+ },
+ "wd-q7598311": {
+  "nombre": "Standard Superior",
+  "resumen": "German automobile brand built in the 1920s"
+ },
+ "wd-q101104144": {
+  "nombre": "Avions Voisin C12",
+  "resumen": "1926 French automobile"
+ },
+ "wd-q106639633": {
+  "nombre": "Pontiac 6",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q943774": {
+  "nombre": "Volvo ÖV 4",
+  "resumen": "Automobile model"
+ },
+ "wd-q1921357": {
+  "nombre": "Mercedes-Benz SSK",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q18616902": {
+  "nombre": "Bucciali TAV 12",
+  "resumen": "French one-off automobile"
+ },
+ "wd-q177855": {
+  "nombre": "Adler Trumpf",
+  "resumen": "Car model by Adler"
+ },
+ "wd-q6121700": {
+  "nombre": "Jaeger",
+  "resumen": "1930s automobile model"
+ },
+ "wd-q391885": {
+  "nombre": "Škoda 420",
+  "resumen": "Modelo de automóvil de Škoda (1933-1938)"
+ },
+ "wd-q1414494": {
+  "nombre": "Mercedes-Benz 500K",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q16529456": {
+  "nombre": "Aston Martin Mark II",
+  "resumen": "Car model"
+ },
+ "wd-q2103811": {
+  "nombre": "Pontiac Silver Streak",
+  "resumen": "Luxury line of some Pontiac models"
+ },
+ "wd-q5576888": {
+  "nombre": "Godsal",
+  "resumen": "British car model"
+ },
+ "wd-q43741": {
+  "nombre": "Mercedes-Benz W136",
+  "resumen": "Mercedes-Benz executive car before and after WWII"
+ },
+ "wd-q651942": {
+  "nombre": "Buick Century",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q30895656": {
+  "nombre": "Bugatti Tipo 57 S Coupé Atlantic",
+  "resumen": "Bugatti car and type 57 S (lowered chassis) model, with coupe bodywork in the very rare \"Atlantic\" version ; produced in 4 copies of which three have been found, the second, having belonged to Jean Bugatti, being missing."
+ },
+ "wd-q358153": {
+  "nombre": "Adler 2.5-litre",
+  "resumen": "Car model"
+ },
+ "wd-q3021434": {
+  "nombre": "Delahaye Type 145",
+  "resumen": "Delahaye brand racing car model built in 4 or 5 examples in 1937 ; 12-cylinder 60° V engine ; 3 converted into passenger cars"
+ },
+ "wd-q1780496": {
+  "nombre": "Opel Kapitän",
+  "resumen": "Luxury car manufactured from 1938 to 1970"
+ },
+ "wd-q2278908": {
+  "nombre": "BMW 321",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q3021438": {
+  "nombre": "Delahaye Type 165",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q16356523": {
+  "nombre": "Ford-Vairogs Junior",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q125408198": {
+  "nombre": "Talbot-Lago T150 C 4,5 l",
+  "resumen": "Talbot-Lago brand racing car model from 1938, powered by the 4,5-liter version of the 6-cylinder T 150 C engine"
+ },
+ "wd-q5089108": {
+  "nombre": "Checker Model A",
+  "resumen": "Car model produced by Checker Motors Corporation"
+ },
+ "wd-q1146705": {
+  "nombre": "Ford Taunus",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q16356526": {
+  "nombre": "Ford-Vairogs V8 Standart",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q291994": {
+  "nombre": "AFG Grégoire",
+  "resumen": "Car model"
+ },
+ "wd-q20732329": {
+  "nombre": "Malaxa (car)",
+  "resumen": "Romanian car"
+ },
+ "wd-q117445": {
+  "nombre": "Bristol 400",
+  "resumen": "Sedán deportivo de lujo británico"
+ },
+ "wd-q409077": {
+  "nombre": "Airscoot",
+  "resumen": "Company"
+ },
+ "wd-q133838714": {
+  "nombre": "Toyota Model BM Truck",
+  "resumen": "Series of conventional cab trucks manufactured by Toyota"
+ },
+ "wd-q1719966": {
+  "nombre": "Porsche 356/1",
+  "resumen": "Automobile"
+ },
+ "wd-q4051463": {
+  "nombre": "Thundersley Invacar",
+  "resumen": "Small single-seater vehicle designed for use by disabled drivers"
+ },
+ "wd-q1364665": {
+  "nombre": "Tucker Torpedo",
+  "resumen": "Automóvil de turismo de tamaño completo"
+ },
+ "wd-q1234173": {
+  "nombre": "Dodge Coronet",
+  "resumen": "Car model"
+ },
+ "wd-q6050843": {
+  "nombre": "International L-Series",
+  "resumen": "Type of truck"
+ },
+ "wd-q1440279": {
+  "nombre": "Alfa Romeo Nuvola",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1765758": {
+  "nombre": "Dome Zero",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1790973": {
+  "nombre": "Abarth 1500 Biposto",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q796511": {
+  "nombre": "BMW GINA",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3377776": {
+  "nombre": "Peugeot Proxima",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1366423": {
+  "nombre": "Phantom Corsair",
+  "resumen": "1938 prototype automobile"
+ },
+ "wd-q961533": {
+  "nombre": "Ferrari Mythos",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q970283": {
+  "nombre": "Ford Zephyr",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q2010791": {
+  "nombre": "Alfa Romeo Scighera",
+  "resumen": "Concept car construido por Italdesing Guigiaro"
+ },
+ "wd-q2568937": {
+  "nombre": "Alfa Romeo Carabo",
+  "resumen": "Prototipo de automóvil"
+ },
+ "wd-q2628621": {
+  "nombre": "Coche Dymaxion",
+  "resumen": "Concept car designed by American inventor Buckminster Fuller"
+ },
+ "wd-q29917890": {
+  "nombre": "Peugeot Asphalte",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q45100832": {
+  "nombre": "Sbarro GT12",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1385746": {
+  "nombre": "Mercury Monterey",
+  "resumen": "Automobile model"
+ },
+ "wd-q2593154": {
+  "nombre": "Woodill Wildfire",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1810225": {
+  "nombre": "Buick Skylark",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3743101": {
+  "nombre": "Ferrari 500 Mondial",
+  "resumen": "Model of Ferrari car"
+ },
+ "wd-q105359763": {
+  "nombre": "Ford Versailles France",
+  "resumen": "Automobile model"
+ },
+ "wd-q1825753": {
+  "nombre": "Lincoln Futura",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q708500": {
+  "nombre": "Goggomobil",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q572143": {
+  "nombre": "Ford Fairlane",
+  "resumen": "Automobile model"
+ },
+ "wd-q1133834": {
+  "nombre": "Ford Thunderbird",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q5467764": {
+  "nombre": "Ford Fairlane Crown Victoria Skyliner",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q11802119": {
+  "nombre": "Packard Predictor",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467899": {
+  "nombre": "Ford Parklane",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q112796047": {
+  "nombre": "Cadillac Eldorado Biarritz",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1436973": {
+  "nombre": "Ford Ranchero",
+  "resumen": "Automobile model"
+ },
+ "wd-q1486747": {
+  "nombre": "Protea",
+  "resumen": "Car model"
+ },
+ "wd-q3809839": {
+  "nombre": "Jolly Club",
+  "resumen": "Escudería italiana"
+ },
+ "wd-q85784137": {
+  "nombre": "Maserati 150 GT",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q514347": {
+  "nombre": "Chevrolet Biscayne",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q686379": {
+  "nombre": "Ford Galaxie",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q822670": {
+  "nombre": "Mercury Park Lane",
+  "resumen": "Automobile model"
+ },
+ "wd-q1238173": {
+  "nombre": "Edsel Corsair",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5277522": {
+  "nombre": "Dimitriadis 505",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q391899": {
+  "nombre": "Škoda Felicia",
+  "resumen": "Modelo de automóvil de Škoda (1959-1964)"
+ },
+ "wd-q119352": {
+  "nombre": "Chevrolet Parkwood",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q136174": {
+  "nombre": "ZIL-111",
+  "resumen": "Car model"
+ },
+ "wd-q144108": {
+  "nombre": "Daimler SP250",
+  "resumen": "Automóvil deportivo británico"
+ },
+ "wd-q36024": {
+  "nombre": "Mini",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q478786": {
+  "nombre": "DKW Junior",
+  "resumen": "Car model"
+ },
+ "wd-q193986": {
+  "nombre": "Pontiac Catalina",
+  "resumen": "Modelo de automóvil estadounidense"
+ },
+ "wd-q226062": {
+  "nombre": "Chevrolet Impala",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1858584": {
+  "nombre": "Triumph Herald",
+  "resumen": "Automóvil utilitario británico"
+ },
+ "wd-q1907012": {
+  "nombre": "Maserati 5000 GT",
+  "resumen": "Automóvil"
+ },
+ "wd-q289227": {
+  "nombre": "AC Greyhound",
+  "resumen": "Car model"
+ },
+ "wd-q1410468": {
+  "nombre": "Fiat 1800/2100",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1418208": {
+  "nombre": "Mitsubishi 500",
+  "resumen": "Car model"
+ },
+ "wd-q1436827": {
+  "nombre": "Ford Fairlane Australia",
+  "resumen": "Automobile model"
+ },
+ "wd-q1436960": {
+  "nombre": "Ford Popular",
+  "resumen": "Car model"
+ },
+ "wd-q1468221": {
+  "nombre": "Dodge Dart",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1471315": {
+  "nombre": "Vanden Plas Princess",
+  "resumen": "Car model"
+ },
+ "wd-q1517124": {
+  "nombre": "Studebaker Lark",
+  "resumen": "Car model"
+ },
+ "wd-q1636595": {
+  "nombre": "Lloyd Arabella",
+  "resumen": "Car model"
+ },
+ "wd-q1678503": {
+  "nombre": "Jaguar Mark 2",
+  "resumen": "British motor car"
+ },
+ "wd-q1678506": {
+  "nombre": "Jaguar Mark IX",
+  "resumen": "Luxury saloon manufactured by Jaguar Cars"
+ },
+ "wd-q1726681": {
+  "nombre": "Siam Di Tella 1500",
+  "resumen": "Riley automobile"
+ },
+ "wd-q11023856": {
+  "nombre": "Ford Falcon",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q11265721": {
+  "nombre": "Kurogane Baby",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q11340581": {
+  "nombre": "Mazda T600",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q525947": {
+  "nombre": "Plymouth Valiant",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q531522": {
+  "nombre": "Cadillac Series 62",
+  "resumen": "Series of cars"
+ },
+ "wd-q615089": {
+  "nombre": "Pontiac Parisienne",
+  "resumen": "Car model"
+ },
+ "wd-q639916": {
+  "nombre": "Panhard PL 17",
+  "resumen": "Car model"
+ },
+ "wd-q667110": {
+  "nombre": "Bentley S2",
+  "resumen": "Car model"
+ },
+ "wd-q690875": {
+  "nombre": "Austin Westminster",
+  "resumen": "Saloon manufactured by Austin Motor Company"
+ },
+ "wd-q765277": {
+  "nombre": "Plymouth Fury",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q780854": {
+  "nombre": "Austin-Healey 3000",
+  "resumen": "Automóvil deportivo británico"
+ },
+ "wd-q781054": {
+  "nombre": "Austin Cambridge",
+  "resumen": "Range of passenger cars manufactured by British Motor Corporation Ltd."
+ },
+ "wd-q796417": {
+  "nombre": "BMW 700",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q847221": {
+  "nombre": "Triumph Italia",
+  "resumen": "Car model"
+ },
+ "wd-q864508": {
+  "nombre": "Mercedes-Benz W111",
+  "resumen": "Car model (1959–1968)"
+ },
+ "wd-q893583": {
+  "nombre": "Borgward P100",
+  "resumen": "Car model"
+ },
+ "wd-q908182": {
+  "nombre": "GAZ Chaika",
+  "resumen": "Automobile"
+ },
+ "wd-q3555482": {
+  "nombre": "Citroën Bijou",
+  "resumen": "Modelos de automóvil: Coupé"
+ },
+ "wd-q3611005": {
+  "nombre": "Alfa Romeo Giulietta Sprint Speciale",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q3634068": {
+  "nombre": "Bandini 1000 P",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3634083": {
+  "nombre": "Bandini formula junior",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3863184": {
+  "nombre": "Morris Oxford Farina",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q4130635": {
+  "nombre": "GAZ-62",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q4347190": {
+  "nombre": "ARO M461",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1002748": {
+  "nombre": "Buick Electra",
+  "resumen": "Automòvil de lujo grande"
+ },
+ "wd-q1002761": {
+  "nombre": "Buick Invicta",
+  "resumen": "Full-sized automobile"
+ },
+ "wd-q1002815": {
+  "nombre": "Buick LeSabre",
+  "resumen": "Full-size upscale car"
+ },
+ "wd-q1025175": {
+  "nombre": "Cadillac de Ville series",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1071075": {
+  "nombre": "Chevrolet Apache",
+  "resumen": "Modelo de pick up"
+ },
+ "wd-q1071151": {
+  "nombre": "Chevrolet Corvair",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1071193": {
+  "nombre": "Chevrolet El Camino",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1071208": {
+  "nombre": "Chevrolet Kingswood",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1133667": {
+  "nombre": "Ford Anglia",
+  "resumen": "Car model"
+ },
+ "wd-q1151620": {
+  "nombre": "DAF 600",
+  "resumen": "Small family car"
+ },
+ "wd-q1157623": {
+  "nombre": "Daimler Majestic Major",
+  "resumen": "Car model"
+ },
+ "wd-q1166781": {
+  "nombre": "Goggomobil Dart",
+  "resumen": "Car model"
+ },
+ "wd-q1172683": {
+  "nombre": "Datsun 200B",
+  "resumen": "Car model"
+ },
+ "wd-q1172693": {
+  "nombre": "Datsun Sports",
+  "resumen": "Car model"
+ },
+ "wd-q1234262": {
+  "nombre": "Dodge Matador",
+  "resumen": "Car model"
+ },
+ "wd-q1234272": {
+  "nombre": "M151",
+  "resumen": "Vehículo militar"
+ },
+ "wd-q1324018": {
+  "nombre": "datsun 120 i",
+  "resumen": "Series of automobiles manufactured by Nissan"
+ },
+ "wd-q1405138": {
+  "nombre": "Alpine A108",
+  "resumen": "Car model"
+ },
+ "wd-q938747": {
+  "nombre": "Wolseley 6/99",
+  "resumen": "Car model"
+ },
+ "wd-q1993722": {
+  "nombre": "Nissan Gloria",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q2143751": {
+  "nombre": "Renault Estafette",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q2164363": {
+  "nombre": "Rolls-Royce Phantom V",
+  "resumen": "Car model"
+ },
+ "wd-q2425377": {
+  "nombre": "RAF-977",
+  "resumen": "Soviet bustype"
+ },
+ "wd-q2439814": {
+  "nombre": "Škoda Octavia (1959)",
+  "resumen": "Era una berlina familiar producida en Checoslovaquia por el fabricante AZNP, antecesora de Škoda Auto"
+ },
+ "wd-q2613099": {
+  "nombre": "Saab 95",
+  "resumen": "Automóvil familiar sueco"
+ },
+ "wd-q2637156": {
+  "nombre": "Henney Kilowatt",
+  "resumen": "Empresa fabricante de automóviles"
+ },
+ "wd-q3011125": {
+  "nombre": "DB Le Mans",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q17493412": {
+  "nombre": "NSU/Fiat Weinsberg 500",
+  "resumen": "Fiat automobile"
+ },
+ "wd-q18616663": {
+  "nombre": "Berkeley B95",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q18616667": {
+  "nombre": "Berkeley T-60",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q20078180": {
+  "nombre": "KrAZ-221",
+  "resumen": "Heavy soviet trailer tractor"
+ },
+ "wd-q30747967": {
+  "nombre": "Fiat Pininfarina Coupé y Cabriolet",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q5666438": {
+  "nombre": "Alfa Romeo Dauphine",
+  "resumen": "Car model"
+ },
+ "wd-q6138161": {
+  "nombre": "Mazda K360",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q7133282": {
+  "nombre": "GAZ-13",
+  "resumen": "Russian automobile"
+ },
+ "wd-q181703": {
+  "nombre": "Checker Marathon",
+  "resumen": "Modelo de automóvil de Checker Motors Corporation"
+ },
+ "wd-q1698340": {
+  "nombre": "Mercury Comet",
+  "resumen": "Automobile model"
+ },
+ "wd-q1234334": {
+  "nombre": "Dodge Polara",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1363870": {
+  "nombre": "Ford Falcon Australia",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q17613242": {
+  "nombre": "GAZ-16",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q18192039": {
+  "nombre": "Sussita",
+  "resumen": "Israeli motor car model"
+ },
+ "wd-q249303": {
+  "nombre": "Jaguar E-Type",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1921542": {
+  "nombre": "Mercury Meteor",
+  "resumen": "Automobile model"
+ },
+ "wd-q580424": {
+  "nombre": "Volvo P1800",
+  "resumen": "El auto del el Santo\""
+ },
+ "wd-q1068774": {
+  "nombre": "Checker Superba",
+  "resumen": "Modelo de automóvil de Checker Motors Corporation"
+ },
+ "wd-q1379348": {
+  "nombre": "Oldsmobile Cutlass",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q21843204": {
+  "nombre": "Cadillac de Ville 1961-64",
+  "resumen": "Automobile model"
+ },
+ "wd-q30526510": {
+  "nombre": "Sabra",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q7196632": {
+  "nombre": "Pioneer 2M",
+  "resumen": "Soviet land speed record vehicle built in 1961"
+ },
+ "wd-q1517511": {
+  "nombre": "Chevrolet Chevy II / Nova",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5089107": {
+  "nombre": "Checker Aerobus",
+  "resumen": "Modelo de automóvil de Checker Motors Corporation"
+ },
+ "wd-q5094377": {
+  "nombre": "Chevrolet 400",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q2611755": {
+  "nombre": "Ford Falcon Argentina",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467872": {
+  "nombre": "Ford Mustang I",
+  "resumen": "1962 concept vehicle"
+ },
+ "wd-q6818652": {
+  "nombre": "Mercury S-55",
+  "resumen": "Automobile model"
+ },
+ "wd-q9343726": {
+  "nombre": "Star 27",
+  "resumen": "Polish truck model"
+ },
+ "wd-q1436775": {
+  "nombre": "Ford Corsair",
+  "resumen": "Automobile model"
+ },
+ "wd-q763495": {
+  "nombre": "Mercury Marauder",
+  "resumen": "Car model"
+ },
+ "wd-q1002897": {
+  "nombre": "Buick Riviera",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1002922": {
+  "nombre": "Buick Wildcat",
+  "resumen": "Automobile model"
+ },
+ "wd-q120125": {
+  "nombre": "Mercury Cyclone",
+  "resumen": "Car model"
+ },
+ "wd-q927952": {
+  "nombre": "Mini Moke",
+  "resumen": "Modelos de automóvil: Auto"
+ },
+ "wd-q594930": {
+  "nombre": "Plymouth Barracuda",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1359400": {
+  "nombre": "Meyers Manx",
+  "resumen": "Two-passenger recreational kit car designed by Bruce Meyers"
+ },
+ "wd-q2018821": {
+  "nombre": "Oldsmobile 442",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q175794": {
+  "nombre": "Ford LTD",
+  "resumen": "Automobile model"
+ },
+ "wd-q740890": {
+  "nombre": "Chevrolet Caprice",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1234293": {
+  "nombre": "Dodge Monaco",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q2018871": {
+  "nombre": "Oldsmobile Cutlass Supreme",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467766": {
+  "nombre": "Ford Fairmont Australia",
+  "resumen": "Automobile model"
+ },
+ "wd-q112685723": {
+  "nombre": "B1",
+  "resumen": "Car built by Chevron"
+ },
+ "wd-q1537791": {
+  "nombre": "Oldsmobile Toronado",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1814507": {
+  "nombre": "Anadol",
+  "resumen": "Turkey's first commercial car producer"
+ },
+ "wd-q598404": {
+  "nombre": "Volvo 142",
+  "resumen": "Automóvil sueco"
+ },
+ "wd-q669856": {
+  "nombre": "Dodge Charger",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q813420": {
+  "nombre": "Beaumont (automobile)",
+  "resumen": "Car brand"
+ },
+ "wd-q3266681": {
+  "nombre": "IKA-Renault Torino",
+  "resumen": "Modelo de automovil argentino"
+ },
+ "wd-q764093": {
+  "nombre": "Mercury Cougar",
+  "resumen": "Series of automobiles"
+ },
+ "wd-q1324772": {
+  "nombre": "Toyota 2000GT",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5482609": {
+  "nombre": "Volvo 145",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q762335": {
+  "nombre": "Mercury Montego",
+  "resumen": "Automobile model"
+ },
+ "wd-q762938": {
+  "nombre": "Ford Corcel",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1140133": {
+  "nombre": "Ford Capri",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1361017": {
+  "nombre": "Ford Torino",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q2035537": {
+  "nombre": "Ferrari Daytona",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q17626100": {
+  "nombre": "Huayra Pronello-Ford",
+  "resumen": "Vehículo de motor"
+ },
+ "wd-q90023718": {
+  "nombre": "Ford Ranchero 6th generation",
+  "resumen": "Automobile model"
+ },
+ "wd-q5812318": {
+  "nombre": "Dodge Polara Argentina",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3505186": {
+  "nombre": "Ferrari Sigma",
+  "resumen": "1969 Formula One show car"
+ },
+ "wd-q1071255": {
+  "nombre": "Chevrolet Opala",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1234165": {
+  "nombre": "Dodge Charger Daytona",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q947917": {
+  "nombre": "Chevrolet Chevy Argentina",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q16988988": {
+  "nombre": "Mercury Cyclone Spoiler II",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q26260808": {
+  "nombre": "Isdera Erator GTE",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5863790": {
+  "nombre": "Ford Fairlane Argentina",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1914662": {
+  "nombre": "Mazda RX-500",
+  "resumen": "Concept car"
+ },
+ "wd-q594120": {
+  "nombre": "Chevrolet Monte Carlo",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q887416": {
+  "nombre": "Mercury Capri",
+  "resumen": "Automobile model"
+ },
+ "wd-q1093694": {
+  "nombre": "Citroën SM",
+  "resumen": "High-performance coupé produced by Citroën"
+ },
+ "wd-q1278275": {
+  "nombre": "Ford Maverick",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1295958": {
+  "nombre": "Ferrari Modulo",
+  "resumen": "Car model"
+ },
+ "wd-q16486177": {
+  "nombre": "Volvo 244 DLS",
+  "resumen": "Automobile model"
+ },
+ "wd-q5491234": {
+  "nombre": "Tatra Baghira",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1547602": {
+  "nombre": "Mercedes-Benz R107",
+  "resumen": "Automóvil deportivo"
+ },
+ "wd-q910477": {
+  "nombre": "Buick Centurion",
+  "resumen": "Automobile model"
+ },
+ "wd-q1059377": {
+  "nombre": "Ford Pinto",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1396993": {
+  "nombre": "Ford Landau Brasil",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1921546": {
+  "nombre": "Mercury Montego 2nd generation",
+  "resumen": "Automobile model"
+ },
+ "wd-q11321636": {
+  "nombre": "Toyota Corolla Levin",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q494481": {
+  "nombre": "Ford Granada Europa",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q796753": {
+  "nombre": "BMW Turbo",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q427950": {
+  "nombre": "Ford Landau Australia",
+  "resumen": "Automobile model"
+ },
+ "wd-q914061": {
+  "nombre": "Buick Apollo",
+  "resumen": "Automobile model"
+ },
+ "wd-q5863794": {
+  "nombre": "Ford Ranchero Argentina",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1436813": {
+  "nombre": "Ford Elite",
+  "resumen": "Automobile model"
+ },
+ "wd-q1674962": {
+  "nombre": "Isuzu Gemini",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q796574": {
+  "nombre": "BMW M1",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q822682": {
+  "nombre": "Opel K-180",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1002809": {
+  "nombre": "Buick Opel",
+  "resumen": "Automobile model"
+ },
+ "wd-q66235180": {
+  "nombre": "Ford Escort MK II",
+  "resumen": "Segunda generación del modelo Ford Escort"
+ },
+ "wd-q115045167": {
+  "nombre": "Amalfi CS 1800",
+  "resumen": "Requisite car of a German TV series"
+ },
+ "wd-q1921524": {
+  "nombre": "Mercury Bobcat",
+  "resumen": "Automobile model"
+ },
+ "wd-q1436861": {
+  "nombre": "Ford Granada North America",
+  "resumen": "Automobile model"
+ },
+ "wd-q1473330": {
+  "nombre": "Mercury Monarch",
+  "resumen": "Automobile model"
+ },
+ "wd-q1360787": {
+  "nombre": "Mercury Grand Marquis",
+  "resumen": "Car model"
+ },
+ "wd-q2099845": {
+  "nombre": "Plymouth Fury B-body",
+  "resumen": "Automobile model"
+ },
+ "wd-q43977275": {
+  "nombre": "Chevrolet Monza USA",
+  "resumen": "Automobile model"
+ },
+ "wd-q126057520": {
+  "nombre": "Volkswagen LT I",
+  "resumen": "Car model (1975-1996)"
+ },
+ "wd-q930808": {
+  "nombre": "Callaway Cars",
+  "resumen": "Company"
+ },
+ "wd-q2630547": {
+  "nombre": "Moskvitch 2140",
+  "resumen": "Car model made by Russian manufacturer AZLK, sold under the Moskvich brand"
+ },
+ "wd-q114870259": {
+  "nombre": "Dodge Charger 1976",
+  "resumen": "Automobile model"
+ },
+ "wd-q1436877": {
+  "nombre": "Ford LTD II",
+  "resumen": "Automobile model"
+ },
+ "wd-q1780946": {
+  "nombre": "Lincoln Versailles",
+  "resumen": "Automobile model"
+ },
+ "wd-q25461182": {
+  "nombre": "Ford Transit Mk2",
+  "resumen": "Facelifted version of the Ford Transit, introduced in late 1977"
+ },
+ "wd-q597279": {
+  "nombre": "Ford Fairmont",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q821637": {
+  "nombre": "Mercury Zephyr",
+  "resumen": "Automobile model"
+ },
+ "wd-q2598667": {
+  "nombre": "Subaru BRAT",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q10366325": {
+  "nombre": "SADO 550",
+  "resumen": "Microcoche portugués (1978-1985)"
+ },
+ "wd-q5949998": {
+  "nombre": "Hustler (automóvil)",
+  "resumen": "Austin-Mini based Interstyl designed kit car designed by William Towns in 1978"
+ },
+ "wd-q81485": {
+  "nombre": "Mercedes-Benz W126",
+  "resumen": "S-Class II"
+ },
+ "wd-q1550278": {
+  "nombre": "Tata Sierra",
+  "resumen": "Car model"
+ },
+ "wd-q3667297": {
+  "nombre": "Chevrolet Caprice 9C1",
+  "resumen": "Car model"
+ },
+ "wd-q3826665": {
+  "nombre": "Lancia Delta I",
+  "resumen": "Automobile model"
+ },
+ "wd-q1436815": {
+  "nombre": "Ford Escort América del Norte",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q2986070": {
+  "nombre": "Ford LTD Crown Victoria",
+  "resumen": "Automobile model"
+ },
+ "wd-q66422645": {
+  "nombre": "Ford Escort MK III",
+  "resumen": "Tercera generación del modelo Ford Escort"
+ },
+ "wd-q202858": {
+  "nombre": "Ford Laser",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q255904": {
+  "nombre": "Citroën C25",
+  "resumen": "Van produced by Sevel Sur"
+ },
+ "wd-q1051245": {
+  "nombre": "Dodge Charger 1981",
+  "resumen": "Car model"
+ },
+ "wd-q366912": {
+  "nombre": "Ford Sierra",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q533618": {
+  "nombre": "Oldsmobile Cutlass Ciera",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3747977": {
+  "nombre": "Ford Pampa",
+  "resumen": "Utilitario cupé"
+ },
+ "wd-q1071251": {
+  "nombre": "Chevrolet Monza Brazil",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q838533": {
+  "nombre": "Ford Orion",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q20059792": {
+  "nombre": "Chevrolet Chevy 500",
+  "resumen": "Automobile model"
+ },
+ "wd-q133256612": {
+  "nombre": "Fiat Uno I",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1436999": {
+  "nombre": "Ford Tempo",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1131842": {
+  "nombre": "Renault 5 II",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3113208": {
+  "nombre": "Graff Racing",
+  "resumen": "French motor sport team"
+ },
+ "wd-q97624569": {
+  "nombre": "Chevrolet Nova S-body",
+  "resumen": "Automobile model"
+ },
+ "wd-q10858367": {
+  "nombre": "Merkur XR4Ti",
+  "resumen": "Automobile model"
+ },
+ "wd-q958418": {
+  "nombre": "Lancia Delta S4",
+  "resumen": "Rally Car"
+ },
+ "wd-q2002196": {
+  "nombre": "Oldsmobile Cutlass Calais",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467945": {
+  "nombre": "Ford Taurus 1st generation",
+  "resumen": "Automobile model"
+ },
+ "wd-q796579": {
+  "nombre": "BMW M3",
+  "resumen": "Variante deportiva de altas prestaciones de la Serie 3"
+ },
+ "wd-q1157568": {
+  "nombre": "Daihatsu Leeza",
+  "resumen": "Kei car model from Daihatsu"
+ },
+ "wd-q938795": {
+  "nombre": "Ford Taurus",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q953798": {
+  "nombre": "Mercury Sable",
+  "resumen": "Automobile model"
+ },
+ "wd-q18749275": {
+  "nombre": "Ford Festiva",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q66627213": {
+  "nombre": "Ford Escort MK IV",
+  "resumen": "Cuarta generación del modelo Ford Escort"
+ },
+ "wd-q10297755": {
+  "nombre": "Hofstetter Turbo",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1124136": {
+  "nombre": "Alfa Romeo 164",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1675830": {
+  "nombre": "Nissan Cima",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q2623837": {
+  "nombre": "Kewet",
+  "resumen": "Three seat short range electric car"
+ },
+ "wd-q120633502": {
+  "nombre": "Bitter Type 3",
+  "resumen": "Car model"
+ },
+ "wd-q3260076": {
+  "nombre": "Lotus Elan M100",
+  "resumen": "Car model"
+ },
+ "wd-q2045740": {
+  "nombre": "Ford Verona",
+  "resumen": "Modelo de auto"
+ },
+ "wd-q19481215": {
+  "nombre": "Ford Capri Australia",
+  "resumen": "Automobile model"
+ },
+ "wd-q20055694": {
+  "nombre": "Fiat Uno II",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q113158189": {
+  "nombre": "Elcat Cityvan",
+  "resumen": "Electric microvan"
+ },
+ "wd-q11224473": {
+  "nombre": "IZA",
+  "resumen": "Japanese electric car"
+ },
+ "wd-q787413": {
+  "nombre": "BMW Nazca C2",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1237322": {
+  "nombre": "Ford Versailles Brasil",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1360380": {
+  "nombre": "Porsche 968",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467948": {
+  "nombre": "Ford Taurus 2nd generation",
+  "resumen": "Second-generation version of Ford Taurus"
+ },
+ "wd-q133256802": {
+  "nombre": "Fiat Cinquecento I",
+  "resumen": "1991-1993"
+ },
+ "wd-q275747": {
+  "nombre": "Ford Mondeo",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q521044": {
+  "nombre": "Jaguar XJ220",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q731408": {
+  "nombre": "Bugatti EB110",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1060775": {
+  "nombre": "Mazda Xedos",
+  "resumen": "Japanese car range"
+ },
+ "wd-q2128310": {
+  "nombre": "Ford Escort RS Cosworth",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q111354995": {
+  "nombre": "Yulon Arex",
+  "resumen": "Compact car model from Yulon Motor (1992)"
+ },
+ "wd-q478810": {
+  "nombre": "Chrysler Neon",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3826666": {
+  "nombre": "Lancia Delta II",
+  "resumen": "Automobile model"
+ },
+ "wd-q1071115": {
+  "nombre": "Chevrolet Corsa",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q7883311": {
+  "nombre": "Ferrari FZ93",
+  "resumen": "One-off supercar"
+ },
+ "wd-q133256811": {
+  "nombre": "Fiat Cinquecento II",
+  "resumen": "1993-1994"
+ },
+ "wd-q207341": {
+  "nombre": "Audi A8",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q2093056": {
+  "nombre": "Dodge Stratus",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q386201": {
+  "nombre": "Ford Scorpio",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1921560": {
+  "nombre": "Mercury Mystique",
+  "resumen": "Automobile model"
+ },
+ "wd-q1437048": {
+  "nombre": "Ford Windstar",
+  "resumen": "Minivan model made by Ford"
+ },
+ "wd-q572907": {
+  "nombre": "Bugatti 18/3 Chiron",
+  "resumen": "Concept car developed by Bugatti and Italdesign in 1999"
+ },
+ "wd-q3476821": {
+  "nombre": "SEAT Fórmula",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q977429": {
+  "nombre": "Mercedes-Benz W210",
+  "resumen": "1995-2003"
+ },
+ "wd-q6073736": {
+  "nombre": "Peugeot 806 Runabout",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q8564504": {
+  "nombre": "Ford Taurus 3rd generation",
+  "resumen": "Automobile models"
+ },
+ "wd-q113158437": {
+  "nombre": "Elcat Cityvan 200",
+  "resumen": "Electric microvan"
+ },
+ "wd-q223696": {
+  "nombre": "Škoda Octavia",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q11338235": {
+  "nombre": "Honda Integra SJ",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q842258": {
+  "nombre": "Ford Ka",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1035910": {
+  "nombre": "Caresto",
+  "resumen": "Company"
+ },
+ "wd-q17651867": {
+  "nombre": "Renault Espace III",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q28217006": {
+  "nombre": "Chevrolet Chevy Mexico",
+  "resumen": "Automobile model"
+ },
+ "wd-q7940332": {
+  "nombre": "Volkswagen Polo Playa",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q133262035": {
+  "nombre": "Fiat Palio I",
+  "resumen": "(1996-2010)"
+ },
+ "wd-q126057761": {
+  "nombre": "Volkswagen LT II",
+  "resumen": "Car model ( 1996-2006)"
+ },
+ "wd-q18589921": {
+  "nombre": "Renault Master II",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q92197638": {
+  "nombre": "Oldsmobile Cutlass N-body",
+  "resumen": "Automobile model"
+ },
+ "wd-q107315568": {
+  "nombre": "Nissan Navara D22",
+  "resumen": "First generation of the Nissan Navara"
+ },
+ "wd-q773633": {
+  "nombre": "Daihatsu Terios Kid",
+  "resumen": "Mini SUV"
+ },
+ "wd-q667272": {
+  "nombre": "Twike",
+  "resumen": "Vehículo eléctrico ligero"
+ },
+ "wd-q4389712": {
+  "nombre": "Suzuki Kei",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q2262404": {
+  "nombre": "SEAT Bolero",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q2454795": {
+  "nombre": "Subaru Impreza STI 22B",
+  "resumen": "Automóvil de carreras callejeras"
+ },
+ "wd-q7415341": {
+  "nombre": "San Storm",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q133257678": {
+  "nombre": "Fiat Seicento I",
+  "resumen": "Car model"
+ },
+ "wd-q617415": {
+  "nombre": "Chrysler 300M",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q113145207": {
+  "nombre": "Elcat Cityvan 202",
+  "resumen": "Electric microvan"
+ },
+ "wd-q133269205": {
+  "nombre": "Fiat Strada I",
+  "resumen": "(1999-2020)"
+ },
+ "wd-q422004": {
+  "nombre": "Nissan Sylphy",
+  "resumen": "Car model by Nissan"
+ },
+ "wd-q1422815": {
+  "nombre": "Acura MDX",
+  "resumen": "Japanese crossover SUV"
+ },
+ "wd-q11189744": {
+  "nombre": "AUTECH",
+  "resumen": "Special vehicle by AUTECH"
+ },
+ "wd-q1275995": {
+  "nombre": "ESTfield",
+  "resumen": "Automobile model produced in Estonia"
+ },
+ "wd-q118236623": {
+  "nombre": "Fiat Doblò Mk1",
+  "resumen": "2000-2009"
+ },
+ "wd-q5467946": {
+  "nombre": "Ford Taurus 4th generation",
+  "resumen": "Automobile model"
+ },
+ "wd-q109905284": {
+  "nombre": "Renault Trafic II",
+  "resumen": "Modelos de automóvil: van"
+ },
+ "wd-q126424490": {
+  "nombre": "Nissan X-Trail I",
+  "resumen": "Automobile model"
+ },
+ "wd-q133257707": {
+  "nombre": "Fiat Seicento II",
+  "resumen": "2000-2005"
+ },
+ "wd-q1939899": {
+  "nombre": "Mitsubishi eK",
+  "resumen": "Kei car hatchback manufactured by Mitsubishi"
+ },
+ "wd-q11781425": {
+  "nombre": "Mini Hatch",
+  "resumen": "Modelo de automóvil de BMW"
+ },
+ "wd-q680524": {
+  "nombre": "Ford Escape",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q18355800": {
+  "nombre": "Ford Mondeo 2nd generation",
+  "resumen": "Automobile model"
+ },
+ "wd-q525076": {
+  "nombre": "Ford Fusion Europa",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q793101": {
+  "nombre": "Bentley State Limousine",
+  "resumen": "Model of the Bentley Arnage"
+ },
+ "wd-q338888": {
+  "nombre": "Ford EcoSport",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q152917": {
+  "nombre": "Lamborghini Gallardo",
+  "resumen": "Automovil deportivo de lujo"
+ },
+ "wd-q494465": {
+  "nombre": "Kia Morning",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q589368": {
+  "nombre": "Chery QQ",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1088754": {
+  "nombre": "Chrysler Pacifica",
+  "resumen": "Luxury mid-size crossover wagon"
+ },
+ "wd-q1002735": {
+  "nombre": "Buick Excelle",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1130591": {
+  "nombre": "Rolls-Royce Phantom",
+  "resumen": "2003 car model"
+ },
+ "wd-q1137048": {
+  "nombre": "Lancia Ypsilon",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q976347": {
+  "nombre": "Chevrolet Montana",
+  "resumen": "Coupé utility"
+ },
+ "wd-q2466812": {
+  "nombre": "Dodge SRT-4",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q109383665": {
+  "nombre": "Mega MultiTruck",
+  "resumen": "Diesel or electric automobile model"
+ },
+ "wd-q390055": {
+  "nombre": "Chrysler 300",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q392018": {
+  "nombre": "Škoda Octavia II",
+  "resumen": "Car model"
+ },
+ "wd-q668565": {
+  "nombre": "Dacia Logan",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3012051": {
+  "nombre": "Daihatsu Move Latte",
+  "resumen": "Kei car produced by Daihatsu"
+ },
+ "wd-q16390422": {
+  "nombre": "Mercury Monterey minivan",
+  "resumen": "Automobile model"
+ },
+ "wd-q365119": {
+  "nombre": "Peugeot Quark",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1957785": {
+  "nombre": "Ferrari Rossa Concept",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1521021": {
+  "nombre": "SEAT Tango",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q1624343": {
+  "nombre": "Holden Efijy",
+  "resumen": "Car model"
+ },
+ "wd-q1639428": {
+  "nombre": "Mercedes-Benz F700",
+  "resumen": "Car model"
+ },
+ "wd-q1748779": {
+  "nombre": "Cadillac Cien",
+  "resumen": "Rear mid-engine, rear-wheel-drive layout high performance sports coupé concept car"
+ },
+ "wd-q1825745": {
+  "nombre": "Lincoln MKR",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q1753849": {
+  "nombre": "Lincoln MKZ",
+  "resumen": "Mid-size luxury sedan"
+ },
+ "wd-q3125322": {
+  "nombre": "Peugeot 20Cup",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q3216677": {
+  "nombre": "Lamborghini Miura concept",
+  "resumen": "Concept Car"
+ },
+ "wd-q3377774": {
+  "nombre": "Peugeot Prologue",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q3476816": {
+  "nombre": "SEAT Bocanegra",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q4041821": {
+  "nombre": "Jeep Hurricane",
+  "resumen": "Jeep concept vehicle"
+ },
+ "wd-q4042551": {
+  "nombre": "Lada Revolution",
+  "resumen": "Series of Russian Racing prototypes"
+ },
+ "wd-q1000739": {
+  "nombre": "Ferrari P4/5",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q1025211": {
+  "nombre": "Cadillac Provoq",
+  "resumen": "Concept car in 2008"
+ },
+ "wd-q1025245": {
+  "nombre": "Cadillac Sixteen",
+  "resumen": "Prototipo de automóvil estadounidense"
+ },
+ "wd-q1124637": {
+  "nombre": "Rolls-Royce 100EX",
+  "resumen": "Car model"
+ },
+ "wd-q1163154": {
+  "nombre": "Rinspeed zaZen",
+  "resumen": "Car model"
+ },
+ "wd-q976852": {
+  "nombre": "Lamborghini Estoque",
+  "resumen": "Car model"
+ },
+ "wd-q1370421": {
+  "nombre": "Dodge Charger LX",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q2119316": {
+  "nombre": "SEAT Tribu",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q2184747": {
+  "nombre": "Spyker D8",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q2974504": {
+  "nombre": "Citroën DS Inside",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q2527544": {
+  "nombre": "Tramontana",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q91349919": {
+  "nombre": "Mercury Montego 3rd generation",
+  "resumen": "Automobile model"
+ },
+ "wd-q10366488": {
+  "nombre": "SEAT Altea Freetrack Concept",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467744": {
+  "nombre": "Ford F-250 Super Chief",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q5861482": {
+  "nombre": "Fiat Downtown",
+  "resumen": "Prototipo de automóvil ecológico"
+ },
+ "wd-q6172931": {
+  "nombre": "Jeep Trailhawk",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q7389555": {
+  "nombre": "SEAT Cupra GT",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q7395515": {
+  "nombre": "Saab 9-X Air",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q7630818": {
+  "nombre": "Subaru R1e",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q133257713": {
+  "nombre": "Fiat Seicento III",
+  "resumen": "2005-2010"
+ },
+ "wd-q920675": {
+  "nombre": "Ford Fusion Amiérica",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q115913316": {
+  "nombre": "Mercedes-Benz W906",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3321341": {
+  "nombre": "Smart Electric Drive",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q3408037": {
+  "nombre": "Oullim Spirra",
+  "resumen": "Supercar manufactured by Oullim Motors"
+ },
+ "wd-q2008468": {
+  "nombre": "Mercedes-Benz W204",
+  "resumen": "Tercera generación del Mercedes-Benz Clase C"
+ },
+ "wd-q18390006": {
+  "nombre": "Ford Mondeo Mk IV",
+  "resumen": "Tercera generación del automóvil Ford Mondeo"
+ },
+ "wd-q20980486": {
+  "nombre": "BMW E90 (M3)",
+  "resumen": "High-performance version of the BMW 3 Series (E90 generation)"
+ },
+ "wd-q89207247": {
+  "nombre": "Dodge Challenger 2007",
+  "resumen": "Third generation of the Dodge Challenger automobile model series by Chrysler"
+ },
+ "wd-q1436998": {
+  "nombre": "Ford Taurus X",
+  "resumen": "Automobile model"
+ },
+ "wd-q1452549": {
+  "nombre": "Lancia Delta (2008)",
+  "resumen": "Automobile model"
+ },
+ "wd-q5467778": {
+  "nombre": "Ford Focus 2da generación",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467947": {
+  "nombre": "Ford Taurus 5ta generación",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q276396": {
+  "nombre": "Ferrari 458 Italia",
+  "resumen": "Automóvil superdeportivo"
+ },
+ "wd-q2594051": {
+  "nombre": "IKCO Runna",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q60876699": {
+  "nombre": "Buick Excelle GT",
+  "resumen": "Chinese compact car"
+ },
+ "wd-q606472": {
+  "nombre": "Mini All4 Racing",
+  "resumen": "Custom off-road competition car"
+ },
+ "wd-q4833108": {
+  "nombre": "Azure Dynamics Transit Connect Electric",
+  "resumen": "Electric van developed by Azure Dynamics and Ford"
+ },
+ "wd-q1071105": {
+  "nombre": "Chevrolet Classic",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467949": {
+  "nombre": "Ford Taurus (sexta generación)",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q108505153": {
+  "nombre": "Protoscar Lampo2",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q2652404": {
+  "nombre": "Hiriko",
+  "resumen": "Modelo de vehículo eléctrico"
+ },
+ "wd-q10282058": {
+  "nombre": "Fiat Novo Palio",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q5467907": {
+  "nombre": "Ford Ranger T6",
+  "resumen": "Mid-size pickup truck"
+ },
+ "wd-q402409": {
+  "nombre": "Mercedes-Benz Citan",
+  "resumen": "Car model"
+ },
+ "wd-q1634161": {
+  "nombre": "Tesla Model X",
+  "resumen": "Crossover eléctrico de batería"
+ },
+ "wd-q4042839": {
+  "nombre": "Lexus GS 450h",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q993698": {
+  "nombre": "Mercedes-Benz R231",
+  "resumen": "SL-Class (2012-2020)"
+ },
+ "wd-q16468809": {
+  "nombre": "Savage Rivale Roadyacht GTS",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q16529469": {
+  "nombre": "Aston Martin Vanquish II",
+  "resumen": "Car model"
+ },
+ "wd-q22704352": {
+  "nombre": "Sherp",
+  "resumen": "Amphibious off-road vehicle"
+ },
+ "wd-q117204360": {
+  "nombre": "Moke (revival)",
+  "resumen": "Chinese recreation of the original 1960s Mini Moke"
+ },
+ "wd-q3540623": {
+  "nombre": "Chevrolet Onix",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q4311136": {
+  "nombre": "BMW 3 Series Gran Turismo",
+  "resumen": "Modelo de automovil"
+ },
+ "wd-q3069684": {
+  "nombre": "Ferrari F70",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q12482654": {
+  "nombre": "Evina",
+  "resumen": "Electric car"
+ },
+ "wd-q16039862": {
+  "nombre": "Audi RS7",
+  "resumen": "Sports car model"
+ },
+ "wd-q18431469": {
+  "nombre": "Lexus LF-NX",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q20039727": {
+  "nombre": "UD Quester",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q28225739": {
+  "nombre": "Chery Arrizo 7",
+  "resumen": "Car model"
+ },
+ "wd-q71447868": {
+  "nombre": "Renault Captur I",
+  "resumen": "Car model"
+ },
+ "wd-q141966217": {
+  "nombre": "Nissan Qashqai J11",
+  "resumen": "Second generation of the Nissan Qashqai compact crossover SUV (2013–2021)"
+ },
+ "wd-q2443038": {
+  "nombre": "Citroën C4 Cactus",
+  "resumen": "Modelo de automóvil de la marca Citroën"
+ },
+ "wd-q15312688": {
+  "nombre": "Mercedes-Benz W205",
+  "resumen": "Car model"
+ },
+ "wd-q18355798": {
+  "nombre": "Ford Mondeo (cuarta generación)",
+  "resumen": "Automobile model"
+ },
+ "wd-q55609850": {
+  "nombre": "Aeolus A30",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q104530069": {
+  "nombre": "Mercedes-Benz Sprinter (2014)",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q16944129": {
+  "nombre": "Ford Escort China",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q21233131": {
+  "nombre": "Chevrolet Camaro",
+  "resumen": "Article about the sixth generation Camaro"
+ },
+ "wd-q25379342": {
+  "nombre": "Mazda Koeru",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q60747116": {
+  "nombre": "Ford Taurus China",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q60771088": {
+  "nombre": "Karry K50",
+  "resumen": "Chinese compact MPV"
+ },
+ "wd-q125251713": {
+  "nombre": "Volvo S60 Cross Country",
+  "resumen": "Car model"
+ },
+ "wd-q24514423": {
+  "nombre": "Luxgen S3",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q26186522": {
+  "nombre": "Nissan Kicks",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q29993764": {
+  "nombre": "Renault Scénic IV",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q31836809": {
+  "nombre": "Mini John Cooper Works Rally",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q54850424": {
+  "nombre": "McLaren 570GT",
+  "resumen": "Automóvil Super deportivo"
+ },
+ "wd-q28064385": {
+  "nombre": "Volkswagen Arteon",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q28913682": {
+  "nombre": "McLaren 720S",
+  "resumen": "Modelo de automóvil superdeportivo"
+ },
+ "wd-q30753091": {
+  "nombre": "Škoda Enyaq",
+  "resumen": "Battery-electric car model"
+ },
+ "wd-q45273105": {
+  "nombre": "Aspark Owl",
+  "resumen": "Automóvil de la empresa japonesa Aspark"
+ },
+ "wd-q29578348": {
+  "nombre": "Luxgen U5",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q106628175": {
+  "nombre": "Xpeng IDENTY X",
+  "resumen": "Limited series of pre-production Chines EV"
+ },
+ "wd-q97370281": {
+  "nombre": "Mini John Cooper Works Buggy",
+  "resumen": "Automóvil de rally"
+ },
+ "wd-q90020491": {
+  "nombre": "Ford Focus 4th generation",
+  "resumen": "Car model"
+ },
+ "wd-q107571089": {
+  "nombre": "Hyundai Veloster N",
+  "resumen": "High-performance variant of the Hyundai Veloster"
+ },
+ "wd-q23058524": {
+  "nombre": "Kia Telluride",
+  "resumen": "Full-size SUV by Kia"
+ },
+ "wd-q61986597": {
+  "nombre": "Bugatti La Voiture Noire",
+  "resumen": "Automóvil superdeportivo de lujo francés"
+ },
+ "wd-q63036057": {
+  "nombre": "Mercedes-Benz EQV",
+  "resumen": "Electric minivan by Mercedes-Benz"
+ },
+ "wd-q63481262": {
+  "nombre": "Chevrolet Monza China",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q63636478": {
+  "nombre": "Volkswagen ID.3",
+  "resumen": "Electric car"
+ },
+ "wd-q64019734": {
+  "nombre": "Hispano-Suiza Carmen",
+  "resumen": "Modelo de automóvil superdeportivo de Hispano-Suiza"
+ },
+ "wd-q65147399": {
+  "nombre": "Renault Captur II",
+  "resumen": "Car model"
+ },
+ "wd-q78154512": {
+  "nombre": "Mercedes-Benz H247",
+  "resumen": "Mercedes-Benz GLA II"
+ },
+ "wd-q74955156": {
+  "nombre": "Ferrari Roma",
+  "resumen": "Automóvil deportivo gran turismo"
+ },
+ "wd-q105340427": {
+  "nombre": "Bordrin iV7",
+  "resumen": "Discontinued Chinese EV"
+ },
+ "wd-q60965166": {
+  "nombre": "Polestar 2",
+  "resumen": "Electric car by Polestar"
+ },
+ "wd-q85793017": {
+  "nombre": "Peugeot Landtrek",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q101479666": {
+  "nombre": "Wuling Hongguang Mini EV",
+  "resumen": "Chinese electric mini-car"
+ },
+ "wd-q106888491": {
+  "nombre": "Automobili Estrema",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q112269712": {
+  "nombre": "GAC Trumpchi GS 4 Coupe",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q97159640": {
+  "nombre": "BMW IX3",
+  "resumen": "Vehículo fabricado por BMW"
+ },
+ "wd-q104872169": {
+  "nombre": "Aion Y",
+  "resumen": "Battery electric compact crossover SUV"
+ },
+ "wd-q108120003": {
+  "nombre": "Mahindra XUV700",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q108377456": {
+  "nombre": "Cupra UrbanRebel",
+  "resumen": "Prototipo de automóvil eléctrico"
+ },
+ "wd-q105642743": {
+  "nombre": "Mercedes-Benz W206",
+  "resumen": "Automóvil de Turismo de Mercedes-Benz"
+ },
+ "wd-q106859601": {
+  "nombre": "Estrema Fulminea",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q107108337": {
+  "nombre": "Fiat Pulse",
+  "resumen": "Automovil SUV del segmento b producido por Fiat."
+ },
+ "wd-q107185864": {
+  "nombre": "Volkswagen Multivan T7",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q107324636": {
+  "nombre": "Ferrari 296 GTB",
+  "resumen": "Automóvil superdeportivo híbrido eléctrico enchufable de Ferrari"
+ },
+ "wd-q109655897": {
+  "nombre": "Ferrari Daytona SP3",
+  "resumen": "Automóvil superdeportivo de Ferrari"
+ },
+ "wd-q110038404": {
+  "nombre": "Morgan Plus 8 GTR",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q112631422": {
+  "nombre": "Haval H6s",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q97120016": {
+  "nombre": "Mercedes-Benz EQS",
+  "resumen": "Automóvil eléctrico producido por Mercedes-Benz"
+ },
+ "wd-q99643351": {
+  "nombre": "Ford Maverick pickup",
+  "resumen": "Compact pickup truck"
+ },
+ "wd-q106069882": {
+  "nombre": "Hyundai Staria",
+  "resumen": "Big van model from Hyundai"
+ },
+ "wd-q108264992": {
+  "nombre": "Opel Rocks-e",
+  "resumen": "Micro electric car"
+ },
+ "wd-q109535581": {
+  "nombre": "Ferrari BR20",
+  "resumen": "One-off car"
+ },
+ "wd-q141966233": {
+  "nombre": "Nissan Qashqai J12",
+  "resumen": "Third generation of the Nissan Qashqai compact crossover SUV (2021–present)"
+ },
+ "wd-q85387520": {
+  "nombre": "GMC Hummer EV",
+  "resumen": "Electric vehicle"
+ },
+ "wd-q113960878": {
+  "nombre": "Pagani Utopia",
+  "resumen": "Automóvil superdeportivo fabricado por Pagani"
+ },
+ "wd-q107994801": {
+  "nombre": "Neta S",
+  "resumen": "Electric saloon"
+ },
+ "wd-q108542232": {
+  "nombre": "Ferrari Purosangue",
+  "resumen": "Camionetilla deportiva utilitaria"
+ },
+ "wd-q107938216": {
+  "nombre": "Volkswagen ID.5",
+  "resumen": "Crossover compacto tipo SUV eléctrico de batería"
+ },
+ "wd-q111594172": {
+  "nombre": "Lamborghini Huracán Tecnica",
+  "resumen": "Sports car"
+ },
+ "wd-q111924369": {
+  "nombre": "Ferrari SP48 Unica",
+  "resumen": "One-off supercar"
+ },
+ "wd-q116821965": {
+  "nombre": "Wuling Bingo",
+  "resumen": "City electric car"
+ },
+ "wd-q117945143": {
+  "nombre": "Chery Omoda S5",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q118288024": {
+  "nombre": "Yangwang U8",
+  "resumen": "Chinese full-size luxury SUV"
+ },
+ "wd-q120562322": {
+  "nombre": "Canoo CTV",
+  "resumen": "NASA astronaut transfer vehicle used during the Artemis program"
+ },
+ "wd-q116044540": {
+  "nombre": "Volkswagen ID.7",
+  "resumen": "Battery electric mid-size sedan"
+ },
+ "wd-q129177268": {
+  "nombre": "JAC Yiwei 3",
+  "resumen": "Chinese electric car"
+ },
+ "wd-q116769123": {
+  "nombre": "Volvo EX30",
+  "resumen": "Electric subcompact crossover"
+ },
+ "wd-q124369066": {
+  "nombre": "Citroën Holidays",
+  "resumen": "Camping van"
+ },
+ "wd-q114257197": {
+  "nombre": "Lotus Emeya",
+  "resumen": "Modelo de automóvil eléctrico de batería"
+ },
+ "wd-q106793330": {
+  "nombre": "Audi A6 e-tron",
+  "resumen": "Electric executive car"
+ },
+ "wd-q131293474": {
+  "nombre": "Hyundai Ioniq 9",
+  "resumen": "Battery electric three-row crossover SUV"
+ },
+ "wd-q137653130": {
+  "nombre": "BYD Qin L DM-i",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q126689651": {
+  "nombre": "Volga C40",
+  "resumen": "Russian car model"
+ },
+ "wd-q126689657": {
+  "nombre": "Volga K30",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q126689663": {
+  "nombre": "Volga K40",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q130223132": {
+  "nombre": "Škoda Kylaq",
+  "resumen": "Motor vehicle"
+ },
+ "wd-q130526133": {
+  "nombre": "Volkswagen Tayron I",
+  "resumen": "Modelo de automóvil"
+ },
+ "wd-q137579308": {
+  "nombre": "Zeekr RT",
+  "resumen": "Autonomous battery-electric van manufactured by Zeekr"
+ },
+ "wd-q120278400": {
+  "nombre": "Audi Q9",
+  "resumen": "Full-size luxury SUV"
+ },
+ "wd-q140264034": {
+  "nombre": "Super Veloce UNICO",
+  "resumen": "Modelo de superdeportivo monoplaza brasileño desarrollado por Super Veloce"
+ },
+ "wd-q136388844": {
+  "nombre": "Li i6",
+  "resumen": "Battery electric mid-size luxury SUV"
+ },
+ "wd-q134112843": {
+  "nombre": "Deepal S09",
+  "resumen": "Hybrid full-size SUV"
+ },
+ "wd-q135084540": {
+  "nombre": "Volvo EX60",
+  "resumen": "Battery electric compact luxury crossover SUV"
+ },
+ "wd-q135532758": {
+  "nombre": "Buick Electra L7",
+  "resumen": "Electric full-size sedan"
+ },
+ "wd-q135557750": {
+  "nombre": "IM LS9",
+  "resumen": "Plug-in hybrid full-size luxury SUV"
+ },
+ "wd-q131190341": {
+  "nombre": "Nissan N7",
+  "resumen": "Battery electric mid-size sedan"
+ },
+ "wd-q134375827": {
+  "nombre": "Hyundai Elexio",
+  "resumen": "Battery electric compact crossover SUV"
+ },
+ "wd-q127792241": {
+  "nombre": "Xiaomi YU7",
+  "resumen": "Electric mid-size crossover SUV"
+ },
+ "wd-q137921385": {
+  "nombre": "Zeekr 8X",
+  "resumen": "Plug-in hybrid full-size luxury SUV"
+ },
+ "wd-q136088543": {
+  "nombre": "Volkswagen ID. Polo",
+  "resumen": "Vehículo eléctrico de la marca Volkswagen"
+ },
+ "wd-q135412223": {
+  "nombre": "Hyundai Ioniq 3",
+  "resumen": "Battery electric subcompact car"
+ },
+ "wd-q136672133": {
+  "nombre": "Ferrari Luce",
+  "resumen": "Sedán eléctrico de Ferrari"
+ },
+ "wd-q140044619": {
+  "nombre": "Fiat Grizzly",
+  "resumen": "Compact crossover SUV"
+ }
+}

@@ -1,5 +1,5 @@
 import './style.css';
-import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch } from 'lucide';
+import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink } from 'lucide';
 import { loadTree, stressTree, ancestors, KINDS, DAYS, type Tree, type Tech, type Kind } from './model';
 import { computeLayout, Grid, CARD_W, CARD_H } from './layout';
 import { Renderer, type RectSet, type EdgeSet, type View } from './renderer';
@@ -9,7 +9,7 @@ import { aboutContent } from './about';
 import { AltViews, VIEWS, isView, type ViewId } from './views';
 
 declare const __VERSION__: string;
-const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch };
+const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink };
 const icon = (name: string) => `<i data-lucide="${name}"></i>`;
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -30,6 +30,7 @@ function applyAppearance() {
   document.querySelector('meta[name=theme-color]')?.setAttribute('content', theme.background);
 }
 
+let showWikidata = (() => { try { return localStorage.getItem('techtree-wikidata') !== 'off'; } catch { return true; } })();
 let progressive = (() => { try { return localStorage.getItem('techtree-progressive') !== 'off'; } catch { return true; } })();
 // ───────── Estructura ─────────
 const tool = (id: string, name: string, label: string, extra = '') => `<button id="${id}" class="icon-button" title="${label}" aria-label="${label}" ${extra}>${icon(name)}</button>`;
@@ -45,7 +46,7 @@ $('#app').innerHTML = `
   </nav>
   ${popover('search-panel', t('search'), `<input id="search-input" type="search" placeholder="${t('searchPlaceholder')}" autocomplete="off"><div id="search-results" class="results"></div>`)}
   ${popover('filters-panel', t('kindsTitle'), KINDS.map(k => toggle('kind-' + k, `<span class="swatch" style="background:var(--muted);opacity:${k === 'via-muerta' ? .45 : .9}"></span>`, t('k.' + k), '')).join(''))}
-  ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive))}
+  ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-wikidata', icon('database'), t('wikidata'), t('wikidataHelp'), showWikidata) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive))}
   <section id="views-panel" class="popover views-popover" role="group" aria-label="${t('views')}" hidden>${VIEWS.map(v => `<button data-view="${v.id}" aria-pressed="false">${icon(v.icon)}<span>${t('v.' + v.id)}</span></button>`).join('')}</section>
   <section id="appearance-panel" class="popover appearance-popover" hidden>${appearances.map(a => `<button class="icon-button" data-appearance="${a}" title="${t(a)}" aria-label="${t(a)}">${icon(appearanceIcons[a])}</button>`).join('')}</section>
   <aside id="card" class="tech-card" hidden></aside>
@@ -89,10 +90,11 @@ function link(a: number, b: number): [number, number, number, number, number] {
 }
 const edgeEnds = new Float32Array(E * 4), edgeColor = new Uint8Array(E * 4), edgeMode = new Float32Array(E);
 for (let e = 0; e < E; e++) { const l = link(edgeFrom[e], edgeTo[e]); edgeEnds.set(l.slice(0, 4), e * 4); edgeMode[e] = l[4]; }
-const visible = (i: number) => !hiddenKinds.has(tree.nodes[i].kind);
+const visible = (i: number) => !hiddenKinds.has(tree.nodes[i].kind) && (showWikidata || !tree.nodes[i].unreviewed);
 function fillColors() {
-  for (const n of tree.nodes) nodeColor.set([...domainRgb[n.domainIndex], visible(n.i) ? 255 : 0], n.i * 4);
-  for (let e = 0; e < E; e++) edgeColor.set([...domainRgb[tree.nodes[edgeFrom[e]].domainIndex], visible(edgeFrom[e]) && visible(edgeTo[e]) ? 255 : 0], e * 4);
+  for (const n of tree.nodes) nodeColor.set([...domainRgb[n.domainIndex], visible(n.i) ? (n.unreviewed ? 140 : 255) : 0], n.i * 4); // la capa sin revisar, más tenue
+  // Los enlaces hacia la capa sin revisar solo se dibujan al seleccionar: son miles desde unos pocos avances de base.
+  for (let e = 0; e < E; e++) edgeColor.set([...domainRgb[tree.nodes[edgeFrom[e]].domainIndex], visible(edgeFrom[e]) && visible(edgeTo[e]) && !tree.nodes[edgeTo[e]].unreviewed ? 255 : 0], e * 4);
 }
 fillColors();
 const nodeSet = renderer.rects(nodeRect, nodeColor, nodeKind), edgeSet = renderer.edges(edgeEnds, edgeColor, edgeMode, E < 150_000);
@@ -275,13 +277,14 @@ const when = (n: Tech) => { if (!n.date) return formatYear(n.year, n.approx); co
 const techLink = (n: Tech) => `<button class="tech-link" data-go="${n.i}"><i style="background:${tree.domains[n.domainIndex].color}"></i><strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`;
 const techList = (ids: number[]) => ids.length ? `<div class="tech-list">${ids.map(i => tree.nodes[i]).sort((a, b) => a.t - b.t).map(techLink).join('')}</div>` : `<p class="empty">${t('none')}</p>`;
 const eyebrow = (n: Tech) => `${t('k.' + n.kind)} · ${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}`;
+const wikidataNote = (n: Tech) => n.unreviewed ? `<p class="tech-unreviewed">${icon('database')}<span>${t('unreviewed')}</span><a href="https://www.wikidata.org/wiki/${n.id.slice(3).toUpperCase()}" target="_blank" rel="noopener">${t('viewOnWikidata')} ${icon('external-link')}</a></p>` : '';
 const dateLine = (n: Tech) => { const p = period(n.year, 1); return `${when(n)}${p ? ` <span>· ${p.name}</span>` : ''}`; };
 let cardPlaced = false;
 async function openCard(n: Tech) {
   await tree.detail(n); if (selected !== n.i) return;
   const card = $('#card'), anc = ancestors(tree, n.i);
   card.innerHTML = `<header><div><span class="eyebrow">${eyebrow(n)}</span><h2>${esc(n.name)}</h2></div><button class="icon-button" data-close-card aria-label="${t('close')}">${icon('x')}</button></header>
-  <div class="body"><p class="tech-date">${dateLine(n)}</p><p>${esc(n.summary)}</p>${n.people ? `<p class="tech-people">${esc(n.people)}</p>` : ''}
+  <div class="body">${wikidataNote(n)}<p class="tech-date">${dateLine(n)}</p><p>${esc(n.summary)}</p>${n.people ? `<p class="tech-people">${esc(n.people)}</p>` : ''}
   <div class="tech-actions"><button class="text-button" data-enc="${n.i}">${icon('book-open')}${t('openEncyclopedia')}</button><button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button></div>
   <details open><summary>${t('requires')} <b>${n.req.length}</b></summary>${techList(n.req)}</details>
   <details ${n.enables.length <= 12 ? 'open' : ''}><summary>${t('enables')} <b>${n.enables.length}</b></summary>${techList(n.enables)}</details>
@@ -347,13 +350,14 @@ const folded = tree.nodes.map(n => fold(n.name)), foldedPeople = tree.nodes.map(
 $('#search-input').addEventListener('input', e => {
   const q = fold((e.target as HTMLInputElement).value.trim()), box = $('#search-results'); if (q.length < 2) { box.innerHTML = ''; return; }
   const hits: [number, number][] = [];
-  for (let i = 0; i < N && hits.length < 4000; i++) { const p = folded[i].indexOf(q); if (p >= 0) hits.push([i, p === 0 ? 0 : folded[i][p - 1] === ' ' ? 1 : 2]); else if (foldedPeople[i].includes(q)) hits.push([i, 3]); }
+  for (let i = 0; i < N && hits.length < 4000; i++) { if (!visible(i)) continue; const p = folded[i].indexOf(q); if (p >= 0) hits.push([i, p === 0 ? 0 : folded[i][p - 1] === ' ' ? 1 : 2]); else if (foldedPeople[i].includes(q)) hits.push([i, 3]); }
   hits.sort((a, b) => a[1] - b[1] || tree.nodes[a[0]].name.length - tree.nodes[b[0]].name.length);
-  box.innerHTML = hits.length ? hits.slice(0, 40).map(([i]) => { const n = tree.nodes[i]; return `<button class="result" data-go="${i}"><strong>${esc(n.name)}</strong><span>${when(n)}</span><small>${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}${n.people ? ' · ' + esc(n.people) : ''}</small></button>`; }).join('') : `<p class="empty">${t('noResults')}</p>`;
+  box.innerHTML = hits.length ? hits.slice(0, 40).map(([i]) => { const n = tree.nodes[i]; return `<button class="result" data-go="${i}"><strong>${esc(n.name)}</strong><span>${when(n)}</span><small>${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}${n.people ? ' · ' + esc(n.people) : ''}${n.unreviewed ? ' · ' + t('unreviewed') : ''}</small></button>`; }).join('') : `<p class="empty">${t('noResults')}</p>`;
 });
 const press = (id: string, fn: (on: boolean) => void) => $(id).addEventListener('click', e => { const b = e.currentTarget as HTMLElement, on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); fn(on); invalidate(); });
 for (const k of KINDS) press('#kind-' + k, on => { if (on) hiddenKinds.delete(k); else hiddenKinds.add(k); fillColors(); renderer.setColors(nodeSet, nodeColor); renderer.setColors(edgeSet, edgeColor); if (selected >= 0) select(visible(selected) ? selected : -1); });
 press('#layer-links', on => { showLinks = on; }); press('#layer-stages', on => { showStages = on; }); press('#layer-stage-colors', on => { stageColors = on; }); press('#layer-names', on => { showNames = on; });
+press('#layer-wikidata', on => { showWikidata = on; try { localStorage.setItem('techtree-wikidata', on ? 'on' : 'off'); } catch { /* sin almacenamiento */ } fillColors(); renderer.setColors(nodeSet, nodeColor); renderer.setColors(edgeSet, edgeColor); if (selected >= 0) select(visible(selected) ? selected : -1); });
 press('#layer-progressive', on => { progressive = on; try { localStorage.setItem('techtree-progressive', on ? 'on' : 'off'); } catch { /* sin almacenamiento */ } if (!on) void tree.detailAll(); });
 if (!progressive) void tree.detailAll();
 $('#fullscreen-button').addEventListener('click', () => { if (document.fullscreenElement) void document.exitFullscreen(); else void document.documentElement.requestFullscreen?.(); });
@@ -417,7 +421,7 @@ async function showArticle(i: number) {
   await tree.detail(tree.nodes[i]);
   const n = tree.nodes[i], anc = [...ancestors(tree, i)], link = (ids: number[]) => ids.length ? `<div class="tech-list">${ids.map(k => tree.nodes[k]).sort((a, b) => a.t - b.t).map(m => `<button class="tech-link" data-article="${m.i}"><i style="background:${tree.domains[m.domainIndex].color}"></i><strong>${esc(m.name)}</strong><span>${when(m)}</span></button>`).join('')}</div>` : `<p class="empty">${t('none')}</p>`;
   article.innerHTML = `<span class="eyebrow">${eyebrow(n)}</span><h1>${esc(n.name)}</h1><p class="meta tech-date">${dateLine(n)}${n.people ? ` <span>· ${esc(n.people)}</span>` : ''}</p>
-  <button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button><p class="lead">${esc(n.summary)}</p>
+  <button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button>${wikidataNote(n)}<p class="lead">${esc(n.summary)}</p>
   <h3>${t('requires')} · ${n.req.length}</h3>${link(n.req)}<h3>${t('enables')} · ${n.enables.length}</h3>${link(n.enables)}
   <details><summary>${t('lineage')} <b>${num(anc.length)}</b></summary>${link(anc)}</details>`;
   article.scrollTop = 0; refreshIcons();

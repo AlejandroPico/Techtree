@@ -89,6 +89,7 @@
   "aV0140": "L’età moderna completata: esplorazioni e strumenti, medicina clinica, fisica da Pascal a Eulero, osservatori, incisione, il primo sottomarino, nuove armi, banconote e assicurazioni, colture americane in Europa.",
   "aV0150": "Le rivoluzioni industriali completate: ogni elemento chimico con la sua scheda, la macchina di Watt passo per passo, macchine utensili, illuminazione, telegrafo e telefono, ferrovie, fotografia e vaccini.",
   "aV0160": "Il XX e il XXI secolo aggiornati: memorie, acceleratori e modelli linguistici, isotopi, terapie geniche e farmaci recenti, nuovi materiali, energie e missioni spaziali.",
+  "aV0170": "Nuovo livello importato da Wikidata con quasi 13.000 progressi non verificati; si attiva da «Livelli» e ogni scheda rimanda a Wikidata.",
   "views": "Visualizzazione",
   "v.cronograma": "Cronologia per ambiti",
   "v.radial": "Vista radiale",
@@ -118,5 +119,9 @@
   "sliceEmpty": "Ancora nulla",
   "sliceHint": "Trascina il segnaposto in basso per scegliere la data. In oro, ciò che era appena arrivato. Clic su un progresso per la scheda.",
   "sliceOpen": "Clic per vedere questa epoca dell’ambito nella cronologia",
-  "aV080date": "28 novembre 2026"
+  "aV080date": "28 novembre 2026",
+  "wikidata": "Livello Wikidata",
+  "wikidataHelp": "Progressi importati automaticamente da Wikidata, non ancora verificati",
+  "unreviewed": "Non verificato · importato da Wikidata",
+  "viewOnWikidata": "Vedi su Wikidata"
 }

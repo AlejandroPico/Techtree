@@ -4,7 +4,7 @@ export interface Domain { id: string; name: string; color: string }
 export interface Subdomain { id: string; domain: string; name: string }
 export interface Tech {
   id: string; name: string; year: number; /** fecha exacta opcional: AAAA-MM o AAAA-MM-DD */ date?: string; /** posición temporal en años decimales */ t: number; approx: boolean; kind: Kind; domain: string; sub: string;
-  summary: string; people: string; requires: string[];
+  summary: string; people: string; requires: string[]; /** importado de Wikidata, sin revisar */ unreviewed: boolean;
   /** índices resueltos */ i: number; req: number[]; enables: number[]; subIndex: number; domainIndex: number;
 }
 export interface Tree { domains: Domain[]; subs: Subdomain[]; nodes: Tech[]; byId: Map<string, Tech>; presentYear: number; /** asegura que el resumen del avance está cargado */ detail(n: Tech): Promise<void>; /** descarga todos los resúmenes de una vez */ detailAll(): Promise<unknown> }
@@ -19,11 +19,11 @@ export { DAYS };
  */
 export async function loadTree(base: string, lang: string): Promise<Tree> {
   const idx = await (await fetch(base + 'data/indice.json')).json(), content: string = idx.langs.includes(lang) ? lang : 'es';
-  const text = await (await fetch(`${base}data/textos/${content}/nombres.json`)).json(), approx = new Set<number>(idx.approx);
+  const text = await (await fetch(`${base}data/textos/${content}/nombres.json`)).json(), approx = new Set<number>(idx.approx), unreviewed = new Set<number>(idx.unreviewed ?? []);
   const domains: Domain[] = idx.domains.map((d: Domain, i: number) => ({ id: d.id, color: d.color, name: text.domains[i] }));
   const subs: Subdomain[] = idx.subs.map((s: { id: string; domain: number }, i: number) => ({ id: s.id, domain: domains[s.domain].id, name: text.subs[i] }));
   const nodes = (idx.id as string[]).map((id, i) => ({ id, name: text.names[i], year: idx.year[i], date: idx.date[i] ?? '', approx: approx.has(i), kind: idx.kinds[idx.kind[i]],
-    sub: subs[idx.sub[i]].id, domain: subs[idx.sub[i]].domain, summary: '', people: idx.people[i] ?? '', requires: (idx.req[i] as number[]).map(r => idx.id[r]) })) as unknown as Tech[];
+    sub: subs[idx.sub[i]].id, domain: subs[idx.sub[i]].domain, summary: '', people: idx.people[i] ?? '', unreviewed: unreviewed.has(i), requires: (idx.req[i] as number[]).map(r => idx.id[r]) })) as unknown as Tech[];
   const tree = link(domains, subs, nodes), pending = new Map<number, Promise<void>>();
   tree.detail = n => {
     if (n.summary) return Promise.resolve(); let p = pending.get(n.domainIndex);
@@ -53,7 +53,7 @@ export function stressTree(real: Tree, count: number): Tree {
   for (let i = 0; i < count; i++) {
     const u = rnd(), year = Math.round(u < .02 ? -3300000 * rnd() : u < .1 ? -10000 + 10000 * rnd() : u < .3 ? 1500 * rnd() : 1500 + 526 * Math.sqrt(rnd()));
     const sub = subs[(rnd() * subs.length) | 0];
-    nodes.push({ id: 's' + i, name: 'Avance sintético ' + i, year, approx: false, kind: kinds[(rnd() * 8) | 0], domain: sub.domain, sub: sub.id, summary: 'Elemento de prueba de carga.', people: '', requires: [] } as unknown as Tech);
+    nodes.push({ id: 's' + i, name: 'Avance sintético ' + i, year, approx: false, kind: kinds[(rnd() * 8) | 0], domain: sub.domain, sub: sub.id, summary: 'Elemento de prueba de carga.', people: '', unreviewed: false, requires: [] } as unknown as Tech);
   }
   nodes.sort((a, b) => a.year - b.year);
   for (let i = 1; i < count; i++) { const k = 1 + ((rnd() * 2) | 0); for (let j = 0; j < k; j++) { const p = Math.max(0, i - 1 - ((rnd() * Math.min(i, 4000)) | 0)); if (nodes[p].year <= nodes[i].year) nodes[i].requires.push(nodes[p].id); } }
