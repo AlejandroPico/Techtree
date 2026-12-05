@@ -254,5 +254,6 @@
   "reviewResetConfirm": "Fai clic di nuovo per cancellare",
   "reviewEmpty": "Nessun progresso in attesa in questo livello.",
   "reviewHelp": "Le decisioni restano in questo browser. Esporta il file e applicalo con «python tools/aplicar_revision.py file.json». Scorciatoie: A approva, D scarta, S salta.",
-  "aV0190": "Tasto destro proprio in tutte le viste (menu con esportazione in PNG, SVG, CSV e JSON; trascinamento per navigare; doppio clic per ripristinare), strati percorribili con WASD, ricerca avanzata, immagini di Wikimedia Commons e fonti nelle schede, invenzioni indipendenti e sei nuove visualizzazioni: rete di forze, corde tra ambiti, linea di vita per persona, ritmo dell'innovazione, vicoli ciechi e mappa del mondo delle invenzioni. Tavolo di revisione per il livello di Wikidata."
+  "aV0190": "Tasto destro proprio in tutte le viste (menu con esportazione in PNG, SVG, CSV e JSON; trascinamento per navigare; doppio clic per ripristinare), strati percorribili con WASD, ricerca avanzata, immagini di Wikimedia Commons e fonti nelle schede, invenzioni indipendenti e sei nuove visualizzazioni: rete di forze, corde tra ambiti, linea di vita per persona, ritmo dell'innovazione, vicoli ciechi e mappa del mondo delle invenzioni. Tavolo di revisione per il livello di Wikidata.",
+  "aV0191": "Il livello di Wikidata (non rivisto) ora è spento per impostazione predefinita in tutte le viste; si accende da «Livelli»."
 }

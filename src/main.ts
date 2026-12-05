@@ -33,7 +33,8 @@ function applyAppearance() {
   document.querySelector('meta[name=theme-color]')?.setAttribute('content', theme.background);
 }
 
-let showWikidata = (() => { try { return localStorage.getItem('techtree-wikidata') !== 'off'; } catch { return true; } })();
+/** La capa de Wikidata (sin revisar) viene apagada: solo se ve si el usuario la enciende en «Capas». Clave nueva para que el cambio llegue también a quien ya la tenía guardada. */
+let showWikidata = (() => { try { return localStorage.getItem('techtree-wikidata-2') === 'on'; } catch { return false; } })();
 /** Capas que cambian la disposición: se recuerdan entre visitas. */
 const saved = (() => { try { return JSON.parse(localStorage.getItem('techtree-layout') ?? '{}') as Record<string, boolean>; } catch { return {}; } })();
 let showBands = saved.bands ?? true, timeAxis = saved.time ?? true, domainColors = saved.colors ?? true;
@@ -581,7 +582,7 @@ document.querySelectorAll<HTMLElement>('[data-domains]').forEach(b => b.addEvent
 { const range = $<HTMLInputElement>('#min-enables'); let timer = 0;
   range.addEventListener('input', () => { $('#min-enables-value').textContent = range.value; clearTimeout(timer); timer = window.setTimeout(() => { minEnables = Number(range.value); relayout(); }, 140); }); }
 press('#layer-links', on => { showLinks = on; }); press('#layer-twins', on => { showTwins = on; }); press('#layer-stages', on => { showStages = on; syncLayers(); alt?.relayout(); }); press('#layer-stage-colors', on => { stageColors = on; alt?.relayout(); }); press('#layer-names', on => { showNames = on; alt?.relayout(); });
-press('#layer-wikidata', on => { showWikidata = on; try { localStorage.setItem('techtree-wikidata', on ? 'on' : 'off'); } catch { /* sin almacenamiento */ } relayout(); });
+press('#layer-wikidata', on => { showWikidata = on; try { localStorage.setItem('techtree-wikidata-2', on ? 'on' : 'off'); } catch { /* sin almacenamiento */ } relayout(); });
 press('#layer-bands', on => { showBands = on; saveLayout(); relayout(); });
 press('#layer-time', on => { timeAxis = on; saveLayout(); relayout(); });
 press('#layer-colors', on => { domainColors = on; saveLayout(); recolor(); });

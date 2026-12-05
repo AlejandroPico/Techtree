@@ -254,5 +254,6 @@
   "reviewResetConfirm": "Prem un altre cop per esborrar",
   "reviewEmpty": "No queden avenços pendents en aquesta capa.",
   "reviewHelp": "Les decisions es desen en aquest navegador. Exporta el fitxer i aplica'l amb «python tools/aplicar_revision.py fitxer.json». Dreceres: A aprovar, D descartar, S saltar.",
-  "aV0190": "Botó dret propi a totes les vistes (menú amb exportació a PNG, SVG, CSV i JSON; arrossegament per navegar; doble clic per restablir), estrats navegables amb WASD, cerca avançada, imatges de Wikimedia Commons i fonts a les fitxes, invents independents i sis visualitzacions noves: xarxa de forces, cordes entre àmbits, línia de vida per persona, ritme d'innovació, vies mortes i mapa del món d'invencions. Taula de revisió per a la capa de Wikidata."
+  "aV0190": "Botó dret propi a totes les vistes (menú amb exportació a PNG, SVG, CSV i JSON; arrossegament per navegar; doble clic per restablir), estrats navegables amb WASD, cerca avançada, imatges de Wikimedia Commons i fonts a les fitxes, invents independents i sis visualitzacions noves: xarxa de forces, cordes entre àmbits, línia de vida per persona, ritme d'innovació, vies mortes i mapa del món d'invencions. Taula de revisió per a la capa de Wikidata.",
+  "aV0191": "La capa de Wikidata (sense revisar) ve apagada per defecte a totes les visualitzacions; s'encén des de «Capes»."
 }

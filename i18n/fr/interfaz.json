@@ -254,5 +254,6 @@
   "reviewResetConfirm": "Cliquez encore pour effacer",
   "reviewEmpty": "Plus aucune avancée en attente dans cette couche.",
   "reviewHelp": "Les décisions sont gardées dans ce navigateur. Exportez le fichier et appliquez-le avec « python tools/aplicar_revision.py fichier.json ». Raccourcis : A approuver, D écarter, S passer.",
-  "aV0190": "Bouton droit propre dans toutes les vues (menu avec export PNG, SVG, CSV et JSON ; glisser pour naviguer ; double clic pour réinitialiser), strates parcourables avec WASD, recherche avancée, images de Wikimedia Commons et sources dans les fiches, inventions indépendantes et six nouvelles vues : réseau de forces, cordes entre domaines, ligne de vie par personne, rythme de l'innovation, impasses et carte du monde des inventions. Table de révision pour la couche Wikidata."
+  "aV0190": "Bouton droit propre dans toutes les vues (menu avec export PNG, SVG, CSV et JSON ; glisser pour naviguer ; double clic pour réinitialiser), strates parcourables avec WASD, recherche avancée, images de Wikimedia Commons et sources dans les fiches, inventions indépendantes et six nouvelles vues : réseau de forces, cordes entre domaines, ligne de vie par personne, rythme de l'innovation, impasses et carte du monde des inventions. Table de révision pour la couche Wikidata.",
+  "aV0191": "La couche Wikidata (non révisée) est désormais désactivée par défaut dans toutes les vues ; on l’active depuis « Calques »."
 }

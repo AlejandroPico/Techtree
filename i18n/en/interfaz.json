@@ -254,5 +254,6 @@
   "reviewResetConfirm": "Click again to clear",
   "reviewEmpty": "No pending advances left in this layer.",
   "reviewHelp": "Decisions are stored in this browser. Export the file and apply it with “python tools/aplicar_revision.py file.json”. Shortcuts: A approve, D discard, S skip.",
-  "aV0190": "Own right button in every view (menu with PNG, SVG, CSV and JSON export; drag to navigate; double click to reset), strata you can walk with WASD, advanced search, Wikimedia Commons images and sources in the cards, independent inventions and six new views: force network, chords between fields, lifeline by person, pace of innovation, dead ends and world map of inventions. Review desk for the Wikidata layer."
+  "aV0190": "Own right button in every view (menu with PNG, SVG, CSV and JSON export; drag to navigate; double click to reset), strata you can walk with WASD, advanced search, Wikimedia Commons images and sources in the cards, independent inventions and six new views: force network, chords between fields, lifeline by person, pace of innovation, dead ends and world map of inventions. Review desk for the Wikidata layer.",
+  "aV0191": "The Wikidata layer (unreviewed) is now off by default in every view; turn it on from “Layers”."
 }

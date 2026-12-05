@@ -254,5 +254,6 @@
   "reviewResetConfirm": "Erneut klicken zum Löschen",
   "reviewEmpty": "In dieser Ebene sind keine offenen Fortschritte mehr.",
   "reviewHelp": "Die Entscheidungen werden in diesem Browser gespeichert. Datei exportieren und mit „python tools/aplicar_revision.py datei.json“ anwenden. Kürzel: A annehmen, D verwerfen, S überspringen.",
-  "aV0190": "Eigene rechte Maustaste in allen Ansichten (Menü mit Export als PNG, SVG, CSV und JSON; Ziehen zum Navigieren; Doppelklick zum Zurücksetzen), mit WASD begehbare Schichten, erweiterte Suche, Bilder aus Wikimedia Commons und Quellen in den Karten, unabhängige Erfindungen und sechs neue Ansichten: Kräftenetz, Sehnen zwischen Bereichen, Lebenslinie pro Person, Innovationstempo, Sackgassen und Weltkarte der Erfindungen. Prüftisch für die Wikidata-Ebene."
+  "aV0190": "Eigene rechte Maustaste in allen Ansichten (Menü mit Export als PNG, SVG, CSV und JSON; Ziehen zum Navigieren; Doppelklick zum Zurücksetzen), mit WASD begehbare Schichten, erweiterte Suche, Bilder aus Wikimedia Commons und Quellen in den Karten, unabhängige Erfindungen und sechs neue Ansichten: Kräftenetz, Sehnen zwischen Bereichen, Lebenslinie pro Person, Innovationstempo, Sackgassen und Weltkarte der Erfindungen. Prüftisch für die Wikidata-Ebene.",
+  "aV0191": "Die Wikidata-Ebene (ungeprüft) ist jetzt in allen Ansichten standardmäßig aus; sie lässt sich unter „Ebenen“ einschalten."
 }

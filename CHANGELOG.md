@@ -1,5 +1,9 @@
 # Historial
 
+## 0.19.1 · 5 de diciembre de 2026
+
+- La capa de Wikidata (12.866 avances sin revisar) viene apagada por defecto en todas las visualizaciones; se enciende desde «Capas» y la elección se recuerda. Se usa una clave de almacenamiento nueva para que el cambio también llegue a quien ya la tenía encendida.
+
 ## 0.19.0 · 5 de diciembre de 2026
 
 - Botón derecho propio en todas las vistas, como en Relitree.

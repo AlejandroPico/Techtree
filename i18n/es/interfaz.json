@@ -254,5 +254,6 @@
   "reviewResetConfirm": "Pulsa otra vez para borrar",
   "reviewEmpty": "No quedan avances pendientes en esta capa.",
   "reviewHelp": "Las decisiones se guardan en este navegador. Exporta el archivo y aplícalo con «python tools/aplicar_revision.py archivo.json». Atajos: A aprobar, D descartar, S saltar.",
-  "aV0190": "Botón derecho propio en todas las vistas (menú con exportación a PNG, SVG, CSV y JSON; arrastre para navegar; doble clic para restablecer), estratos navegables con WASD, búsqueda avanzada, imágenes de Wikimedia Commons y fuentes en las fichas, inventos independientes y seis visualizaciones nuevas: red de fuerzas, cuerdas entre ámbitos, línea de vida por persona, ritmo de innovación, vías muertas y mapa del mundo de invenciones. Mesa de revisión para la capa de Wikidata."
+  "aV0190": "Botón derecho propio en todas las vistas (menú con exportación a PNG, SVG, CSV y JSON; arrastre para navegar; doble clic para restablecer), estratos navegables con WASD, búsqueda avanzada, imágenes de Wikimedia Commons y fuentes en las fichas, inventos independientes y seis visualizaciones nuevas: red de fuerzas, cuerdas entre ámbitos, línea de vida por persona, ritmo de innovación, vías muertas y mapa del mundo de invenciones. Mesa de revisión para la capa de Wikidata.",
+  "aV0191": "La capa de Wikidata (sin revisar) viene apagada por defecto en todas las visualizaciones; se enciende desde «Capas»."
 }

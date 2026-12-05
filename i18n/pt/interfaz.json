@@ -254,5 +254,6 @@
   "reviewResetConfirm": "Clique outra vez para apagar",
   "reviewEmpty": "Não restam avanços pendentes nesta camada.",
   "reviewHelp": "As decisões ficam guardadas neste navegador. Exporte o ficheiro e aplique-o com «python tools/aplicar_revision.py ficheiro.json». Atalhos: A aprovar, D descartar, S saltar.",
-  "aV0190": "Botão direito próprio em todas as vistas (menu com exportação para PNG, SVG, CSV e JSON; arrastar para navegar; duplo clique para repor), estratos percorríveis com WASD, pesquisa avançada, imagens do Wikimedia Commons e fontes nas fichas, invenções independentes e seis visualizações novas: rede de forças, cordas entre âmbitos, linha de vida por pessoa, ritmo da inovação, becos sem saída e mapa do mundo das invenções. Mesa de revisão para a camada do Wikidata."
+  "aV0190": "Botão direito próprio em todas as vistas (menu com exportação para PNG, SVG, CSV e JSON; arrastar para navegar; duplo clique para repor), estratos percorríveis com WASD, pesquisa avançada, imagens do Wikimedia Commons e fontes nas fichas, invenções independentes e seis visualizações novas: rede de forças, cordas entre âmbitos, linha de vida por pessoa, ritmo da inovação, becos sem saída e mapa do mundo das invenções. Mesa de revisão para a camada do Wikidata.",
+  "aV0191": "A camada do Wikidata (por rever) vem agora desligada por omissão em todas as visualizações; liga-se em «Camadas»."
 }
