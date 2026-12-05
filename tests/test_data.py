@@ -73,6 +73,22 @@ class DataTest(unittest.TestCase):
             if not n['unreviewed']:
                 self.assertFalse([r for r in n['requires'] if r.startswith('wd-')], n['id'])
 
+    def test_independent_inventions(self):
+        """Cada grupo de inventos independientes tiene al menos dos avances existentes y ninguno es precedente de otro."""
+        groups = self.data.get('independent_inventions', [])
+        self.assertGreaterEqual(len(groups), 20)
+        def anc(i):
+            out, stack = set(), list(self.by[i]['requires'])
+            while stack:
+                r = stack.pop()
+                if r not in out: out.add(r); stack.extend(self.by[r]['requires'])
+            return out
+        for g in groups:
+            self.assertGreaterEqual(len(g['ids']), 2); self.assertTrue(g['note'])
+            for a in g['ids']:
+                self.assertIn(a, self.by)
+                self.assertFalse(set(g['ids']) & anc(a), a)
+
 
 if __name__ == '__main__':
     unittest.main()

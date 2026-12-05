@@ -1,15 +1,18 @@
 import './style.css';
-import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge } from 'lucide';
+import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge, PanelLeftOpen, UserRound, Users, Image, PenTool, Sheet, Braces, Link, Waypoints, CircleDot, TrendingUp, Ban, Globe, GitCompare, SlidersHorizontal, Library, ClipboardCheck, Check, ChevronLeft, ChevronRight, Save, Upload, Skull } from 'lucide';
 import { loadTree, stressTree, ancestors, KINDS, DAYS, type Tree, type Tech, type Kind } from './model';
+import { SvgContext, download } from './svgctx';
 import { computeLayout, Grid, CARD_W, CARD_H, GEN_W, type Layout } from './layout';
 import { Renderer, type RectSet, type EdgeSet, type View } from './renderer';
 import { periods, NOW } from './periods';
 import { t, lang, num, formatYear, monthName } from './i18n';
 import { aboutContent } from './about';
 import { AltViews, VIEWS, isView, LAYERS, type ViewId, type LayerId } from './views';
+import { splitPeople } from './views2';
+import { initReview } from './review';
 
 declare const __VERSION__: string;
-const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge };
+const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge, PanelLeftOpen, UserRound, Users, Image, PenTool, Sheet, Braces, Link, Waypoints, CircleDot, TrendingUp, Ban, Globe, GitCompare, SlidersHorizontal, Library, ClipboardCheck, Check, ChevronLeft, ChevronRight, Save, Upload, Skull };
 const icon = (name: string) => `<i data-lucide="${name}"></i>`;
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -48,12 +51,23 @@ $('#app').innerHTML = `
     ${tool('filters-button', 'funnel', t('filters'), 'aria-expanded="false"')}${tool('layers-button', 'layers', t('layers'), 'aria-expanded="false"')}
     ${tool('fullscreen-button', 'maximize', t('fullscreen'))}${tool('appearance-button', 'contrast', t('theme'), 'aria-expanded="false"')}${tool('about-button', 'info', t('about'))}
   </nav>
-  ${popover('search-panel', t('search'), `<input id="search-input" type="search" placeholder="${t('searchPlaceholder')}" autocomplete="off"><div id="search-results" class="results"></div>`)}
+  ${popover('search-panel', t('search'), `<input id="search-input" type="search" placeholder="${t('searchPlaceholder')}" autocomplete="off">
+    <button id="search-adv-toggle" class="text-button adv-toggle" aria-expanded="false">${icon('sliders-horizontal')}${t('advancedSearch')}</button>
+    <div id="search-adv" class="search-adv" hidden>
+      <label>${t('fromYear')}<input id="s-from" type="number" inputmode="numeric" placeholder="−3 300 000"></label><label>${t('toYear')}<input id="s-to" type="number" inputmode="numeric" placeholder="${new Date().getFullYear()}"></label>
+      <label class="wide">${t('personField')}<input id="s-person" type="search" list="people-list" autocomplete="off"></label>
+      <label>${t('kindField')}<select id="s-kind"><option value="">${t('any')}</option>${KINDS.map(k => `<option value="${k}">${t('k.' + k)}</option>`).join('')}</select></label>
+      <label>${t('domainField')}<select id="s-domain"><option value="">${t('any')}</option></select></label>
+      <label class="check"><input id="s-place" type="checkbox">${t('withPlace')}</label><label class="check"><input id="s-twins" type="checkbox">${t('onlyTwins')}</label>
+      <label class="check wide"><input id="s-reviewed" type="checkbox">${t('onlyReviewed')}</label>
+      <div class="search-actions wide"><button id="s-mark" class="text-button">${icon('crosshair')}${t('markResults')}</button><button id="s-only" class="text-button" aria-pressed="false">${icon('funnel')}${t('onlyResults')}</button><button id="s-clear" class="text-button">${icon('x')}${t('clearSearch')}</button></div>
+    </div><datalist id="people-list"></datalist><p id="search-count" class="filter-help"></p><div id="search-results" class="results"></div>`)}
   ${popover('filters-panel', t('filters'), `<h3 class="filter-title">${t('domainsTitle')}<span><button data-domains="all">${t('all')}</button><button data-domains="none">${t('noneShort')}</button></span></h3><div id="domain-chips" class="chips"></div>
     <h3 class="filter-title">${t('kindsTitle')}</h3>${KINDS.map(k => toggle('kind-' + k, `<span class="swatch" style="background:var(--muted);opacity:${k === 'via-muerta' ? .45 : .9}"></span>`, t('k.' + k), '')).join('')}
     <h3 class="filter-title">${t('minEnables')}</h3><label class="range-row"><input id="min-enables" type="range" min="0" max="12" step="1" value="0"><b id="min-enables-value">0</b></label><p class="filter-help">${t('minEnablesHelp')}</p>
     <p id="filter-count" class="filter-help"></p>`)}
-  ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-bands', icon('rows-3'), t('bands'), t('bandsHelp'), showBands) + toggle('layer-time', icon('clock'), t('timeAxis'), t('timeAxisHelp'), timeAxis) + toggle('layer-colors', icon('shapes'), t('domainColors'), t('domainColorsHelp'), domainColors) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-wikidata', icon('database'), t('wikidata'), t('wikidataHelp'), showWikidata) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive) + `<p id="layers-note" class="filter-help"></p>`)}
+  ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-twins', icon('git-compare'), t('twinsLayer'), t('twinsLayerHelp')) + toggle('layer-bands', icon('rows-3'), t('bands'), t('bandsHelp'), showBands) + toggle('layer-time', icon('clock'), t('timeAxis'), t('timeAxisHelp'), timeAxis) + toggle('layer-colors', icon('shapes'), t('domainColors'), t('domainColorsHelp'), domainColors) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-wikidata', icon('database'), t('wikidata'), t('wikidataHelp'), showWikidata) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive) + `<p id="layers-note" class="filter-help"></p>`)}
+  <div id="context-menu" class="context-menu" role="menu" aria-label="${t('menu')}" hidden></div>
   <section id="views-panel" class="popover views-popover" role="group" aria-label="${t('views')}" hidden>${VIEWS.map(v => `<button data-view="${v.id}" aria-pressed="false">${icon(v.icon)}<span>${t('v.' + v.id)}</span></button>`).join('')}</section>
   <section id="appearance-panel" class="popover appearance-popover" hidden>${appearances.map(a => `<button class="icon-button" data-appearance="${a}" title="${t(a)}" aria-label="${t(a)}">${icon(appearanceIcons[a])}</button>`).join('')}</section>
   <aside id="card" class="tech-card" hidden></aside>
@@ -66,7 +80,7 @@ const refreshIcons = () => createIcons({ icons });
 refreshIcons(); applyAppearance();
 
 const glCanvas = $<HTMLCanvasElement>('#gl'), labelCanvas = $<HTMLCanvasElement>('#labels'), rulerCanvas = $<HTMLCanvasElement>('#ruler');
-const ctx = labelCanvas.getContext('2d')!, rctx = rulerCanvas.getContext('2d')!, toast = $('#toast');
+const labelCtx = labelCanvas.getContext('2d')!, rulerCtx = rulerCanvas.getContext('2d')!, toast = $('#toast');
 const renderer = new Renderer(glCanvas);
 const DOCK = 112;
 
@@ -85,11 +99,13 @@ for (const n of tree.nodes) for (const r of n.req) { edgeFrom.push(r); edgeTo.pu
 const E = edgeFrom.length;
 
 const view: View = { scale: 1, stretch: 1, x: 0, y: 0, width: innerWidth, height: innerHeight, dpr: Math.min(2, devicePixelRatio || 1) };
-const hiddenKinds = new Set<Kind>(), hiddenDomains = new Set<number>(); let showLinks = true, showStages = true, stageColors = true, showNames = true, minEnables = 0;
+const hiddenKinds = new Set<Kind>(), hiddenDomains = new Set<number>(); let showLinks = true, showStages = true, stageColors = true, showNames = true, minEnables = 0, showTwins = true;
+/** búsqueda avanzada aplicada como filtro («ver solo los resultados») */ let searchOnly: Set<number> | null = null;
 let selected = -1, highlight: Set<number> | null = null;
 
 // Capas del cronograma: se rehacen al filtrar o al cambiar franjas y eje, porque la disposición entera cambia.
 let layout!: Layout, grid!: Grid;
+const TWIN = [72, 196, 186]; let twinSet: EdgeSet | undefined;
 let laneSet!: RectSet, nodeSet!: RectSet, edgeSet!: EdgeSet, laneRect = new Float32Array(0), laneColor = new Uint8Array(0);
 const nodeRect = new Float32Array(N * 4), nodeColor = new Uint8Array(N * 4), nodeKind = new Float32Array(N);
 for (const n of tree.nodes) nodeKind[n.i] = KINDS.indexOf(n.kind);
@@ -99,7 +115,7 @@ function link(a: number, b: number): [number, number, number, number, number] {
   const down = y[b] > y[a]; return [x[a], y[a] + (down ? CARD_H : 0), x[b], y[b] + (down ? 0 : CARD_H), 1]; // el sombreador añade el ancho de tarjeta
 }
 const edgeEnds = new Float32Array(E * 4), edgeColor = new Uint8Array(E * 4), edgeMode = new Float32Array(E);
-const visible = (i: number) => { const n = tree.nodes[i]; return !hiddenKinds.has(n.kind) && !hiddenDomains.has(n.domainIndex) && (showWikidata || !n.unreviewed) && n.enables.length >= minEnables; };
+const visible = (i: number) => { const n = tree.nodes[i]; return !hiddenKinds.has(n.kind) && !hiddenDomains.has(n.domainIndex) && (showWikidata || !n.unreviewed) && n.enables.length >= minEnables && (!searchOnly || searchOnly.has(i)); };
 function fillColors() {
   for (const n of tree.nodes) nodeColor.set([...paint(n.domainIndex), visible(n.i) ? (n.unreviewed ? 140 : 255) : 0], n.i * 4); // la capa sin revisar, más tenue
   // Los enlaces hacia la capa sin revisar solo se dibujan al seleccionar: son miles desde unos pocos avances de base.
@@ -114,6 +130,10 @@ function rebuild() {
   fillColors();
   laneSet = renderer.rects(laneRect, laneColor, new Float32Array(layout.lanes.length).fill(-1), laneSet);
   nodeSet = renderer.rects(nodeRect, nodeColor, nodeKind, nodeSet); edgeSet = renderer.edges(edgeEnds, edgeColor, edgeMode, E < 150_000, edgeSet);
+  // Inventos independientes: un enlace de otro color entre gemelos, del más antiguo a los demás.
+  const te: number[] = [], tc: number[] = [], tm: number[] = [];
+  for (const n of tree.nodes) for (const j of n.twins) if (n.t < tree.nodes[j].t || (n.t === tree.nodes[j].t && n.i < j)) { if (!visible(n.i) || !visible(j)) continue; const l = link(n.i, j); te.push(l[0], l[1], l[2], l[3]); tm.push(l[4]); tc.push(...TWIN, 230); }
+  twinSet = renderer.edges(new Float32Array(te), new Uint8Array(tc), new Float32Array(tm), true, twinSet);
 }
 rebuild();
 let hiNodes: RectSet | undefined, hiEdges: EdgeSet | undefined, ring: RectSet | undefined;
@@ -166,7 +186,7 @@ function resize() {
 function select(i: number, fly = false) {
   selected = i; highlight = null;
   if (i >= 0) {
-    const n = tree.nodes[i], anc = ancestors(tree, i); highlight = new Set([i, ...anc, ...n.enables]);
+    const n = tree.nodes[i], anc = ancestors(tree, i); highlight = new Set([i, ...anc, ...n.enables, ...n.twins]);
     const ids = [...highlight].filter(visible), rect = new Float32Array(ids.length * 4), color = new Uint8Array(ids.length * 4), kind = new Float32Array(ids.length);
     ids.forEach((id, k) => { rect.set(nodeRect.subarray(id * 4, id * 4 + 4), k * 4); color.set([...paint(tree.nodes[id].domainIndex), 255], k * 4); kind[k] = nodeKind[id]; });
     hiNodes = renderer.rects(rect, color, kind, hiNodes);
@@ -175,6 +195,7 @@ function select(i: number, fly = false) {
     for (const a of anc) for (const r of tree.nodes[a].req) push(r, a, gold, 95);
     for (const r of n.req) push(r, i, gold, 255);
     for (const d of n.enables) push(i, d, ink, 215);
+    for (const j of n.twins) push(n.t <= tree.nodes[j].t ? i : j, n.t <= tree.nodes[j].t ? j : i, TWIN, 255);
     hiEdges = renderer.edges(new Float32Array(ends), new Uint8Array(cols), new Float32Array(modes), true, hiEdges);
     ring = renderer.rects(nodeRect.slice(i * 4, i * 4 + 4), new Uint8Array([...gold, 255]), new Float32Array([0]), ring);
     void openCard(n);
@@ -202,6 +223,7 @@ function draw() {
   renderer.drawRects(laneSet, view, { ...opt, alpha: theme.light ? 1.7 : 1, minPx: 0 });
   const far = Math.min(1, Math.max(0, (view.scale - fitScale) / (.35 - fitScale)));
   if (showLinks) renderer.drawEdges(edgeSet, view, sel ? .07 : .16 + .3 * far, 1);
+  if (showTwins && twinSet) renderer.drawEdges(twinSet, view, sel ? .25 : .85, 1.6);
   renderer.drawRects(nodeSet, view, { ...opt, alpha: sel ? .26 : 1, minPx: 1.6 });
   if (sel) {
     renderer.drawEdges(hiEdges!, view, 1, 1.5);
@@ -210,8 +232,9 @@ function draw() {
   }
   drawLabels(); drawRuler();
 }
-function drawLabels() {
-  const d = view.dpr, s = view.scale, w = view.width, h = view.height; ctx.setTransform(d, 0, 0, d, 0, 0); ctx.clearRect(0, 0, w, h);
+/** Rótulos del cronograma; también sirve para la exportación vectorial (c = contexto SVG, d = 1, sin degradado). */
+function drawLabels(ctx: CanvasRenderingContext2D = labelCtx, d = view.dpr, fade = true) {
+  const s = view.scale, w = view.width, h = view.height; ctx.setTransform(d, 0, 0, d, 0, 0); ctx.clearRect(0, 0, w, h);
   const cardPx = CARD_W * s;
   if (cardPx >= 56) {
     const fs = Math.max(9, Math.min(13.5, 13.5 * s)), two = cardPx >= 104, pad = Math.max(7, 12 * s); ctx.textBaseline = 'middle';
@@ -224,8 +247,8 @@ function drawLabels() {
     ctx.globalAlpha = 1;
   }
   if (!showNames || !layout.bands.length) return;
-  const fade = ctx.createLinearGradient(0, 0, 230, 0); fade.addColorStop(0, theme.background); fade.addColorStop(.45, theme.background + 'cc'); fade.addColorStop(1, theme.background + '00');
-  ctx.fillStyle = fade; ctx.fillRect(0, 0, 230, h - DOCK + 30); ctx.textBaseline = 'top';
+  if (fade) { const g = ctx.createLinearGradient(0, 0, 230, 0); g.addColorStop(0, theme.background); g.addColorStop(.45, theme.background + 'cc'); g.addColorStop(1, theme.background + '00'); ctx.fillStyle = g; ctx.fillRect(0, 0, 230, h - DOCK + 30); }
+  ctx.textBaseline = 'top';
   for (const b of layout.bands) {
     const top = b.y * s + view.y, bottom = top + b.h * s; if (bottom < 0 || top > h - DOCK || bottom - top < 11) continue;
     const dom = tree.domains[b.domain], y = Math.min(Math.max(top + 4, 60), bottom - 14);
@@ -240,8 +263,8 @@ function drawLabels() {
 }
 const STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 1e4, 2e4, 5e4, 1e5, 2e5, 5e5, 1e6];
 const ink = (color: string) => { const n = parseInt(color.slice(1), 16); return .2126 * (n >> 16) + .7152 * ((n >> 8) & 255) + .0722 * (n & 255) > 140 ? '#14242c' : '#ffffff'; };
-function drawRuler() {
-  const d = view.dpr, w = view.width; rctx.setTransform(d, 0, 0, d, 0, 0); rctx.clearRect(0, 0, w, DOCK);
+function drawRuler(rctx: CanvasRenderingContext2D = rulerCtx, d = view.dpr, oy = 0) {
+  const w = view.width; rctx.setTransform(d, 0, 0, d, 0, oy); rctx.clearRect(0, 0, w, DOCK);
   const sx = (year: number) => layout.yearToX(year) * hx() + view.x; let top = 26;
   if (showStages && layout.time) {
     rctx.font = '500 9.5px "DM Sans",system-ui,sans-serif'; rctx.textBaseline = 'middle';
@@ -309,17 +332,39 @@ const eyebrow = (n: Tech) => `${t('k.' + n.kind)} · ${esc(tree.domains[n.domain
 const wikidataNote = (n: Tech) => n.unreviewed ? `<p class="tech-unreviewed">${icon('database')}<span>${t('unreviewed')}</span><a href="https://www.wikidata.org/wiki/${n.id.slice(3).toUpperCase()}" target="_blank" rel="noopener">${t('viewOnWikidata')} ${icon('external-link')}</a></p>` : '';
 const dateLine = (n: Tech) => { const p = period(n.year, 1); return `${when(n)}${p ? ` <span>· ${p.name}</span>` : ''}`; };
 let cardPlaced = false;
+// Imagen de Wikimedia Commons, con su autor y licencia (se consultan a Commons al abrir la ficha).
+const commonsFile = (f: string) => 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(f.replace(/ /g, '_'));
+const figure = (n: Tech) => n.image ? `<figure class="tech-image"><a href="${commonsFile(n.image)}" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(n.image)}?width=640" alt="${esc(n.name)}" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption data-credit>${t('imageLoading')}</figcaption></figure>` : '';
+const strip = (h: string) => { const d = document.createElement('div'); d.innerHTML = h; const out = (d.textContent ?? '').trim().replace(/\s+/g, ' '), half = out.slice(0, out.length / 2); return out.length % 2 === 0 && half === out.slice(out.length / 2) ? half : out; };
+async function credit(n: Tech) {
+  const cap = document.querySelector<HTMLElement>('#card [data-credit]'); if (!cap || !n.image) return;
+  try {
+    const r = await (await fetch(`https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&titles=${encodeURIComponent('File:' + n.image)}`)).json();
+    const meta = (Object.values(r.query.pages)[0] as { imageinfo?: { extmetadata: Record<string, { value: string }> }[] }).imageinfo?.[0]?.extmetadata ?? {};
+    const author = strip(meta.Artist?.value ?? '') || t('unknownAuthor'), license = strip(meta.LicenseShortName?.value ?? '');
+    if (selected === n.i) cap.innerHTML = `${esc(author.slice(0, 90))}${license ? ' · ' + esc(license) : ''} · <a href="${commonsFile(n.image)}" target="_blank" rel="noopener">Wikimedia Commons</a>${n.unreviewed ? '' : ' · ' + t('imageAuto')}`;
+  } catch { cap.innerHTML = `<a href="${commonsFile(n.image)}" target="_blank" rel="noopener">Wikimedia Commons</a>`; }
+}
+const placeLine = (n: Tech) => { if (n.place < 0) return ''; const p = tree.places[n.place]; return `<p class="tech-place"><button class="text-button" data-map="${n.i}">${icon('globe')}${esc(p.name)}</button>${p.guess ? `<span>${t('placeGuess')}</span>` : ''}</p>`; };
+/** Fuentes: artículos de Wikipedia y elemento de Wikidata. El emparejamiento de los avances revisados es automático. */
+const sources = (n: Tech) => {
+  const links = [n.eswiki && [`https://es.wikipedia.org/wiki/${encodeURIComponent(n.eswiki.replace(/ /g, '_'))}`, `Wikipedia (es): ${n.eswiki}`], n.enwiki && [`https://en.wikipedia.org/wiki/${encodeURIComponent(n.enwiki.replace(/ /g, '_'))}`, `Wikipedia (en): ${n.enwiki}`],
+    n.qid && [`https://www.wikidata.org/wiki/${n.qid}`, `Wikidata: ${n.qid}`], n.image && [commonsFile(n.image), `Wikimedia Commons: ${n.image}`]].filter(Boolean) as string[][];
+  if (!links.length) return `<details><summary>${t('sources')} <b>0</b></summary><p class="empty">${t('noSources')} <a href="https://${lang}.wikipedia.org/w/index.php?search=${encodeURIComponent(n.name)}" target="_blank" rel="noopener">${t('searchWikipedia')}</a></p></details>`;
+  return `<details><summary>${t('sources')} <b>${links.length}</b></summary><ul class="sources">${links.map(([u, l]) => `<li><a href="${u}" target="_blank" rel="noopener">${icon('external-link')}${esc(l)}</a></li>`).join('')}</ul>${n.unreviewed ? '' : `<p class="empty">${t('sourcesAuto')}</p>`}</details>`;
+};
 async function openCard(n: Tech) {
   await tree.detail(n); if (selected !== n.i) return;
   const card = $('#card'), anc = ancestors(tree, n.i);
   card.innerHTML = `<header><div><span class="eyebrow">${eyebrow(n)}</span><h2>${esc(n.name)}</h2></div><button class="icon-button" data-close-card aria-label="${t('close')}">${icon('x')}</button></header>
-  <div class="body">${wikidataNote(n)}<p class="tech-date">${dateLine(n)}</p><p>${esc(n.summary)}</p>${n.people ? `<p class="tech-people">${esc(n.people)}</p>` : ''}
+  <div class="body">${wikidataNote(n)}${figure(n)}<p class="tech-date">${dateLine(n)}</p>${placeLine(n)}<p>${esc(n.summary)}</p>${n.people ? `<p class="tech-people">${esc(n.people)}</p>` : ''}
   <div class="tech-actions"><button class="text-button" data-enc="${n.i}">${icon('book-open')}${t('openEncyclopedia')}</button><button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button></div>
+  ${n.twins.length ? `<details open class="twins"><summary>${t('twinsTitle')} <b>${n.twins.length}</b></summary><p class="twin-note">${esc(n.twinNote)}</p>${techList(n.twins)}</details>` : ''}
   <details open><summary>${t('requires')} <b>${n.req.length}</b></summary>${techList(n.req)}</details>
   <details ${n.enables.length <= 12 ? 'open' : ''}><summary>${t('enables')} <b>${n.enables.length}</b></summary>${techList(n.enables)}</details>
-  <details><summary>${t('lineage')} <b>${num(anc.size)}</b></summary>${techList([...anc])}</details></div>`;
+  <details><summary>${t('lineage')} <b>${num(anc.size)}</b></summary>${techList([...anc])}</details>${sources(n)}</div>`;
   card.hidden = false; if (!cardPlaced) { card.style.left = '16px'; card.style.top = '16px'; }
-  refreshIcons();
+  refreshIcons(); void credit(n);
 }
 { // arrastre de la ficha
   const card = $('#card'); let drag: { x: number; y: number } | null = null;
@@ -329,8 +374,9 @@ async function openCard(n: Tech) {
 }
 document.addEventListener('click', e => {
   const el = e.target as HTMLElement, go = el.closest<HTMLElement>('[data-go]'), enc = el.closest<HTMLElement>('[data-enc]');
-  if (go) { $<HTMLDialogElement>('#encyclopedia').close(); closePopovers(); const i = Number(go.dataset.go); if (['radial', 'cadena', 'cono', 'estratos', 'arbol'].includes(alt!.view)) { select(i); alt!.focus(i); } else { setView('cronograma'); select(i, true); } }
+  if (go) { $<HTMLDialogElement>('#encyclopedia').close(); closePopovers(); const i = Number(go.dataset.go); if (alt!.view !== 'cronograma') { select(i); alt!.focus(i); } else { setView('cronograma'); select(i, true); } }
   else if (enc) openEncyclopedia(Number(enc.dataset.enc));
+  else if (el.closest('[data-map]')) { const i = Number(el.closest<HTMLElement>('[data-map]')!.dataset.map); setView('mundo'); select(i); alt!.focus(i); }
   else if (el.closest('[data-close-card]')) select(-1);
   else if (el.closest('[data-close]')) closePopovers();
   else if (el.closest('[data-close-dialog]')) el.closest('dialog')!.close();
@@ -338,7 +384,7 @@ document.addEventListener('click', e => {
 
 // ───────── Interacción con el lienzo ─────────
 {
-  const pointers = new Map<number, { x: number; y: number }>(); let moved = 0, pinch = 0, lastRight = 0;
+  const pointers = new Map<number, { x: number; y: number }>(); let moved = 0, pinch = 0;
   glCanvas.addEventListener('pointerdown', e => { if (e.button !== 0) return; glCanvas.setPointerCapture(e.pointerId); pointers.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = 0; flight++; closePopovers(); if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = Math.hypot(a.x - b.x, a.y - b.y); } });
   glCanvas.addEventListener('pointermove', e => {
     const p = pointers.get(e.pointerId);
@@ -350,8 +396,6 @@ document.addEventListener('click', e => {
   const end = (e: PointerEvent) => { if (!pointers.delete(e.pointerId)) return; glCanvas.classList.remove('dragging'); if (moved < 5 && e.type === 'pointerup') { const hit = pick(e.clientX, e.clientY); if (hit >= 0 || selected >= 0) select(hit); } };
   glCanvas.addEventListener('pointerup', end); glCanvas.addEventListener('pointercancel', end);
   glCanvas.addEventListener('wheel', e => { e.preventDefault(); flight++; if (e.shiftKey) stretchAt(e.clientX, Math.exp(-(e.deltaY || e.deltaX) * .0022)); else zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0016))); }, { passive: false });
-  // Doble clic derecho: volver a la vista completa (equivalente al «norte arriba» de los proyectos de mapas).
-  glCanvas.addEventListener('contextmenu', e => { e.preventDefault(); const now = performance.now(); if (now - lastRight < 450) flyTo(fitView()); lastRight = now; });
   let rulerDrag: number | null = null;
   rulerCanvas.addEventListener('pointerdown', e => { rulerDrag = e.clientX; rulerCanvas.setPointerCapture(e.pointerId); rulerCanvas.classList.add('dragging'); flight++; });
   rulerCanvas.addEventListener('pointermove', e => { if (rulerDrag === null) return; view.x += e.clientX - rulerDrag; rulerDrag = e.clientX; clampView(); invalidate(); });
@@ -369,6 +413,106 @@ document.addEventListener('click', e => {
   });
 }
 
+const review = initReview({ tree, select: i => select(i), esc, icon, refreshIcons });
+if (new URLSearchParams(location.search).has('revisar')) setTimeout(() => review.open(), 400);
+// ───────── Botón derecho: menú contextual propio, arrastre para navegar y doble clic para restablecer ─────────
+const altCanvas = $<HTMLCanvasElement>('#alt'), menu = $('#context-menu');
+function resetView() { if (alt!.view === 'cronograma') flyTo(fitView()); else alt!.resetView(); }
+function closeMenu() { menu.hidden = true; }
+const stamp = () => new Date().toISOString().slice(0, 10);
+async function exportPNG() {
+  let blob: Blob | null;
+  if (alt!.view === 'cronograma') { // se compone en el mismo instante en que se dibuja: WebGL no conserva el búfer
+    draw(); const out = document.createElement('canvas'); out.width = glCanvas.width; out.height = glCanvas.height; const c = out.getContext('2d')!;
+    c.fillStyle = theme.background; c.fillRect(0, 0, out.width, out.height); c.drawImage(glCanvas, 0, 0); c.drawImage(labelCanvas, 0, 0); c.drawImage(rulerCanvas, 0, out.height - rulerCanvas.height);
+    blob = await new Promise(res => out.toBlob(res, 'image/png'));
+  } else blob = await alt!.exportPNG();
+  if (blob) download(blob, `techtree-${alt!.view}-${stamp()}.png`);
+}
+/** El cronograma se dibuja con WebGL: para el SVG se vuelven a trazar franjas, enlaces, tarjetas, rótulos y regla. */
+function timelineSVG() {
+  const w = view.width, h = view.height, sx = hx(), s = view.scale, svg = new SvgContext(w, h, theme.background), c = svg as unknown as CanvasRenderingContext2D;
+  const X = (x: number) => x * sx + view.x, Y = (y: number) => y * s + view.y, wx0 = -view.x / sx, wy0 = -view.y / s, wx1 = (w - view.x) / sx, wy1 = (h - view.y) / s;
+  const hexA = (d: number, a: number) => hexOf(d) + Math.round(a * 255).toString(16).padStart(2, '0');
+  layout.lanes.forEach((l, k) => { const top = Y(l.y), hh = l.h * s; if (top > h || top + hh < 0) return; c.fillStyle = hexA(l.domain, k % 2 ? .08 : .045); c.fillRect(0, top, w, hh); });
+  if (showLinks) {
+    c.lineWidth = 1;
+    for (let e = 0; e < E; e++) {
+      const a = edgeFrom[e], b = edgeTo[e]; if (!visible(a) || !visible(b) || (tree.nodes[b].unreviewed && !(highlight?.has(a) && highlight?.has(b)))) continue;
+      const [x0, y0, x1, y1, mode] = link(a, b); if (Math.max(x0, x1) + CARD_W < wx0 || Math.min(x0, x1) > wx1 || Math.max(y0, y1) < wy0 || Math.min(y0, y1) > wy1) continue;
+      const on = !highlight || (highlight.has(a) && highlight.has(b)); c.strokeStyle = hexA(tree.nodes[a].domainIndex, on ? (highlight ? .9 : .35) : .06); c.beginPath();
+      if (mode) { const ax = X(x0 + CARD_W / 2), ay = Y(y0), bx = X(x1 + CARD_W / 2), by = Y(y1), m = (ay + by) / 2; c.moveTo(ax, ay); c.bezierCurveTo(ax, m, bx, m, bx, by); }
+      else { const ax = X(x0 + CARD_W), ay = Y(y0), bx = X(x1), by = Y(y1), m = (ax + bx) / 2; c.moveTo(ax, ay); c.bezierCurveTo(m, ay, m, by, bx, by); }
+      c.stroke();
+    }
+  }
+  grid.query(wx0, wy0, wx1, wy1, 20000, i => {
+    if (!visible(i)) return; const n = tree.nodes[i], x = X(layout.x[i]), y = Y(layout.y[i]), cw = CARD_W * sx, ch = CARD_H * s, dim = highlight && !highlight.has(i);
+    c.globalAlpha = dim ? .3 : n.unreviewed ? .6 : 1; c.fillStyle = `rgb(${theme.card.map(v => Math.round(v * 255)).join(',')})`; c.beginPath(); c.roundRect(x, y, cw, ch, Math.min(4, ch / 4)); c.fill();
+    c.fillStyle = hexA(n.domainIndex, .2); c.fill(); c.fillStyle = hexOf(n.domainIndex); c.fillRect(x, y, Math.max(1, 3 * s), ch);
+    if (i === selected) { c.strokeStyle = theme.gold; c.lineWidth = 2; c.stroke(); } c.globalAlpha = 1;
+  });
+  drawLabels(c, 1, false); drawRuler(c, 1, h - DOCK);
+  return svg.toString();
+}
+function exportSVG() { const text = alt!.view === 'cronograma' ? timelineSVG() : alt!.exportSVG(); download(new Blob([text], { type: 'image/svg+xml' }), `techtree-${alt!.view}-${stamp()}.svg`); }
+/** Datos de lo que queda tras los filtros: para hojas de cálculo (CSV) o para programar (JSON). */
+function exportData(kind: 'csv' | 'json') {
+  const rows = tree.nodes.filter(n => visible(n.i)).map(n => ({ id: n.id, nombre: n.name, fecha: n.date || n.year, aproximada: n.approx, tipo: n.kind, ambito: tree.domains[n.domainIndex].name, subambito: tree.subs[n.subIndex].name, personas: n.people, resumen: n.summary, requisitos: n.req.map(r => tree.nodes[r].id).join(' '), sin_revisar: n.unreviewed }));
+  if (kind === 'json') { download(new Blob([JSON.stringify(rows, null, 1)], { type: 'application/json' }), `techtree-${stamp()}.json`); return; }
+  const cell = (v: unknown) => { const t = String(v ?? ''); return /[",\n;]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
+  const keys = Object.keys(rows[0] ?? { id: '' }); download(new Blob(['\ufeff' + [keys.join(','), ...rows.map(r => keys.map(k => cell((r as Record<string, unknown>)[k])).join(','))].join('\r\n')], { type: 'text/csv' }), `techtree-${stamp()}.csv`);
+}
+function showMenu(x: number, y: number, node: number) {
+  const n = node >= 0 ? tree.nodes[node] : null, item = (act: string, ic: string, label: string) => `<button role="menuitem" data-act="${act}">${icon(ic)}<span>${label}</span></button>`;
+  menu.innerHTML = (n ? `<p class="menu-title"><i style="background:${hexOf(n.domainIndex)}"></i>${esc(n.name)}</p>` + item('card', 'panel-left-open', t('menuCard')) + item('enc', 'book-open', t('openEncyclopedia')) + item('chain', 'workflow', t('menuChain')) + item('branch', 'network', t('menuBranch'))
+      + (n.unreviewed ? item('review', 'clipboard-check', t('menuReviewThis')) : '') + (n.people ? item('person', 'user-round', t('menuPerson', { name: n.people.split(/[,;]| y | and /)[0].trim() })) : '') + item('wiki', 'external-link', t('menuWikipedia')) + '<hr>' : '')
+    + item('filters', 'funnel', t('filters')) + item('layers', 'layers', t('layers')) + item('views', 'eye', t('views')) + item('review', 'clipboard-check', t('menuReview')) + '<hr>'
+    + item('reset', 'crosshair', t('menuReset')) + item('png', 'image', t('menuPNG')) + item('svg', 'pen-tool', t('menuSVG')) + item('csv', 'sheet', t('menuCSV')) + item('json', 'braces', t('menuJSON')) + item('link', 'link', t('menuLink'));
+  menu.dataset.node = String(node); menu.hidden = false; refreshIcons();
+  const r = menu.getBoundingClientRect(); menu.style.left = Math.max(8, Math.min(x, innerWidth - r.width - 8)) + 'px'; menu.style.top = Math.max(8, Math.min(y, innerHeight - r.height - 8)) + 'px';
+  menu.querySelector<HTMLElement>('[role=menuitem]')?.focus();
+}
+menu.addEventListener('click', e => {
+  const b = (e.target as HTMLElement).closest<HTMLElement>('[data-act]'); if (!b) return; const act = b.dataset.act!, i = Number(menu.dataset.node); closeMenu();
+  const n = i >= 0 ? tree.nodes[i] : null;
+  if (act === 'card' && n) select(i); else if (act === 'enc' && n) openEncyclopedia(i);
+  else if (act === 'chain' && n) { setView('cadena'); select(i); alt!.focus(i); }
+  else if (act === 'branch' && n) { setView('arbol'); select(i); alt!.branch(i); }
+  else if (act === 'review') review.open(i);
+  else if (act === 'person' && n) { setView('personas'); select(i); alt!.focus(i); }
+  else if (act === 'wiki' && n) window.open(`https://${lang}.wikipedia.org/w/index.php?search=${encodeURIComponent(n.name)}`, '_blank', 'noopener');
+  else if (act === 'filters' || act === 'layers' || act === 'views') openPopover(act);
+  else if (act === 'reset') resetView(); else if (act === 'png') void exportPNG(); else if (act === 'svg') exportSVG();
+  else if (act === 'csv' || act === 'json') exportData(act);
+  else if (act === 'link') { void navigator.clipboard?.writeText(location.href); toast.textContent = t('linkCopied'); toast.hidden = false; setTimeout(() => { toast.hidden = true; }, 1600); }
+});
+menu.addEventListener('keydown', e => {
+  const items = [...menu.querySelectorAll<HTMLElement>('[role=menuitem]')], k = items.indexOf(document.activeElement as HTMLElement);
+  if (e.key === 'Escape') { closeMenu(); e.stopPropagation(); } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); items[(k + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length]?.focus(); }
+});
+addEventListener('pointerdown', e => { if (!menu.hidden && !(e.target as HTMLElement).closest('#context-menu')) closeMenu(); }, true);
+for (const cv of [glCanvas, altCanvas]) {
+  let press: { id: number; x: number; y: number; lx: number; ly: number; moved: boolean } | null = null, tap: { x: number; y: number; t: number } | null = null, timer = 0;
+  cv.addEventListener('pointerdown', e => { if (e.button !== 2) return; e.preventDefault(); closeMenu(); cv.setPointerCapture(e.pointerId); press = { id: e.pointerId, x: e.clientX, y: e.clientY, lx: e.clientX, ly: e.clientY, moved: false }; flight++; });
+  cv.addEventListener('pointermove', e => {
+    if (!press || press.id !== e.pointerId) return; const dx = e.clientX - press.lx, dy = e.clientY - press.ly; press.lx = e.clientX; press.ly = e.clientY;
+    if (!press.moved && Math.hypot(e.clientX - press.x, e.clientY - press.y) < 6) return; press.moved = true; cv.classList.add('dragging');
+    // Arrastre derecho: en el cronograma, arriba y abajo acerca y aleja; a los lados estira el tiempo. Cada vista define el suyo.
+    if (cv === glCanvas) { zoomAt(press.x, press.y, Math.exp(-dy * .008)); if (dx) stretchAt(press.x, Math.exp(dx * .006)); invalidate(); } else alt!.rightDrag(dx, dy, press.x, press.y);
+  });
+  cv.addEventListener('pointerup', e => {
+    if (!press || press.id !== e.pointerId || e.button !== 2) return; const p = press; press = null; cv.classList.remove('dragging'); if (p.moved) return;
+    const now = performance.now();
+    if (tap && now - tap.t < 330 && Math.hypot(tap.x - e.clientX, tap.y - e.clientY) < 24) { clearTimeout(timer); tap = null; resetView(); return; }
+    tap = { x: e.clientX, y: e.clientY, t: now }; const node = cv === glCanvas ? pick(e.clientX, e.clientY) : alt!.nodeAt(e.clientX, e.clientY);
+    // El menú espera a que pase la ventana del doble clic, que restablece la vista.
+    clearTimeout(timer); timer = window.setTimeout(() => { tap = null; showMenu(e.clientX, e.clientY, node); }, 330);
+  });
+  cv.addEventListener('pointercancel', () => { press = null; });
+  cv.addEventListener('contextmenu', e => { e.preventDefault(); if (e.button !== 2 && !press) showMenu(e.clientX || innerWidth / 2, e.clientY || innerHeight / 2, -1); });
+}
+
 // ───────── Menú ─────────
 const panels = ['search', 'views', 'filters', 'layers', 'appearance'];
 function closePopovers() { for (const p of panels) { $('#' + p + '-panel').hidden = true; $('#' + p + '-button').setAttribute('aria-expanded', 'false'); } }
@@ -376,12 +520,50 @@ function openPopover(name: string) { const was = !$('#' + name + '-panel').hidde
 for (const p of panels) $('#' + p + '-button').addEventListener('click', () => openPopover(p));
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const folded = tree.nodes.map(n => fold(n.name)), foldedPeople = tree.nodes.map(n => fold(n.people));
-$('#search-input').addEventListener('input', e => {
-  const q = fold((e.target as HTMLInputElement).value.trim()), box = $('#search-results'); if (q.length < 2) { box.innerHTML = ''; return; }
+// ───────── Búsqueda (sencilla y avanzada) ─────────
+const searchField = <T extends HTMLElement>(id: string) => $<T>('#' + id);
+$<HTMLSelectElement>('#s-domain').innerHTML += tree.domains.map((d, i) => `<option value="${i}">${esc(d.name)}</option>`).join('');
+{ const count = new Map<string, number>(); for (const n of tree.nodes) for (const p of splitPeople(n.people)) count.set(p, (count.get(p) ?? 0) + 1);
+  $('#people-list').innerHTML = [...count.entries()].sort((a, b) => b[1] - a[1]).slice(0, 1500).map(([p]) => `<option value="${esc(p)}">`).join(''); }
+let lastHits: number[] = [];
+/** Visible sin contar el propio filtro de búsqueda, para poder cambiar los criterios con «ver solo los resultados» activo. */
+const visibleBase = (i: number) => { const keep = searchOnly; searchOnly = null; const v = visible(i); searchOnly = keep; return v; };
+function runSearch() {
+  const q = fold(searchField<HTMLInputElement>('search-input').value.trim()), box = $('#search-results');
+  const num_ = (id: string) => { const v = searchField<HTMLInputElement>(id).value.trim(); return v === '' ? null : Number(v); };
+  const from = num_('s-from'), to = num_('s-to'), person = fold(searchField<HTMLInputElement>('s-person').value.trim()), kind = searchField<HTMLSelectElement>('s-kind').value;
+  const dom = searchField<HTMLSelectElement>('s-domain').value, withPlace = searchField<HTMLInputElement>('s-place').checked, twinsOnly = searchField<HTMLInputElement>('s-twins').checked, reviewed = searchField<HTMLInputElement>('s-reviewed').checked;
+  const advanced = from !== null || to !== null || !!person || !!kind || dom !== '' || withPlace || twinsOnly || reviewed;
+  if (q.length < 2 && !advanced) { box.innerHTML = ''; $('#search-count').textContent = ''; lastHits = []; return; }
   const hits: [number, number][] = [];
-  for (let i = 0; i < N && hits.length < 4000; i++) { if (!visible(i)) continue; const p = folded[i].indexOf(q); if (p >= 0) hits.push([i, p === 0 ? 0 : folded[i][p - 1] === ' ' ? 1 : 2]); else if (foldedPeople[i].includes(q)) hits.push([i, 3]); }
-  hits.sort((a, b) => a[1] - b[1] || tree.nodes[a[0]].name.length - tree.nodes[b[0]].name.length);
-  box.innerHTML = hits.length ? hits.slice(0, 40).map(([i]) => { const n = tree.nodes[i]; return `<button class="result" data-go="${i}"><strong>${esc(n.name)}</strong><span>${when(n)}</span><small>${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}${n.people ? ' · ' + esc(n.people) : ''}${n.unreviewed ? ' · ' + t('unreviewed') : ''}</small></button>`; }).join('') : `<p class="empty">${t('noResults')}</p>`;
+  for (let i = 0; i < N; i++) {
+    const n = tree.nodes[i]; if (!visibleBase(i)) continue;
+    if (from !== null && n.t < from) continue; if (to !== null && n.t > to + 1) continue; if (kind && n.kind !== kind) continue; if (dom !== '' && n.domainIndex !== Number(dom)) continue;
+    if (withPlace && n.place < 0) continue; if (twinsOnly && !n.twins.length) continue; if (reviewed && n.unreviewed) continue; if (person && !foldedPeople[i].includes(person)) continue;
+    let rank = 4; if (q.length >= 2) { const p = folded[i].indexOf(q); if (p >= 0) rank = p === 0 ? 0 : folded[i][p - 1] === ' ' ? 1 : 2; else if (foldedPeople[i].includes(q)) rank = 3; else continue; }
+    hits.push([i, rank]);
+  }
+  hits.sort((a, b) => a[1] - b[1] || (q.length >= 2 ? tree.nodes[a[0]].name.length - tree.nodes[b[0]].name.length : tree.nodes[a[0]].t - tree.nodes[b[0]].t));
+  lastHits = hits.map(h => h[0]); $('#search-count').textContent = hits.length ? t('resultsCount', { n: num(hits.length) }) : '';
+  box.innerHTML = hits.length ? hits.slice(0, 60).map(([i]) => { const n = tree.nodes[i]; return `<button class="result" data-go="${i}"><strong>${esc(n.name)}</strong><span>${when(n)}</span><small>${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}${n.people ? ' · ' + esc(n.people) : ''}${n.unreviewed ? ' · ' + t('unreviewed') : ''}</small></button>`; }).join('') : `<p class="empty">${t('noResults')}</p>`;
+}
+for (const id of ['search-input', 's-from', 's-to', 's-person']) searchField(id).addEventListener('input', runSearch);
+for (const id of ['s-kind', 's-domain', 's-place', 's-twins', 's-reviewed']) searchField(id).addEventListener('change', runSearch);
+$('#search-adv-toggle').addEventListener('click', () => { const box = $('#search-adv'); box.hidden = !box.hidden; $('#search-adv-toggle').setAttribute('aria-expanded', String(!box.hidden)); });
+/** Resalta un conjunto en todas las vistas, sin ficha abierta. */
+function markSet(ids: number[]) {
+  select(-1); if (!ids.length) return; highlight = new Set(ids);
+  const shown = ids.filter(visible), rect = new Float32Array(shown.length * 4), color = new Uint8Array(shown.length * 4), kind = new Float32Array(shown.length);
+  shown.forEach((id, k) => { rect.set(nodeRect.subarray(id * 4, id * 4 + 4), k * 4); color.set([...paint(tree.nodes[id].domainIndex), 255], k * 4); kind[k] = nodeKind[id]; });
+  hiNodes = renderer.rects(rect, color, kind, hiNodes); hiEdges = renderer.edges(new Float32Array(0), new Uint8Array(0), new Float32Array(0), true, hiEdges); ring = renderer.rects(new Float32Array(0), new Uint8Array(0), new Float32Array(0), ring);
+  alt?.invalidate(); invalidate();
+}
+$('#s-mark').addEventListener('click', () => { markSet(lastHits); closePopovers(); });
+$('#s-only').addEventListener('click', () => { const on = !searchOnly && lastHits.length > 0; searchOnly = on ? new Set(lastHits) : null; $('#s-only').setAttribute('aria-pressed', String(on)); relayout(); runSearch(); });
+$('#s-clear').addEventListener('click', () => {
+  for (const id of ['search-input', 's-from', 's-to', 's-person']) searchField<HTMLInputElement>(id).value = '';
+  for (const id of ['s-kind', 's-domain']) searchField<HTMLSelectElement>(id).value = ''; for (const id of ['s-place', 's-twins', 's-reviewed']) searchField<HTMLInputElement>(id).checked = false;
+  const had = !!searchOnly; searchOnly = null; $('#s-only').setAttribute('aria-pressed', 'false'); if (had) relayout(); select(-1); runSearch();
 });
 const press = (id: string, fn: (on: boolean) => void) => $(id).addEventListener('click', e => { const b = e.currentTarget as HTMLElement, on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); fn(on); invalidate(); });
 /** Filtrar o cambiar franjas y eje rehace la disposición: lo que queda se reinterpreta y se junta. */
@@ -398,7 +580,7 @@ $('#domain-chips').addEventListener('click', e => { const b = (e.target as HTMLE
 document.querySelectorAll<HTMLElement>('[data-domains]').forEach(b => b.addEventListener('click', () => { hiddenDomains.clear(); if (b.dataset.domains === 'none') tree.domains.forEach((_, i) => hiddenDomains.add(i)); syncChips(); relayout(); }));
 { const range = $<HTMLInputElement>('#min-enables'); let timer = 0;
   range.addEventListener('input', () => { $('#min-enables-value').textContent = range.value; clearTimeout(timer); timer = window.setTimeout(() => { minEnables = Number(range.value); relayout(); }, 140); }); }
-press('#layer-links', on => { showLinks = on; }); press('#layer-stages', on => { showStages = on; syncLayers(); alt?.relayout(); }); press('#layer-stage-colors', on => { stageColors = on; alt?.relayout(); }); press('#layer-names', on => { showNames = on; alt?.relayout(); });
+press('#layer-links', on => { showLinks = on; }); press('#layer-twins', on => { showTwins = on; }); press('#layer-stages', on => { showStages = on; syncLayers(); alt?.relayout(); }); press('#layer-stage-colors', on => { stageColors = on; alt?.relayout(); }); press('#layer-names', on => { showNames = on; alt?.relayout(); });
 press('#layer-wikidata', on => { showWikidata = on; try { localStorage.setItem('techtree-wikidata', on ? 'on' : 'off'); } catch { /* sin almacenamiento */ } relayout(); });
 press('#layer-bands', on => { showBands = on; saveLayout(); relayout(); });
 press('#layer-time', on => { timeAxis = on; saveLayout(); relayout(); });

@@ -1,0 +1,73 @@
+# Inventos independientes: el mismo avance logrado por separado, sin contacto entre sus autores.
+# Las líneas «= id, id, … | nota» agrupan los gemelos; ninguno puede ser precedente de otro del mismo grupo.
+@ matematicas | Matemáticas | #6b8cd6
+@@ analisis | Análisis
+calculo-leibniz | 1675-11-11 | C | Cálculo de Leibniz | geometria-analitica, exhaucion | Notación diferencial dx y el signo ∫, desarrollados sin conocer las fluxiones de Newton; publicado en 1684. | Gottfried Leibniz
+@@ numero | Números y álgebra
+cero-babilonio | ~-300 | C | Cero posicional babilonio | numeracion-sexagesimal | Doble cuña que marca una posición vacía en los números sexagesimales; no se usaba al final ni sola. |
+logaritmos-burgi | 1620 | C | Tablas de progresiones de Bürgi | decimales, trigonometria | Logaritmos concebidos hacia 1588 y publicados en Praga en 1620, sin relación con los de Napier. | Jost Bürgi
+@@ geometria | Geometría
+geometria-bolyai | 1832 | C | Geometría absoluta de Bolyai | elementos | Geometría sin el postulado de las paralelas, publicada como apéndice al libro de su padre, sin conocer la obra de Lobachevski. | János Bolyai
+@ electricidad | Electricidad | #e0b84f
+@@ telecom | Telecomunicación
+teletrofono-meucci | 1856 | I | Teletrófono de Meucci | telegrafo-electrico, induccion | Aparato electromagnético para transmitir la voz construido en Nueva York; su aviso de patente de 1871 caducó por falta de pago. | Antonio Meucci
+telefono-gray | 1876-02-14 | I | Teléfono de Elisha Gray | induccion, telegrafo-electrico | Transmisor de líquido descrito en un aviso de patente presentado el mismo día que la solicitud de Bell. | Elisha Gray
+radio-popov | 1895-05-07 | I | Receptor de Popov | cohesor, codigo-morse | Receptor con cohesor presentado en San Petersburgo, que registraba tormentas y señales sin conocer el trabajo de Marconi. | Aleksandr Popov
+@@ iluminacion | Iluminación
+bombilla-swan | 1878-12-18 | I | Lámpara de Swan | filamento-carbon, bomba-sprengel | Lámpara de filamento de carbono mostrada en Newcastle meses antes que la de Edison; acabaron fundando una empresa común. | Joseph Swan
+@ quimica | Química | #5fb39a
+@@ moderna | Química moderna
+oxigeno-priestley | 1774-08-01 | D | Oxígeno de Priestley | aire-fijo, flogisto | «Aire desflogistizado» obtenido calentando óxido de mercurio; Scheele lo había aislado antes, pero no publicó hasta 1777. | Joseph Priestley
+tabla-meyer | 1870 | C | Tabla periódica de Meyer | ley-avogadro, espectroscopia | Ordenación periódica por volúmenes atómicos, preparada a la vez que la de Mendeléyev. | Lothar Meyer
+@ medicina | Medicina y biología | #d65f7a
+@@ genetica | Genética y evolución
+seleccion-wallace | 1858-07-01 | C | Selección natural según Wallace | clasificacion-linneo, lamarckismo | Ensayo de Ternate, escrito sin conocer el trabajo de Darwin; los dos se leyeron juntos en la Sociedad Linneana de Londres. | Alfred Russel Wallace
+@@ antigua | Medicina antigua y cirugía
+anestesia-long | 1842-03-30 | T | Éter de Crawford Long | acido-nitrico, destilacion-alcohol | Extirpación de un tumor con éter en Georgia (Estados Unidos), cuatro años antes que Morton; no lo publicó hasta 1849. | Crawford Long
+@@ anatomia | Anatomía
+momias-chinchorro | ~-5050 | T | Momias chinchorro | ocre-funerario | Momificación artificial en la costa de Chile y Perú, dos milenios antes que en Egipto. |
+@ fisica | Física | #7a8fe0
+@@ termodinamica | Termodinámica
+ley-mariotte | 1676 | C | Ley de Mariotte | bomba-vacio | Relación entre presión y volumen del aire, hallada en Francia sin conocer la de Boyle. | Edme Mariotte
+@ energia | Energía y máquinas | #d9774a
+@@ combustion | Combustión y motores
+turborreactor-ohain | 1937-09 | I | Turborreactor de Von Ohain | turbina-gas, acero-inoxidable | El He S 3 funcionó en septiembre de 1937 sin conocer el motor de Whittle y voló en el He 178 en 1939. | Hans von Ohain
+@ electronica | Electrónica e informática | #5aa0d8
+@@ calculo-mecanico | Cálculo mecánico
+reloj-calculador | 1623 | I | Reloj calculador de Schickard | engranaje-reloj | Máquina de sumar y restar descrita en cartas a Kepler, veinte años antes de la pascalina. | Wilhelm Schickard
+@@ software | Software
+clave-publica-gchq | 1973 | C | Cifrado no secreto del GCHQ | teoria-informacion, bmc-cin-cifrado-g3 | James Ellis lo concibió y Clifford Cocks lo hizo realidad en 1973; quedó clasificado hasta 1997. | James Ellis, Clifford Cocks, Malcolm Williamson
+@@ laser | Láser y máser
+maser-basov | 1955 | I | Máser de Básov y Prójorov | emision-estimulada, radar | Propuesta soviética de amplificador molecular, desarrollada a la vez que el máser de Townes. | Nikolái Básov, Aleksandr Prójorov
+@ comunicacion | Comunicación | #b08ad6
+@@ imagen | Imagen
+fotografia-florence | 1833 | T | Fotografía de Hércules Florence | camara-oscura | En Campinas (Brasil) fijó imágenes con nitrato de plata y llamó al proceso «photographie», sin contacto con los inventores europeos. | Hércules Florence
+@ metalurgia | Minería y metalurgia | #b5764f
+@@ hierro | Hierro
+hierro-africa | ~-800 | T | Hierro en el África occidental | carbon-vegetal, fuelle | Hornos de Termit y de la cultura Nok; se debate si fue un invento propio o llegó desde el norte. |
+
+= calculo, calculo-leibniz | Newton y Leibniz llegaron al cálculo por caminos distintos; la disputa por la prioridad duró décadas.
+= teletrofono-meucci, telefono, telefono-gray | Bell y Gray presentaron sus papeles el mismo día; Meucci había construido antes su aparato.
+= radiotelegrafia, radio-popov | Marconi y Popov construyeron receptores de radio el mismo año.
+= bombilla, bombilla-swan | Swan y Edison llegaron a la lámpara de filamento de carbono por separado.
+= oxigeno, oxigeno-priestley | Scheele y Priestley aislaron el oxígeno por separado; Lavoisier lo interpretó.
+= tabla-periodica, tabla-meyer | Mendeléyev y Meyer ordenaron los elementos a la vez.
+= evolucion, seleccion-wallace | Darwin y Wallace llegaron por separado a la selección natural.
+= anestesia, anestesia-long | Long y Morton usaron el éter como anestésico sin saber el uno del otro.
+= momificacion, momias-chinchorro | La momificación artificial surgió en los Andes y en Egipto por separado.
+= ley-boyle, ley-mariotte | Boyle y Mariotte hallaron la misma ley de los gases.
+= turborreactor, turborreactor-ohain | Whittle y Von Ohain desarrollaron el turborreactor a la vez, uno en cada bando.
+= pascalina, reloj-calculador | Schickard y Pascal construyeron calculadoras mecánicas sin relación entre ellas.
+= clave-publica, clave-publica-gchq | La criptografía de clave pública se inventó en secreto en el GCHQ y en abierto en Stanford.
+= maser, maser-basov | El máser nació a la vez en Estados Unidos y en la Unión Soviética; compartieron el Nobel de 1964.
+= daguerrotipo, fotografia-florence | La fotografía se inventó en Francia y, por separado, en Brasil.
+= reduccion-hierro, hierro-africa | La metalurgia del hierro del África occidental pudo ser un invento propio.
+= ceramica-vasijas, ceramica-sahara | La cerámica se inventó en Asia oriental y en el Sahara por separado.
+= cero, cero-maya, cero-babilonio | El cero apareció en Mesopotamia, en Mesoamérica y en la India.
+= logaritmos, logaritmos-burgi | Napier y Bürgi idearon los logaritmos por separado.
+= geometria-no-euclidea, geometria-bolyai | Lobachevski y Bolyai publicaron geometrías no euclidianas sin conocerse.
+= mecanica-matricial, ecuacion-schrodinger | Heisenberg y Schrödinger formularon la mecánica cuántica de dos maneras que resultaron equivalentes.
+= tipos-moviles, imprenta | Los tipos móviles se inventaron en China y, siglos después, en Europa sin conexión directa.
+= circuito-integrado, proceso-planar | Kilby y Noyce llegaron al circuito integrado con meses de diferencia.
+= escritura-cuneiforme, jeroglificos, escritura-china, escritura-zapoteca | La escritura se inventó al menos en Mesopotamia, China y Mesoamérica; en Egipto quizá también.
+= trigo-cebada, mijo, arroz, maiz, patata, taro-kuk | La agricultura nació en varios focos sin contacto: Oriente Próximo, China, Mesoamérica, los Andes y Nueva Guinea.

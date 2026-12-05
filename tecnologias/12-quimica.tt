@@ -13,7 +13,7 @@ aire-fijo | 1754 | D | Dióxido de carbono | quimico-esceptico, balanza-precisio
 balanza-precision | ~1750 | H | Balanza analítica | balanza, acero-crisol | Cruz ligera sobre cuchillas de acero o ágata: pesadas al miligramo.
 hidrogeno | 1766 | D | Hidrógeno | aire-fijo, acido-nitrico | El «aire inflamable» desprendido al atacar metales con ácido. | Henry Cavendish
 nitrogeno | 1772 | D | Nitrógeno | aire-fijo | «Aire nocivo» que no mantiene la combustión. | Daniel Rutherford
-oxigeno | 1774 | D | Oxígeno | aire-fijo, flogisto | El «aire desflogisticado» obtenido calentando óxido de mercurio. | Carl Scheele, Joseph Priestley
+oxigeno | ~1772 | D | Oxígeno | aire-fijo, flogisto | «Aire de fuego» obtenido calentando salitre y óxido de mercurio; Scheele no lo publicó hasta 1777. | Carl Scheele
 cloro | 1774 | D | Cloro | acido-nitrico | Gas verdoso obtenido del ácido muriático. | Carl Scheele
 combustion-lavoisier | 1777 | C | Teoría de la combustión por oxígeno | oxigeno, balanza-precision | Conservación de la masa. | Antoine Lavoisier
 composicion-agua | 1783 | D | Composición del agua | hidrogeno, oxigeno | El agua es un compuesto de hidrógeno y oxígeno. | Henry Cavendish, Antoine Lavoisier

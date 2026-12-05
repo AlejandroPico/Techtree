@@ -5,9 +5,12 @@ export interface Subdomain { id: string; domain: string; name: string }
 export interface Tech {
   id: string; name: string; year: number; /** fecha exacta opcional: AAAA-MM o AAAA-MM-DD */ date?: string; /** posición temporal en años decimales */ t: number; approx: boolean; kind: Kind; domain: string; sub: string;
   summary: string; people: string; requires: string[]; /** importado de Wikidata, sin revisar */ unreviewed: boolean;
+  /** inventos independientes del mismo grupo (sin él mismo) y nota del grupo */ twins: number[]; twinNote: string; /** lugar de origen (índice en tree.places) o -1 */ place: number;
+  /** enlaces cargados con la ficha: elemento de Wikidata, artículos y archivo de imagen de Commons */ qid: string; eswiki: string; enwiki: string; image: string;
   /** índices resueltos */ i: number; req: number[]; enables: number[]; subIndex: number; domainIndex: number;
 }
-export interface Tree { domains: Domain[]; subs: Subdomain[]; nodes: Tech[]; byId: Map<string, Tech>; presentYear: number; /** asegura que el resumen del avance está cargado */ detail(n: Tech): Promise<void>; /** descarga todos los resúmenes de una vez */ detailAll(): Promise<unknown> }
+export interface Place { name: string; lat: number; lon: number; /** deducido del texto, no de Wikidata */ guess: boolean }
+export interface Tree { places: Place[]; domains: Domain[]; subs: Subdomain[]; nodes: Tech[]; byId: Map<string, Tech>; presentYear: number; /** asegura que el resumen del avance está cargado */ detail(n: Tech): Promise<void>; /** descarga todos los resúmenes de una vez */ detailAll(): Promise<unknown> }
 
 const DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 /** Fracción de año de una fecha AAAA-MM(-DD): los meses ocupan doceavos iguales, como en la regla. */
@@ -25,9 +28,17 @@ export async function loadTree(base: string, lang: string): Promise<Tree> {
   const nodes = (idx.id as string[]).map((id, i) => ({ id, name: text.names[i], year: idx.year[i], date: idx.date[i] ?? '', approx: approx.has(i), kind: idx.kinds[idx.kind[i]],
     sub: subs[idx.sub[i]].id, domain: subs[idx.sub[i]].domain, summary: '', people: idx.people[i] ?? '', unreviewed: unreviewed.has(i), requires: (idx.req[i] as number[]).map(r => idx.id[r]) })) as unknown as Tech[];
   const tree = link(domains, subs, nodes), pending = new Map<number, Promise<void>>();
+  tree.places = (idx.places ?? []).map((p: [string, number, number, number]) => ({ name: p[0], lat: p[1], lon: p[2], guess: !!p[3] }));
+  for (const k in idx.place ?? {}) nodes[Number(k)].place = idx.place[k];
+  const notes: string[] = await fetch(`${base}data/textos/${content}/gemelos.json`).then(r => r.ok ? r.json() : []).catch(() => []);
+  (idx.twins ?? []).forEach((g: number[], k: number) => { for (const i of g) { nodes[i].twins = g.filter(j => j !== i); nodes[i].twinNote = notes[k] ?? ''; } });
   tree.detail = n => {
     if (n.summary) return Promise.resolve(); let p = pending.get(n.domainIndex);
-    if (!p) { p = fetch(`${base}data/textos/${content}/detalle-${n.domain}.json`).then(r => r.json()).then((t: Record<string, string>) => { for (const k in t) nodes[Number(k)].summary = t[k]; }); pending.set(n.domainIndex, p); }
+    if (!p) {
+      const texts = fetch(`${base}data/textos/${content}/detalle-${n.domain}.json`).then(r => r.json()).then((t: Record<string, string>) => { for (const k in t) nodes[Number(k)].summary = t[k]; });
+      const links = fetch(`${base}data/enlaces/${n.domain}.json`).then(r => r.ok ? r.json() : {}).then((t: Record<string, string[]>) => { for (const k in t) { const m = nodes[Number(k)]; [m.qid, m.eswiki, m.enwiki, m.image] = t[k]; } }).catch(() => undefined);
+      p = Promise.all([texts, links]).then(() => undefined); pending.set(n.domainIndex, p);
+    }
     return p;
   };
   tree.detailAll = () => { const one = new Map<number, Tech>(); for (const n of nodes) if (!one.has(n.domainIndex)) one.set(n.domainIndex, n); return Promise.all([...one.values()].map(n => tree.detail(n))); };
@@ -35,9 +46,9 @@ export async function loadTree(base: string, lang: string): Promise<Tree> {
 }
 export function link(domains: Domain[], subs: Subdomain[], nodes: Tech[]): Tree {
   const byId = new Map<string, Tech>(), subIndex = new Map(subs.map((s, i) => [s.id, i])), domIndex = new Map(domains.map((d, i) => [d.id, i]));
-  nodes.forEach((n, i) => { n.i = i; n.t = n.year + dateFraction(n.date); n.req = []; n.enables = []; n.subIndex = subIndex.get(n.sub)!; n.domainIndex = domIndex.get(n.domain)!; byId.set(n.id, n); });
+  nodes.forEach((n, i) => { n.twins ??= []; n.twinNote ??= ''; n.place ??= -1; n.qid ??= ''; n.eswiki ??= ''; n.enwiki ??= ''; n.image ??= ''; n.i = i; n.t = n.year + dateFraction(n.date); n.req = []; n.enables = []; n.subIndex = subIndex.get(n.sub)!; n.domainIndex = domIndex.get(n.domain)!; byId.set(n.id, n); });
   for (const n of nodes) for (const r of n.requires) { const p = byId.get(r); if (p) { n.req.push(p.i); p.enables.push(n.i); } }
-  return { domains, subs, nodes, byId, presentYear: new Date().getFullYear(), detail: () => Promise.resolve(), detailAll: () => Promise.resolve() };
+  return { places: [], domains, subs, nodes, byId, presentYear: new Date().getFullYear(), detail: () => Promise.resolve(), detailAll: () => Promise.resolve() };
 }
 /** Todos los precedentes (transitivos) de un avance. */
 export function ancestors(tree: Tree, start: number): Set<number> {

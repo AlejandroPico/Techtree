@@ -6,7 +6,7 @@ Pizarra de trabajo. Las fases terminadas se eliminan de aquí y quedan en [CHANG
 
 Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.599 avances revisados (×6,4) y 12.866 importados de Wikidata sin revisar (total ×21); F1 y F1b terminadas. Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
 
-- **F2 · Fichas completas.** Imagen por avance (Wikimedia Commons, con licencia y autor), referencias por avance, rango de incertidumbre de las fechas, lugar, e invenciones independientes en varias regiones (hoy cada avance tiene una sola fecha).
+- **F2 · Fichas completas.** Hecho en 0.19.0: imagen de Commons con autor y licencia, fuentes automáticas (Wikipedia y Wikidata), lugar de origen y 25 grupos de inventos independientes. Falta: emparejar los 4.200 avances revisados que aún no tienen elemento de Wikidata, referencias bibliográficas propias por avance y rango de incertidumbre de las fechas.
 - **F3 · Enciclopedia.** Artículos largos por avance, con diagramas interactivos y animaciones; páginas de ámbito, de periodo y de persona; lectura en voz alta ya disponible.
 - **F4 · Escala (segunda parte).** Hecha la carga progresiva de textos. Falta: Datos en teselas por tiempo y ámbito con carga progresiva, índice de búsqueda precompilado y disposición calculada en la compilación. Importación asistida desde Wikidata, marcada como «sin revisar» hasta su verificación.
 - **F5 · Idiomas del contenido.** Estructura `i18n/` lista; falta traducir. Nombres y resúmenes en catalán, inglés, francés, alemán, portugués e italiano; después chino, japonés, hindi, ruso y árabe.
@@ -16,8 +16,9 @@ Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1
 ## Comprobaciones pendientes
 
 - Capa de Wikidata: revisar por lotes (traducir descripciones en inglés, asignar ámbito propio y requisitos reales) y pasar a revisados los avances que lo merezcan.
-- Vistas alternativas: probarlas en móvil y con `?stress=` (están pensadas para el corpus real; con millones de elementos la radial, el cono y los estratos dibujan en 2D y pueden ir lentos). En las vistas 3D falta el gesto de pellizco y el giro con el teclado.
-- Globo de relaciones (como en Relitree): pendiente de que los avances tengan lugar geográfico (F2).
+- Vistas alternativas: probarlas en móvil y con `?stress=` (están pensadas para el corpus real; con millones de elementos la radial, el cono y los estratos dibujan en 2D y pueden ir lentos). En las vistas 3D falta el gesto de pellizco.
+- Mapa del mundo: solo 880 avances revisados tienen lugar (762 deducidos del texto); ampliar el nomenclátor y revisar los lugares deducidos.
+- Emparejamientos automáticos con Wikipedia: revisar los dudosos (los avances con nombres genéricos pueden apuntar a un artículo más amplio).
 - Ampliar los resúmenes demasiado breves (unos 730 de menos de 24 caracteres).
 
 - Medir fotogramas por segundo en una GPU real con `?stress=1000000` (en el entorno de desarrollo solo había WebGL por software).

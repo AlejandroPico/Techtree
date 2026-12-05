@@ -7,7 +7,7 @@ import { FONT, alpha, ellipsis, type AltViews, type View } from './views';
  * Vistas con profundidad: el cono (el cronograma enrollado en el tiempo), los estratos (una lámina por época)
  * y el árbol genealógico. Las dos primeras usan una cámara orbital propia; el árbol, la cámara plana común.
  */
-interface Orbit { yaw: number; pitch: number; zoom: number; lift: number }
+interface Orbit { yaw: number; pitch: number; zoom: number; lift: number; tx: number; tz: number }
 type Projected = { x: number; y: number; z: number; f: number };
 const clamp = (n: number, a: number, b: number) => Math.min(b, Math.max(a, n));
 const shortTurn = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
@@ -16,14 +16,14 @@ const shortTurn = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
 function projector(o: Orbit, w: number, h: number, base: number) {
   const sy = Math.sin(o.yaw), cy = Math.cos(o.yaw), sp = Math.sin(o.pitch), cp = Math.cos(o.pitch), s = base * o.zoom, cx = w / 2, cyy = h / 2 + 10;
   return (x: number, y: number, z: number): Projected => {
-    const xr = x * cy + z * sy, zr = -x * sy + z * cy, yy = y - o.lift;
+    x -= o.tx; z -= o.tz; const xr = x * cy + z * sy, zr = -x * sy + z * cy, yy = y - o.lift;
     const up = yy * cp - zr * sp, depth = yy * sp + zr * cp, f = 6 / (6 - depth);
     return { x: cx + xr * s * f, y: cyy - up * s * f, z: depth, f };
   };
 }
 
 /** Arrastre orbital común: girar, inclinar y, con Mayúsculas, recorrer el eje vertical. */
-function orbitControls(v: AltViews, o: Orbit, reset: () => void, liftRange: [number, number]) {
+function orbitControls(v: AltViews, o: Orbit, reset: () => void, liftRange: [number, number], planar = false) {
   let last: { x: number; y: number } | null = null;
   return {
     drag: (x: number, y: number, start: boolean) => {
@@ -37,6 +37,22 @@ function orbitControls(v: AltViews, o: Orbit, reset: () => void, liftRange: [num
       if (shift) o.lift = clamp(o.lift - dy * .0018 / o.zoom, ...liftRange); else o.zoom = clamp(o.zoom * Math.exp(-dy * .0016), .35, 14);
     },
     reset,
+    /** Botón derecho: arriba y abajo recorre el eje vertical; a los lados, gira. */
+    rightDrag: (dx: number, dy: number) => { o.lift = clamp(o.lift + dy * .006 / o.zoom, ...liftRange); o.yaw += dx * .006; },
+    /** Teclado tipo videojuego: W/S avanzan, A/D se desplazan, Q/E bajan y suben; las flechas giran e inclinan. */
+    move: (keys: Set<string>, dt: number) => {
+      let changed = false; const sp = dt / o.zoom, has = (k: string) => keys.has(k);
+      const fx = -Math.sin(o.yaw), fz = Math.cos(o.yaw), rx = Math.cos(o.yaw), rz = Math.sin(o.yaw);
+      if (has('w')) { if (planar) { o.tx -= fx * sp * 1.4; o.tz -= fz * sp * 1.4; } else o.zoom = clamp(o.zoom * Math.exp(dt * 1.4), .35, 14); changed = true; }
+      if (has('s')) { if (planar) { o.tx += fx * sp * 1.4; o.tz += fz * sp * 1.4; } else o.zoom = clamp(o.zoom * Math.exp(-dt * 1.4), .35, 14); changed = true; }
+      if (has('a')) { if (planar) { o.tx -= rx * sp * 1.4; o.tz -= rz * sp * 1.4; } else o.yaw -= dt * 1.4; changed = true; }
+      if (has('d')) { if (planar) { o.tx += rx * sp * 1.4; o.tz += rz * sp * 1.4; } else o.yaw += dt * 1.4; changed = true; }
+      if (has('q')) { o.lift = clamp(o.lift - sp * 1.2, ...liftRange); changed = true; }
+      if (has('e')) { o.lift = clamp(o.lift + sp * 1.2, ...liftRange); changed = true; }
+      if (has('arrowleft')) { o.yaw -= dt * 1.6; changed = true; } if (has('arrowright')) { o.yaw += dt * 1.6; changed = true; }
+      if (has('arrowup')) { o.pitch = clamp(o.pitch + dt * 1.2, -1.45, 1.45); changed = true; } if (has('arrowdown')) { o.pitch = clamp(o.pitch - dt * 1.2, -1.45, 1.45); changed = true; }
+      return changed;
+    },
   };
 }
 
@@ -62,11 +78,11 @@ export function cone(v: AltViews): View {
   const landmarks = shown.filter(i => !tree.nodes[i].unreviewed).sort((a, b) => tree.nodes[b].enables.length - tree.nodes[a].enables.length).slice(0, 160);
   const sx = new Float32Array(N), sy = new Float32Array(N), sz = new Float32Array(N);
   const rings = timed && L.stages ? periods.filter(p => p.row === 1).map(p => ({ name: p.name, color: v.host.periodColor(p.color), u: layout.yearToX(p.from) / W, u1: layout.yearToX(p.to === NOW ? tree.presentYear : p.to) / W })) : [];
-  const reset = () => { Object.assign(o, { yaw: -.5, pitch: .32, zoom: 1, lift: 0 }); };
+  const reset = () => { Object.assign(o, { yaw: -.5, pitch: .32, zoom: 1, lift: 0, tx: 0, tz: 0 }); };
   const ctl = orbitControls(v, o, reset, [-HGT * .6, HGT * .6]);
   return {
     pannable: false, ...ctl, refresh: () => {},
-    focus: i => { o.yaw = -aa[i]; o.lift = (ua[i] - .5) * HGT; o.zoom = Math.max(o.zoom, 2.4); },
+    focus: i => { o.tx = 0; o.tz = 0; o.yaw = -aa[i]; o.lift = (ua[i] - .5) * HGT; o.zoom = Math.max(o.zoom, 2.4); },
     draw: (c, w, h) => {
       const col = v.colors, P = projector(o, w, h, Math.min(w, h - 60) * .36), hi = v.host.highlight(), sel = v.host.selected();
       // Superficie: sectores de los ámbitos, más visibles por delante
@@ -174,12 +190,15 @@ export function strata(v: AltViews): View {
     era[n.i] = k; perEra[k]++; px[n.i] = subX[n.subIndex] + (hash - .5) * (2 * WID / S) * .85; py[n.i] = bottom + k * GAP; pz[n.i] = DEP - f * 2 * DEP; shown.push(n.i);
   }
   const sx = new Float32Array(N), sy = new Float32Array(N), sz = new Float32Array(N);
-  let only = -1; const labels: { k: number; x: number; y: number; w: number }[] = [];
-  const reset = () => { Object.assign(o, { yaw: -.36, pitch: .5, zoom: 1, lift: 0 }); only = -1; };
-  const ctl = orbitControls(v, o, reset, [bottom - .2, -bottom + .2]);
+  let only = -1, inside = false; const labels: { k: number; x: number; y: number; w: number }[] = []; let buttons: { id: string; x: number; y: number; w: number }[] = [];
+  const reset = () => { Object.assign(o, { yaw: -.36, pitch: .5, zoom: 1, lift: 0, tx: 0, tz: 0 }); only = -1; inside = false; };
+  /** Entrar en una época: cámara casi cenital sobre su lámina, de cerca, para recorrerla con WASD. */
+  const enter = (k: number) => { only = k; inside = true; Object.assign(o, { lift: bottom + k * GAP, pitch: 1.12, zoom: 2.6, tx: 0, tz: 0 }); };
+  const leave = () => { inside = false; Object.assign(o, { pitch: .5, zoom: 1, lift: 0, tx: 0, tz: 0 }); };
+  const ctl = orbitControls(v, o, reset, [bottom - .2, -bottom + .2], true);
   return {
     pannable: false, ...ctl, refresh: () => {},
-    focus: i => { only = -1; o.lift = py[i]; o.zoom = Math.max(o.zoom, 1.8); },
+    focus: i => { if (!shown.includes(i)) return; enter(era[i]); o.tx = px[i]; o.tz = pz[i]; o.zoom = 4; },
     draw: (c, w, h) => {
       const col = v.colors, P = projector(o, w, h, Math.min(w * .27, (h - 60) * .2)), hi = v.host.highlight(), sel = v.host.selected(), L = v.host.layers();
       const lit = (k: number) => only < 0 || only === k;
@@ -196,8 +215,8 @@ export function strata(v: AltViews): View {
           s0 = s1;
         }
         const q = P(-WID - .1, y, DEP + .05); c.font = `600 11px ${FONT}`; c.textAlign = 'right'; c.textBaseline = 'middle';
-        const label = `${eras[k].name} · ${num(perEra[k])}`, tw = c.measureText(label).width; c.fillStyle = only === k ? col.gold : lit(k) ? col.text : col.muted; c.fillText(label, q.x - 4, q.y);
-        labels.push({ k, x: q.x - 8 - tw, y: q.y, w: tw + 8 });
+        const label = `${eras[k].name} · ${num(perEra[k])}`, tw = c.measureText(label).width;
+        if (!inside || only === k) { c.fillStyle = only === k ? col.gold : lit(k) ? col.text : col.muted; c.fillText(label, q.x - 4, q.y); labels.push({ k, x: q.x - 8 - tw, y: q.y, w: tw + 8 }); }
       }
       for (const i of shown) { const q = P(px[i], py[i], pz[i]); sx[i] = q.x; sy[i] = q.y; sz[i] = q.z; }
       // Enlaces entre láminas: arcos que se levantan hacia delante
@@ -223,23 +242,47 @@ export function strata(v: AltViews): View {
       if (sel >= 0 && v.host.visible(sel)) { c.beginPath(); c.arc(sx[sel], sy[sel], 7, 0, Math.PI * 2); c.lineWidth = 2; c.strokeStyle = col.gold; c.stroke(); }
       const hov = v.hover?.kind === 'node' ? v.hover.i : -1;
       if (hov >= 0) { c.beginPath(); c.arc(sx[hov], sy[hov], 6, 0, Math.PI * 2); c.lineWidth = 1.5; c.strokeStyle = col.text; c.stroke(); }
-      if (L.names && hi) {
-        const free = labeller(); c.font = `11.5px ${FONT}`; c.textAlign = 'left'; c.textBaseline = 'middle';
-        for (const i of [...hi].filter(i => v.host.visible(i)).sort((a, b) => tree.nodes[b].enables.length - tree.nodes[a].enables.length).slice(0, 80)) {
+      // Nombres: los de la selección o, dentro de una época y de cerca, los avances de esa lámina
+      const nameList = hi ? [...hi].filter(i => v.host.visible(i)) : only >= 0 && o.zoom >= 1.6 ? shown.filter(i => era[i] === only && sx[i] > 0 && sx[i] < w && sy[i] > 0 && sy[i] < h) : [];
+      if (L.names && nameList.length) {
+        const free = labeller(); c.font = `${clamp(9 + o.zoom * .6, 10, 13)}px ${FONT}`; c.textAlign = 'left'; c.textBaseline = 'middle';
+        for (const i of nameList.sort((a, b) => tree.nodes[b].enables.length - tree.nodes[a].enables.length).slice(0, hi ? 80 : 260)) {
           const label = ellipsis(c, tree.nodes[i].name, 140), tw = c.measureText(label).width + 6; if (!free(sx[i] + 5, sy[i], tw)) continue;
           c.fillStyle = col.background; c.globalAlpha = .7; c.fillRect(sx[i] + 4, sy[i] - 7, tw, 14); c.globalAlpha = 1; c.fillStyle = col.text; c.fillText(label, sx[i] + 7, sy[i]);
         }
       }
-      v.hint(c, t('strataHint'));
+      // Ámbitos a lo largo del borde delantero de la época en la que se ha entrado
+      if (inside && L.names && only >= 0) {
+        const y = bottom + only * GAP; c.font = `600 9.5px ${FONT}`; c.textBaseline = 'middle';
+        for (let d = 0, s0 = 0; d < tree.domains.length; d++) {
+          let s1 = s0; while (s1 < S && tree.subs[s1].domain === tree.domains[d].id) s1++;
+          if (s1 > s0) { const a = P(-WID + (s0 + s1) / 2 / S * 2 * WID, y, DEP + .09); c.save(); c.translate(a.x, a.y); c.rotate(-Math.PI / 5); c.textAlign = 'right'; c.fillStyle = v.host.color(d); c.fillText(ellipsis(c, tree.domains[d].name, 130), 0, 0); c.restore(); }
+          s0 = s1;
+        }
+      }
+      // Botones: aislar, entrar y salir
+      c.font = `500 12px ${FONT}`; c.textAlign = 'left'; c.textBaseline = 'middle'; buttons = []; let bx = 10; const by = h - 74;
+      const button = (id: string, label: string, on: boolean) => { const tw = c.measureText(label).width + 20; c.fillStyle = on ? alpha(col.gold, .18) : alpha(col.panel, .85); c.beginPath(); c.roundRect(bx, by, tw, 26, 3); c.fill(); c.fillStyle = on ? col.gold : col.muted; c.fillText(label, bx + 10, by + 13); buttons.push({ id, x: bx, y: by, w: tw }); bx += tw + 6; };
+      button('all', t('strataEvery'), only < 0);
+      if (only >= 0 && !inside) button('enter', t('strataEnter', { era: eras[only].name }), false);
+      if (inside) { button('leave', t('strataLeave'), false); if (only > 0) button('prev', '↓ ' + eras[only - 1].name, false); if (only < E - 1) button('next', '↑ ' + eras[only + 1].name, false); }
+      v.hint(c, t(inside ? 'strataInsideHint' : 'strataHint'));
     },
     pick: (x, y) => {
+      for (const b of buttons) if (x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + 26) return { kind: 'button', id: b.id };
       for (const l of labels) if (x >= l.x && x <= l.x + l.w && Math.abs(y - l.y) < 9) return { kind: 'button', id: 'era' + l.k };
       let best = -1, bd = 64;
       for (const i of shown) { if (only >= 0 && era[i] !== only) continue; const d = (sx[i] - x) ** 2 + (sy[i] - y) ** 2; if (d < bd) { bd = d; best = i; } }
       return best >= 0 ? { kind: 'node', i: best } : null;
     },
-    tip: hit => hit?.kind === 'node' ? v.nodeTip(hit.i) : hit?.kind === 'button' ? (() => { const k = Number(hit.id.slice(3)), e = eras[k]; return [e.name, `${formatYear(e.from)} – ${formatYear(Math.min(tree.presentYear, e.to))}`, t('countAdvances', { n: num(perEra[k]) }), t(only === k ? 'strataAll' : 'strataOnly')]; })() : [],
-    click: hit => { if (hit?.kind === 'button') { const k = Number(hit.id.slice(3)); only = only === k ? -1 : k; } else v.host.select(hit?.kind === 'node' ? hit.i : -1); },
+    tip: hit => hit?.kind === 'node' ? v.nodeTip(hit.i) : hit?.kind === 'button' && hit.id.startsWith('era') ? (() => { const k = Number(hit.id.slice(3)), e = eras[k]; return [e.name, `${formatYear(e.from)} – ${formatYear(Math.min(tree.presentYear, e.to))}`, t('countAdvances', { n: num(perEra[k]) }), t(only === k ? 'strataEnterTip' : 'strataOnly')]; })() : [],
+    click: hit => {
+      if (hit?.kind !== 'button') { v.host.select(hit?.kind === 'node' ? hit.i : -1); return; }
+      const id = hit.id;
+      if (id === 'all') reset(); else if (id === 'enter') enter(only); else if (id === 'leave') leave();
+      else if (id === 'prev') enter(only - 1); else if (id === 'next') enter(only + 1);
+      else { const k = Number(id.slice(3)); if (only === k) enter(k); else { only = k; inside = false; } }
+    },
   };
 }
 
@@ -264,17 +307,22 @@ export function genealogy(v: AltViews): View {
       const [i, k] = stack.pop()!;
       if (k === 0) { members.push(i); if (i !== ORIGIN && i !== start) depthOf[i] = depthOf[layout.parent[i]] + 1; maxDepth = Math.max(maxDepth, depthOf[i]); }
       if (k < kids[i].length) { stack.push([i, k + 1]); stack.push([kids[i][k], 0]); }
-      else { post.push(i); if (!kids[i].length) px[i] = leaves++ * LEAF; else px[i] = (px[kids[i][0]] + px[kids[i][kids[i].length - 1]]) / 2; }
+      else {
+        post.push(i);
+        // Las hojas de la capa sin revisar (miles de exoplanetas, buques, aviones…) van más juntas para no abrir huecos enormes.
+        if (!kids[i].length) { const step = i !== ORIGIN && tree.nodes[i].unreviewed ? LEAF * .3 : LEAF; px[i] = leaves + step / 2; leaves += step; }
+        else px[i] = (px[kids[i][0]] + px[kids[i][kids[i].length - 1]]) / 2;
+      }
     }
     // Proporción agradable: la altura del árbol crece con su anchura, para que no quede como una franja.
-    const t0 = start === ORIGIN ? 0 : layout.yearToX(tree.nodes[start].t), span = timeW - t0, level = Math.max(LEVEL, leaves * LEAF * .5 / Math.max(1, maxDepth + 1));
+    const t0 = start === ORIGIN ? 0 : layout.yearToX(tree.nodes[start].t), span = timeW - t0, level = Math.max(LEVEL, leaves * .5 / Math.max(1, maxDepth + 1));
     for (const i of members) {
       placed[i] = 1;
       py[i] = layout.time && i !== ORIGIN ? (layout.yearToX(tree.nodes[i].t) - t0) / Math.max(1, span) * Math.max(maxDepth, 12) * level : depthOf[i] * level;
     }
     if (start === ORIGIN) py[ORIGIN] = layout.time ? -level : 0;
     if (start === ORIGIN && !layout.time) for (const i of members) if (i !== ORIGIN) py[i] += level;
-    let top = 0; for (const i of members) top = Math.max(top, py[i]); extent = { w: Math.max(1, leaves * LEAF), h: top + LEVEL };
+    let top = 0; for (const i of members) top = Math.max(top, py[i]); extent = { w: Math.max(1, leaves), h: top + LEVEL };
     void L;
   };
   /** Del espacio del árbol al plano de la cámara: en vertical la raíz queda abajo; en horizontal, a la izquierda. */
@@ -283,6 +331,7 @@ export function genealogy(v: AltViews): View {
   const reset = () => { root = v.host.selected() >= 0 ? root : -1; build(); fit(); };
   return {
     pannable: true, minZoom: .0015, reset, refresh: () => { build(); },
+    branch: i => { root = i; build(); fit(); },
     focus: i => { if (!placed[i]) { root = -1; build(); } v.center(X(i), Y(i), Math.max(v.cam.k, 1.2)); },
     draw: (c, w, h) => {
       const col = v.colors, k = v.cam.k, hi = v.host.highlight(), sel = v.host.selected(), L = v.host.layers();
@@ -338,14 +387,15 @@ export function genealogy(v: AltViews): View {
     pick: (x, y) => {
       for (const b of buttons) if (x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + 26) return { kind: 'button', id: b.id };
       const wpt = v.toWorld(x, y), r = 9 / v.cam.k; let best = -1, bd = r * r;
+      if (placed[ORIGIN] && (X(ORIGIN) - wpt.x) ** 2 + (Y(ORIGIN) - wpt.y) ** 2 < (11 / v.cam.k) ** 2) return { kind: 'button', id: 'origin' };
       for (const i of members) { if (i === ORIGIN) continue; const d = (X(i) - wpt.x) ** 2 + (Y(i) - wpt.y) ** 2; if (d < bd) { bd = d; best = i; } }
       return best >= 0 ? { kind: 'node', i: best } : null;
     },
-    tip: hit => hit?.kind === 'node' ? [...v.nodeTip(hit.i), t('treeChildren', { n: num(kids[hit.i].length) })] : [],
+    tip: hit => hit?.kind === 'node' ? [...v.nodeTip(hit.i), t('treeChildren', { n: num(kids[hit.i].length) })] : hit?.kind === 'button' && hit.id === 'origin' ? [t('treeOrigin'), t('treeOriginTip', { n: num(kids[ORIGIN].length) }), t('treeOriginClick')] : [],
     click: hit => {
       if (hit?.kind === 'button') {
         if (hit.id === 'vertical' || hit.id === 'horizontal') { vertical = hit.id === 'vertical'; fit(); }
-        else if (hit.id === 'all') { root = -1; build(); fit(); }
+        else if (hit.id === 'all' || hit.id === 'origin') { root = -1; build(); fit(); }
         else if (hit.id === 'branch') { root = v.host.selected(); build(); fit(); }
         return;
       }

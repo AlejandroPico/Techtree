@@ -3,19 +3,21 @@ import { type Layout, CARD_H, CARD_W } from './layout';
 import { periods, NOW } from './periods';
 import { t, num, formatYear } from './i18n';
 import { cone, strata, genealogy } from './views3d';
+import { SvgContext } from './svgctx';
+import { forces, chords, people, rhythm, deadEnds, worldMap } from './views2';
 
 /**
  * Visualizaciones alternativas del árbol. El cronograma (WebGL) sigue en main.ts; aquí viven las demás,
  * dibujadas en un lienzo 2D propio que se superpone cuando están activas.
  */
-export const LAYERS = ['links', 'bands', 'time', 'colors', 'stages', 'stage-colors', 'names', 'wikidata', 'progressive'] as const;
+export const LAYERS = ['links', 'twins', 'bands', 'time', 'colors', 'stages', 'stage-colors', 'names', 'wikidata', 'progressive'] as const;
 export type LayerId = typeof LAYERS[number];
-const ALL: readonly LayerId[] = LAYERS, BASE = ['wikidata', 'progressive'] as const;
+const ALL: readonly LayerId[] = LAYERS, BASE = ['wikidata', 'progressive'] as const, ROUND = LAYERS.filter(l => l !== 'twins');
 /** Cada vista declara qué capas le afectan: las demás se ocultan del panel para no confundir. */
 export const VIEWS = [
   { id: 'cronograma', icon: 'chart-gantt', layers: ALL },
-  { id: 'radial', icon: 'orbit', layers: ALL },
-  { id: 'cono', icon: 'cone', layers: ALL },
+  { id: 'radial', icon: 'orbit', layers: ROUND },
+  { id: 'cono', icon: 'cone', layers: ROUND },
   { id: 'arbol', icon: 'network', layers: ['links', 'bands', 'time', 'colors', 'names', ...BASE] },
   { id: 'estratos', icon: 'layers-3', layers: ['links', 'colors', 'stage-colors', 'names', ...BASE] },
   { id: 'cadena', icon: 'workflow', layers: ['links', 'colors', ...BASE] },
@@ -23,6 +25,12 @@ export const VIEWS = [
   { id: 'corte', icon: 'calendar-search', layers: ['colors', 'stage-colors', ...BASE] },
   { id: 'mapa', icon: 'chart-pie', layers: ['colors', 'stage-colors', ...BASE] },
   { id: 'matriz', icon: 'grid-3x3', layers: ['colors', ...BASE] },
+  { id: 'cuerdas', icon: 'circle-dot', layers: ['colors', ...BASE] },
+  { id: 'red', icon: 'waypoints', layers: ['links', 'colors', ...BASE] },
+  { id: 'mundo', icon: 'globe', layers: ['colors', ...BASE] },
+  { id: 'personas', icon: 'users', layers: ['colors', ...BASE] },
+  { id: 'ritmo', icon: 'trending-up', layers: ['stages', 'stage-colors', ...BASE] },
+  { id: 'vias', icon: 'ban', layers: ['colors', ...BASE] },
 ] as const satisfies readonly { id: string; icon: string; layers: readonly LayerId[] }[];
 export type ViewId = typeof VIEWS[number]['id'];
 export const isView = (v: string | null): v is ViewId => VIEWS.some(x => x.id === v);
@@ -41,6 +49,9 @@ export interface Colors { text: string; muted: string; gold: string; background:
 export type Hit = { kind: 'node'; i: number } | { kind: 'domain'; d: number; year?: number } | { kind: 'sub'; s: number } | { kind: 'cell'; a: number; b: number }
   | { kind: 'button'; id: string } | { kind: 'center' } | null;
 export interface View {
+  /** arrastre con el botón derecho (por defecto, acercar o alejar en las vistas con cámara plana) */ rightDrag?(dx: number, dy: number, x: number, y: number): void;
+  /** movimiento continuo con teclas mantenidas (WASD, QE, flechas); dt en segundos */ move?(keys: Set<string>, dt: number): boolean;
+  /** el árbol genealógico despliega la rama de un avance */ branch?(i: number): void;
   pannable: boolean; /** alejamiento máximo de la cámara plana */ minZoom?: number; /** al filtrar: rehacer sin perder la cámara (por defecto se llama a reset) */ refresh?(): void;
   /** rueda propia en vistas sin cámara plana (p. ej. las 3D) */ wheel?(x: number, y: number, dy: number, shift: boolean): void; reset(): void; draw(c: CanvasRenderingContext2D, w: number, h: number): void;
   pick(x: number, y: number): Hit; tip(hit: Hit): string[]; click(hit: Hit): void; focus?(i: number): void;
@@ -71,13 +82,31 @@ export class AltViews {
   private c: CanvasRenderingContext2D; private views: Partial<Record<ViewId, View>> = {};
   cam = { k: 1, x: 0, y: 0 }; w = 0; h = 0; private dpr = 1; private dirty = true;
   hover: Hit = null; mouse = { x: -1, y: -1, shift: false }; colors!: Colors;
-  /** orientación compartida por las vistas 3D, para que filtrar no la pierda */ orbit = { yaw: -.5, pitch: .32, zoom: 1, lift: 0 };
+  /** orientación compartida por las vistas 3D, para que filtrar no la pierda */ orbit = { yaw: -.5, pitch: .32, zoom: 1, lift: 0, tx: 0, tz: 0 };
   constructor(private canvas: HTMLCanvasElement, public host: Host) {
     this.c = canvas.getContext('2d')!; this.bind();
-    const loop = () => { if (this.dirty && this.view !== 'cronograma') { this.dirty = false; this.render(); } requestAnimationFrame(loop); };
+    let last = performance.now();
+    const loop = (now: number) => {
+      const dt = Math.min(.05, (now - last) / 1000); last = now;
+      if (this.held.size && this.view !== 'cronograma') { const v = this.current(); if (v.move?.(this.held, dt)) this.dirty = true; }
+      if (this.dirty && this.view !== 'cronograma') { this.dirty = false; this.render(); } requestAnimationFrame(loop);
+    };
     requestAnimationFrame(loop);
   }
   invalidate() { this.dirty = true; }
+  /** teclas mantenidas para moverse por las vistas 3D */ held = new Set<string>();
+  // ───────── Acciones del botón derecho y del menú contextual ─────────
+  rightDrag(dx: number, dy: number, x: number, y: number) { const v = this.current(); if (v.rightDrag) v.rightDrag(dx, dy, x, y); else if (v.pannable) this.zoom(x, y, Math.exp(-dy * .008), v.minZoom); this.invalidate(); }
+  resetView() { this.current().reset(); this.invalidate(); }
+  nodeAt(x: number, y: number) { const hit = this.current().pick(x, y); return hit?.kind === 'node' ? hit.i : -1; }
+  branch(i: number) { const v = this.current(); v.branch?.(i); this.invalidate(); }
+  /** La vista tal como se ve, como imagen vectorial: se vuelve a dibujar sobre un contexto que escribe SVG. */
+  exportSVG() { this.readColors(); const svg = new SvgContext(this.w, this.h, this.colors.background); this.current().draw(svg as unknown as CanvasRenderingContext2D, this.w, this.h); return svg.toString(); }
+  exportPNG(): Promise<Blob | null> {
+    this.render(); const out = document.createElement('canvas'); out.width = this.canvas.width; out.height = this.canvas.height;
+    const c = out.getContext('2d')!; c.fillStyle = this.colors.background; c.fillRect(0, 0, out.width, out.height); c.drawImage(this.canvas, 0, 0);
+    return new Promise(res => out.toBlob(res, 'image/png'));
+  }
   resize(w: number, h: number, dpr: number) { this.w = w; this.h = h; this.dpr = dpr; this.canvas.width = Math.round(w * dpr); this.canvas.height = Math.round(h * dpr); this.invalidate(); }
   set(view: ViewId) {
     if (view === this.view) return; this.view = view; this.hover = null;
@@ -91,7 +120,8 @@ export class AltViews {
   private current(): View {
     const id = this.view as Exclude<ViewId, 'cronograma'>;
     return this.views[id] ??= ({ radial: () => this.radial(), cadena: () => this.cadena(), flujo: () => this.flujo(), corte: () => this.corte(), mapa: () => this.mapa(), matriz: () => this.matriz(),
-      cono: () => cone(this), estratos: () => strata(this), arbol: () => genealogy(this) })[id]();
+      cono: () => cone(this), estratos: () => strata(this), arbol: () => genealogy(this),
+      red: () => forces(this), cuerdas: () => chords(this), personas: () => people(this), ritmo: () => rhythm(this), vias: () => deadEnds(this), mundo: () => worldMap(this) })[id]();
   }
   private readColors() {
     const css = getComputedStyle(document.documentElement), v = (n: string) => css.getPropertyValue(n).trim();
@@ -118,7 +148,7 @@ export class AltViews {
   }
   center(wx: number, wy: number, k = this.cam.k) { this.cam.k = k; this.cam.x = this.w / 2 - wx * k; this.cam.y = this.h / 2 - wy * k; }
   private bind() {
-    const cv = this.canvas, pointers = new Map<number, { x: number; y: number }>(); let moved = 0, pinch = 0, lastRight = 0;
+    const cv = this.canvas, pointers = new Map<number, { x: number; y: number }>(); let moved = 0, pinch = 0;
     let dragging = false;
     cv.addEventListener('pointerdown', e => { if (e.button !== 0) return; cv.setPointerCapture(e.pointerId); pointers.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = 0; dragging = !!this.current().drag?.(e.clientX, e.clientY, true); if (dragging) this.invalidate(); if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = Math.hypot(a.x - b.x, a.y - b.y); } });
     cv.addEventListener('pointermove', e => {
@@ -137,10 +167,14 @@ export class AltViews {
     cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
     cv.addEventListener('pointerleave', () => { this.hover = null; this.mouse = { x: -1, y: -1, shift: false }; this.invalidate(); });
     cv.addEventListener('wheel', e => { e.preventDefault(); const v = this.current(); if (v.wheel) { v.wheel(e.clientX, e.clientY, e.deltaY, e.shiftKey); this.invalidate(); } else if (v.pannable) this.zoom(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0016)), v.minZoom); }, { passive: false });
-    // Doble clic derecho: vuelve a la vista inicial, como en el cronograma.
-    cv.addEventListener('contextmenu', e => { e.preventDefault(); const now = performance.now(); if (now - lastRight < 450) { this.current().reset(); this.invalidate(); } lastRight = now; });
+    // El botón derecho (menú propio, arrastre y doble clic) lo gestiona main.ts para todas las vistas.
+    const MOVE = new Set(['w', 'a', 's', 'd', 'q', 'e', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright']);
+    addEventListener('keyup', e => { this.held.delete(e.key.toLowerCase()); });
+    addEventListener('blur', () => this.held.clear());
     addEventListener('keydown', e => {
-      if (this.view === 'cronograma' || (e.target as HTMLElement).matches('input') || document.querySelector('dialog[open]') || !this.current().pannable) return;
+      if (this.view === 'cronograma' || (e.target as HTMLElement).matches('input, textarea, select') || document.querySelector('dialog[open]')) return;
+      const k = e.key.toLowerCase(); if (this.current().move && MOVE.has(k) && !e.ctrlKey && !e.metaKey) { this.held.add(k); e.preventDefault(); return; }
+      if (!this.current().pannable) return;
       const s = 90; if (e.key === '+' || e.key === '=') this.zoom(this.w / 2, this.h / 2, 1.3); else if (e.key === '-') this.zoom(this.w / 2, this.h / 2, 1 / 1.3);
       else if (e.key === 'ArrowLeft') this.cam.x += s; else if (e.key === 'ArrowRight') this.cam.x -= s; else if (e.key === 'ArrowUp') this.cam.y += s; else if (e.key === 'ArrowDown') this.cam.y -= s; else return;
       this.invalidate();

@@ -22,7 +22,7 @@ Salida
 
 Valida: ids únicos, requisitos existentes, requisito no posterior al avance, ausencia de ciclos.
 """
-import json, re, shutil, sqlite3, sys, tempfile
+import csv, json, re, shutil, sqlite3, sys, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,13 +33,17 @@ KIND_ORDER = list(KINDS.values())
 
 
 def parse():
-    domains, subs, nodes, errors, extra = [], [], [], [], []
+    domains, subs, nodes, errors, extra, twins = [], [], [], [], [], []
+    retired = set((SRC / 'wikidata' / 'retirados.txt').read_text(encoding='utf-8').split()) if (SRC / 'wikidata' / 'retirados.txt').exists() else set()  # revisados o descartados (tools/aplicar_revision.py)
     for path in sorted(SRC.glob('*.tt')) + sorted((SRC / 'wikidata').glob('*.tt')):  # wikidata/: capa importada sin revisar
         dom = sub = None
         for n, raw in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
             line = raw.strip()
             if not line or line.startswith('#'): continue
             where = f'{path.name}:{n}'
+            if line.startswith('='):  # = id, id, … | nota  -> inventos independientes (gemelos)
+                p = [x.strip() for x in line[1:].split('|')]
+                twins.append({'ids': [r.strip() for r in p[0].split(',') if r.strip()], 'note': p[1] if len(p) > 1 else '', '_w': where}); continue
             if line.startswith('+'):  # + id | req, req  -> añade requisitos a un avance definido en otro archivo
                 p = [x.strip() for x in line[1:].split('|')]
                 extra.append((p[0], [r.strip() for r in p[1].split(',') if r.strip()], where)); continue
@@ -54,6 +58,7 @@ def parse():
                 if dom is None: dom = {'id': p[0], 'name': p[1], 'color': p[2]}; domains.append(dom)
                 sub = None; continue
             p = [x.strip() for x in line.rstrip('| ').split('|')]
+            if p[0] in retired: continue
             while len(p) < 7: p.append('')
             if not p[5]: errors.append(f'{where}: faltan campos'); continue
             if sub is None: errors.append(f'{where}: tecnología fuera de subámbito'); continue
@@ -69,7 +74,31 @@ def parse():
         if i not in by: errors.append(f'{where}: «+ {i}» no corresponde a ningún avance'); continue
         for r in reqs:
             if r not in by[i]['requires']: by[i]['requires'].append(r)
+    seen = set()
+    for g in twins:
+        for i in g['ids']:
+            if i not in by: errors.append(f"{g['_w']}: gemelo «{i}» no corresponde a ningún avance")
+            elif i in seen: errors.append(f"{g['_w']}: «{i}» ya está en otro grupo de gemelos")
+            seen.add(i)
+    parse.twins = twins
     return domains, subs, nodes, errors
+
+
+def twin_check(nodes, errors):
+    """Un invento independiente no puede ser precedente de su gemelo."""
+    by = {n['id']: n for n in nodes}
+    def anc(i):
+        out, stack = set(), list(by[i]['requires'])
+        while stack:
+            r = stack.pop()
+            if r in out or r not in by: continue
+            out.add(r); stack.extend(by[r]['requires'])
+        return out
+    for g in getattr(parse, 'twins', []):
+        ids = [i for i in g['ids'] if i in by]
+        for a in ids:
+            bad = [b for b in ids if b != a and b in anc(a)]
+            if bad: errors.append(f"{g['_w']}: «{a}» depende de su gemelo {', '.join(bad)}")
 
 
 def validate(nodes, errors):
@@ -104,7 +133,7 @@ def load(path):
 
 
 def main():
-    domains, subs, nodes, errors = parse(); validate(nodes, errors)
+    domains, subs, nodes, errors = parse(); validate(nodes, errors); twin_check(nodes, errors)
     if errors:
         print('\n'.join(errors)); print(f'\n{len(errors)} errores'); sys.exit(1)
     order = {d['id']: i for i, d in enumerate(domains)}; subs.sort(key=lambda x: order[x['domain']])
@@ -118,6 +147,30 @@ def main():
     for stale in (I18N / 'es' / 'tecnologias').glob('*.json'):
         if stale.stem not in files: stale.unlink()
 
+    # Enlaces con Wikidata y Wikipedia (tools/enlazar_wikidata.py): imagen, artículos y lugar de origen.
+    links = {}
+    if (SRC / 'enlaces.tsv').exists():
+        for r in csv.DictReader((SRC / 'enlaces.tsv').open(encoding='utf-8'), delimiter='\t'):
+            if r['id'] in node_index: links[r['id']] = r
+    places, place_of = [], {}
+    for n in nodes:
+        r = links.get(n['id'])
+        if r and r['lat']:
+            key = (r['place'], round(float(r['lat']), 2), round(float(r['lon']), 2), int(r['source'] == 'texto'))
+            if key not in place_of: place_of[key] = len(places); places.append(list(key))
+            n['place'] = {'name': r['place'], 'lat': key[1], 'lon': key[2], 'guess': bool(key[3])}; n['_p'] = place_of[key]
+        if r:
+            if r['qid']: n['wikidata'] = r['qid']
+            if r['image']: n['image'] = r['image']
+            if r['eswiki']: n['wikipedia_es'] = r['eswiki']
+            if r['enwiki']: n['wikipedia_en'] = r['enwiki']
+    twins = [[node_index[i] for i in g['ids']] for g in getattr(parse, 'twins', [])]
+    dump(I18N / 'es' / 'gemelos.json', [g['note'] for g in getattr(parse, 'twins', [])], pretty=True)
+    (OUT / 'enlaces').mkdir(parents=True, exist_ok=True)
+    for d in domains:
+        dump(OUT / 'enlaces' / f"{d['id']}.json", {str(i): [n.get('wikidata', ''), n.get('wikipedia_es', ''), n.get('wikipedia_en', ''), n.get('image', '')]
+                                                   for i, n in enumerate(nodes) if n['domain'] == d['id'] and (n.get('wikidata') or n.get('image'))})
+
     # 2. Índice estructural, sin textos.
     dump(OUT / 'indice.json', {
         'schema': 2, 'langs': sorted(p.name for p in I18N.iterdir() if (p / 'ambitos.json').exists()), 'kinds': KIND_ORDER,
@@ -125,7 +178,8 @@ def main():
         'id': [n['id'] for n in nodes], 'year': [n['year'] for n in nodes], 'date': {str(i): n['date'] for i, n in enumerate(nodes) if n['date']},
         'approx': [i for i, n in enumerate(nodes) if n['approx']], 'kind': [KIND_ORDER.index(n['kind']) for n in nodes],
         'sub': [sub_index[n['sub']] for n in nodes], 'req': [[node_index[r] for r in n['requires']] for n in nodes], 'people': {str(i): n['people'] for i, n in enumerate(nodes) if n['people']},
-        'unreviewed': [i for i, n in enumerate(nodes) if n['unreviewed']]})
+        'unreviewed': [i for i, n in enumerate(nodes) if n['unreviewed']], 'twins': twins,
+        'places': places, 'place': {str(i): n['_p'] for i, n in enumerate(nodes) if '_p' in n}})
 
     # 3. Textos por idioma: nombres en un archivo, resúmenes por ámbito. Lo no traducido cae al español.
     for lang_dir in sorted(p for p in I18N.iterdir() if (p / 'ambitos.json').exists()):
@@ -135,12 +189,14 @@ def main():
         dump(OUT / 'textos' / lang / 'nombres.json', {'domains': [areas.get(d['id'], d['name']) for d in domains], 'subs': [areas.get(s['id'], s['name']) for s in subs], 'names': [name(n) for n in nodes]})
         for stale in (OUT / 'textos' / lang).glob('detalle-*.json'):
             if stale.stem[8:] not in {d['id'] for d in domains}: stale.unlink()
+        es_notes = load(I18N / 'es' / 'gemelos.json'); local = load(lang_dir / 'gemelos.json') if (lang_dir / 'gemelos.json').exists() else []
+        dump(OUT / 'textos' / lang / 'gemelos.json', [local[k] if k < len(local) and local[k] else note for k, note in enumerate(es_notes)])
         for d in domains:
             dump(OUT / 'textos' / lang / f"detalle-{d['id']}.json", {str(i): tr.get(n['id'], {}).get('resumen') or n['summary'] for i, n in enumerate(nodes) if n['domain'] == d['id']})
 
     # 4. Exportación completa en español para otros proyectos.
     clean = [{k: v for k, v in n.items() if not k.startswith('_')} for n in nodes]
-    dump(OUT / 'techtree.json', {'schema': 1, 'domains': domains, 'subdomains': subs, 'nodes': clean})
+    dump(OUT / 'techtree.json', {'schema': 1, 'domains': domains, 'subdomains': subs, 'nodes': clean, 'independent_inventions': [{'ids': g['ids'], 'note': g['note']} for g in getattr(parse, 'twins', [])]})
     # SQLite se construye en un directorio temporal y se copia: no siempre puede bloquear archivos en carpetas de red o sincronizadas.
     tmp = Path(tempfile.mkdtemp()) / 'techtree.db'; c = sqlite3.connect(tmp)
     c.executescript('''

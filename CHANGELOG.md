@@ -1,5 +1,21 @@
 # Historial
 
+## 0.19.0 · 5 de diciembre de 2026
+
+- Botón derecho propio en todas las vistas, como en Relitree.
+  - Pulsación sencilla: menú contextual. Sobre un avance ofrece su ficha, la enciclopedia, su cadena de requisitos, su rama en el árbol genealógico, la línea de vida de su autor, Wikipedia y, si es de la capa sin revisar, revisarlo. Siempre: filtros, capas, visualizaciones, revisión de Wikidata, restablecer la vista, capturar imagen (PNG), exportar en vectorial (SVG), exportar lo visible (CSV y JSON) y copiar el enlace.
+  - Arrastre: en el cronograma, arriba y abajo acerca y aleja y a los lados estira el tiempo; en el cono y los estratos, arriba y abajo recorre el eje vertical; en las vistas planas, acerca y aleja.
+  - Doble clic: restablece la vista.
+  - El SVG es vectorial de verdad: las vistas se vuelven a dibujar sobre un contexto que escribe SVG (`src/svgctx.ts`); el cronograma, que es WebGL, se retraza con franjas, enlaces, tarjetas, rótulos y regla.
+- Estratos navegables: al pulsar el nombre de una época se aísla y, otra vez, se entra en ella con una cámara casi cenital; W/S, A/D y Q/E la recorren como en un videojuego, las flechas giran y hay botones para pasar a la época anterior o siguiente. El cono también responde a WASD.
+- Árbol genealógico: el origen común se puede pulsar (muestra cuántas raíces hay y vuelve al árbol completo) y las hojas de la capa sin revisar van más juntas, para que exoplanetas, buques y aviones no abran huecos enormes.
+- Búsqueda avanzada: rango de años, persona (con sugerencias), tipo, ámbito, solo con lugar, solo inventos independientes y solo revisados; los resultados se pueden resaltar en cualquier vista o usar como filtro.
+- Seis visualizaciones nuevas: red de fuerzas, cuerdas entre ámbitos, línea de vida por persona (con contemporáneos), ritmo de innovación (avances por siglo en escala logarítmica), vías muertas (con su relevo probable) y mapa del mundo de invenciones (con deslizador temporal; costas de Natural Earth en `public/mundo.json`).
+- Inventos independientes: 25 grupos (cálculo, teléfono, escritura, agricultura, cero, selección natural, oxígeno, fotografía, turborreactor, clave pública…) con 20 avances nuevos en `tecnologias/55-inventos-independientes.tt`. Sintaxis `= id, id | nota`; la compilación comprueba que ningún gemelo sea precedente de otro. Se ven en la ficha, se resaltan al seleccionar y hay una capa que los une en el cronograma.
+- Imágenes y fuentes: `tools/enlazar_wikidata.py` empareja los avances con Wikidata y Wikipedia y escribe `tecnologias/enlaces.tsv` (14.483 avances con elemento de Wikidata, 7.726 con imagen de Commons, 6.099 con artículo en español y 5.209 con lugar). La ficha muestra la imagen con su autor y licencia, el lugar de origen (con enlace al mapa) y una sección de fuentes. En los avances revisados el emparejamiento es automático y la ficha lo advierte.
+- Mesa de revisión de la capa de Wikidata (botón derecho › «Revisión de Wikidata» o `?revisar`): se corrigen nombre, fecha, resumen, ámbito y requisitos y se aprueba o descarta; las decisiones se exportan a JSON y `tools/aplicar_revision.py` las convierte en avances revisados (`tecnologias/56-revisados-wikidata.tt`) y las retira de la capa (`tecnologias/wikidata/retirados.txt`).
+- 18.485 avances (5.619 revisados), 19.288 requisitos, 30 ámbitos y 265 subámbitos. Tests: 9.
+
 ## 0.18.0 · 5 de diciembre de 2026
 
 - Filtros, capas y visualizaciones traídos de Relitree y adaptados al árbol tecnológico.

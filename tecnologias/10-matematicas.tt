@@ -30,7 +30,7 @@ complejos | 1572 | C | Números complejos | cubica | Reglas para operar con raí
 notacion-simbolica | 1591 | C | Álgebra simbólica | cubica | Letras para incógnitas y parámetros. | François Viète
 teoria-grupos | 1832 | C | Teoría de grupos | cubica | La resolubilidad de una ecuación depende de las simetrías de sus raíces. | Évariste Galois
 @@ analisis | Análisis
-calculo | 1666 | C | Cálculo infinitesimal | geometria-analitica, exhaucion | Fluxiones de Newton; Leibniz publica en 1684. | Isaac Newton, Gottfried Leibniz
+calculo | 1666 | C | Cálculo infinitesimal | geometria-analitica, exhaucion | Fluxiones de Newton; Leibniz publica en 1684. | Isaac Newton
 analisis-euler | 1748 | C | Análisis de funciones | calculo, complejos, logaritmos | Introductio in analysin infinitorum. | Leonhard Euler
 series-fourier | 1822 | C | Series de Fourier | analisis-euler | Toda función periódica se descompone en senos y cosenos; teoría del calor. | Joseph Fourier
 teoria-conjuntos | 1874 | C | Teoría de conjuntos | series-fourier | Distintos tamaños de infinito. | Georg Cantor

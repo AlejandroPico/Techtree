@@ -48,7 +48,7 @@ carburador | 1893 | I | Carburador de pulverización | motor-rapido | Chorro de 
 motor-diesel | 1897 | I | Motor diésel | ciclo-otto, ciclo-carnot | Encendido por compresión. | Rudolf Diesel
 bujia | 1902 | I | Bujía con magneto de alta tensión | bobina-induccion, porcelana-europea, motor-rapido | Encendido fiable a alto régimen. | Robert Bosch, Gottlob Honold
 turbina-gas | 1903 | I | Turbina de gas | turbina-vapor | Primera en entregar potencia neta. | Ægidius Elling
-turborreactor | 1937 | I | Turborreactor | turbina-gas, acero-inoxidable | Bancos de ensayo independientes en Inglaterra y Alemania. | Frank Whittle, Hans von Ohain
+turborreactor | 1937 | I | Turborreactor | turbina-gas, acero-inoxidable | Bancos de ensayo independientes en Inglaterra y Alemania. | Frank Whittle
 @ nuclear | Física y energía nuclear | #c9b24f
 @@ nuclear | Energía nuclear
 reactor-cp1 | 1942-12-02 | I | Reacción en cadena controlada | fision, neutron | Chicago Pile-1: grafito y uranio natural. | Enrico Fermi, Leó Szilárd

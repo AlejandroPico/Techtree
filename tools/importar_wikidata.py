@@ -97,6 +97,8 @@ def norm(s): return re.sub(r'[^a-z0-9]', '', s.lower().translate(str.maketrans('
 
 
 OWN, SEEN = set(), set()  # nombres revisados y elementos ya escritos en otra capa
+# Los elementos ya revisados o descartados en la web (tools/aplicar_revision.py) no se vuelven a importar.
+SEEN.update(x[3:].upper() if x.startswith('wd-') else x for x in ((OUT / 'retirados.txt').read_text(encoding='utf-8').split() if (OUT / 'retirados.txt').exists() else []))
 
 
 def write(sub, name, default, kind, items, bases):

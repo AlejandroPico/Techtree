@@ -52,7 +52,7 @@ ganaderia-lechera | ~-5000 | T | Ganadería lechera | lacteos, bovino | Rebaños
 lactasa-persistente | ~-5000 | D | Persistencia de la lactasa | ganaderia-lechera | Una mutación que permite digerir la leche en la edad adulta se difunde rápidamente en Europa y África oriental. |
 @ materiales | Materiales | #c9a46c
 @@ ceramica | Cerámica y aglomerantes
-ceramica-sahara | ~-9500 | I | Cerámica sahariana | ceramica-vasijas | Cazadores-recolectores del Sáhara entonces verde (Ounjougou, Malí) hacen vasijas para cocer cereales silvestres. |
+ceramica-sahara | ~-9500 | I | Cerámica sahariana | uso-fuego | Cazadores-recolectores del Sáhara entonces verde (Ounjougou, Malí) hacen vasijas para cocer cereales silvestres. |
 neolitico-preceramico | ~-9500 | S | Neolítico Precerámico | cultivo-predomestico, aldea-permanente | Aldeas agrícolas del Levante y Anatolia sin cerámica: recipientes de piedra, cestos y «vajilla blanca» de cal. |
 ceramica-impresa | ~-6500 | T | Cerámica impresa | ceramica-vasijas | Decoración con conchas, peines o cuerdas antes de cocer; muy extendida en el Mediterráneo y el Sáhara. |
 ceramica-bandas | ~-5500 | T | Cerámica de bandas | ceramica-vasijas, casa-larga | Vasos con espirales y meandros incisos de los primeros agricultores de Europa central (LBK). |

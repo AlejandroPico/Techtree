@@ -4,14 +4,16 @@
 
 Forma parte del mismo ecosistema que [Historicmap](https://github.com/AlejandroPico/Historicmap) y está pensado para servir de base de datos a otros proyectos (entre ellos, un futuro videojuego).
 
-## Estado (0.18.0)
+## Estado (0.19.0)
 
 | | |
 |---|---|
-| Avances | 18.465 (5.599 revisados y 12.866 importados de Wikidata sin revisar) |
-| Requisitos | 19.254 |
+| Avances | 18.485 (5.619 revisados y 12.866 importados de Wikidata sin revisar) |
+| Requisitos | 19.288 (y 25 grupos de inventos independientes) |
 | Ámbitos / subámbitos | 30 / 265 |
-| Vistas | cronograma, radial, cono temporal 3D, árbol genealógico, estratos por época 3D, cadena de requisitos, corrientes por época, corte en una fecha, mapa de ámbitos y matriz de dependencias |
+| Vistas | cronograma, radial, cono temporal 3D, árbol genealógico, estratos por época 3D, cadena de requisitos, corrientes por época, corte en una fecha, mapa de ámbitos, matriz de dependencias, cuerdas entre ámbitos, red de fuerzas, mapa del mundo de invenciones, línea de vida por persona, ritmo de innovación y vías muertas |
+| Fichas | imagen de Wikimedia Commons con autor y licencia, lugar de origen, fuentes (Wikipedia, Wikidata) e inventos independientes |
+| Exportación | botón derecho: PNG, SVG vectorial, CSV y JSON de lo visible |
 | Filtros y capas | por tipo, ámbito y descendencia; franjas de ámbitos, eje temporal y colores se pueden apagar y el cronograma se reorganiza (hasta quedar como un único árbol) |
 | Motor | probado con 1.000.000 de elementos sintéticos (`?stress=1000000`) |
 
@@ -27,6 +29,10 @@ i18n/<idioma>/           todo lo traducible, por idioma
   ambitos.json             nombres de ámbitos y subámbitos
   tecnologias/*.json       nombre y resumen de cada tecnología, un archivo por cada .tt
 tools/build_data.py      valida y compila
+tools/enlazar_wikidata.py  empareja con Wikidata/Wikipedia: imagen, artículos y lugar → tecnologias/enlaces.tsv
+tools/nomenclator.tsv    topónimos y gentilicios con coordenadas (lugar deducido del texto)
+tools/aplicar_revision.py  aplica una revisión de la capa de Wikidata exportada desde la web
+tools/mundo.mjs          genera public/mundo.json (costas de Natural Earth, dominio público)
 tools/importar_bmc.py    trae el árbol de Blue Marble Crisis a tecnologias/40-bmc-*.tt, repartido en los ámbitos
                          propios, sin duplicados (tabla FUSE) y cosido en ambas direcciones (40-bmc-enlaces.tt)
 public/data/ (generado)  indice.json · textos/<idioma>/… · techtree.json · techtree.db (SQLite)
@@ -58,6 +64,7 @@ id | año | tipo | Nombre | requisitos,inmediatos | Resumen | Personas
 
 - **año**: entero, negativo = a. C., o fecha `AAAA-MM` / `AAAA-MM-DD`; prefijo `~` = fecha aproximada.
 - Un ámbito o subámbito puede continuar en otro archivo repitiendo su cabecera `@` / `@@`.
+- `= id, id, … | nota` agrupa inventos independientes (el mismo avance logrado por separado); ninguno puede ser precedente de otro.
 - `+ id | req1, req2` añade requisitos a un avance definido en otro archivo (lo usa la importación del juego).
 - **tipo**: `D` descubrimiento · `I` invento · `T` técnica/proceso · `M` material · `H` herramienta · `C` concepto/teoría · `S` sistema/infraestructura · `X` vía muerta, superada o pseudociencia.
 - **requisitos**: solo los inmediatos. La bombilla requiere la bomba de Sprengel, no el fuego.
