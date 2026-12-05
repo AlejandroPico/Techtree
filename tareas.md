@@ -4,10 +4,9 @@ Pizarra de trabajo. Las fases terminadas se eliminan de aquí y quedan en [CHANG
 
 ## Fases pendientes
 
-Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.408 (×6,1). Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
+Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.476 (×6,2). Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
 
 - **F1 · Densificación por épocas.** Cada tanda se pide por separado; en cada una se densifican todos los ámbitos de esa época con cadenas completas paso a paso.
-  - F1.6 · Edad Moderna (1450–1760)
   - F1.7 · Revoluciones industriales (1760–1914)
   - F1.8 · Siglos XX y XXI (1914–2026)
 - **F1b · Capa importada de Wikidata (opcional, pendiente de decisión).** Sondeo del 15-11-2026: 3.097 elementos con descubridor/inventor y fecha (sin cuerpos celestes), 8.079 exoplanetas fechados y unos 38.000 objetos de la clase «herramienta» con fecha de creación. Entrarían sin requisitos y marcados «sin revisar».

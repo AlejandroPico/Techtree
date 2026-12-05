@@ -1,0 +1,108 @@
+# F1.6 · Edad Moderna (1450–1760): huecos en exploración, medicina, ciencia, artes gráficas, máquinas, guerra, economía y agricultura.
+@ cartografia | Cartografía y exploración | #6f9f8f
+@@ exploracion | Exploración
+llegada-brasil | 1500 | T | Llegada a Brasil | ruta-india | La flota de Cabral, rumbo a la India, toca la costa de Brasil al abrirse hacia el oeste para buscar los vientos. | Pedro Álvares Cabral
+mar-del-sur | 1513 | D | Avistamiento del Pacífico | viaje-colon | Balboa cruza el istmo de Panamá y ve el «mar del Sur». | Vasco Núñez de Balboa
+expedicion-hernandez | 1570 | S | Expedición de Francisco Hernández | jardin-botanico, viaje-colon | Primera expedición científica a América: siete años describiendo 3.000 plantas de Nueva España. | Francisco Hernández
+viaje-tasman | 1642 | T | Viajes de Tasman | circunnavegacion | Tasman rodea Australia sin verla y llega a Tasmania y Nueva Zelanda. | Abel Tasman
+estrecho-bering | 1728 | D | Estrecho de Bering | circunnavegacion | Bering navega entre Asia y América y confirma que no están unidas. | Vitus Bering
+@@ mapas | Mapas y geodesia
+teodolito | 1571 | H | Teodolito | triangulacion, astrolabio | Instrumento para medir ángulos horizontales y verticales descrito por Leonard Digges. | Leonard Digges
+cadena-gunter | 1620 | H | Cadena de agrimensor | triangulacion | Cadena de 66 pies con 100 eslabones de Edmund Gunter para medir tierras. | Edmund Gunter
+plancheta | ~1551 | H | Plancheta | triangulacion | Tablero sobre trípode con alidada para dibujar el plano directamente en el terreno. |
+@ medicina | Medicina | #d97a8c
+@@ antigua | Medicina antigua y cirugía
+contagio-fracastoro | 1546 | C | Teoría del contagio | cuarentena | Fracastoro propone que las enfermedades se transmiten por «semillas» por contacto, a distancia o por objetos. | Girolamo Fracastoro
+corteza-jesuitas | ~1631 | M | Corteza de quina | intercambio-colombino | Los jesuitas llevan a Europa la corteza del árbol de la quina contra las fiebres palúdicas: el primer remedio específico. |
+laudano | ~1660 | M | Láudano | opio, destilacion-alcohol | Sydenham populariza la tintura de opio en alcohol. | Thomas Sydenham
+nosologia-sydenham | 1676 | C | Observación clínica y nosología | historias-clinicas | Sydenham describe las enfermedades por sus síntomas y su curso, como especies naturales. | Thomas Sydenham
+enfermedades-laborales | 1700 | I | Enfermedades de los trabajadores | nosologia-sydenham | Ramazzini estudia las enfermedades de más de cincuenta oficios: el origen de la medicina del trabajo. | Bernardino Ramazzini
+ensenanza-clinica | 1714 | S | Enseñanza clínica junto al enfermo | universidad, hospital | Boerhaave enseña medicina a la cabecera del paciente en Leiden y practica autopsias para confirmar el diagnóstico. | Herman Boerhaave
+@ biologia | Biología | #6fb07f
+@@ natural | Historia natural y evolución
+metamorfosis-swammerdam | 1669 | D | Metamorfosis de los insectos | microscopio | Swammerdam disecciona insectos al microscopio y muestra que la mariposa ya está en la oruga. | Jan Swammerdam
+especie-ray | 1686 | C | Concepto biológico de especie | herbario-impreso | John Ray define la especie por la descendencia de semillas o padres semejantes. | John Ray
+genero-tournefort | 1694 | C | Género botánico | especie-ray | Tournefort agrupa las especies en géneros definidos por la flor y el fruto. | Joseph Pitton de Tournefort
+@ quimica | Química | #6fb7b0
+@@ moderna | Química moderna
+gas-van-helmont | ~1648 | D | Gas | iatroquimica | Van Helmont llama «gas» al vapor que sale de quemar carbón o fermentar el vino, distinto del aire. | Jan Baptist van Helmont
+@ fisica | Física | #7a8fd0
+@@ mecanica | Mecánica y astronomía
+principio-pascal | 1653 | D | Principio de Pascal | presion-atmosferica, hidrostatica | La presión en un fluido se transmite igual en todas direcciones: base de la prensa hidráulica. | Blaise Pascal
+vortices-cartesianos | 1644 | X | Vórtices cartesianos | heliocentrismo | Descartes explica las órbitas con torbellinos de materia sutil; la gravitación de Newton los sustituye. | René Descartes
+conservacion-momento | 1644 | C | Conservación de la cantidad de movimiento | caida-libre | Descartes enuncia que la cantidad de movimiento del universo se conserva; Huygens corrige la ley de los choques. | René Descartes, Christiaan Huygens
+vis-viva | 1686 | C | Fuerza viva | conservacion-momento | Leibniz propone que lo que se conserva es mv², antecedente de la energía cinética. | Gottfried Wilhelm Leibniz
+principio-dalembert | 1743 | C | Principio de d'Alembert | principia | Reduce la dinámica a la estática añadiendo fuerzas de inercia. | Jean le Rond d'Alembert
+minima-accion | 1744 | C | Principio de mínima acción | principio-fermat, calculo-variaciones | Maupertuis y Euler: la naturaleza sigue el camino que hace mínima una cierta cantidad. | Pierre-Louis Moreau de Maupertuis, Leonhard Euler
+@ astronomia | Astronomía y cosmos | #5e7fb8
+@@ telescopica | Astronomía telescópica
+transito-venus-1639 | 1639 | D | Tránsito de Venus de 1639 | leyes-kepler, telescopio | Horrocks predice y observa el paso de Venus por delante del Sol. | Jeremiah Horrocks
+titan | 1655 | D | Titán | telescopio-kepleriano | Huygens descubre la mayor luna de Saturno. | Christiaan Huygens
+observatorio-paris | 1667 | S | Observatorio de París | sociedades-cientificas, telescopio | Primer observatorio estatal moderno, dirigido por Cassini. | Giovanni Domenico Cassini
+tablas-io | 1668 | I | Tablas de los satélites de Júpiter | observaciones-galileo, observatorio-paris | Las efemérides de Cassini permiten determinar la longitud en tierra observando los eclipses de los satélites. | Giovanni Domenico Cassini
+observatorio-greenwich | 1675 | S | Observatorio de Greenwich | observatorio-paris | Fundado para resolver el problema de la longitud en el mar. | John Flamsteed
+nutacion | 1748 | D | Nutación del eje terrestre | aberracion-luz | Bradley descubre la oscilación de 18,6 años del eje de la Tierra causada por la Luna. | James Bradley
+@ matematicas | Matemáticas | #8a8fd0
+@@ numero | Número y aritmética
+logaritmos-decimales | 1617 | I | Logaritmos decimales | logaritmos | Briggs calcula tablas de logaritmos en base 10 con 14 cifras. | Henry Briggs
+binomio-newton | 1665 | D | Binomio generalizado | aritmetica-infinitos | Newton desarrolla (1+x)ⁿ para exponentes fraccionarios y negativos como serie infinita. | Isaac Newton
+numero-e | 1737 | D | El número e | logaritmos, series-taylor | Euler da nombre a la base de los logaritmos naturales y demuestra que es irracional. | Leonhard Euler
+problema-basilea | 1734 | D | Problema de Basilea | series-taylor | Euler demuestra que la suma de los inversos de los cuadrados es π²/6. | Leonhard Euler
+@@ analisis | Análisis
+metodo-newton | 1669 | I | Método de Newton | calculo | Aproximar raíces de ecuaciones por tangentes sucesivas. | Isaac Newton, Joseph Raphson
+@ comunicacion | Escritura, imprenta y medios | #c58bd0
+@@ imprenta | Imprenta
+calcografia | ~1430 | T | Grabado en cobre (buril) | xilografia, martillado-chapa | Láminas de cobre grabadas a buril para estampar imágenes muy finas; Durero la lleva a su máximo. |
+aguafuerte | 1513 | T | Aguafuerte | calcografia, acido-nitrico | El dibujo se traza en un barniz y el ácido muerde el metal descubierto. | Urs Graf, Daniel Hopfer
+mezzotinta | 1642 | T | Grabado a la manera negra | calcografia | La lámina se granea entera y se bruñe para sacar los claros: medios tonos sin líneas. | Ludwig von Siegen
+diario | 1702 | S | Periódico diario | periodico | El Daily Courant de Londres es el primer diario en inglés. |
+correo-taxis | 1490 | S | Correo de postas de los Taxis | posta, servicio-postal | Los Taxis organizan para los Habsburgo una red de postas regulares que acaba abierta al público (1516). | Francesco de Tassis
+@ energia | Energía y máquinas | #d7a24a
+@@ mecanismos | Mecanismos
+termostato-drebbel | ~1620 | I | Termostato de Drebbel | elemento-mercurio, alambique | Un horno incubador con un regulador de mercurio que abre y cierra el tiro: el primer control realimentado de Europa. | Cornelis Drebbel
+torno-roscar | 1568 | H | Torno de roscar | tornillo-metalico, maquinas-leonardo | Jacques Besson describe un torno con plantilla para cortar roscas. | Jacques Besson
+esclusa-busco | 1497 | I | Compuertas de busco | esclusa | Dos hojas que se cierran en ángulo contra la corriente, diseñadas por Leonardo para Milán; siguen en uso. | Leonardo da Vinci
+@ transporte | Transporte | #6aa0b8
+@@ naval | Navegación
+submarino-drebbel | 1620 | I | Submarino de Drebbel | galeon, remo | Barca cubierta de cuero, impulsada por remos, que navegó sumergida por el Támesis. | Cornelis Drebbel
+eddystone | 1698 | I | Faro de Eddystone | faro | Primer faro en una roca a mar abierto; la versión de piedra encajada de Smeaton (1759) es el modelo de los faros modernos. | Henry Winstanley, John Smeaton
+flota-indias | 1566 | S | Flota de Indias | galeon, tornaviaje | Convoyes anuales escoltados entre Sevilla y América, con el galeón de Manila hacia Asia. |
+@@ terrestre | Transporte terrestre
+turnpike | 1663 | S | Carreteras de peaje | diligencia | Fideicomisos que cobran peaje para mantener los caminos ingleses. |
+canal-briare | 1642 | I | Canal de Briare | esclusa-busco, canal-navegable | Primer canal de cumbre de Europa: cruza una divisoria de aguas con esclusas alimentadas por estanques. |
+@ militar | Armamento y guerra | #c25b4a
+@@ fuego | Armas de fuego
+pistola | ~1530 | H | Pistola | llave-rueda | El arma corta de llave de rueda permite disparar a caballo; los reiters la usan en masa. |
+granada-mano-moderna | ~1667 | H | Granadas y granaderos | mina-polvora | Esferas de hierro con mecha lanzadas por soldados escogidos, los granaderos. |
+mortero-artilleria | ~1450 | H | Mortero de asedio | bombarda | Pieza corta de gran calibre que lanza proyectiles en tiro curvo por encima de las murallas. |
+bayoneta-cubo | 1688 | H | Bayoneta de cubo | bayoneta | Se fija en el exterior del cañón y permite disparar con ella puesta. | Vauban
+brulote | 1588 | T | Brulotes | galeon | Barcos incendiarios lanzados contra la Armada en Gravelinas. |
+uniforme | 1645 | S | Uniforme militar | compagnies-ordonnance | El New Model Army viste casacas rojas; los ejércitos adoptan colores nacionales. |
+@ sociedad | Economía y organización | #b59a5a
+@@ economia | Dinero y comercio
+billete-banco | 1661 | S | Billetes de banco europeos | papel-moneda, banca-deposito | El Stockholms Banco emite los primeros billetes europeos, con quiebra incluida en 1668. | Johan Palmstruch
+lloyds | ~1688 | S | Lloyd's | seguro-maritimo | En el café de Edward Lloyd se reúnen aseguradores marítimos. | Edward Lloyd
+seguro-incendios | 1680 | S | Seguro contra incendios | seguro-maritimo | Nicholas Barbon funda la primera aseguradora contra incendios tras el gran incendio de Londres. | Nicholas Barbon
+deuda-perpetua | ~1600 | S | Deuda pública consolidada | banca-deposito | Holanda financia sus guerras con bonos de renta perpetua a bajo interés. |
+@ subsistencia | Agricultura, ganadería y alimentación | #8fb04f
+@@ agricultura | Agricultura
+patata-europa | ~1570 | T | La patata en Europa | intercambio-colombino, patata | Llega a España hacia 1570; en el siglo XVIII ya alimenta a buena parte de Europa. |
+tomate-europa | 1544 | T | El tomate en Europa | intercambio-colombino | Mattioli lo describe como «pomo d'oro»; tardará en comerse fuera de España e Italia. | Pietro Andrea Mattioli
+tabaco | ~1560 | T | Tabaco | intercambio-colombino | Jean Nicot lo introduce en la corte francesa; se convierte en un gran cultivo colonial. | Jean Nicot
+trapiche | ~1610 | H | Trapiche de tres rodillos | cana-azucar-mediterraneo, engranaje | Molino vertical de tres cilindros que exprime la caña: base de las plantaciones de azúcar americanas. |
+arado-rotherham | 1730 | H | Arado de Rotherham | arado-vertedera | Arado triangular más ligero, con vertedera de hierro, que necesita menos bueyes. |
+drenaje-fens | 1630 | T | Desecación de los Fens | polders | Vermuyden drena las marismas del este de Inglaterra con canales y diques holandeses. | Cornelius Vermuyden
+@ materiales | Materiales | #c9a46c
+@@ textil | Fibras y tejidos
+rueca-pedal | ~1530 | H | Rueca de pedal | rueca | La rueda se mueve con el pie y el aleta tuerce y enrolla el hilo a la vez. |
+telar-cintas | 1604 | H | Telar holandés de cintas | telar-pedales | Teje varias cintas a la vez; prohibido en algunas ciudades por quitar trabajo. |
+@ medicion | Medida, tiempo e instrumentos | #8fa1b5
+@@ instrumentos | Pesas, medidas e instrumentos
+escala-celsius | 1742 | I | Escala Celsius | termometro | Escala centesimal entre la fusión y la ebullición del agua (al principio, invertida). | Anders Celsius
+harrison-h1 | 1735 | I | Reloj marino H1 | pendulo-compensado | El primer cronómetro marino de Harrison, con balancines unidos por muelles, sin péndulo. | John Harrison
+# Avances ya existentes que pasan a depender de sus antecedentes modernos
++ cronometro-marino | harrison-h1
++ quinina | corteza-jesuitas
++ canal-midi | canal-briare
++ campana-buceo | submarino-drebbel
++ prensa-hidraulica | principio-pascal

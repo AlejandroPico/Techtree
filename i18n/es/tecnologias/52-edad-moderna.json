@@ -1,0 +1,274 @@
+{
+ "llegada-brasil": {
+  "nombre": "Llegada a Brasil",
+  "resumen": "La flota de Cabral, rumbo a la India, toca la costa de Brasil al abrirse hacia el oeste para buscar los vientos."
+ },
+ "mar-del-sur": {
+  "nombre": "Avistamiento del Pacífico",
+  "resumen": "Balboa cruza el istmo de Panamá y ve el «mar del Sur»."
+ },
+ "expedicion-hernandez": {
+  "nombre": "Expedición de Francisco Hernández",
+  "resumen": "Primera expedición científica a América: siete años describiendo 3.000 plantas de Nueva España."
+ },
+ "viaje-tasman": {
+  "nombre": "Viajes de Tasman",
+  "resumen": "Tasman rodea Australia sin verla y llega a Tasmania y Nueva Zelanda."
+ },
+ "estrecho-bering": {
+  "nombre": "Estrecho de Bering",
+  "resumen": "Bering navega entre Asia y América y confirma que no están unidas."
+ },
+ "teodolito": {
+  "nombre": "Teodolito",
+  "resumen": "Instrumento para medir ángulos horizontales y verticales descrito por Leonard Digges."
+ },
+ "cadena-gunter": {
+  "nombre": "Cadena de agrimensor",
+  "resumen": "Cadena de 66 pies con 100 eslabones de Edmund Gunter para medir tierras."
+ },
+ "plancheta": {
+  "nombre": "Plancheta",
+  "resumen": "Tablero sobre trípode con alidada para dibujar el plano directamente en el terreno."
+ },
+ "contagio-fracastoro": {
+  "nombre": "Teoría del contagio",
+  "resumen": "Fracastoro propone que las enfermedades se transmiten por «semillas» por contacto, a distancia o por objetos."
+ },
+ "corteza-jesuitas": {
+  "nombre": "Corteza de quina",
+  "resumen": "Los jesuitas llevan a Europa la corteza del árbol de la quina contra las fiebres palúdicas: el primer remedio específico."
+ },
+ "laudano": {
+  "nombre": "Láudano",
+  "resumen": "Sydenham populariza la tintura de opio en alcohol."
+ },
+ "nosologia-sydenham": {
+  "nombre": "Observación clínica y nosología",
+  "resumen": "Sydenham describe las enfermedades por sus síntomas y su curso, como especies naturales."
+ },
+ "enfermedades-laborales": {
+  "nombre": "Enfermedades de los trabajadores",
+  "resumen": "Ramazzini estudia las enfermedades de más de cincuenta oficios: el origen de la medicina del trabajo."
+ },
+ "ensenanza-clinica": {
+  "nombre": "Enseñanza clínica junto al enfermo",
+  "resumen": "Boerhaave enseña medicina a la cabecera del paciente en Leiden y practica autopsias para confirmar el diagnóstico."
+ },
+ "metamorfosis-swammerdam": {
+  "nombre": "Metamorfosis de los insectos",
+  "resumen": "Swammerdam disecciona insectos al microscopio y muestra que la mariposa ya está en la oruga."
+ },
+ "especie-ray": {
+  "nombre": "Concepto biológico de especie",
+  "resumen": "John Ray define la especie por la descendencia de semillas o padres semejantes."
+ },
+ "genero-tournefort": {
+  "nombre": "Género botánico",
+  "resumen": "Tournefort agrupa las especies en géneros definidos por la flor y el fruto."
+ },
+ "gas-van-helmont": {
+  "nombre": "Gas",
+  "resumen": "Van Helmont llama «gas» al vapor que sale de quemar carbón o fermentar el vino, distinto del aire."
+ },
+ "principio-pascal": {
+  "nombre": "Principio de Pascal",
+  "resumen": "La presión en un fluido se transmite igual en todas direcciones: base de la prensa hidráulica."
+ },
+ "vortices-cartesianos": {
+  "nombre": "Vórtices cartesianos",
+  "resumen": "Descartes explica las órbitas con torbellinos de materia sutil; la gravitación de Newton los sustituye."
+ },
+ "conservacion-momento": {
+  "nombre": "Conservación de la cantidad de movimiento",
+  "resumen": "Descartes enuncia que la cantidad de movimiento del universo se conserva; Huygens corrige la ley de los choques."
+ },
+ "vis-viva": {
+  "nombre": "Fuerza viva",
+  "resumen": "Leibniz propone que lo que se conserva es mv², antecedente de la energía cinética."
+ },
+ "principio-dalembert": {
+  "nombre": "Principio de d'Alembert",
+  "resumen": "Reduce la dinámica a la estática añadiendo fuerzas de inercia."
+ },
+ "minima-accion": {
+  "nombre": "Principio de mínima acción",
+  "resumen": "Maupertuis y Euler: la naturaleza sigue el camino que hace mínima una cierta cantidad."
+ },
+ "transito-venus-1639": {
+  "nombre": "Tránsito de Venus de 1639",
+  "resumen": "Horrocks predice y observa el paso de Venus por delante del Sol."
+ },
+ "titan": {
+  "nombre": "Titán",
+  "resumen": "Huygens descubre la mayor luna de Saturno."
+ },
+ "observatorio-paris": {
+  "nombre": "Observatorio de París",
+  "resumen": "Primer observatorio estatal moderno, dirigido por Cassini."
+ },
+ "tablas-io": {
+  "nombre": "Tablas de los satélites de Júpiter",
+  "resumen": "Las efemérides de Cassini permiten determinar la longitud en tierra observando los eclipses de los satélites."
+ },
+ "observatorio-greenwich": {
+  "nombre": "Observatorio de Greenwich",
+  "resumen": "Fundado para resolver el problema de la longitud en el mar."
+ },
+ "nutacion": {
+  "nombre": "Nutación del eje terrestre",
+  "resumen": "Bradley descubre la oscilación de 18,6 años del eje de la Tierra causada por la Luna."
+ },
+ "logaritmos-decimales": {
+  "nombre": "Logaritmos decimales",
+  "resumen": "Briggs calcula tablas de logaritmos en base 10 con 14 cifras."
+ },
+ "binomio-newton": {
+  "nombre": "Binomio generalizado",
+  "resumen": "Newton desarrolla (1+x)ⁿ para exponentes fraccionarios y negativos como serie infinita."
+ },
+ "numero-e": {
+  "nombre": "El número e",
+  "resumen": "Euler da nombre a la base de los logaritmos naturales y demuestra que es irracional."
+ },
+ "problema-basilea": {
+  "nombre": "Problema de Basilea",
+  "resumen": "Euler demuestra que la suma de los inversos de los cuadrados es π²/6."
+ },
+ "metodo-newton": {
+  "nombre": "Método de Newton",
+  "resumen": "Aproximar raíces de ecuaciones por tangentes sucesivas."
+ },
+ "calcografia": {
+  "nombre": "Grabado en cobre (buril)",
+  "resumen": "Láminas de cobre grabadas a buril para estampar imágenes muy finas; Durero la lleva a su máximo."
+ },
+ "aguafuerte": {
+  "nombre": "Aguafuerte",
+  "resumen": "El dibujo se traza en un barniz y el ácido muerde el metal descubierto."
+ },
+ "mezzotinta": {
+  "nombre": "Grabado a la manera negra",
+  "resumen": "La lámina se granea entera y se bruñe para sacar los claros: medios tonos sin líneas."
+ },
+ "diario": {
+  "nombre": "Periódico diario",
+  "resumen": "El Daily Courant de Londres es el primer diario en inglés."
+ },
+ "correo-taxis": {
+  "nombre": "Correo de postas de los Taxis",
+  "resumen": "Los Taxis organizan para los Habsburgo una red de postas regulares que acaba abierta al público (1516)."
+ },
+ "termostato-drebbel": {
+  "nombre": "Termostato de Drebbel",
+  "resumen": "Un horno incubador con un regulador de mercurio que abre y cierra el tiro: el primer control realimentado de Europa."
+ },
+ "torno-roscar": {
+  "nombre": "Torno de roscar",
+  "resumen": "Jacques Besson describe un torno con plantilla para cortar roscas."
+ },
+ "esclusa-busco": {
+  "nombre": "Compuertas de busco",
+  "resumen": "Dos hojas que se cierran en ángulo contra la corriente, diseñadas por Leonardo para Milán; siguen en uso."
+ },
+ "submarino-drebbel": {
+  "nombre": "Submarino de Drebbel",
+  "resumen": "Barca cubierta de cuero, impulsada por remos, que navegó sumergida por el Támesis."
+ },
+ "eddystone": {
+  "nombre": "Faro de Eddystone",
+  "resumen": "Primer faro en una roca a mar abierto; la versión de piedra encajada de Smeaton (1759) es el modelo de los faros modernos."
+ },
+ "flota-indias": {
+  "nombre": "Flota de Indias",
+  "resumen": "Convoyes anuales escoltados entre Sevilla y América, con el galeón de Manila hacia Asia."
+ },
+ "turnpike": {
+  "nombre": "Carreteras de peaje",
+  "resumen": "Fideicomisos que cobran peaje para mantener los caminos ingleses."
+ },
+ "canal-briare": {
+  "nombre": "Canal de Briare",
+  "resumen": "Primer canal de cumbre de Europa: cruza una divisoria de aguas con esclusas alimentadas por estanques."
+ },
+ "pistola": {
+  "nombre": "Pistola",
+  "resumen": "El arma corta de llave de rueda permite disparar a caballo; los reiters la usan en masa."
+ },
+ "granada-mano-moderna": {
+  "nombre": "Granadas y granaderos",
+  "resumen": "Esferas de hierro con mecha lanzadas por soldados escogidos, los granaderos."
+ },
+ "mortero-artilleria": {
+  "nombre": "Mortero de asedio",
+  "resumen": "Pieza corta de gran calibre que lanza proyectiles en tiro curvo por encima de las murallas."
+ },
+ "bayoneta-cubo": {
+  "nombre": "Bayoneta de cubo",
+  "resumen": "Se fija en el exterior del cañón y permite disparar con ella puesta."
+ },
+ "brulote": {
+  "nombre": "Brulotes",
+  "resumen": "Barcos incendiarios lanzados contra la Armada en Gravelinas."
+ },
+ "uniforme": {
+  "nombre": "Uniforme militar",
+  "resumen": "El New Model Army viste casacas rojas; los ejércitos adoptan colores nacionales."
+ },
+ "billete-banco": {
+  "nombre": "Billetes de banco europeos",
+  "resumen": "El Stockholms Banco emite los primeros billetes europeos, con quiebra incluida en 1668."
+ },
+ "lloyds": {
+  "nombre": "Lloyd's",
+  "resumen": "En el café de Edward Lloyd se reúnen aseguradores marítimos."
+ },
+ "seguro-incendios": {
+  "nombre": "Seguro contra incendios",
+  "resumen": "Nicholas Barbon funda la primera aseguradora contra incendios tras el gran incendio de Londres."
+ },
+ "deuda-perpetua": {
+  "nombre": "Deuda pública consolidada",
+  "resumen": "Holanda financia sus guerras con bonos de renta perpetua a bajo interés."
+ },
+ "patata-europa": {
+  "nombre": "La patata en Europa",
+  "resumen": "Llega a España hacia 1570; en el siglo XVIII ya alimenta a buena parte de Europa."
+ },
+ "tomate-europa": {
+  "nombre": "El tomate en Europa",
+  "resumen": "Mattioli lo describe como «pomo d'oro»; tardará en comerse fuera de España e Italia."
+ },
+ "tabaco": {
+  "nombre": "Tabaco",
+  "resumen": "Jean Nicot lo introduce en la corte francesa; se convierte en un gran cultivo colonial."
+ },
+ "trapiche": {
+  "nombre": "Trapiche de tres rodillos",
+  "resumen": "Molino vertical de tres cilindros que exprime la caña: base de las plantaciones de azúcar americanas."
+ },
+ "arado-rotherham": {
+  "nombre": "Arado de Rotherham",
+  "resumen": "Arado triangular más ligero, con vertedera de hierro, que necesita menos bueyes."
+ },
+ "drenaje-fens": {
+  "nombre": "Desecación de los Fens",
+  "resumen": "Vermuyden drena las marismas del este de Inglaterra con canales y diques holandeses."
+ },
+ "rueca-pedal": {
+  "nombre": "Rueca de pedal",
+  "resumen": "La rueda se mueve con el pie y el aleta tuerce y enrolla el hilo a la vez."
+ },
+ "telar-cintas": {
+  "nombre": "Telar holandés de cintas",
+  "resumen": "Teje varias cintas a la vez; prohibido en algunas ciudades por quitar trabajo."
+ },
+ "escala-celsius": {
+  "nombre": "Escala Celsius",
+  "resumen": "Escala centesimal entre la fusión y la ebullición del agua (al principio, invertida)."
+ },
+ "harrison-h1": {
+  "nombre": "Reloj marino H1",
+  "resumen": "El primer cronómetro marino de Harrison, con balancines unidos por muelles, sin péndulo."
+ }
+}

@@ -1,5 +1,17 @@
 # Historial
 
+## 0.14.0 · 5 de diciembre de 2026
+
+- F1.6 · Edad Moderna (1450–1760): 68 avances nuevos en `tecnologias/52-edad-moderna.tt`, que completan los 359 que ya había, y 5 requisitos nuevos para avances existentes.
+  - Exploración y geodesia: Brasil, el mar del Sur, la expedición de Francisco Hernández, Tasman, el estrecho de Bering; teodolito, cadena de Gunter, plancheta.
+  - Medicina y biología: contagio de Fracastoro, corteza de quina, láudano, Sydenham, Ramazzini, enseñanza clínica de Boerhaave; Swammerdam, la especie de Ray y el género de Tournefort; el gas de Van Helmont.
+  - Física, astronomía y matemáticas: principio de Pascal, conservación del momento, fuerza viva, d'Alembert, mínima acción y, como vía muerta, los vórtices cartesianos; tránsito de Venus de 1639, Titán, observatorios de París y Greenwich, tablas de Júpiter para la longitud, nutación; logaritmos decimales, binomio de Newton, número e, problema de Basilea, método de Newton.
+  - Artes gráficas y comunicaciones: grabado a buril, aguafuerte, manera negra, periódico diario, correo de los Taxis.
+  - Máquinas y transporte: termostato de Drebbel, torno de roscar, compuertas de busco de Leonardo; submarino de Drebbel, faro de Eddystone, flota de Indias, carreteras de peaje, canal de Briare.
+  - Guerra: pistola, granaderos, mortero, bayoneta de cubo, brulotes, uniforme.
+  - Economía y agricultura: billetes de banco, Lloyd's, seguro de incendios, deuda consolidada; patata, tomate y tabaco en Europa, trapiche de tres rodillos, arado de Rotherham, desecación de los Fens; rueca de pedal, telar de cintas; escala Celsius y el reloj H1 de Harrison.
+- 5.476 avances, 8.809 requisitos.
+
 ## 0.13.0 · 5 de diciembre de 2026
 
 - F1.5 · Edad Media (500–1450): 83 avances nuevos en `tecnologias/51-edad-media.tt`, que completan los 240 que ya había, y 6 requisitos nuevos para avances existentes.
