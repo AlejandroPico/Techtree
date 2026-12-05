@@ -1,5 +1,18 @@
 # Historial
 
+## 0.11.0 · 5 de diciembre de 2026
+
+- F1.3 · Edad del Bronce (3.300–1.200 a. C.): 107 avances nuevos en `tecnologias/49-bronce.tt` y 9 requisitos nuevos para avances existentes.
+  - Escritura: listas léxicas, protoelamita, fonetización del cuneiforme, acadio, elamita lineal, hierático, jeroglífico cretense, Lineal A, sellos del Indo, alfabeto ugarítico, primera literatura, diccionarios bilingües y el archivo de Ebla.
+  - Matemáticas y astronomía: numeración decimal egipcia, fracciones unitarias, tablas de inversos, papiro Rhind, tronco de pirámide, aproximaciones de π, harpedonaptas; tablilla de Venus, decanos, orto de Sirio, calendario lunisolar, eclipses en los huesos oraculares, carro solar de Trundholm.
+  - Medicina: Hesy-Ra, tablilla de Nippur, papiro Ebers, regulación de Hammurabi, vendajes con miel.
+  - Metales: bronce de estaño generalizado, hacha de cubo, hoz de bronce, vasos Shang, Timna, Great Orme, Mitterberg, estaño de Cornualles, hierro hitita, daga meteórica de Tutankamón, filigrana, máscaras de Micenas.
+  - Guerra: khopesh, estoque micénico, espada de lengüeta, lanza de cubo, hacha de combate, escalas y ariete, carro sumerio, armadura de Dendra, casco de colmillos, fortalezas de Nubia, Hattusa, mampostería ciclópea.
+  - Construcción y transporte: mastaba, ciudad en cuadrícula y ladrillo normalizado del Indo, Gran Baño, sarsens de Stonehenge, Cnosos, obelisco, puente de Arkadiko, Caral, Erlitou, Poverty Point, Amarna; puerto de Wadi al-Jarf, dársena de Lothal, canal de los faraones, presa de Kafara; barco de Keops, naves minoicas, Uluburun, expediciones a Punt, carros de Sintashta, calzadas hititas, trineo sobre arena mojada.
+  - Economía y sociedad: siclo de plata, contratos, comercio de Dilmun, colonias asirias de Kanesh, código de Hammurabi, correo de mensajeros, juego de pelota mesoamericano; pesas del Indo, regla graduada, escuadra.
+  - Agricultura y materiales: arado sembrador, Instrucciones del agricultor, ajo y cebolla, sésamo, azafrán, mijo perla, arroz africano, camello bactriano, manual de Kikkuli, panaderías estatales egipcias, campaniforme, cerámica olmeca, lino real, kohl y perfumería; liras de Ur, notación hurrita y lur de bronce.
+- 5.230 avances, 8.436 requisitos.
+
 ## 0.10.0 · 5 de diciembre de 2026
 
 - F1.2 · Neolítico y Calcolítico (10.000–3.300 a. C.): 137 avances nuevos en `tecnologias/48-neolitico.tt` y 10 requisitos nuevos para avances existentes.

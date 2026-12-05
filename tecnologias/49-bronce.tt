@@ -1,0 +1,169 @@
+# F1.3 · Edad del Bronce (3.300–1.200 a. C.): Mesopotamia, Egipto, el Indo, el Egeo, Anatolia, China Shang y Europa.
+@ comunicacion | Escritura, imprenta y medios | #c58bd0
+@@ escritura | Escritura
+listas-lexicas | ~-3200 | I | Listas léxicas | escritura-cuneiforme | Listas de profesiones, animales y objetos copiadas durante mil años en las escuelas: los primeros textos de referencia. |
+proto-elamita | ~-3100 | I | Escritura protoelamita | escritura-cuneiforme, bullas | Escritura contable de Susa y la meseta iraní, aún sin descifrar del todo. |
+fonetizacion-cuneiforme | ~-2600 | T | Uso fonético del cuneiforme | escritura-cuneiforme | Los signos pasan a representar sílabas: se pueden escribir nombres propios, verbos y literatura. |
+cuneiforme-acadio | ~-2350 | T | Cuneiforme acadio | fonetizacion-cuneiforme | El cuneiforme se adapta a una lengua semítica y se convierte en la escritura diplomática del Próximo Oriente. |
+elamita-lineal | ~-2200 | I | Elamita lineal | proto-elamita | Escritura fonética de Elam descifrada en 2020. | François Desset
+jeroglifico-cretense | ~-2000 | I | Jeroglífico cretense | sellos-estampa | Signos sobre sellos y documentos de los primeros palacios minoicos. |
+lineal-a | ~-1800 | I | Lineal A | jeroglifico-cretense | Silabario de la administración minoica, antecesor del Lineal B, sin descifrar. |
+hieratico | ~-2600 | T | Escritura hierática | jeroglificos, papiro | Forma cursiva de los jeroglíficos para escribir con pincel y tinta sobre papiro. |
+sellos-indo | ~-2600 | I | Sellos del Indo | escritura-indo, esteatita | Sellos de esteatita con animales e inscripciones breves, hallados hasta Mesopotamia. |
+alfabeto-ugaritico | ~-1400 | I | Alfabeto ugarítico | alfabeto-protosinaitico, cuneiforme-acadio | 30 signos cuneiformes que representan consonantes; el orden de sus letras coincide con el del alfabeto fenicio. |
+literatura-escrita | ~-2600 | I | Literatura escrita | fonetizacion-cuneiforme | El Himno del templo de Kesh y las Instrucciones de Shuruppak; después, el poema de Gilgamesh. |
+diccionario-bilingue | ~-1800 | I | Diccionarios bilingües | listas-lexicas, cuneiforme-acadio | Listas sumerio-acadias para estudiar una lengua muerta: la primera lexicografía. |
+archivo-ebla | ~-2350 | S | Archivo de Ebla | contabilidad-tablillas, listas-lexicas | 17.000 tablillas en estantes de madera del palacio de Ebla (Siria), ordenadas por temas. |
+@ matematicas | Matemáticas | #8a8fd0
+@@ numero | Número y aritmética
+decimal-egipcio | ~-3000 | I | Numeración decimal egipcia | jeroglificos | Signos para 1, 10, 100… hasta el millón, repetidos aditivamente. |
+fracciones-unitarias | ~-1850 | T | Fracciones unitarias | aritmetica-egipcia | Los egipcios expresan las fracciones como sumas de inversos distintos (2/5 = 1/3 + 1/15). |
+tablas-reciprocos | ~-2000 | I | Tablas de inversos | numeracion-sexagesimal, tablas-multiplicar | Dividir es multiplicar por el inverso; las tablas babilónicas permiten cálculos largos en base 60. |
+papiro-rhind | ~-1650 | I | Papiro Rhind | aritmetica-egipcia, fracciones-unitarias | 84 problemas resueltos de aritmética, áreas y volúmenes copiados por el escriba Ahmes. | Ahmes
+@@ geometria | Geometría
+volumen-tronco | ~-1850 | D | Volumen del tronco de pirámide | geometria-egipcia | El papiro de Moscú calcula correctamente el volumen de una pirámide truncada. |
+pi-aproximado | ~-1650 | D | Aproximaciones de π | papiro-rhind, raiz-dos-babilonia | El papiro Rhind usa (16/9)² ≈ 3,16 y los babilonios 3,125 para el área del círculo. |
+harpedonaptas | ~-2600 | T | Tensores de cuerda | geometria-egipcia, cuerda | Agrimensores egipcios que replantean ángulos rectos y lindes tras la crecida del Nilo. |
+@ astronomia | Astronomía y cosmos | #5e7fb8
+@@ antigua | Astronomía antigua y medieval
+tablilla-venus | ~-1650 | D | Tablilla de Venus de Ammisaduqa | escritura-cuneiforme, calendario-lunar | Registro de 21 años de apariciones y desapariciones de Venus: la observación astronómica sistemática más antigua conservada. |
+decanos | ~-2100 | I | Relojes estelares de decanos | calendario-solar | Tablas de 36 estrellas pintadas en tapas de ataúdes egipcios para saber la hora de noche. |
+ciclo-sotiaco | ~-2500 | D | Orto helíaco de Sirio | calendario-solar | La reaparición de Sirio antes del amanecer anuncia la crecida del Nilo y ancla el calendario egipcio. |
+calendario-lunisolar | ~-2000 | I | Calendario lunisolar | calendario-lunar, numeracion-sexagesimal | Meses lunares con un mes intercalado para seguir el año solar; Babilonia. |
+eclipses-china | ~-1250 | D | Registro de eclipses en China | escritura-china | Huesos oraculares de la dinastía Shang anotan eclipses de Sol y de Luna. |
+@ medicina | Medicina | #d97a8c
+@@ antigua | Medicina antigua y cirugía
+odontologo-hesyra | ~-2600 | S | Médico de los dientes | momificacion | Hesy-Ra, «jefe de los dentistas», es el primer médico con nombre conocido. | Hesy-Ra
+farmacopea-nippur | ~-2100 | I | Tablilla médica de Nippur | escritura-cuneiforme, plantas-medicinales | Recetas sumerias con ingredientes vegetales, minerales y animales y su preparación. |
+papiro-ebers | ~-1550 | I | Papiro Ebers | papiro-medico | 20 m de papiro con unas 700 recetas y descripciones de enfermedades, del corazón y de los vasos. |
+medicos-hammurabi | ~-1754 | S | Regulación de los médicos | codigo-leyes | El código de Hammurabi fija honorarios y castigos según el resultado de las operaciones. |
+vendaje-lino | ~-2500 | T | Vendajes de lino y miel | lino-tejido, apicultura-silvestre | Los egipcios curan heridas con lino, miel (antiséptica) y grasa. |
+@ metalurgia | Minería y metalurgia | #c57b57
+@@ cobre | Cobre, bronce y aleaciones
+bronce-estannifero | ~-2500 | M | Bronce estannífero generalizado | bronce | El bronce de estaño sustituye al arsenical en todo el Próximo Oriente gracias al comercio de estaño a larga distancia. |
+hacha-cubo | ~-1500 | H | Hacha de cubo | bronce-estannifero, molde-bivalvo | El mango se encaja en un hueco fundido con la hoja: más ligera y firme que el hacha plana. |
+hoz-bronce | ~-1500 | H | Hoz de bronce | bronce-estannifero | Hoces de metal que sustituyen a las de dientes de sílex en Europa y el Próximo Oriente. |
+bronce-shang | ~-1500 | I | Vasos rituales de bronce Shang | molde-piezas-chino | Vasos ding y jue fundidos en moldes cerámicos de varias piezas; el ding de Houmuwu pesa 833 kg. |
+hornos-timna | ~-1300 | S | Fundiciones de Timna | cobre-reduccion, fuelle | Minas y hornos de cobre del valle de Timna (Israel), explotados por los egipcios. |
+@@ mineria | Minería
+great-orme | ~-1800 | S | Mina de Great Orme | mineria-cobre | Galerías de cobre de varios kilómetros excavadas con martillos de piedra y hueso en Gales. |
+mitterberg | ~-1700 | S | Minas de Mitterberg | mineria-cobre, entibacion | Minería de cobre profunda en los Alpes austriacos con entibación y desagüe. |
+estano-cornualles | ~-2200 | S | Estaño de Cornualles | mineria-estano | Lavado de casiterita en los arroyos de Cornualles y Devon, una de las pocas fuentes de estaño de Europa. |
+@@ hierro | Hierro y acero
+hierro-hitita | ~-1400 | T | Hierro hitita | reduccion-hierro, forja | Objetos de hierro de prestigio y cartas reales hititas sobre su producción; el hierro de uso común llegará hacia 1200 a. C. |
+punal-tutankamon | ~-1325 | I | Daga de hierro meteórico de Tutankamón | hierro-meteorico, forja | Daga de hierro con un 11 % de níquel, de origen meteórico. |
+@@ nobles | Oro, plata y plomo
+filigrana | ~-2500 | T | Filigrana | granulado, martillado-chapa | Hilos de oro soldados formando dibujos, en las joyas de Ur y de Troya. |
+mascara-oro | ~-1550 | I | Máscaras de oro micénicas | pan-de-oro, martillado-chapa | Máscaras funerarias repujadas de Micenas, como la «de Agamenón». |
+@ militar | Armamento y guerra | #c25b4a
+@@ blancas | Armas antiguas y de asedio
+khopesh | ~-2000 | H | Khopesh | espada-bronce | Espada curva en forma de hoz del Próximo Oriente y Egipto. |
+espada-larga-bronce | ~-1600 | H | Estoque micénico | espada-bronce, molde-bivalvo | Espadas de hasta un metro para estocar, como las de las tumbas de Micenas. |
+espada-naue | ~-1300 | H | Espada de lengüeta (Naue II) | espada-larga-bronce | Hoja de corte y estocada con empuñadura de lengüeta enmangada: se difunde desde Europa central por todo el Mediterráneo. |
+lanza-cubo | ~-1800 | H | Punta de lanza de cubo | bronce-estannifero, molde-bivalvo | La punta fundida con un tubo donde entra el astil. |
+hacha-combate | ~-2500 | H | Hacha de combate de bronce | bronce, molde | Hachas de ojo para el mango; aparecen en el Estandarte de Ur. |
+escalas-ariete | ~-2400 | T | Escalas y ariete de asedio | muralla, falange-sumeria | Una tumba egipcia de Deshasha muestra soldados con escalas de mano y palancas contra una muralla. |
+carro-sumerio | ~-2600 | I | Carro de guerra sumerio | carro-bueyes, asno | Carros pesados de ruedas macizas tirados por onagros híbridos, en el Estandarte de Ur. |
+@@ armaduras | Armas blancas y armaduras
+panoplia-dendra | ~-1450 | H | Armadura de Dendra | casco-metal, martillado-chapa | Coraza micénica de placas de bronce que cubre torso, hombros y muslos. |
+casco-colmillos | ~-1600 | H | Casco de colmillos de jabalí | casco-metal | Casco micénico cubierto de láminas de colmillo, descrito en la Ilíada. |
+@@ fortificacion | Fortificación y asedio
+fortalezas-nubia | ~-1860 | S | Fortalezas de Nubia | muralla, ladrillo-cocido | Buhen y Semna: muros de ladrillo con torres, fosos, glacis y aspilleras en la segunda catarata del Nilo. |
+hattusa | ~-1600 | S | Murallas de Hattusa | muralla, canteria | Muralla de 6 km con torres, poternas y un túnel bajo la muralla en la capital hitita. |
+muro-ciclopeo | ~-1350 | T | Mampostería ciclópea | canteria, palanca | Muros de bloques enormes en Micenas y Tirinto; la Puerta de los Leones (~1250 a. C.). |
+@ construccion | Construcción e ingeniería civil | #a89b8c
+@@ arquitectura | Arquitectura y estructuras
+mastaba | ~-3000 | I | Mastaba | ladrillo-cocido | Tumba rectangular de ladrillo con cámara subterránea, precursora de la pirámide. |
+urbanismo-cuadricula | ~-2600 | S | Ciudad en cuadrícula | ciudad, ladrillo-cocido | Mohenjo-Daro y Harappa: calles rectas orientadas, manzanas, desagües y ladrillos de proporción 1:2:4. |
+ladrillo-normalizado | ~-2600 | T | Ladrillo normalizado | ladrillo-cocido, codo-real | Ladrillos de medidas fijas en todo el valle del Indo. |
+gran-bano | ~-2500 | I | Gran Baño de Mohenjo-Daro | urbanismo-cuadricula, betun-impermeable | Piscina de ladrillo impermeabilizada con betún, quizá ritual. |
+stonehenge-sarsen | ~-2500 | I | Círculo de sarsens de Stonehenge | cromlech, alineaciones-solares | Piedras de 25 t con dinteles unidos por ensambles de carpintería tallados en la piedra. |
+palacio-minoico | ~-1900 | S | Palacio de Cnosos | canteria, columna-piedra | Complejo de varias plantas con patios, almacenes, frescos, desagües y pozos de luz. |
+obelisco | ~-1950 | I | Obelisco | canteria, palanca | Monolito tallado en granito y erigido entero; el de Heliópolis de Sesostris I sigue en pie. |
+puente-arkadiko | ~-1300 | I | Puente de Arkadiko | muro-ciclopeo, falsa-boveda | Puente micénico de piedra en voladizo para carros, aún en uso. |
+puerto-wadi-jarf | ~-2550 | S | Puerto de Wadi al-Jarf | barco-tablas | Puerto egipcio en el mar Rojo con escollera de 160 m y los papiros más antiguos, el diario de Merer. |
+@@ hidraulica | Ingeniería hidráulica
+canal-faraones | ~-1850 | S | Canal del Nilo al mar Rojo | regadio, barco-tablas | Primer intento de unir el Nilo y el mar Rojo, reabierto por Necao II y Darío. |
+presa-kafara | ~-2600 | I | Presa de Sadd el-Kafara | presa | Presa de piedra y tierra de 14 m al sur de El Cairo, destruida por una crecida antes de terminarse. |
+qanat-prec | ~-1200 | T | Galerías drenantes | pozo, regadio | Galerías de captación de agua subterránea en Irán, origen del qanat. |
+@ transporte | Transporte | #6aa0b8
+@@ naval | Navegación
+barco-keops | ~-2500 | I | Barco de Keops | barco-tablas | Nave de cedro de 43 m desmontada en 1.224 piezas junto a la Gran Pirámide. |
+nave-minoica | ~-2000 | I | Naves minoicas de vela | vela-cuadra, barco-tablas | Barcos de vela y remo que dominan el Egeo; el fresco de Akrotiri muestra una flota. |
+uluburun | ~-1300 | S | Comercio marítimo de Uluburun | nave-minoica, lingote-piel-buey | Naufragio con 10 t de cobre, 1 t de estaño, vidrio, marfil y ámbar: el comercio de toda la Edad del Bronce en un barco. |
+expedicion-punt | ~-1470 | T | Expediciones al país de Punt | vela-cuadra, puerto-wadi-jarf | Hatshepsut envía barcos por el mar Rojo en busca de incienso, ébano y animales. |
+@@ terrestre | Transporte terrestre
+carro-ruedas-radios | ~-2000 | I | Carro de Sintashta | rueda-radios, doma-caballo | Los enterramientos de Sintashta (Urales) contienen los carros de radios más antiguos. |
+camino-real-hitita | ~-1400 | S | Calzadas hititas y mesopotámicas | caminos-empedrados | Caminos con estaciones de posta entre capitales para carros y mensajeros. |
+@ subsistencia | Agricultura, ganadería y alimentación | #8fb04f
+@@ agricultura | Agricultura
+arado-sembrador | ~-1500 | H | Arado sembrador | arado, injerto | Arado babilónico con un embudo que deja caer la semilla en el surco. |
+instrucciones-agricultor | ~-1800 | I | Instrucciones del agricultor | literatura-escrita, regadio | Texto sumerio con el calendario de riegos, arado, siembra y cosecha. |
+cultivo-cebolla-ajo | ~-3000 | D | Ajo, cebolla y puerro | trigo-cebada | Hortalizas básicas de la dieta egipcia y mesopotámica. |
+@@ ganaderia | Ganadería
+camello-bactriano | ~-2500 | D | Camello bactriano | asno | Domesticado en Asia central; animal de carga de la futura Ruta de la Seda. |
+manual-kikkuli | ~-1350 | I | Manual de Kikkuli | doma-caballo, carro-guerra | Programa hitita de 184 días para entrenar caballos de carro. | Kikkuli
+@ sociedad | Economía y organización | #b59a5a
+@@ economia | Dinero y comercio
+siclo-plata | ~-2500 | S | Plata como dinero (siclo) | pesas-patron, plata-copelada | Anillos y trozos de plata pesados se usan para pagar y fijar precios, mucho antes de la moneda. |
+contratos-escritos | ~-2600 | S | Contratos escritos | contabilidad-tablillas, sello-cilindrico | Compraventas, préstamos y alquileres sellados ante testigos. |
+comercio-dilmun | ~-2300 | S | Comercio del golfo Pérsico | siclo-plata, barco-tablas | Dilmun (Bahréin) y Magan intermedian entre Mesopotamia y el Indo: cobre, maderas, cornalina. |
+karum-kanesh | ~-1900 | S | Colonias mercantiles asirias | contratos-escritos | Mercaderes de Asur en Kanesh (Anatolia) dejan 23.000 tablillas de cartas, cuentas y contratos. |
+@@ organizacion | Estado, educación y saber
+codigo-hammurabi | ~-1754 | S | Código de Hammurabi | codigo-leyes | 282 leyes grabadas en una estela de diorita, con penas proporcionadas y tarifas. | Hammurabi
+@ quimica | Química | #6fb7b0
+@@ industrial | Industria química
+cosmeticos-kohl | ~-3000 | M | Cosméticos de galena | plomo | Kohl negro de galena y verde de malaquita; algunos compuestos de plomo egipcios eran sintéticos. |
+perfumeria-pyrgos | ~-2000 | T | Perfumería | aceite-oliva, hogar | Taller de Pyrgos (Chipre) con alambiques primitivos y perfumes de aceite; Tapputi es la primera química con nombre (~1200 a. C.). |
+@ musica | Música y sonido | #b7869a
+@@ instrumentos | Instrumentos
+liras-ur | ~-2500 | I | Liras de Ur | arpa | Liras con cabezas de toro de oro y lapislázuli en el Cementerio Real de Ur. |
+himno-hurrita | ~-1400 | I | Notación musical hurrita | cuneiforme-acadio, liras-ur | Tablilla de Ugarit con un himno y las instrucciones para tocarlo en lira: la música escrita más antigua. |
+lur-bronce | ~-1200 | I | Lur de bronce | trompeta, cera-perdida | Trompas curvas de bronce de Escandinavia fundidas por secciones, siempre por parejas. |
+@ construccion | Construcción e ingeniería civil | #a89b8c
+@@ arquitectura | Arquitectura y estructuras
+caral | ~-2600 | S | Caral | megalitos, algodon-americano | Ciudad del Norte Chico (Perú) con pirámides de piedra y plazas circulares, sin cerámica y contemporánea de Guiza. |
+erlitou | ~-1800 | S | Palacio de Erlitou | tapial, bronce | Primer gran palacio de China, de tierra apisonada, con talleres de bronce y calzadas. |
+poverty-point | ~-1600 | S | Poverty Point | tumulo | Seis semicírculos concéntricos de terraplenes en Luisiana levantados por cazadores-recolectores. |
+amarna-ciudad | ~-1346 | S | Ciudad planificada de Amarna | urbanismo-cuadricula, templo-egipcio | Akenatón funda una capital nueva con barrios, palacios, talleres y un templo solar abierto al cielo. | Akenatón
+@@ hidraulica | Ingeniería hidráulica
+muelle-lothal | ~-2400 | I | Dársena de Lothal | ladrillo-normalizado, barco-tablas | Dársena de ladrillo de 214 × 36 m con compuerta en un puerto del Indo; su función como puerto se discute. |
+@ medicion | Medida, tiempo e instrumentos | #8fa1b5
+@@ instrumentos | Pesas, medidas e instrumentos
+pesas-indo | ~-2600 | S | Pesas cúbicas del Indo | pesas-patron, esteatita | Pesas de chert en una serie binaria y decimal idéntica en todo el valle del Indo. |
+regla-graduada | ~-2400 | I | Regla graduada | codo-real | Fragmentos de reglas de marfil y concha de Lothal y Mohenjo-Daro con divisiones finas. |
+escuadra-carpintero | ~-2600 | H | Escuadra y nivel en A | harpedonaptas, codo-real | Herramientas de madera de los constructores egipcios para comprobar ángulos y horizontales. |
+@ energia | Energía y máquinas | #d7a24a
+@@ mecanismos | Mecanismos
+trineo-agua | ~-1900 | T | Trineo sobre arena mojada | narria, plano-inclinado-rampa | La tumba de Djehutihotep muestra un coloso arrastrado en trineo mientras un hombre moja la arena para reducir el rozamiento. |
+@ subsistencia | Agricultura, ganadería y alimentación | #8fb04f
+@@ agricultura | Agricultura
+sesamo | ~-2500 | D | Sésamo | trigo-cebada | Domesticado en el valle del Indo; su aceite llega a Mesopotamia. |
+azafran | ~-1600 | D | Azafrán | olivo-vid | Recolectoras de azafrán en los frescos de Akrotiri (Santorini). |
+mijo-perla | ~-2500 | D | Mijo perla | sorgo | Domesticado en el Sahel occidental y llevado a la India hacia 1500 a. C. |
+arroz-africano | ~-1500 | D | Arroz africano | sorgo | Oryza glaberrima, domesticado en el delta interior del Níger. |
+@@ conservacion | Conservación de alimentos
+panaderia-egipcia | ~-2500 | S | Panaderías y cervecerías estatales | levadura-pan, malteado | Las aldeas de los constructores de pirámides producen pan y cerveza a escala industrial para las raciones. |
+@ materiales | Materiales | #c9a46c
+@@ ceramica | Cerámica y aglomerantes
+campaniforme | ~-2800 | T | Vaso campaniforme | ceramica-cuerda | Vasos acampanados que se extienden por Europa occidental con el metal, los arqueros y nuevas costumbres funerarias. |
+ceramica-olmeca | ~-1500 | T | Cerámica de San Lorenzo | ceramica-vasijas, maiz | Cerámica y figurillas de la primera cultura olmeca en la costa del golfo de México. |
+@@ textil | Fibras y tejidos
+lino-real | ~-2500 | M | Lino real egipcio | lino-tejido, telar-horizontal-suelo | Telas de más de 60 hilos por centímetro, casi transparentes. |
+@ astronomia | Astronomía y cosmos | #5e7fb8
+@@ antigua | Astronomía antigua y medieval
+carro-trundholm | ~-1400 | I | Carro solar de Trundholm | disco-nebra, cera-perdida | Caballo de bronce sobre ruedas que arrastra un disco dorado por una cara y oscuro por la otra: el día y la noche. |
+@ sociedad | Economía y organización | #b59a5a
+@@ organizacion | Estado, educación y saber
+juego-pelota | ~-1600 | S | Juego de pelota mesoamericano | caucho-mesoamericano | Cancha de Paso de la Amada (Chiapas); el juego, con pelota de caucho, durará 3.500 años. |
+correo-real | ~-2000 | S | Correo de mensajeros | caminos-empedrados, cuneiforme-acadio | Mensajeros y estaciones de relevo entre ciudades; base de la correspondencia de Mari y Amarna. |
+# Avances ya existentes que pasan a depender de sus antecedentes de la Edad del Bronce
++ nivel-plomada | escuadra-carpintero
++ tholos | muro-ciclopeo
++ lineal-b | lineal-a
++ escritura-china | bronce-shang
++ carro-guerra | carro-ruedas-radios, carro-sumerio
++ papiro-medico | farmacopea-nippur
++ templo-egipcio | obelisco
++ espada-bronce | punal-cobre
++ cuadraticas-babilonia | tablas-reciprocos
