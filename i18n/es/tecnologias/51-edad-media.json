@@ -1,0 +1,334 @@
+{
+ "diacriticos-arabes": {
+  "nombre": "Puntos diacríticos árabes",
+  "resumen": "Puntos que distinguen consonantes de igual trazo y signos de vocales, fijados para copiar el Corán sin ambigüedad."
+ },
+ "glagolitico": {
+  "nombre": "Alfabeto glagolítico",
+  "resumen": "Creado por Cirilo y Metodio para escribir el eslavo en la misión a Moravia."
+ },
+ "cirilico": {
+  "nombre": "Alfabeto cirílico",
+  "resumen": "Alfabeto basado en el griego creado en la escuela de Preslav; hoy lo usan más de 250 millones de personas."
+ },
+ "kana": {
+  "nombre": "Silabarios kana",
+  "resumen": "Hiragana y katakana simplifican caracteres chinos para escribir japonés fonéticamente."
+ },
+ "escritura-gotica": {
+  "nombre": "Letra gótica",
+  "resumen": "Letra estrecha y angulosa que ahorra pergamino; la usará la primera imprenta."
+ },
+ "libros-xilograficos": {
+  "nombre": "Libros xilográficos",
+  "resumen": "Libros europeos con texto e imágenes grabados en una sola plancha de madera por página."
+ },
+ "ferias-champana": {
+  "nombre": "Ferias de Champaña",
+  "resumen": "Ciclo anual de seis ferias donde mercaderes italianos y flamencos se reúnen y compensan sus deudas."
+ },
+ "florin": {
+  "nombre": "Florín de oro",
+  "resumen": "Moneda de oro de peso estable acuñada en Florencia, aceptada en toda Europa."
+ },
+ "hansa": {
+  "nombre": "Liga Hanseática",
+  "resumen": "Asociación de ciudades mercantiles del Báltico y el mar del Norte con factorías propias."
+ },
+ "gremios": {
+  "nombre": "Gremios",
+  "resumen": "Asociaciones de artesanos que regulan aprendizaje, calidad y precios en cada oficio."
+ },
+ "escuela-salerno": {
+  "nombre": "Escuela médica de Salerno",
+  "resumen": "La primera escuela médica de Europa, con maestros que traducen y enseñan la medicina griega y árabe."
+ },
+ "licencia-medica": {
+  "nombre": "Licencia para ejercer la medicina",
+  "resumen": "Rogelio II de Sicilia exige un examen para ejercer; Federico II regula estudios y farmacias en 1231."
+ },
+ "abaco-gerberto": {
+  "nombre": "Ábaco de Gerberto",
+  "resumen": "Gerberto de Aurillac, futuro Silvestre II, usa fichas marcadas con cifras indoarábigas en un tablero de columnas."
+ },
+ "lilavati": {
+  "nombre": "Lilavati",
+  "resumen": "Manual de aritmética y álgebra de Bhāskara II con problemas en verso, ecuaciones indeterminadas y combinatoria."
+ },
+ "computus-beda": {
+  "nombre": "Sobre el cálculo del tiempo",
+  "resumen": "Beda explica el cálculo de la fecha de Pascua, las mareas y difunde la datación desde el nacimiento de Cristo."
+ },
+ "velocidad-media-merton": {
+  "nombre": "Teorema de la velocidad media",
+  "resumen": "Los calculadores de Merton (Oxford) demuestran que un movimiento uniformemente acelerado recorre lo mismo que uno uniforme a la velocidad media."
+ },
+ "graficos-oresme": {
+  "nombre": "Representación gráfica de Oresme",
+  "resumen": "Oresme representa cualidades variables con segmentos sobre una línea: un precedente de las coordenadas y la gráfica de una función."
+ },
+ "peregrino-iman": {
+  "nombre": "Carta sobre el imán",
+  "resumen": "Pierre de Maricourt describe los polos del imán, la atracción entre polos opuestos y una brújula de pivote."
+ },
+ "densidades-biruni": {
+  "nombre": "Densidades de Al-Biruni",
+  "resumen": "Al-Biruni mide con gran precisión el peso específico de metales y piedras preciosas."
+ },
+ "radio-tierra-biruni": {
+  "nombre": "Radio terrestre de Al-Biruni",
+  "resumen": "Mide la depresión del horizonte desde una montaña y obtiene un radio de la Tierra muy cercano al real."
+ },
+ "metodo-grosseteste": {
+  "nombre": "Óptica y método de Grosseteste",
+  "resumen": "Grosseteste propone que la luz es la base de la física y combina experiencia y geometría."
+ },
+ "opus-maius": {
+  "nombre": "Opus maius de Roger Bacon",
+  "resumen": "Defiende la ciencia experimental, describe lentes de aumento y da una receta de pólvora."
+ },
+ "observatorio-samarcanda": {
+  "nombre": "Observatorio de Samarcanda",
+  "resumen": "Ulugh Beg construye un sextante de 40 m de radio y elabora un catálogo de 1.018 estrellas."
+ },
+ "astrolabio-islamico": {
+  "nombre": "Astrolabio planisférico islámico",
+  "resumen": "Fabricado en latón con láminas para varias latitudes; resuelve problemas de tiempo, altura y dirección de La Meca."
+ },
+ "astrolabio-europeo": {
+  "nombre": "Astrolabio en Europa",
+  "resumen": "Tratados de Ripoll y de Hermann el Cojo introducen el astrolabio en la Europa latina."
+ },
+ "corpus-jabiriano": {
+  "nombre": "Corpus jabiriano",
+  "resumen": "Tratados atribuidos a Yabir ibn Hayyan: teoría del azufre y el mercurio, cristalización, destilación y clasificación de sustancias."
+ },
+ "razi-quimica": {
+  "nombre": "Secreto de los secretos",
+  "resumen": "Al-Razi clasifica las sustancias en minerales, vegetales y animales y describe aparatos de laboratorio."
+ },
+ "agua-regia": {
+  "nombre": "Agua regia",
+  "resumen": "Mezcla de ácidos que disuelve el oro, descrita en los tratados del pseudo-Geber."
+ },
+ "acido-sulfurico-medieval": {
+  "nombre": "Aceite de vitriolo",
+  "resumen": "Ácido sulfúrico obtenido destilando vitriolo verde."
+ },
+ "agua-rosas": {
+  "nombre": "Destilación de agua de rosas",
+  "resumen": "Avicena perfecciona la destilación al vapor de pétalos: aceites esenciales y perfumería persa."
+ },
+ "jabon-duro": {
+  "nombre": "Jabón duro de aceite",
+  "resumen": "Jabones de aceite de oliva y sosa de las plantas barrilla en Siria y al-Ándalus."
+ },
+ "farmacia-bagdad": {
+  "nombre": "Farmacia",
+  "resumen": "Las primeras boticas independientes se abren en Bagdad, con farmacéuticos examinados."
+ },
+ "viruela-razi": {
+  "nombre": "Distinción de viruela y sarampión",
+  "resumen": "Al-Razi describe por primera vez de forma clínica la diferencia entre las dos enfermedades."
+ },
+ "historias-clinicas": {
+  "nombre": "Historias clínicas",
+  "resumen": "Al-Razi registra casos con síntomas, tratamiento y evolución; compara pacientes tratados y no tratados."
+ },
+ "chirurgia-magna": {
+  "nombre": "Chirurgia magna",
+  "resumen": "Guy de Chauliac escribe el manual de cirugía de referencia durante dos siglos."
+ },
+ "anatomia-mondino": {
+  "nombre": "Anatomia de Mondino",
+  "resumen": "Primer manual europeo de anatomía basado en la disección, usado en las universidades hasta Vesalio."
+ },
+ "maimonides": {
+  "nombre": "Tratados médicos de Maimónides",
+  "resumen": "Higiene, dieta, asma y venenos, escritos por el médico de la corte de Saladino."
+ },
+ "lanzallamas-song": {
+  "nombre": "Lanzallamas de bomba doble",
+  "resumen": "Un sifón chino de doble pistón lanza un chorro continuo de aceite de petróleo inflamado."
+ },
+ "minas-terrestres": {
+  "nombre": "Minas terrestres",
+  "resumen": "Tratados Song y Ming describen minas de hierro con mecha o con disparador de pisada."
+ },
+ "canon-xanadu": {
+  "nombre": "Cañón de bronce de Xanadú",
+  "resumen": "El cañón con fecha más antiguo conocido, de la dinastía Yuan."
+ },
+ "wagenburg": {
+  "nombre": "Wagenburg husita",
+  "resumen": "Los husitas encadenan carros con cañones y armas de mano en un fuerte móvil que derrota a la caballería."
+ },
+ "tronera": {
+  "nombre": "Tronera para artillería",
+  "resumen": "Aberturas en llave invertida para disparar armas de fuego desde los muros."
+ },
+ "cohete-guerra": {
+  "nombre": "Flechas de fuego",
+  "resumen": "En el sitio de Kaifeng los Jin lanzan cohetes de pólvora contra los mongoles."
+ },
+ "cota-medieval": {
+  "nombre": "Loriga de malla",
+  "resumen": "Camisote de anillas remachadas de los ejércitos carolingios y vikingos."
+ },
+ "yelmo-cilindrico": {
+  "nombre": "Yelmo cilíndrico",
+  "resumen": "Casco cerrado que cubre toda la cabeza, típico de las cruzadas."
+ },
+ "paves": {
+  "nombre": "Pavés",
+  "resumen": "Gran escudo que el ballestero planta en el suelo para recargar a cubierto."
+ },
+ "compartimentos-estancos": {
+  "nombre": "Compartimentos estancos",
+  "resumen": "Los juncos Song dividen la bodega con mamparos estancos: una vía de agua no hunde el barco."
+ },
+ "barco-ruedas-song": {
+  "nombre": "Barco de ruedas de paletas",
+  "resumen": "Barcos de guerra Song movidos por hombres que pedalean ruedas de paletas."
+ },
+ "galera-veneciana": {
+  "nombre": "Galera mercante veneciana",
+  "resumen": "Galeras grandes de vela y remo en convoyes estatales a Flandes, Alejandría y el mar Negro."
+ },
+ "ponte-vecchio": {
+  "nombre": "Ponte Vecchio",
+  "resumen": "Puente de arcos rebajados con tiendas sobre él, en Florencia."
+ },
+ "puente-avinon": {
+  "nombre": "Puente de Aviñón",
+  "resumen": "Puente de 22 arcos sobre el Ródano levantado por una hermandad de constructores."
+ },
+ "arroz-champa": {
+  "nombre": "Arroz de Champa",
+  "resumen": "El emperador Zhenzong distribuye un arroz temprano y resistente a la sequía que permite dos cosechas al año."
+ },
+ "polders": {
+  "nombre": "Pólderes",
+  "resumen": "Diques y canales de drenaje ganan tierra al mar en Flandes y Holanda."
+ },
+ "citricos-mediterraneo": {
+  "nombre": "Cítricos en el Mediterráneo",
+  "resumen": "Naranjo amargo, limonero y otros llegan con la agricultura andalusí y siciliana."
+ },
+ "lupulo": {
+  "nombre": "Cerveza con lúpulo",
+  "resumen": "El lúpulo conserva y aromatiza la cerveza; los monasterios lo extienden por Europa."
+ },
+ "cana-azucar-mediterraneo": {
+  "nombre": "Caña de azúcar en el Mediterráneo",
+  "resumen": "Plantaciones e ingenios en Egipto, al-Ándalus y Sicilia."
+ },
+ "mezquita-cordoba": {
+  "nombre": "Arcos superpuestos de Córdoba",
+  "resumen": "Arcos de herradura sobre arcos de medio punto para elevar el techo con columnas romanas reutilizadas."
+ },
+ "angkor-wat": {
+  "nombre": "Angkor Wat",
+  "resumen": "Templo jemer rodeado de un foso dentro de una ciudad con grandes embalses y canales."
+ },
+ "gran-zimbabue": {
+  "nombre": "Gran Zimbabue",
+  "resumen": "Murallas de granito sin mortero de hasta 11 m: la capital de un estado comercial del oro."
+ },
+ "roseton": {
+  "nombre": "Rosetón",
+  "resumen": "Ventana circular con tracería de piedra y vidrieras en las fachadas góticas."
+ },
+ "plano-saint-gall": {
+  "nombre": "Plano de Saint Gall",
+  "resumen": "Plano ideal de un monasterio carolingio con iglesia, talleres, hospital y huerto: el plano de arquitectura medieval más antiguo."
+ },
+ "tenochtitlan": {
+  "nombre": "Tenochtitlan",
+  "resumen": "Ciudad lacustre con calzadas, acueducto de Chapultepec y diques."
+ },
+ "vidrio-murano": {
+  "nombre": "Vidrieros de Murano",
+  "resumen": "Venecia traslada sus hornos a la isla de Murano y guarda en secreto sus técnicas."
+ },
+ "viajes-ibn-battuta": {
+  "nombre": "Viajes de Ibn Battuta",
+  "resumen": "120.000 km por el mundo islámico, India, China y África."
+ },
+ "viajes-marco-polo": {
+  "nombre": "Viajes de Marco Polo",
+  "resumen": "Su relato da a conocer en Europa China, el papel moneda y el carbón."
+ },
+ "kangnido": {
+  "nombre": "Mapa Kangnido",
+  "resumen": "Mapa coreano del mundo que incluye África y Europa."
+ },
+ "organo-teclado": {
+  "nombre": "Órgano de tubos con teclado",
+  "resumen": "El órgano de Halberstadt tiene ya un teclado cromático."
+ },
+ "mengxi-bitan": {
+  "nombre": "Ensayos de la laguna de los sueños",
+  "resumen": "Shen Kuo describe la brújula de aguja magnética, la declinación magnética y la formación de los terrenos."
+ },
+ "jikji": {
+  "nombre": "Jikji",
+  "resumen": "Antología budista coreana impresa con tipos metálicos móviles, el libro conservado más antiguo hecho así."
+ },
+ "quipu": {
+  "nombre": "Quipu",
+  "resumen": "Cordeles anudados de los wari y los incas para registrar cifras en base diez y, quizá, información narrativa."
+ },
+ "codice-dresde": {
+  "nombre": "Códice de Dresde",
+  "resumen": "Libro maya de corteza con tablas de Venus y de eclipses de gran precisión."
+ },
+ "siete-partidas": {
+  "nombre": "Siete Partidas",
+  "resumen": "Código castellano de Alfonso X que recupera el derecho romano, en lengua romance."
+ },
+ "sankore": {
+  "nombre": "Madraza de Sankore",
+  "resumen": "Centro de estudio de Tombuctú con bibliotecas de manuscritos de astronomía, medicina y derecho."
+ },
+ "orden-hospitalaria": {
+  "nombre": "Hospitales de las órdenes",
+  "resumen": "La Orden de San Juan atiende peregrinos en Jerusalén; las órdenes extienden los hospitales por Europa."
+ },
+ "libros-saber": {
+  "nombre": "Libros del saber de astronomía",
+  "resumen": "Compilación alfonsí sobre instrumentos: astrolabios, relojes y la lámina universal."
+ },
+ "banu-musa": {
+  "nombre": "Libro de los artificios ingeniosos",
+  "resumen": "Los hermanos Banu Musa describen un centenar de autómatas, válvulas de control y la primera máquina programable, un flautista."
+ },
+ "libro-agricultura-andalusi": {
+  "nombre": "Libro de agricultura de Ibn al-Awwam",
+  "resumen": "Tratado sobre 585 plantas, injertos, abonos y riego en al-Ándalus."
+ },
+ "andenes-incas": {
+  "nombre": "Andenes",
+  "resumen": "Terrazas con muros de piedra, drenaje y relleno de tierra fértil que crean microclimas en los Andes."
+ },
+ "qhapaq-nan": {
+  "nombre": "Qhapaq Ñan",
+  "resumen": "30.000 km de caminos incas con postas cada pocos kilómetros para los corredores chasquis."
+ },
+ "puente-cuerdas-inca": {
+  "nombre": "Puente colgante de cuerdas",
+  "resumen": "Puentes de fibra de ichu trenzada renovados cada año por las comunidades, como el de Q'eswachaka."
+ },
+ "dorado-moche": {
+  "nombre": "Dorado por reducción del cobre",
+  "resumen": "Los orfebres moche y la tumbaga eliminan el cobre de la superficie de aleaciones de oro y cobre para que parezcan de oro macizo."
+ },
+ "tatara": {
+  "nombre": "Horno tatara",
+  "resumen": "Horno japonés de arena ferrosa que produce el acero tamahagane para las espadas."
+ },
+ "suanpan": {
+  "nombre": "Ábaco chino de bolas",
+  "resumen": "Bolas ensartadas en varillas: cinco abajo y dos arriba por columna."
+ }
+}

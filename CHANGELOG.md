@@ -1,5 +1,17 @@
 # Historial
 
+## 0.13.0 · 5 de diciembre de 2026
+
+- F1.5 · Edad Media (500–1450): 83 avances nuevos en `tecnologias/51-edad-media.tt`, que completan los 240 que ya había, y 6 requisitos nuevos para avances existentes.
+  - Escritura e imprenta: diacríticos árabes, glagolítico, cirílico, kana, letra gótica, libros xilográficos, Jikji, quipu, Códice de Dresde.
+  - Ciencia: ábaco de Gerberto, Lilavati, Beda, velocidad media de Merton, gráficos de Oresme, Pierre de Maricourt, densidades y radio terrestre de Al-Biruni, Grosseteste, Roger Bacon, Shen Kuo, Samarcanda, astrolabios islámico y europeo, Libros del saber, Banu Musa, suanpan.
+  - Alquimia y medicina: corpus jabiriano, Al-Razi (química, viruela y sarampión, historias clínicas), agua regia, aceite de vitriolo, agua de rosas, jabón duro; farmacias de Bagdad, Salerno, licencia médica, Mondino, Chauliac, Maimónides, hospitales de las órdenes.
+  - Guerra: lanzallamas Song, minas terrestres, cañón de Xanadú, flechas de fuego, wagenburg husita, troneras, loriga, yelmo cilíndrico, pavés.
+  - Economía y sociedad: ferias de Champaña, florín, Hansa, gremios, Siete Partidas, Sankore.
+  - Transporte, construcción y agricultura: compartimentos estancos, barcos de ruedas Song, galeras venecianas, Ponte Vecchio, puente de Aviñón, Qhapaq Ñan y puentes de cuerdas incas; mezquita de Córdoba, Angkor Wat, Gran Zimbabue, rosetón, plano de Saint Gall, Tenochtitlan, Murano; arroz de Champa, pólderes, cítricos, lúpulo, caña de azúcar mediterránea, Ibn al-Awwam y andenes incas.
+  - Además: dorado moche, horno tatara, órgano de teclado, viajes de Ibn Battuta y Marco Polo, mapa Kangnido.
+- 5.408 avances, 8.715 requisitos.
+
 ## 0.12.0 · 5 de diciembre de 2026
 
 - F1.4 · Edad del Hierro y Antigüedad clásica (1.200 a. C.–500): 95 avances nuevos en `tecnologias/50-antiguedad.tt`, que completan los 315 que ya había de este periodo, y 7 requisitos nuevos para avances existentes.

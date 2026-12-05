@@ -1,0 +1,145 @@
+# F1.5 · Edad Media (500–1450): mundo islámico, China Tang–Song, India, Europa medieval, África y América.
+@ comunicacion | Escritura, imprenta y medios | #c58bd0
+@@ escritura | Escritura
+diacriticos-arabes | ~700 | T | Puntos diacríticos árabes | alfabeto-arameo | Puntos que distinguen consonantes de igual trazo y signos de vocales, fijados para copiar el Corán sin ambigüedad. |
+glagolitico | 863 | I | Alfabeto glagolítico | alfabeto-griego | Creado por Cirilo y Metodio para escribir el eslavo en la misión a Moravia. | Cirilo y Metodio
+cirilico | ~893 | I | Alfabeto cirílico | glagolitico | Alfabeto basado en el griego creado en la escuela de Preslav; hoy lo usan más de 250 millones de personas. |
+kana | ~900 | I | Silabarios kana | escritura-china | Hiragana y katakana simplifican caracteres chinos para escribir japonés fonéticamente. |
+escritura-gotica | ~1150 | T | Letra gótica | minuscula-carolina | Letra estrecha y angulosa que ahorra pergamino; la usará la primera imprenta. |
+libros-xilograficos | ~1420 | I | Libros xilográficos | xilografia, molino-papelero | Libros europeos con texto e imágenes grabados en una sola plancha de madera por página. |
+@ sociedad | Economía y organización | #b59a5a
+@@ economia | Dinero y comercio
+ferias-champana | ~1150 | S | Ferias de Champaña | gremios, moneda | Ciclo anual de seis ferias donde mercaderes italianos y flamencos se reúnen y compensan sus deudas. |
+florin | 1252 | S | Florín de oro | moneda | Moneda de oro de peso estable acuñada en Florencia, aceptada en toda Europa. |
+hansa | ~1356 | S | Liga Hanseática | coca, ferias-champana | Asociación de ciudades mercantiles del Báltico y el mar del Norte con factorías propias. |
+gremios | ~1100 | S | Gremios | ciudad | Asociaciones de artesanos que regulan aprendizaje, calidad y precios en cada oficio. |
+@@ organizacion | Estado, educación y saber
+escuela-salerno | ~1000 | S | Escuela médica de Salerno | hospital | La primera escuela médica de Europa, con maestros que traducen y enseñan la medicina griega y árabe. |
+licencia-medica | 1140 | S | Licencia para ejercer la medicina | escuela-salerno | Rogelio II de Sicilia exige un examen para ejercer; Federico II regula estudios y farmacias en 1231. | Rogelio II
+@ matematicas | Matemáticas | #8a8fd0
+@@ numero | Número y aritmética
+abaco-gerberto | ~990 | I | Ábaco de Gerberto | aritmetica-indoarabiga, abaco | Gerberto de Aurillac, futuro Silvestre II, usa fichas marcadas con cifras indoarábigas en un tablero de columnas. | Gerberto de Aurillac
+lilavati | 1150 | I | Lilavati | cero, cuadratica-general | Manual de aritmética y álgebra de Bhāskara II con problemas en verso, ecuaciones indeterminadas y combinatoria. | Bhāskara II
+computus-beda | 725 | I | Sobre el cálculo del tiempo | calendario-juliano | Beda explica el cálculo de la fecha de Pascua, las mareas y difunde la datación desde el nacimiento de Cristo. | Beda el Venerable
+@@ analisis | Análisis
+velocidad-media-merton | ~1335 | C | Teorema de la velocidad media | universidad, liber-abaci | Los calculadores de Merton (Oxford) demuestran que un movimiento uniformemente acelerado recorre lo mismo que uno uniforme a la velocidad media. | William Heytesbury, Richard Swineshead
+graficos-oresme | ~1350 | I | Representación gráfica de Oresme | velocidad-media-merton | Oresme representa cualidades variables con segmentos sobre una línea: un precedente de las coordenadas y la gráfica de una función. | Nicolás de Oresme
+@ fisica | Física | #7a8fd0
+@@ mecanica | Mecánica y astronomía
+peregrino-iman | 1269 | I | Carta sobre el imán | brujula | Pierre de Maricourt describe los polos del imán, la atracción entre polos opuestos y una brújula de pivote. | Pierre de Maricourt
+densidades-biruni | ~1030 | D | Densidades de Al-Biruni | hidrostatica | Al-Biruni mide con gran precisión el peso específico de metales y piedras preciosas. | Al-Biruni
+radio-tierra-biruni | ~1030 | D | Radio terrestre de Al-Biruni | medida-tierra, funcion-tangente | Mide la depresión del horizonte desde una montaña y obtiene un radio de la Tierra muy cercano al real. | Al-Biruni
+@@ optica | Óptica
+metodo-grosseteste | ~1230 | C | Óptica y método de Grosseteste | optica-alhacen | Grosseteste propone que la luz es la base de la física y combina experiencia y geometría. | Roberto Grosseteste
+opus-maius | 1267 | I | Opus maius de Roger Bacon | metodo-grosseteste | Defiende la ciencia experimental, describe lentes de aumento y da una receta de pólvora. | Roger Bacon
+@ astronomia | Astronomía y cosmos | #5e7fb8
+@@ antigua | Astronomía antigua y medieval
+observatorio-samarcanda | 1420 | S | Observatorio de Samarcanda | observatorio-maraga | Ulugh Beg construye un sextante de 40 m de radio y elabora un catálogo de 1.018 estrellas. | Ulugh Beg
+astrolabio-islamico | ~800 | H | Astrolabio planisférico islámico | astrolabio | Fabricado en latón con láminas para varias latitudes; resuelve problemas de tiempo, altura y dirección de La Meca. |
+astrolabio-europeo | ~1000 | H | Astrolabio en Europa | astrolabio-islamico | Tratados de Ripoll y de Hermann el Cojo introducen el astrolabio en la Europa latina. |
+@ quimica | Química | #6fb7b0
+@@ protoquimica | Alquimia y química preindustrial
+corpus-jabiriano | ~800 | I | Corpus jabiriano | alambique, transmutacion | Tratados atribuidos a Yabir ibn Hayyan: teoría del azufre y el mercurio, cristalización, destilación y clasificación de sustancias. | Yabir ibn Hayyan
+razi-quimica | ~920 | I | Secreto de los secretos | corpus-jabiriano, retorta | Al-Razi clasifica las sustancias en minerales, vegetales y animales y describe aparatos de laboratorio. | Al-Razi
+agua-regia | ~1300 | D | Agua regia | acido-nitrico, sal-amoniaco | Mezcla de ácidos que disuelve el oro, descrita en los tratados del pseudo-Geber. |
+acido-sulfurico-medieval | ~1300 | D | Aceite de vitriolo | vitriolos, retorta | Ácido sulfúrico obtenido destilando vitriolo verde. |
+agua-rosas | ~1000 | T | Destilación de agua de rosas | alambique | Avicena perfecciona la destilación al vapor de pétalos: aceites esenciales y perfumería persa. | Avicena
+jabon-duro | ~1000 | M | Jabón duro de aceite | jabon, potasa | Jabones de aceite de oliva y sosa de las plantas barrilla en Siria y al-Ándalus. |
+@ medicina | Medicina | #d97a8c
+@@ antigua | Medicina antigua y cirugía
+farmacia-bagdad | 754 | S | Farmacia | materia-medica, alambique | Las primeras boticas independientes se abren en Bagdad, con farmacéuticos examinados. |
+viruela-razi | ~920 | D | Distinción de viruela y sarampión | razi-quimica, hospital | Al-Razi describe por primera vez de forma clínica la diferencia entre las dos enfermedades. | Al-Razi
+historias-clinicas | ~900 | T | Historias clínicas | hospital | Al-Razi registra casos con síntomas, tratamiento y evolución; compara pacientes tratados y no tratados. | Al-Razi
+chirurgia-magna | 1363 | I | Chirurgia magna | cirugia-albucasis, diseccion-academica | Guy de Chauliac escribe el manual de cirugía de referencia durante dos siglos. | Guy de Chauliac
+anatomia-mondino | 1316 | I | Anatomia de Mondino | diseccion-academica | Primer manual europeo de anatomía basado en la disección, usado en las universidades hasta Vesalio. | Mondino de Luzzi
+maimonides | ~1190 | I | Tratados médicos de Maimónides | canon-avicena | Higiene, dieta, asma y venenos, escritos por el médico de la corte de Saladino. | Maimónides
+@ militar | Armamento y guerra | #c25b4a
+@@ fuego | Armas de fuego
+lanzallamas-song | 919 | H | Lanzallamas de bomba doble | fuego-griego, bomba-impelente, destilacion-petroleo-persa | Un sifón chino de doble pistón lanza un chorro continuo de aceite de petróleo inflamado. |
+minas-terrestres | ~1277 | H | Minas terrestres | bomba-polvora | Tratados Song y Ming describen minas de hierro con mecha o con disparador de pisada. |
+canon-xanadu | 1298 | H | Cañón de bronce de Xanadú | canon-mano, bronce-campana | El cañón con fecha más antiguo conocido, de la dinastía Yuan. |
+wagenburg | ~1420 | T | Wagenburg husita | carros-hoces, canon-mano | Los husitas encadenan carros con cañones y armas de mano en un fuerte móvil que derrota a la caballería. | Jan Žižka
+tronera | ~1380 | T | Tronera para artillería | castillo-concentrico, bombarda | Aberturas en llave invertida para disparar armas de fuego desde los muros. |
+cohete-guerra | ~1232 | H | Flechas de fuego | cohete-polvora | En el sitio de Kaifeng los Jin lanzan cohetes de pólvora contra los mongoles. |
+@@ armaduras | Armas blancas y armaduras
+cota-medieval | ~800 | H | Loriga de malla | cota-malla | Camisote de anillas remachadas de los ejércitos carolingios y vikingos. |
+yelmo-cilindrico | ~1200 | H | Yelmo cilíndrico | casco-metal | Casco cerrado que cubre toda la cabeza, típico de las cruzadas. |
+paves | ~1300 | H | Pavés | ballesta-torno | Gran escudo que el ballestero planta en el suelo para recargar a cubierto. |
+@ transporte | Transporte | #6aa0b8
+@@ naval | Navegación
+compartimentos-estancos | ~1100 | T | Compartimentos estancos | junco | Los juncos Song dividen la bodega con mamparos estancos: una vía de agua no hunde el barco. |
+barco-ruedas-song | ~1130 | I | Barco de ruedas de paletas | junco, rueda-hidraulica | Barcos de guerra Song movidos por hombres que pedalean ruedas de paletas. |
+galera-veneciana | ~1300 | I | Galera mercante veneciana | dromon, brujula | Galeras grandes de vela y remo en convoyes estatales a Flandes, Alejandría y el mar Negro. |
+@@ terrestre | Transporte terrestre
+ponte-vecchio | 1345 | I | Ponte Vecchio | puente-arco-rebajado | Puente de arcos rebajados con tiendas sobre él, en Florencia. |
+puente-avinon | 1185 | I | Puente de Aviñón | puente-arco-romano | Puente de 22 arcos sobre el Ródano levantado por una hermandad de constructores. |
+@ subsistencia | Agricultura, ganadería y alimentación | #8fb04f
+@@ agricultura | Agricultura
+arroz-champa | 1012 | D | Arroz de Champa | arroz | El emperador Zhenzong distribuye un arroz temprano y resistente a la sequía que permite dos cosechas al año. |
+polders | ~1100 | T | Pólderes | dique-proteccion, esclusa | Diques y canales de drenaje ganan tierra al mar en Flandes y Holanda. |
+citricos-mediterraneo | ~900 | D | Cítricos en el Mediterráneo | revolucion-agricola-arabe | Naranjo amargo, limonero y otros llegan con la agricultura andalusí y siciliana. |
+lupulo | 1150 | T | Cerveza con lúpulo | malteado | El lúpulo conserva y aromatiza la cerveza; los monasterios lo extienden por Europa. | Hildegarda de Bingen
+cana-azucar-mediterraneo | ~950 | T | Caña de azúcar en el Mediterráneo | azucar, acequias-andalusies | Plantaciones e ingenios en Egipto, al-Ándalus y Sicilia. |
+@ construccion | Construcción e ingeniería civil | #a89b8c
+@@ arquitectura | Arquitectura y estructuras
+mezquita-cordoba | 785 | I | Arcos superpuestos de Córdoba | arco-herradura | Arcos de herradura sobre arcos de medio punto para elevar el techo con columnas romanas reutilizadas. |
+angkor-wat | 1150 | S | Angkor Wat | templo-maya, estupa | Templo jemer rodeado de un foso dentro de una ciudad con grandes embalses y canales. | Suryavarman II
+gran-zimbabue | ~1300 | S | Gran Zimbabue | piedra-seca | Murallas de granito sin mortero de hasta 11 m: la capital de un estado comercial del oro. |
+roseton | ~1150 | I | Rosetón | vidriera, arco-apuntado | Ventana circular con tracería de piedra y vidrieras en las fachadas góticas. |
+plano-saint-gall | ~820 | I | Plano de Saint Gall | basilica | Plano ideal de un monasterio carolingio con iglesia, talleres, hospital y huerto: el plano de arquitectura medieval más antiguo. |
+tenochtitlan | ~1325 | S | Tenochtitlan | chinampas, templo-maya | Ciudad lacustre con calzadas, acueducto de Chapultepec y diques. |
+@ materiales | Materiales | #c9a46c
+@@ vidrio | Vidrio
+vidrio-murano | 1291 | S | Vidrieros de Murano | vidrio-soplado | Venecia traslada sus hornos a la isla de Murano y guarda en secreto sus técnicas. |
+@ cartografia | Cartografía y exploración | #6f9f8f
+@@ exploracion | Exploración
+viajes-ibn-battuta | 1325 | T | Viajes de Ibn Battuta | barid, dhow | 120.000 km por el mundo islámico, India, China y África. | Ibn Battuta
+viajes-marco-polo | 1271 | T | Viajes de Marco Polo | ruta-seda | Su relato da a conocer en Europa China, el papel moneda y el carbón. | Marco Polo
+@@ mapas | Mapas y geodesia
+kangnido | 1402 | I | Mapa Kangnido | tabula-rogeriana | Mapa coreano del mundo que incluye África y Europa. |
+@ musica | Música y sonido | #b7869a
+@@ instrumentos | Instrumentos
+organo-teclado | ~1361 | I | Órgano de tubos con teclado | organo-hidraulico, polifonia | El órgano de Halberstadt tiene ya un teclado cromático. |
+@ fisica | Física | #7a8fd0
+@@ mecanica | Mecánica y astronomía
+mengxi-bitan | 1088 | I | Ensayos de la laguna de los sueños | brujula | Shen Kuo describe la brújula de aguja magnética, la declinación magnética y la formación de los terrenos. | Shen Kuo
+# Avances ya existentes que pasan a depender de sus antecedentes medievales
++ arsenal-venecia | galera-veneciana
++ imprenta | libros-xilograficos
++ brujula-seca | peregrino-iman
++ gafas | opus-maius
++ hospital | farmacia-bagdad
+@ comunicacion | Escritura, imprenta y medios | #c58bd0
+@@ imprenta | Imprenta
+jikji | 1377 | I | Jikji | tipos-metalicos | Antología budista coreana impresa con tipos metálicos móviles, el libro conservado más antiguo hecho así. |
+@@ escritura | Escritura
+quipu | ~600 | I | Quipu | cuerda, cesteria | Cordeles anudados de los wari y los incas para registrar cifras en base diez y, quizá, información narrativa. |
+codice-dresde | ~1200 | I | Códice de Dresde | escritura-maya, cuenta-larga | Libro maya de corteza con tablas de Venus y de eclipses de gran precisión. |
+@ sociedad | Economía y organización | #b59a5a
+@@ organizacion | Estado, educación y saber
+siete-partidas | 1265 | S | Siete Partidas | universidad, codigo-leyes | Código castellano de Alfonso X que recupera el derecho romano, en lengua romance. | Alfonso X
+sankore | ~1300 | S | Madraza de Sankore | casa-sabiduria | Centro de estudio de Tombuctú con bibliotecas de manuscritos de astronomía, medicina y derecho. |
+orden-hospitalaria | 1099 | S | Hospitales de las órdenes | hospital | La Orden de San Juan atiende peregrinos en Jerusalén; las órdenes extienden los hospitales por Europa. |
+@ astronomia | Astronomía y cosmos | #5e7fb8
+@@ antigua | Astronomía antigua y medieval
+libros-saber | 1277 | I | Libros del saber de astronomía | tablas-toledanas, escuela-traductores | Compilación alfonsí sobre instrumentos: astrolabios, relojes y la lámina universal. | Alfonso X
+@ energia | Energía y máquinas | #d7a24a
+@@ mecanismos | Mecanismos
+banu-musa | ~850 | I | Libro de los artificios ingeniosos | automatas-heron | Los hermanos Banu Musa describen un centenar de autómatas, válvulas de control y la primera máquina programable, un flautista. | Banu Musa
+@ subsistencia | Agricultura, ganadería y alimentación | #8fb04f
+@@ agricultura | Agricultura
+libro-agricultura-andalusi | ~1180 | I | Libro de agricultura de Ibn al-Awwam | revolucion-agricola-arabe, tratados-agronomia | Tratado sobre 585 plantas, injertos, abonos y riego en al-Ándalus. | Ibn al-Awwam
+andenes-incas | ~1400 | T | Andenes | terrazas-cultivo, canteria-andina | Terrazas con muros de piedra, drenaje y relleno de tierra fértil que crean microclimas en los Andes. |
+@ transporte | Transporte | #6aa0b8
+@@ terrestre | Transporte terrestre
+qhapaq-nan | ~1438 | S | Qhapaq Ñan | caminos-empedrados, quipu | 30.000 km de caminos incas con postas cada pocos kilómetros para los corredores chasquis. |
+puente-cuerdas-inca | ~1400 | I | Puente colgante de cuerdas | cuerda, cesteria | Puentes de fibra de ichu trenzada renovados cada año por las comunidades, como el de Q'eswachaka. |
+@ metalurgia | Minería y metalurgia | #c57b57
+@@ nobles | Oro, plata y plomo
+dorado-moche | ~400 | T | Dorado por reducción del cobre | oro, martillado-chapa | Los orfebres moche y la tumbaga eliminan el cobre de la superficie de aleaciones de oro y cobre para que parezcan de oro macizo. |
+@@ hierro | Hierro y acero
+tatara | ~900 | T | Horno tatara | reduccion-hierro, carbon-vegetal | Horno japonés de arena ferrosa que produce el acero tamahagane para las espadas. |
+@ matematicas | Matemáticas | #8a8fd0
+@@ numero | Número y aritmética
+suanpan | ~1200 | H | Ábaco chino de bolas | varillas-calculo, abaco | Bolas ensartadas en varillas: cinco abajo y dos arriba por columna. |
++ sable-japones | tatara
