@@ -1,0 +1,27 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ nbq | Defensa NBQ | #8fb04f
+@@ nbq-proteccion | Protección NBQ
+mascara-de-filtro | ~1917 | I | Máscara de filtro | gas-cloro | Máscaras con filtro de carbón activo contra gases de guerra, introducidas en 1915-1917. |
+traje-protector | ~1942 | I | Traje protector | mascara-de-filtro, deteccion-quimica-de-campana, neopreno | Trajes impermeables de caucho contra agentes vesicantes. |
+defensa-civil | ~1955 | S | Defensa civil | movilizacion-total, traje-protector | Refugios, alarmas, evacuación y formación de la población ante bombardeos y ataques nucleares. |
+sobrepresion-en-vehiculo | ~1960 | I | Sobrepresión en vehículo | traje-protector, deteccion-por-papel-reactivo | Vehículos con sobrepresión de aire filtrado que impiden la entrada de agentes. |
+descontaminacion-de-campana | ~1978 | I | Descontaminación de campaña | sobrepresion-en-vehiculo, espectrometria-de-campana | Descontaminación de personal y equipos en campaña. |
+proteccion-permeable-ligera | ~1998 | I | Protección permeable ligera | descontaminacion-de-campana, deteccion-a-distancia | Trajes permeables ligeros con carbón activo que dejan transpirar. |
+proteccion-integrada | ~2018 | I | Protección integrada | proteccion-permeable-ligera, deteccion-biologica-rapida | Protección integrada en uniforme, vehículos e instalaciones. |
+@@ nbq-deteccion | Detección NBQ
+deteccion-quimica-de-campana | ~1936 | I | Detección química de campaña | craqueo-termico, gas-cloro | Equipos químicos de campaña para identificar gases. |
+deteccion-por-papel-reactivo | ~1952 | I | Detección por papel reactivo | deteccion-quimica-de-campana, polimeros | Papeles que cambian de color en contacto con agentes químicos. |
+espectrometria-de-campana | ~1975 | I | Espectrometría de campaña | deteccion-por-papel-reactivo, catalisis-avanzada, espectrometria-masas-organica | Detectores portátiles por espectrometría de movilidad iónica que identifican agentes químicos en segundos. |
+deteccion-a-distancia | ~1995 | I | Detección a distancia | espectrometria-de-campana, quimica-fina, pcr | Detección de nubes químicas a distancia por infrarrojo. |
+deteccion-biologica-rapida | ~2010 | I | Detección biológica rápida | deteccion-a-distancia, quimica-verde | Identificación rápida de bacterias y virus en campaña mediante inmunoensayo y PCR. |
+vigilancia-ambiental-continua | ~2026 | I | Vigilancia ambiental continua | deteccion-biologica-rapida, sintesis-dirigida | Redes de sensores que vigilan continuamente el aire en busca de agentes químicos, biológicos y radiactivos. |
+@@ nbq-agentes | Agentes químicos y biológicos
+cabeza-quimica | ~1938 | S | Cabeza química | iperita, cohete-de-sondeo | Proyectiles, bombas y cabezas de cohete cargados con agentes químicos. |
+cabeza-biologica | ~1952 | S | Cabeza biológica | agente-nervioso, jato | Municiones cargadas con agentes biológicos; prohibidas por la Convención de 1972. |
+agente-binario | ~1970 | I | Agente binario | agente-nervioso, petroquimica-integrada | Agentes binarios: dos componentes inocuos que se mezclan en vuelo. |
+@@ nbq-medica | Contramedidas médicas
+antidoto-de-campana | ~1940 | I | Antídoto de campaña | higiene-publica | Antídotos de campaña contra agentes químicos: atropina y oximas. |
+profilaxis-masiva | ~1958 | I | Profilaxis masiva | antidoto-de-campana, sistema-nacional-salud, penicilina-industrial | Profilaxis masiva con antibióticos y vacunas frente a agentes biológicos. |
+vacuna-de-respuesta-rapida | ~1980 | I | Vacuna de respuesta rápida | profilaxis-masiva, tomografia | Desarrollo rápido de vacunas ante amenazas biológicas nuevas. |
+produccion-de-vacuna-a-escala | ~2005 | I | Producción de vacuna a escala | vacuna-de-respuesta-rapida, medicina-de-precision | Capacidad industrial para producir vacunas a gran escala en una emergencia. |
+plataforma-de-respuesta-en-semanas | ~2021 | I | Plataforma de respuesta en semanas | produccion-de-vacuna-a-escala, medicina-de-precision, vacuna-arnm | Plataformas de ARN mensajero y vectores virales que producen vacunas en semanas. |

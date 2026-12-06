@@ -1,6 +1,6 @@
 {
   "name": "techtree",
-  "version": "0.19.1",
+  "version": "0.20.0",
   "private": true,
   "type": "module",
   "description": "Árbol tecnológico enciclopédico de la humanidad",
@@ -12,7 +12,8 @@
     "test": "python -m unittest discover -s tests -p \"test_*.py\""
   },
   "dependencies": {
-    "lucide": "1.73.0"
+    "lucide": "1.73.0",
+    "marked": "18.4.0"
   },
   "devDependencies": {
     "typescript": "7.0.2",

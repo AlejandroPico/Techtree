@@ -4,15 +4,16 @@
 
 Forma parte del mismo ecosistema que [Historicmap](https://github.com/AlejandroPico/Historicmap) y está pensado para servir de base de datos a otros proyectos (entre ellos, un futuro videojuego).
 
-## Estado (0.19.0)
+## Estado (0.20.0)
 
 | | |
 |---|---|
-| Avances | 18.485 (5.619 revisados y 12.866 importados de Wikidata sin revisar) |
-| Requisitos | 19.288 (y 25 grupos de inventos independientes) |
-| Ámbitos / subámbitos | 30 / 265 |
+| Avances | 18.417 (5.551 revisados y 12.866 importados de Wikidata sin revisar) |
+| Requisitos | 19.220 (y 25 grupos de inventos independientes) |
+| Ámbitos / subámbitos | 30 / 264 |
 | Vistas | cronograma, radial, cono temporal 3D, árbol genealógico, estratos por época 3D, cadena de requisitos, corrientes por época, corte en una fecha, mapa de ámbitos, matriz de dependencias, cuerdas entre ámbitos, red de fuerzas, mapa del mundo de invenciones, línea de vida por persona, ritmo de innovación y vías muertas |
 | Fichas | imagen de Wikimedia Commons con autor y licencia, lugar de origen, fuentes (Wikipedia, Wikidata) e inventos independientes |
+| Enciclopedia | artículos en Markdown con ficha resumen, figuras de Commons, esquemas propios y fuentes; lector en voz alta y ajustes de texto; plan de 152 fases |
 | Exportación | botón derecho: PNG, SVG vectorial, CSV y JSON de lo visible |
 | Filtros y capas | por tipo, ámbito y descendencia; franjas de ámbitos, eje temporal y colores se pueden apagar y el cronograma se reorganiza (hasta quedar como un único árbol) |
 | Motor | probado con 1.000.000 de elementos sintéticos (`?stress=1000000`) |
@@ -33,8 +34,6 @@ tools/enlazar_wikidata.py  empareja con Wikidata/Wikipedia: imagen, artículos y
 tools/nomenclator.tsv    topónimos y gentilicios con coordenadas (lugar deducido del texto)
 tools/aplicar_revision.py  aplica una revisión de la capa de Wikidata exportada desde la web
 tools/mundo.mjs          genera public/mundo.json (costas de Natural Earth, dominio público)
-tools/importar_bmc.py    trae el árbol de Blue Marble Crisis a tecnologias/40-bmc-*.tt, repartido en los ámbitos
-                         propios, sin duplicados (tabla FUSE) y cosido en ambas direcciones (40-bmc-enlaces.tt)
 public/data/ (generado)  indice.json · textos/<idioma>/… · techtree.json · techtree.db (SQLite)
 src/                     aplicación TypeScript + WebGL2 (Vite)
 tests/test_data.py       garantías de la base de datos
@@ -65,11 +64,17 @@ id | año | tipo | Nombre | requisitos,inmediatos | Resumen | Personas
 - **año**: entero, negativo = a. C., o fecha `AAAA-MM` / `AAAA-MM-DD`; prefijo `~` = fecha aproximada.
 - Un ámbito o subámbito puede continuar en otro archivo repitiendo su cabecera `@` / `@@`.
 - `= id, id, … | nota` agrupa inventos independientes (el mismo avance logrado por separado); ninguno puede ser precedente de otro.
-- `+ id | req1, req2` añade requisitos a un avance definido en otro archivo (lo usa la importación del juego).
+- `+ id | req1, req2` añade requisitos a un avance definido en otro archivo.
 - **tipo**: `D` descubrimiento · `I` invento · `T` técnica/proceso · `M` material · `H` herramienta · `C` concepto/teoría · `S` sistema/infraestructura · `X` vía muerta, superada o pseudociencia.
 - **requisitos**: solo los inmediatos. La bombilla requiere la bomba de Sprengel, no el fuego.
 
 El compilador rechaza ids duplicados, requisitos inexistentes, requisitos posteriores al avance y ciclos.
+
+### Enciclopedia (`enciclopedia/`)
+
+Un artículo en Markdown por avance, en `enciclopedia/es/<ámbito>/<id>.md`, con cabecera YAML (`estado`, `fase`, `nivel`, `palabras`, `imagen`, `ficha_resumen`, `fuentes`). Enlaces internos `[[id|texto]]`, figuras de Wikimedia Commons `![alt](commons:Archivo.jpg "Pie")` (autor y licencia se leen de Commons), esquemas propios en `enciclopedia/medios/`, galerías `:::galeria … :::` y citas `[n]`. `tools/build_enciclopedia.py` los valida (extensión y figuras mínimas por nivel, enlaces, fuentes) y los copia a `public/data/enciclopedia/`; `--palabras` actualiza los recuentos. El plan de desarrollo (152 fases por época y grupo de ámbitos) está en [enciclopedia/PLAN.md](enciclopedia/PLAN.md) y lo genera `tools/plan_enciclopedia.py`. Normas de redacción: [AGENTS.md](AGENTS.md).
+
+El lector de la enciclopedia lleva en el centro de la barra superior la lectura en voz alta (párrafo anterior y siguiente, pausa, detener, voz, velocidad, tono y volumen) y, junto a cerrar, los ajustes de texto (tamaño, interlineado, espacio entre párrafos, tipo de letra y ancho). Ambos se recuerdan entre visitas.
 
 ### Esquema SQLite
 
@@ -96,7 +101,7 @@ Requiere Node y Python 3 (solo biblioteca estándar). La publicación en GitHub 
 ## Límites conocidos
 
 - El contenido (nombres y resúmenes) está solo en español, preparado para traducir en `i18n/`; la interfaz, en siete idiomas.
-- Las fichas aún no llevan imagen ni referencias bibliográficas por avance.
+- Muchas fichas aún no llevan imagen ni referencias bibliográficas propias.
 - La periodización de la regla es la convencional de Próximo Oriente y Europa; las edades de los metales no fueron simultáneas en el mundo.
-- La enciclopedia es una primera versión: una página breve por avance.
+- La enciclopedia está empezando: un artículo completo; el resto de avances muestra una página generada con sus datos y relaciones hasta que llegue su fase.
 - Unos 730 resúmenes son todavía demasiado breves (menos de 24 caracteres).

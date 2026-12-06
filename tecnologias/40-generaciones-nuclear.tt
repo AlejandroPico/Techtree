@@ -1,0 +1,31 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ nuclear | (existente) | #888888
+@@ nuc-reactor | Física de reactores
+reactor-de-investigacion | ~1950 | I | Reactor de investigación | reactor-cp1, termica-de-gran-escala | Reactores de investigación para producir isótopos y estudiar materiales. |
+reactor-compacto | ~1972 | I | Reactor compacto | central-nuclear, nuclear-civil | Reactores compactos para buques y bases aisladas. |
+reactor-de-seguridad-pasiva | ~1990 | I | Reactor de seguridad pasiva | reactor-compacto, ciclo-combinado | Reactores que se enfrían solos ante un fallo, sin bombas ni operadores: AP1000, ESBWR. |
+@@ nuc-custodia | Mando y custodia nuclear
+custodia-centralizada | ~1950 | I | Custodia centralizada | bomba-fision, radioenlace-microondas | Control centralizado de las armas nucleares por la autoridad civil. |
+enlace-de-autorizacion | ~1962 | I | Enlace de autorización | custodia-centralizada, miniaturizacion-de-ojivas, radioenlace-microondas, computador-transistores | Procedimientos de autorización y regla de dos personas para el lanzamiento. |
+silo-endurecido | ~1962 | S | Silo endurecido | aleaciones-ligeras, cohete-tactico, enlace-de-autorizacion | Silos de hormigón armado que protegen los misiles intercontinentales de un ataque. |
+enlace-de-accion-permisiva | ~1972 | I | Enlace de acción permisiva | enlace-de-autorizacion, ojivas-multiples, enlace-de-datos-tactico | Bloqueos electrónicos que impiden el uso sin código: PAL. |
+mando-resistente | ~1988 | I | Mando resistente | enlace-de-accion-permisiva, ojiva-de-potencia-seleccionable, salto-de-frecuencia | Mando nuclear capaz de funcionar tras un primer ataque. |
+custodia-distribuida | ~2010 | I | Custodia distribuida | mando-resistente, ojiva-de-potencia-seleccionable, enlace-de-banda-ancha | Custodia distribuida y verificable de las armas nucleares. |
+@@ nuc-dispositivo | Dispositivos nucleares
+dispositivo-de-implosion-mejorada | ~1951 | I | Dispositivo de implosión mejorada | bomba-fision, difusion-gaseosa, diseno-teller-ulam | Implosión con núcleo levitado que mejora el rendimiento. |
+miniaturizacion-de-ojivas | ~1962 | I | Miniaturización de ojivas | bomba-termonuclear, centrifugadora-gas | Ojivas lo bastante pequeñas para misiles y proyectiles de artillería. |
+triada-estrategica-completa | ~1970 | S | Tríada estratégica completa | ojivas-multiples, misil-submarino, bombardero-supersonico | Misiles terrestres, submarinos lanzamisiles y bombarderos como tres vías de represalia nuclear. |
+ojiva-de-potencia-seleccionable | ~1985 | I | Ojiva de potencia seleccionable | ojivas-multiples, centrifugacion-avanzada | Ojivas de potencia seleccionable antes del lanzamiento. |
+@@ nuc-verificacion | Verificación y control
+deteccion-sismica-de-ensayos | ~1958 | I | Detección sísmica de ensayos | bomba-fision, sismografo | Detección sísmica de ensayos nucleares subterráneos. |
+vigilancia-atmosferica | ~1963 | I | Vigilancia atmosférica | deteccion-sismica-de-ensayos, bomba-termonuclear, tratado-prohibicion-parcial | Detección de radionúclidos en la atmósfera tras un ensayo nuclear. |
+inspeccion-internacional | ~1970 | I | Inspección internacional | vigilancia-atmosferica, miniaturizacion-de-ojivas | Inspecciones del Organismo Internacional de Energía Atómica. |
+verificacion-por-satelite | ~1985 | I | Verificación por satélite | inspeccion-internacional, ojivas-multiples, teledeteccion | Verificación de tratados desde satélite. |
+vigilancia-continua | ~2005 | I | Vigilancia continua | verificacion-por-satelite, ojiva-de-potencia-seleccionable | Red de vigilancia continua del Tratado de Prohibición Completa. |
+@@ nuc-naval | Propulsión naval nuclear
+reactor-de-larga-duracion | ~1968 | I | Reactor de larga duración | reactor-naval, central-nuclear, turbina-de-gas-naval | Reactores navales con núcleos de larga vida que reducen las recargas. |
+reactor-naval-silencioso | ~1985 | I | Reactor naval silencioso | reactor-de-larga-duracion, reactor-compacto, turbina-de-gas-naval | Reactores con circulación natural para reducir el ruido. |
+reactor-de-vida-de-casco | ~2005 | I | Reactor de vida de casco | reactor-naval-silencioso, reactor-de-seguridad-pasiva, propulsion-integrada-electrica | Núcleos que duran toda la vida del buque sin recarga. |
+@@ nuc-enriquecimiento | Enriquecimiento
+centrifugacion-avanzada | ~1985 | I | Centrifugación avanzada | centrifugadora-gas, reactor-compacto, catalisis-avanzada | Centrífugas de fibra de carbono más rápidas y eficientes. |
+separacion-por-laser | ~2005 | I | Separación por láser | centrifugacion-avanzada, reactor-de-seguridad-pasiva, quimica-verde | Separación de isótopos mediante láseres sintonizados. |

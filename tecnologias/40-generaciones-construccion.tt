@@ -1,0 +1,8 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ construccion | (existente) | #888888
+@@ soc-urbanismo | Infraestructura urbana
+vivienda-social | ~1930 | I | Vivienda social | alcantarillado-londres, transmision-alterna | Vivienda social construida por el Estado o los municipios. |
+planificacion-urbana | ~1955 | I | Planificación urbana | vivienda-social, termica-de-gran-escala | Planificación urbana con zonificación y planes generales. |
+transporte-metropolitano | ~1975 | I | Transporte metropolitano | planificacion-urbana, nuclear-civil, sig | Redes de metro y cercanías metropolitanas. |
+ciudad-eficiente | ~2000 | I | Ciudad eficiente | transporte-metropolitano, ciclo-combinado | Ciudades que optimizan energía, agua y transporte. |
+ciudad-instrumentada | ~2018 | I | Ciudad instrumentada | ciudad-eficiente, renovable-a-escala | Ciudades con sensores que vigilan tráfico, contaminación y servicios. |

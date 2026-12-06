@@ -1,8 +1,0 @@
-# Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
-@ construccion | (existente) | #888888
-@@ soc-urbanismo | Infraestructura urbana
-bmc-soc-urbanismo-g1 | ~1930 | I | Vivienda social | alcantarillado-londres, transmision-alterna | Vivienda social construida por el Estado o los municipios. Fecha orientativa; línea tomada de Blue Marble Crisis. |
-bmc-soc-urbanismo-g2 | ~1955 | I | Planificación urbana | bmc-soc-urbanismo-g1, bmc-ind-energia-g2 | Planificación urbana con zonificación y planes generales. Fecha orientativa; línea tomada de Blue Marble Crisis. |
-bmc-soc-urbanismo-g3 | ~1975 | I | Transporte metropolitano | bmc-soc-urbanismo-g2, bmc-ind-energia-g4, sig | Redes de metro y cercanías metropolitanas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
-bmc-soc-urbanismo-g4 | ~2000 | I | Ciudad eficiente | bmc-soc-urbanismo-g3, ciclo-combinado | Ciudades que optimizan energía, agua y transporte. Fecha orientativa; línea tomada de Blue Marble Crisis. |
-bmc-soc-urbanismo-g5 | ~2018 | I | Ciudad instrumentada | bmc-soc-urbanismo-g4, bmc-ind-energia-g6 | Ciudades con sensores que vigilan tráfico, contaminación y servicios. Fecha orientativa; línea tomada de Blue Marble Crisis. |

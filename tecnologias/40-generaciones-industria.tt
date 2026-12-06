@@ -1,0 +1,38 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ industria | Industria | #b8804f
+@@ ind-siderurgia | Siderurgia
+acero-al-carbono | ~1900 | I | Acero al carbono | acero-aleado | Acero corriente producido en masa en convertidores y hornos Siemens-Martin: la base material de ferrocarriles, buques y cañones. |
+acero-aleado-2 | ~1918 | I | Acero aleado | acero-al-carbono, acero-inoxidable | Aceros al níquel, cromo y molibdeno para blindajes, cañones y motores; la Primera Guerra Mundial dispara su demanda. |
+acero-de-alta-resistencia | ~1936 | I | Acero de alta resistencia | acero-aleado-2 | Aceros templados y revenidos de alta resistencia que permiten estructuras más ligeras en carros, aviones y puentes. |
+aleaciones-ligeras | ~1948 | I | Aleaciones ligeras | acero-de-alta-resistencia, titanio-industrial | Aleaciones de aluminio, magnesio y titanio producidas a escala industrial para la aviación de posguerra. |
+compuestos-metalicos | ~1978 | I | Compuestos metálicos | superaleaciones, fibra-carbono | Aleaciones solidificadas direccionalmente y monocristalinas para turbinas que trabajan por encima de su punto de fusión con refrigeración interna. |
+materiales-compuestos-avanzados | ~1992 | I | Materiales compuestos avanzados | compuestos-metalicos | Fibra de carbono y resinas epoxi en estructuras primarias: alas, fuselajes y palas de rotor. |
+compuestos-de-matriz-ceramica | ~2008 | I | Compuestos de matriz cerámica | materiales-compuestos-avanzados, metamateriales | Fibras cerámicas en matriz cerámica que soportan 1300 °C; toberas, frenos y piezas calientes de turbina. |
+metamateriales-estructurales | ~2022 | I | Metamateriales estructurales | compuestos-de-matriz-ceramica, materiales-compuestos-avion | Estructuras con geometría interna diseñada que obtienen propiedades mecánicas que ningún material macizo tiene; aún experimentales. |
+@@ ind-quimica | Química industrial
+quimica-de-sintesis | ~1905 | I | Química de síntesis | acero-al-carbono | Industria química basada en la síntesis: colorantes, amoníaco Haber-Bosch, explosivos y fármacos producidos en grandes plantas. |
+polimeros | ~1938 | I | Polímeros | craqueo-termico, acero-de-alta-resistencia, polietileno | Plásticos y fibras sintéticas a escala industrial: nailon, PVC, polietileno y caucho sintético para la guerra. |
+petroquimica-integrada | ~1955 | I | Petroquímica integrada | polimeros, aleaciones-ligeras, ziegler-natta | Complejos que transforman el petróleo en cientos de productos intermedios: plásticos, disolventes, fertilizantes y fibras. |
+catalisis-avanzada | ~1972 | I | Catálisis avanzada | petroquimica-integrada, superaleaciones, catalisis-asimetrica | Catalizadores diseñados (zeolitas, metalocenos) que hacen reacciones más selectivas y baratas. |
+quimica-fina | ~1988 | I | Química fina | catalisis-avanzada, compuestos-metalicos | Producción de moléculas complejas de alto valor y bajo volumen: principios activos, pigmentos especiales, aditivos. |
+quimica-verde | ~2004 | I | Química verde | quimica-fina, materiales-compuestos-avanzados, quimica-clic | Procesos que reducen residuos, disolventes tóxicos y consumo energético desde el diseño de la reacción. |
+sintesis-dirigida | ~2020 | I | Síntesis dirigida | quimica-verde, compuestos-de-matriz-ceramica | Síntesis planificada con ayuda de bases de datos, robots de laboratorio e inteligencia artificial. |
+@@ ind-montaje | Líneas de montaje
+produccion-en-cadena | ~1908 | I | Producción en cadena | acero-al-carbono, sistema-americano | Montaje en serie con piezas intercambiables y puestos especializados, antes de la cadena móvil. |
+produccion-de-guerra | ~1940 | I | Producción de guerra | cadena-montaje, acero-de-alta-resistencia | Conversión de la industria civil a producción militar masiva: miles de aviones, carros y buques Liberty al año. |
+control-de-calidad-estadistico | ~1954 | I | Control de calidad estadístico | produccion-de-guerra, aleaciones-ligeras, control-numerico | Muestreo estadístico y gráficos de control para mantener la calidad en series largas. |
+produccion-ajustada | ~1970 | I | Producción ajustada | control-de-calidad-estadistico, superaleaciones | Sistema Toyota: producción justo a tiempo, cero existencias y mejora continua. |
+celula-flexible | ~1986 | I | Célula flexible | produccion-ajustada, compuestos-metalicos | Células de máquinas de control numérico y robots que cambian de producto sin parar la línea. |
+fabricacion-integrada | ~2002 | I | Fabricación integrada | celula-flexible, materiales-compuestos-avanzados, fabricacion-aditiva-metal | Diseño, planificación y fabricación conectados por un mismo sistema informático (CIM). |
+fabricacion-aditiva | ~2018 | I | Fabricación aditiva | fabricacion-integrada, compuestos-de-matriz-ceramica | Impresión 3D de piezas finales en metal y polímero para series cortas y repuestos. |
+@@ ind-extraccion | Minería y extracción
+mineria-mecanizada | ~1912 | I | Minería mecanizada | acero-al-carbono, mineria-cielo-abierto | Perforadoras neumáticas, explosivos y transporte mecánico en la minería subterránea. |
+recuperacion-asistida | ~1994 | I | Recuperación asistida | plataforma-marina, materiales-compuestos-avanzados | Inyección de agua, gas o vapor para extraer el petróleo que queda en el yacimiento. |
+extraccion-de-tierras-raras | ~2010 | I | Extracción de tierras raras | recuperacion-asistida, compuestos-de-matriz-ceramica | Extracción y separación de tierras raras para imanes, láseres y electrónica. |
+reciclado-estrategico | ~2024 | I | Reciclado estratégico | extraccion-de-tierras-raras, metamateriales-estructurales | Recuperación sistemática de metales críticos de residuos electrónicos y baterías. |
+@@ ind-automatizacion | Automatización
+control-mecanico | ~1930 | I | Control mecánico | cadena-montaje, calculadora-mecanica, rele | Levas, reguladores y temporizadores mecánicos que encadenan operaciones sin intervención humana. |
+control-por-reles | ~1948 | I | Control por relés | control-mecanico, produccion-de-guerra, eniac | Armarios de relés que gobiernan secuencias de máquinas y procesos. |
+celula-robotizada | ~1990 | I | Célula robotizada | robot-industrial, celula-flexible, ordenador-personal | Varios robots coordinados en una estación de trabajo cerrada: soldadura y pintura de carrocerías. |
+planta-automatizada | ~2006 | I | Planta automatizada | celula-robotizada, fabricacion-integrada, computacion-paralela | Plantas gobernadas por autómatas programables y sistemas de supervisión con pocos operarios. |
+planta-autonoma | ~2020 | I | Planta autónoma | planta-automatizada, fabricacion-aditiva, computacion-de-alto-rendimiento, alexnet | Fábricas que ajustan su producción solas con sensores, visión artificial y aprendizaje automático. |

@@ -1,5 +1,5 @@
 import './style.css';
-import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge, PanelLeftOpen, UserRound, Users, Image, PenTool, Sheet, Braces, Link, Waypoints, CircleDot, TrendingUp, Ban, Globe, GitCompare, SlidersHorizontal, Library, ClipboardCheck, Check, ChevronLeft, ChevronRight, Save, Upload, Skull } from 'lucide';
+import { createIcons, Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge, PanelLeftOpen, UserRound, Users, Image, PenTool, Sheet, Braces, Link, Waypoints, CircleDot, TrendingUp, Ban, Globe, GitCompare, SlidersHorizontal, Library, ClipboardCheck, Check, ChevronLeft, ChevronRight, Save, Upload, Skull, Sparkles, Lightbulb, Hand, Gem, Wrench, Sigma, ALargeSmall, BookText, Menu, MapPin } from 'lucide';
 import { loadTree, stressTree, ancestors, KINDS, DAYS, type Tree, type Tech, type Kind } from './model';
 import { SvgContext, download } from './svgctx';
 import { computeLayout, Grid, CARD_W, CARD_H, GEN_W, type Layout } from './layout';
@@ -10,9 +10,10 @@ import { aboutContent } from './about';
 import { AltViews, VIEWS, isView, LAYERS, type ViewId, type LayerId } from './views';
 import { splitPeople } from './views2';
 import { initReview } from './review';
+import { encIndex, loadArticle, renderMarkdown, sourcesHtml, tocHtml, fillCredits, commonsThumb, Reader, Typography, type EncEntry } from './encyclopedia';
 
 declare const __VERSION__: string;
-const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge, PanelLeftOpen, UserRound, Users, Image, PenTool, Sheet, Braces, Link, Waypoints, CircleDot, TrendingUp, Ban, Globe, GitCompare, SlidersHorizontal, Library, ClipboardCheck, Check, ChevronLeft, ChevronRight, Save, Upload, Skull };
+const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge, PanelLeftOpen, UserRound, Users, Image, PenTool, Sheet, Braces, Link, Waypoints, CircleDot, TrendingUp, Ban, Globe, GitCompare, SlidersHorizontal, Library, ClipboardCheck, Check, ChevronLeft, ChevronRight, Save, Upload, Skull, Sparkles, Lightbulb, Hand, Gem, Wrench, Sigma, ALargeSmall, BookText, Menu, MapPin };
 const icon = (name: string) => `<i data-lucide="${name}"></i>`;
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -67,14 +68,14 @@ $('#app').innerHTML = `
     <h3 class="filter-title">${t('kindsTitle')}</h3>${KINDS.map(k => toggle('kind-' + k, `<span class="swatch" style="background:var(--muted);opacity:${k === 'via-muerta' ? .45 : .9}"></span>`, t('k.' + k), '')).join('')}
     <h3 class="filter-title">${t('minEnables')}</h3><label class="range-row"><input id="min-enables" type="range" min="0" max="12" step="1" value="0"><b id="min-enables-value">0</b></label><p class="filter-help">${t('minEnablesHelp')}</p>
     <p id="filter-count" class="filter-help"></p>`)}
-  ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-twins', icon('git-compare'), t('twinsLayer'), t('twinsLayerHelp')) + toggle('layer-bands', icon('rows-3'), t('bands'), t('bandsHelp'), showBands) + toggle('layer-time', icon('clock'), t('timeAxis'), t('timeAxisHelp'), timeAxis) + toggle('layer-colors', icon('shapes'), t('domainColors'), t('domainColorsHelp'), domainColors) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-wikidata', icon('database'), t('wikidata'), t('wikidataHelp'), showWikidata) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive) + `<p id="layers-note" class="filter-help"></p>`)}
+  ${popover('layers-panel', t('layers'), toggle('layer-links', icon('spline'), t('links'), t('linksHelp')) + toggle('layer-twins', icon('git-compare'), t('twinsLayer'), t('twinsLayerHelp'), false) + toggle('layer-bands', icon('rows-3'), t('bands'), t('bandsHelp'), showBands) + toggle('layer-time', icon('clock'), t('timeAxis'), t('timeAxisHelp'), timeAxis) + toggle('layer-colors', icon('shapes'), t('domainColors'), t('domainColorsHelp'), domainColors) + toggle('layer-stages', icon('calendar-range'), t('stages'), t('stagesHelp')) + toggle('layer-stage-colors', icon('palette'), t('stageColors'), '') + toggle('layer-names', icon('tags'), t('laneNames'), t('laneNamesHelp')) + toggle('layer-wikidata', icon('database'), t('wikidata'), t('wikidataHelp'), showWikidata) + toggle('layer-progressive', icon('download'), t('progressive'), t('progressiveHelp'), progressive) + `<p id="layers-note" class="filter-help"></p>`)}
   <div id="context-menu" class="context-menu" role="menu" aria-label="${t('menu')}" hidden></div>
   <section id="views-panel" class="popover views-popover" role="group" aria-label="${t('views')}" hidden>${VIEWS.map(v => `<button data-view="${v.id}" aria-pressed="false">${icon(v.icon)}<span>${t('v.' + v.id)}</span></button>`).join('')}</section>
   <section id="appearance-panel" class="popover appearance-popover" hidden>${appearances.map(a => `<button class="icon-button" data-appearance="${a}" title="${t(a)}" aria-label="${t(a)}">${icon(appearanceIcons[a])}</button>`).join('')}</section>
   <aside id="card" class="tech-card" hidden></aside>
   <section class="time-dock"><canvas id="ruler"></canvas><div class="fixed-cursor"><div class="cursor-line"></div></div><div id="year" class="time-focus"></div></section>
   <dialog id="about" class="about-dialog"><button class="icon-button dialog-close" data-close-dialog aria-label="${t('close')}">${icon('x')}</button><div id="about-body"></div></dialog>
-  <dialog id="encyclopedia" class="encyclopedia"><div class="enc-head"><h2>${t('encyclopedia')} · Techtree</h2><button id="read-button" class="text-button">${icon('volume-2')}<span>${t('readAloud')}</span></button><button class="icon-button" data-close-dialog aria-label="${t('close')}">${icon('x')}</button></div><nav id="enc-index" class="enc-index" aria-label="${t('index')}"></nav><article id="article" class="article"></article></dialog>
+  <dialog id="encyclopedia" class="encyclopedia"><div class="enc-head"><button id="enc-index-toggle" class="icon-button enc-index-toggle" aria-label="${t('index')}" title="${t('index')}">${icon('menu')}</button><h2>${t('encyclopedia')}<span> · Techtree</span></h2><div id="enc-reader" class="enc-reader"></div><div class="enc-actions"><button id="enc-go" class="icon-button" data-go="-1" title="${t('showInTree')}" aria-label="${t('showInTree')}">${icon('crosshair')}</button><span id="enc-type"></span><button class="icon-button" data-close-dialog aria-label="${t('close')}" title="${t('close')}">${icon('x')}</button></div></div><nav id="enc-index" class="enc-index" aria-label="${t('index')}"></nav><div id="article" class="article"></div></dialog>
   <div id="toast" role="status">${t('loading')}</div>
 </main>`;
 const refreshIcons = () => createIcons({ icons });
@@ -100,13 +101,14 @@ for (const n of tree.nodes) for (const r of n.req) { edgeFrom.push(r); edgeTo.pu
 const E = edgeFrom.length;
 
 const view: View = { scale: 1, stretch: 1, x: 0, y: 0, width: innerWidth, height: innerHeight, dpr: Math.min(2, devicePixelRatio || 1) };
-const hiddenKinds = new Set<Kind>(), hiddenDomains = new Set<number>(); let showLinks = true, showStages = true, stageColors = true, showNames = true, minEnables = 0, showTwins = true;
+const hiddenKinds = new Set<Kind>(), hiddenDomains = new Set<number>(); let showLinks = true, showStages = true, stageColors = true, showNames = true, minEnables = 0, showTwins = false;
 /** búsqueda avanzada aplicada como filtro («ver solo los resultados») */ let searchOnly: Set<number> | null = null;
 let selected = -1, highlight: Set<number> | null = null;
 
 // Capas del cronograma: se rehacen al filtrar o al cambiar franjas y eje, porque la disposición entera cambia.
 let layout!: Layout, grid!: Grid;
-const TWIN = [72, 196, 186]; let twinSet: EdgeSet | undefined;
+// Capa «Inventos independientes»: el mismo avance logrado por separado en varios lugares.
+const TWIN = [110, 170, 166]; let twinSet: EdgeSet | undefined;
 let laneSet!: RectSet, nodeSet!: RectSet, edgeSet!: EdgeSet, laneRect = new Float32Array(0), laneColor = new Uint8Array(0);
 const nodeRect = new Float32Array(N * 4), nodeColor = new Uint8Array(N * 4), nodeKind = new Float32Array(N);
 for (const n of tree.nodes) nodeKind[n.i] = KINDS.indexOf(n.kind);
@@ -224,7 +226,7 @@ function draw() {
   renderer.drawRects(laneSet, view, { ...opt, alpha: theme.light ? 1.7 : 1, minPx: 0 });
   const far = Math.min(1, Math.max(0, (view.scale - fitScale) / (.35 - fitScale)));
   if (showLinks) renderer.drawEdges(edgeSet, view, sel ? .07 : .16 + .3 * far, 1);
-  if (showTwins && twinSet) renderer.drawEdges(twinSet, view, sel ? .25 : .85, 1.6);
+  if (showTwins && twinSet) renderer.drawEdges(twinSet, view, sel ? .18 : .5, 1.1);
   renderer.drawRects(nodeSet, view, { ...opt, alpha: sel ? .26 : 1, minPx: 1.6 });
   if (sel) {
     renderer.drawEdges(hiEdges!, view, 1, 1.5);
@@ -332,7 +334,7 @@ const techList = (ids: number[]) => ids.length ? `<div class="tech-list">${ids.m
 const eyebrow = (n: Tech) => `${t('k.' + n.kind)} · ${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}`;
 const wikidataNote = (n: Tech) => n.unreviewed ? `<p class="tech-unreviewed">${icon('database')}<span>${t('unreviewed')}</span><a href="https://www.wikidata.org/wiki/${n.id.slice(3).toUpperCase()}" target="_blank" rel="noopener">${t('viewOnWikidata')} ${icon('external-link')}</a></p>` : '';
 const dateLine = (n: Tech) => { const p = period(n.year, 1); return `${when(n)}${p ? ` <span>· ${p.name}</span>` : ''}`; };
-let cardPlaced = false;
+const KIND_ICON: Record<Kind, string> = { descubrimiento: 'sparkles', invento: 'lightbulb', tecnica: 'hand', material: 'gem', herramienta: 'wrench', teoria: 'sigma', sistema: 'network', 'via-muerta': 'ban' };
 // Imagen de Wikimedia Commons, con su autor y licencia (se consultan a Commons al abrir la ficha).
 const commonsFile = (f: string) => 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(f.replace(/ /g, '_'));
 const figure = (n: Tech) => n.image ? `<figure class="tech-image"><a href="${commonsFile(n.image)}" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(n.image)}?width=640" alt="${esc(n.name)}" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption data-credit>${t('imageLoading')}</figcaption></figure>` : '';
@@ -354,29 +356,33 @@ const sources = (n: Tech) => {
   if (!links.length) return `<details><summary>${t('sources')} <b>0</b></summary><p class="empty">${t('noSources')} <a href="https://${lang}.wikipedia.org/w/index.php?search=${encodeURIComponent(n.name)}" target="_blank" rel="noopener">${t('searchWikipedia')}</a></p></details>`;
   return `<details><summary>${t('sources')} <b>${links.length}</b></summary><ul class="sources">${links.map(([u, l]) => `<li><a href="${u}" target="_blank" rel="noopener">${icon('external-link')}${esc(l)}</a></li>`).join('')}</ul>${n.unreviewed ? '' : `<p class="empty">${t('sourcesAuto')}</p>`}</details>`;
 };
+/** Ficha fija junto al borde: foto o icono del tipo, fecha, lugar, descripción (la entradilla del artículo si existe) y relaciones. */
 async function openCard(n: Tech) {
-  await tree.detail(n); if (selected !== n.i) return;
-  const card = $('#card'), anc = ancestors(tree, n.i);
-  card.innerHTML = `<header><div><span class="eyebrow">${eyebrow(n)}</span><h2>${esc(n.name)}</h2></div><button class="icon-button" data-close-card aria-label="${t('close')}">${icon('x')}</button></header>
-  <div class="body">${wikidataNote(n)}${figure(n)}<p class="tech-date">${dateLine(n)}</p>${placeLine(n)}<p>${esc(n.summary)}</p>${n.people ? `<p class="tech-people">${esc(n.people)}</p>` : ''}
-  <div class="tech-actions"><button class="text-button" data-enc="${n.i}">${icon('book-open')}${t('openEncyclopedia')}</button><button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button></div>
-  ${n.twins.length ? `<details open class="twins"><summary>${t('twinsTitle')} <b>${n.twins.length}</b></summary><p class="twin-note">${esc(n.twinNote)}</p>${techList(n.twins)}</details>` : ''}
-  <details open><summary>${t('requires')} <b>${n.req.length}</b></summary>${techList(n.req)}</details>
-  <details ${n.enables.length <= 12 ? 'open' : ''}><summary>${t('enables')} <b>${n.enables.length}</b></summary>${techList(n.enables)}</details>
+  await tree.detail(n); const enc = (await encIndex(base)).get(n.id), art = enc ? await loadArticle(base, n.id) : null; if (selected !== n.i) return;
+  const card = $('#card'), anc = ancestors(tree, n.i), color = tree.domains[n.domainIndex].color, lead = art ? articleLead(art.body) : '';
+  const badge = n.image ? '' : `<span class="card-badge" style="--c:${color}" title="${t('k.' + n.kind)}">${icon(KIND_ICON[n.kind])}</span>`;
+  card.innerHTML = `<header>${badge}<div><span class="eyebrow">${eyebrow(n)}</span><h2>${esc(n.name)}</h2><p class="tech-date">${dateLine(n)}</p></div><button class="icon-button" data-close-card aria-label="${t('close')}">${icon('x')}</button></header>
+  <div class="body">${wikidataNote(n)}${figure(n)}${placeLine(n)}
+  <p class="card-summary">${esc(n.summary)}</p>${lead ? `<p class="card-lead">${esc(lead)}</p>` : ''}${n.people ? `<p class="tech-people">${icon('users')}${esc(n.people)}</p>` : ''}
+  <p class="card-reach">${t('cardReach', { a: num(anc.size), b: num(n.enables.length) })}</p>
+  <div class="tech-actions"><button class="text-button primary" data-enc="${n.i}">${icon(enc ? 'book-text' : 'book-open')}${t(enc ? 'readArticle' : 'openEncyclopedia')}${enc ? `<small>${t(enc.estado === 'completo' ? 'encDone' : 'encDraft')} · ${t('encWords', { n: num(enc.palabras) })}</small>` : ''}</button><button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button></div>
+  ${n.twins.length ? `<details class="twins"><summary>${t('twinsTitle')} <b>${n.twins.length}</b></summary><p class="twin-note">${esc(n.twinNote)}</p>${techList(n.twins)}</details>` : ''}
+  <details ${n.req.length <= 8 ? 'open' : ''}><summary>${t('requires')} <b>${n.req.length}</b></summary>${techList(n.req)}</details>
+  <details ${n.enables.length <= 8 ? 'open' : ''}><summary>${t('enables')} <b>${n.enables.length}</b></summary>${techList(n.enables)}</details>
   <details><summary>${t('lineage')} <b>${num(anc.size)}</b></summary>${techList([...anc])}</details>${sources(n)}</div>`;
-  card.hidden = false; if (!cardPlaced) { card.style.left = '16px'; card.style.top = '16px'; }
+  card.hidden = false; card.querySelector('.body')!.scrollTop = 0;
   refreshIcons(); void credit(n);
 }
-{ // arrastre de la ficha
-  const card = $('#card'); let drag: { x: number; y: number } | null = null;
-  card.addEventListener('pointerdown', e => { const head = (e.target as HTMLElement).closest('header'); if (!head || (e.target as HTMLElement).closest('button')) return; const r = card.getBoundingClientRect(); drag = { x: e.clientX - r.left, y: e.clientY - r.top }; head.setPointerCapture(e.pointerId); });
-  card.addEventListener('pointermove', e => { if (!drag) return; cardPlaced = true; card.style.left = Math.max(0, Math.min(innerWidth - 120, e.clientX - drag.x)) + 'px'; card.style.top = Math.max(0, Math.min(innerHeight - DOCK - 60, e.clientY - drag.y)) + 'px'; });
-  card.addEventListener('pointerup', () => { drag = null; });
+/** Primer párrafo de prosa del artículo, recortado, para la ficha. */
+function articleLead(body: string) {
+  const para = body.split(/\n\s*\n/).map(x => x.trim()).find(x => x && !/^[#!<|:>-]/.test(x)) ?? '';
+  const text = para.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, a, b) => b ?? a).replace(/\[\d+(?:\s*[,;–-]\s*\d+)*\]/g, '').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+  if (text.length <= 340) return text; const cut = text.slice(0, 340); return cut.slice(0, Math.max(cut.lastIndexOf('. ') + 1, cut.lastIndexOf(' '))) + ' …';
 }
 document.addEventListener('click', e => {
   const el = e.target as HTMLElement, go = el.closest<HTMLElement>('[data-go]'), enc = el.closest<HTMLElement>('[data-enc]');
-  if (go) { $<HTMLDialogElement>('#encyclopedia').close(); closePopovers(); const i = Number(go.dataset.go); if (alt!.view !== 'cronograma') { select(i); alt!.focus(i); } else { setView('cronograma'); select(i, true); } }
-  else if (enc) openEncyclopedia(Number(enc.dataset.enc));
+  if (go && Number(go.dataset.go) >= 0) { $<HTMLDialogElement>('#encyclopedia').close(); closePopovers(); const i = Number(go.dataset.go); if (alt!.view !== 'cronograma') { select(i); alt!.focus(i); } else { setView('cronograma'); select(i, true); } }
+  else if (enc) void openEncyclopedia(Number(enc.dataset.enc));
   else if (el.closest('[data-map]')) { const i = Number(el.closest<HTMLElement>('[data-map]')!.dataset.map); setView('mundo'); select(i); alt!.focus(i); }
   else if (el.closest('[data-close-card]')) select(-1);
   else if (el.closest('[data-close]')) closePopovers();
@@ -638,42 +644,61 @@ $('#about-button').addEventListener('click', () => {
 });
 if ('serviceWorker' in navigator && import.meta.env.PROD) void navigator.serviceWorker.register(base + 'sw.js');
 
-// ───────── Enciclopedia (primera versión: una página por avance) ─────────
-let indexBuilt = false;
-function openEncyclopedia(i = selected) {
-  closePopovers(); const dialog = $<HTMLDialogElement>('#encyclopedia');
+// ───────── Enciclopedia: artículos desarrollados (enciclopedia/<idioma>/*.md) y páginas generadas para el resto ─────────
+const articleEl = $('#article');
+const reader = new Reader(() => articleEl); $('#enc-reader').append(reader.el);
+const typography = new Typography(articleEl, icon('a-large-small')); $('#enc-type').replaceWith(typography.el);
+let indexBuilt = false, shownArticle = -1;
+const encBadge = (e?: EncEntry) => e ? `<i class="enc-dot ${e.estado}" title="${t(e.estado === 'completo' ? 'encDone' : 'encDraft')}"></i>` : '';
+async function openEncyclopedia(i = selected) {
+  closePopovers(); const dialog = $<HTMLDialogElement>('#encyclopedia'), written = await encIndex(base);
   if (!indexBuilt) {
     indexBuilt = true; const bySub: Tech[][] = tree.subs.map(() => []); for (const n of tree.nodes) bySub[n.subIndex].push(n);
-    $('#enc-index').innerHTML = tree.domains.map((d, di) => `<details><summary><i class="swatch" style="background:${d.color};width:9px;height:9px"></i>${esc(d.name)}</summary>${tree.subs.map((s, si) => s.domain !== d.id ? '' : `<details data-sub="${si}"><summary>${esc(s.name)} <b>${num(bySub[si].length)}</b></summary></details>`).join('')}</details>`).join('');
+    const done = [...written.keys()].map(id => tree.byId.get(id)).filter((n): n is Tech => !!n).sort((a, b) => a.t - b.t);
+    $('#enc-index').innerHTML = `<details class="enc-written" open><summary>${icon('book-text')}${t('encWritten')} <b>${done.length}</b></summary>${done.map(n => `<button class="tech-link" data-article="${n.i}">${encBadge(written.get(n.id))}<strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`).join('') || `<p class="empty">${t('none')}</p>`}</details>`
+      + tree.domains.map(d => `<details><summary><i class="swatch" style="background:${d.color};width:9px;height:9px"></i>${esc(d.name)}</summary>${tree.subs.map((s, si) => s.domain !== d.id ? '' : `<details data-sub="${si}"><summary>${esc(s.name)} <b>${num(bySub[si].length)}</b></summary></details>`).join('')}</details>`).join('');
     // Los avances de cada subámbito se generan al desplegarlo: el índice no crece con el tamaño del árbol.
-    $('#enc-index').addEventListener('toggle', e => { const el = e.target as HTMLDetailsElement; if (!el.open || el.dataset.sub === undefined || el.dataset.filled) return; el.dataset.filled = '1'; el.insertAdjacentHTML('beforeend', bySub[Number(el.dataset.sub)].sort((a, b) => a.t - b.t).slice(0, 5000).map(n => `<button class="tech-link" data-article="${n.i}"><strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`).join('')); }, true);
-    $('#enc-index').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-article]'); if (b) showArticle(Number(b.dataset.article)); });
-    $('#article').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-article]'); if (b) showArticle(Number(b.dataset.article)); });
+    $('#enc-index').addEventListener('toggle', e => { const el = e.target as HTMLDetailsElement; if (!el.open || el.dataset.sub === undefined || el.dataset.filled) return; el.dataset.filled = '1'; el.insertAdjacentHTML('beforeend', bySub[Number(el.dataset.sub)].sort((a, b) => a.t - b.t).slice(0, 5000).map(n => `<button class="tech-link" data-article="${n.i}">${encBadge(written.get(n.id))}<strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`).join('')); }, true);
+    $('#enc-index').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-article]'); if (b) { void showArticle(Number(b.dataset.article)); dialog.classList.remove('index-open'); } });
+    articleEl.addEventListener('click', e => {
+      const el = e.target as HTMLElement, b = el.closest<HTMLElement>('[data-article]'), link = el.closest<HTMLElement>('[data-article-id]'), toc = el.closest<HTMLElement>('[data-toc],[data-cite]');
+      if (b) { void showArticle(Number(b.dataset.article)); return; }
+      if (link) { e.preventDefault(); const n = tree.byId.get(link.dataset.articleId!); if (n) void showArticle(n.i); return; }
+      if (toc) { e.preventDefault(); const id = toc.dataset.toc ?? 'fuente-' + toc.dataset.cite; articleEl.querySelector(`[id="${id}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+      reader.jumpTo(el);
+    });
+    $('#enc-index-toggle').addEventListener('click', () => dialog.classList.toggle('index-open'));
   }
-  void showArticle(i); if (!dialog.open) dialog.showModal();
+  if (!dialog.open) dialog.showModal(); await showArticle(i);
+}
+/** Ficha resumen del artículo: imagen, datos del árbol y los pares «ficha_resumen» de la cabecera. */
+function infobox(n: Tech, meta: Record<string, unknown>) {
+  const img = typeof meta.imagen === 'string' ? meta.imagen.replace(/^commons:/, '') : n.image, rows: [string, string][] = [[t('encDate'), dateLine(n)], [t('kindField'), t('k.' + n.kind)], [t('domainField'), `${esc(tree.domains[n.domainIndex].name)} › ${esc(tree.subs[n.subIndex].name)}`]];
+  if (n.place >= 0) rows.push([t('encPlace'), esc(tree.places[n.place].name)]);
+  for (const [k, v] of Object.entries((meta.ficha_resumen ?? {}) as Record<string, string>)) rows.push([esc(k), esc(v)]);
+  return `<aside class="enc-ficha" style="--c:${tree.domains[n.domainIndex].color}">${img ? `<figure class="enc-fig"><img src="${commonsThumb(img, 640)}" alt="${esc(n.name)}" loading="lazy"><figcaption><span class="enc-credit" data-commons="${esc(img)}">${t('imageLoading')}</span></figcaption></figure>` : `<span class="card-badge big" style="--c:${tree.domains[n.domainIndex].color}">${icon(KIND_ICON[n.kind])}</span>`}<dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></aside>`;
 }
 async function showArticle(i: number) {
-  stopReading(); const article = $('#article');
-  if (i < 0) { article.innerHTML = `<p class="lead">${t('encIntro')}</p>`; return; }
-  await tree.detail(tree.nodes[i]);
-  const n = tree.nodes[i], anc = [...ancestors(tree, i)], link = (ids: number[]) => ids.length ? `<div class="tech-list">${ids.map(k => tree.nodes[k]).sort((a, b) => a.t - b.t).map(m => `<button class="tech-link" data-article="${m.i}"><i style="background:${tree.domains[m.domainIndex].color}"></i><strong>${esc(m.name)}</strong><span>${when(m)}</span></button>`).join('')}</div>` : `<p class="empty">${t('none')}</p>`;
-  article.innerHTML = `<span class="eyebrow">${eyebrow(n)}</span><h1>${esc(n.name)}</h1><p class="meta tech-date">${dateLine(n)}${n.people ? ` <span>· ${esc(n.people)}</span>` : ''}</p>
-  <button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button>${wikidataNote(n)}<p class="lead">${esc(n.summary)}</p>
-  <h3>${t('requires')} · ${n.req.length}</h3>${link(n.req)}<h3>${t('enables')} · ${n.enables.length}</h3>${link(n.enables)}
-  <details><summary>${t('lineage')} <b>${num(anc.length)}</b></summary>${link(anc)}</details>`;
-  article.scrollTop = 0; refreshIcons();
+  reader.stop(); shownArticle = i; const enc = $<HTMLButtonElement>('#enc-go'); enc.hidden = i < 0; enc.dataset.go = String(i);
+  if (i < 0) { articleEl.innerHTML = `<div class="article-inner"><p class="lead">${t('encIntro')}</p><p>${t('encIntroPlan')}</p></div>`; reader.reset(lang); return; }
+  const n = tree.nodes[i]; await tree.detail(n); const art = await loadArticle(base, n.id); if (shownArticle !== i) return;
+  const written = await encIndex(base), entry = written.get(n.id), anc = [...ancestors(tree, i)];
+  const list = (ids: number[]) => ids.length ? `<div class="tech-list">${ids.map(k => tree.nodes[k]).sort((a, b) => a.t - b.t).map(m => `<button class="tech-link" data-article="${m.i}">${encBadge(written.get(m.id))}<i style="background:${tree.domains[m.domainIndex].color}"></i><strong>${esc(m.name)}</strong><span>${when(m)}</span></button>`).join('')}</div>` : `<p class="empty">${t('none')}</p>`;
+  const treeBlock = `<section class="enc-tree" data-no-read><h2 id="s-arbol">${t('encInTree')}</h2><h3>${t('requires')} · ${n.req.length}</h3>${list(n.req)}<h3>${t('enables')} · ${n.enables.length}</h3>${list(n.enables)}${n.twins.length ? `<h3>${t('twinsTitle')} · ${n.twins.length}</h3><p class="twin-note">${esc(n.twinNote)}</p>${list(n.twins)}` : ''}<details><summary>${t('lineage')} <b>${num(anc.length)}</b></summary>${list(anc)}</details></section>`;
+  const head = `<span class="eyebrow">${eyebrow(n)}</span><h1>${esc(n.name)}</h1><p class="meta tech-date">${dateLine(n)}${n.people ? ` <span>· ${esc(n.people)}</span>` : ''}</p>`;
+  if (art) {
+    const body = renderMarkdown(art.body.replace(/^#\s+[^\n]*\n+/, ''), base, id => tree.byId.has(id));
+    const draft = entry?.estado === 'borrador' ? `<p class="enc-draft" data-no-read>${icon('pen-tool')}${t('encDraftNote', { fase: entry.fase || '—' })}</p>` : '';
+    articleEl.innerHTML = `<div class="article-inner prose">${head}${draft}${infobox(n, art.meta)}${body}${sourcesHtml((art.meta.fuentes ?? []) as string[])}${treeBlock}</div>`;
+    const inner = articleEl.querySelector<HTMLElement>('.article-inner')!, firstH2 = inner.querySelector('h2'), toc = tocHtml(inner);
+    if (toc && firstH2) firstH2.insertAdjacentHTML('beforebegin', toc);
+  } else {
+    articleEl.innerHTML = `<div class="article-inner prose">${head}${wikidataNote(n)}${infobox(n, {})}<p class="lead">${esc(n.summary)}</p><p class="enc-pending" data-no-read>${icon('book-open')}${t('encPending')}</p>${sources(n)}${treeBlock}</div>`;
+  }
+  articleEl.scrollTop = 0; reader.reset(art?.lang ?? lang); refreshIcons(); void fillCredits(articleEl);
 }
-$('#encyclopedia-button').addEventListener('click', () => openEncyclopedia());
-let reading = false;
-function stopReading() { if (!reading) return; reading = false; speechSynthesis.cancel(); $('#read-button span').textContent = t('readAloud'); }
-$('#read-button').addEventListener('click', () => {
-  if (reading) { stopReading(); return; } if (!('speechSynthesis' in window)) return;
-  const article = $('#article'); let text = article.innerText; const selection = getSelection(), chosen = selection && article.contains(selection.anchorNode) ? selection.toString().trim() : '';
-  if (chosen) { const at = text.indexOf(chosen.split('\n')[0]); if (at > 0) text = text.slice(at); } // desde el punto seleccionado
-  const speech = new SpeechSynthesisUtterance(text); speech.lang = 'es-ES'; speech.onend = speech.onerror = () => { reading = false; $('#read-button span').textContent = t('readAloud'); };
-  reading = true; $('#read-button span').textContent = t('stopReading'); speechSynthesis.speak(speech);
-});
-$('#encyclopedia').addEventListener('close', stopReading);
+$('#encyclopedia-button').addEventListener('click', () => void openEncyclopedia());
+$('#encyclopedia').addEventListener('close', () => reader.stop());
 
 // ───────── Arranque ─────────
 /** Enlaces externos (p. ej. desde Historicmap): #t=<id> abre un avance; #y=<año> centra una fecha. */

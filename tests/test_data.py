@@ -47,17 +47,12 @@ class DataTest(unittest.TestCase):
             for r in n['requires']: parent[find(n['id'])] = find(r)
         self.assertEqual(len({find(i) for i in parent}), 1)
 
-    def test_imported_families_are_stitched(self):
-        """Cada familia importada de Blue Marble Crisis tiene al menos un enlace con el árbol propio."""
-        imported = lambda i: i.startswith('bmc-')
-        linked = set()
+    def test_independent_project(self):
+        """Techtree es un proyecto independiente: ningún texto ni identificador menciona otros proyectos."""
         for n in self.data['nodes']:
-            for r in n['requires']:
-                if imported(n['id']) != imported(r): linked.add((n if imported(n['id']) else self.by[r])['sub'])
-        families = {n['sub'] for n in self.data['nodes'] if imported(n['id'])}
-        self.assertEqual(families - linked, set())
-        both_ways = [sum(1 for n in self.data['nodes'] if imported(n['id']) != a for r in n['requires'] if imported(r) == a) for a in (True, False)]
-        self.assertGreater(min(both_ways), 100, 'debe haber enlaces en las dos direcciones')
+            self.assertFalse(n['id'].startswith('bmc-'), n['id'])
+            for f in ('name', 'summary', 'people'):
+                self.assertNotIn('blue marble', n[f].lower(), n['id'])
 
     def test_sqlite_matches_json(self):
         db = sqlite3.connect(ROOT / 'public' / 'data' / 'techtree.db')
@@ -88,6 +83,17 @@ class DataTest(unittest.TestCase):
             for a in g['ids']:
                 self.assertIn(a, self.by)
                 self.assertFalse(set(g['ids']) & anc(a), a)
+
+    def test_encyclopedia(self):
+        """Los artículos compilan, enlazan a avances reales y su índice coincide con los archivos."""
+        index = json.loads((ROOT / 'public' / 'data' / 'enciclopedia' / 'indice.json').read_text(encoding='utf-8'))
+        for lang, table in index.items():
+            for key, (estado, words, nivel, fase) in table.items():
+                self.assertTrue(key.startswith('temas/') or key in self.by, key)
+                self.assertIn(estado, ('borrador', 'completo')); self.assertIn(nivel, 'ABCT'); self.assertRegex(fase, r'^E\d\d$')
+                self.assertTrue((ROOT / 'public' / 'data' / 'enciclopedia' / lang / f'{key}.md').exists(), key)
+        self.assertEqual(index['es']['percusion-dura'][0], 'completo')
+        for svg in (ROOT / 'enciclopedia' / 'medios').glob('*.svg'): self.assertIn('<title>', svg.read_text(encoding='utf-8'), svg.name)
 
 
 if __name__ == '__main__':

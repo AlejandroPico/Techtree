@@ -1,0 +1,222 @@
+{
+ "alfabetizacion-general": {
+  "nombre": "Alfabetización general",
+  "resumen": "Escuela primaria para la mayoría de la población."
+ },
+ "escolarizacion-obligatoria": {
+  "nombre": "Escolarización obligatoria",
+  "resumen": "Escuela obligatoria hasta los 12-14 años en casi toda Europa."
+ },
+ "ensenanza-tecnica": {
+  "nombre": "Enseñanza técnica",
+  "resumen": "Formación profesional técnica a gran escala para la industria."
+ },
+ "universidad-de-masas": {
+  "nombre": "Universidad de masas",
+  "resumen": "Acceso masivo a la universidad tras la Segunda Guerra Mundial."
+ },
+ "formacion-continua": {
+  "nombre": "Formación continua",
+  "resumen": "Formación a lo largo de toda la vida laboral."
+ },
+ "educacion-digital": {
+  "nombre": "Educación digital",
+  "resumen": "Enseñanza apoyada en ordenadores, plataformas digitales y cursos en línea."
+ },
+ "banca-comercial": {
+  "nombre": "Banca comercial",
+  "resumen": "Bancos comerciales que captan depósitos y conceden créditos a empresas."
+ },
+ "banco-central-moderno": {
+  "nombre": "Banco central moderno",
+  "resumen": "Bancos centrales que fijan tipos de interés y regulan el crédito."
+ },
+ "banca-de-inversion": {
+  "nombre": "Banca de inversión",
+  "resumen": "Banca de inversión que financia grandes empresas y emisiones."
+ },
+ "banca-internacional": {
+  "nombre": "Banca internacional",
+  "resumen": "Banca internacional y mercado de eurodólares."
+ },
+ "banca-electronica": {
+  "nombre": "Banca electrónica",
+  "resumen": "Banca electrónica por teléfono e internet."
+ },
+ "pagos-instantaneos": {
+  "nombre": "Pagos instantáneos",
+  "resumen": "Pagos instantáneos entre cuentas en segundos."
+ },
+ "comercio-bilateral": {
+  "nombre": "Comercio bilateral",
+  "resumen": "Comercio exterior regulado por tratados bilaterales."
+ },
+ "acuerdos-arancelarios": {
+  "nombre": "Acuerdos arancelarios",
+  "resumen": "Acuerdo General sobre Aranceles y Comercio (GATT)."
+ },
+ "zona-de-libre-comercio": {
+  "nombre": "Zona de libre comercio",
+  "resumen": "Zonas de libre comercio y uniones aduaneras."
+ },
+ "cadena-de-valor-global": {
+  "nombre": "Cadena de valor global",
+  "resumen": "Producción repartida en cadenas de valor globales."
+ },
+ "comercio-digital": {
+  "nombre": "Comercio digital",
+  "resumen": "Comercio digital transfronterizo."
+ },
+ "comercio-resiliente": {
+  "nombre": "Comercio resiliente",
+  "resumen": "Diversificación de proveedores para resistir crisis."
+ },
+ "bolsa-de-valores": {
+  "nombre": "Bolsa de valores",
+  "resumen": "Bolsas de valores donde cotizan acciones y obligaciones."
+ },
+ "mercado-de-deuda-publica": {
+  "nombre": "Mercado de deuda pública",
+  "resumen": "Mercados de deuda pública."
+ },
+ "mercado-de-derivados": {
+  "nombre": "Mercado de derivados",
+  "resumen": "Mercados organizados de futuros y opciones."
+ },
+ "mercado-electronico": {
+  "nombre": "Mercado electrónico",
+  "resumen": "Bolsas electrónicas sin parqué."
+ },
+ "negociacion-algoritmica": {
+  "nombre": "Negociación algorítmica",
+  "resumen": "Negociación algorítmica de alta frecuencia."
+ },
+ "fomento-arancelario": {
+  "nombre": "Fomento arancelario",
+  "resumen": "Aranceles que protegen la industria nacional naciente."
+ },
+ "complejo-industrial-dirigido": {
+  "nombre": "Complejo industrial dirigido",
+  "resumen": "Complejos industriales dirigidos por el Estado."
+ },
+ "reconversion-de-posguerra": {
+  "nombre": "Reconversión de posguerra",
+  "resumen": "Reconversión de la industria tras la guerra."
+ },
+ "campeones-nacionales": {
+  "nombre": "Campeones nacionales",
+  "resumen": "Grandes empresas nacionales apoyadas por el Estado."
+ },
+ "politica-de-innovacion": {
+  "nombre": "Política de innovación",
+  "resumen": "Política de innovación y apoyo a la investigación empresarial."
+ },
+ "autonomia-estrategica": {
+  "nombre": "Autonomía estratégica",
+  "resumen": "Autonomía estratégica en sectores críticos."
+ },
+ "academia-nacional": {
+  "nombre": "Academia nacional",
+  "resumen": "Academias nacionales de ciencias que asesoran al Estado."
+ },
+ "laboratorio-estatal": {
+  "nombre": "Laboratorio estatal",
+  "resumen": "Laboratorios estatales de investigación."
+ },
+ "complejo-cientifico-militar": {
+  "nombre": "Complejo científico-militar",
+  "resumen": "Alianza de ciencia, industria y ejército nacida en la Segunda Guerra Mundial."
+ },
+ "agencia-de-proyectos-avanzados": {
+  "nombre": "Agencia de proyectos avanzados",
+  "resumen": "Agencias que financian proyectos de alto riesgo: ARPA (1958)."
+ },
+ "investigacion-publico-privada": {
+  "nombre": "Investigación público-privada",
+  "resumen": "Investigación conjunta de universidades, Estado y empresas."
+ },
+ "red-internacional-de-investigacion": {
+  "nombre": "Red internacional de investigación",
+  "resumen": "Grandes redes internacionales de investigación."
+ },
+ "red-ferroviaria": {
+  "nombre": "Red ferroviaria",
+  "resumen": "Red ferroviaria nacional como columna vertebral económica."
+ },
+ "red-de-carreteras": {
+  "nombre": "Red de carreteras",
+  "resumen": "Redes de carreteras para el transporte motorizado."
+ },
+ "corredores-logisticos": {
+  "nombre": "Corredores logísticos",
+  "resumen": "Corredores logísticos que combinan puertos, ferrocarril y carretera."
+ },
+ "impuesto-sobre-la-renta": {
+  "nombre": "Impuesto sobre la renta",
+  "resumen": "Impuesto sobre la renta personal: Estados Unidos lo aprueba en 1913."
+ },
+ "recaudacion-centralizada": {
+  "nombre": "Recaudación centralizada",
+  "resumen": "Recaudación centralizada de impuestos."
+ },
+ "impuesto-sobre-el-valor-anadido": {
+  "nombre": "Impuesto sobre el valor añadido",
+  "resumen": "Impuesto sobre el valor añadido, ideado en Francia (1954)."
+ },
+ "administracion-tributaria-informatizada": {
+  "nombre": "Administración tributaria informatizada",
+  "resumen": "Administración tributaria informatizada."
+ },
+ "fiscalidad-internacional": {
+  "nombre": "Fiscalidad internacional",
+  "resumen": "Normas fiscales internacionales contra la evasión."
+ },
+ "fiscalidad-de-datos": {
+  "nombre": "Fiscalidad de datos",
+  "resumen": "Fiscalidad de la economía digital y de los datos."
+ },
+ "plan-quinquenal": {
+  "nombre": "Plan quinquenal",
+  "resumen": "Primer plan quinquenal soviético: industrialización dirigida."
+ },
+ "asignacion-centralizada": {
+  "nombre": "Asignación centralizada",
+  "resumen": "Asignación centralizada de recursos y precios fijados por el Estado."
+ },
+ "planificacion-sectorial": {
+  "nombre": "Planificación sectorial",
+  "resumen": "Planificación por sectores industriales."
+ },
+ "planificacion-asistida-por-calculo": {
+  "nombre": "Planificación asistida por cálculo",
+  "resumen": "Planificación asistida por modelos matemáticos y ordenadores."
+ },
+ "planificacion-indicativa": {
+  "nombre": "Planificación indicativa",
+  "resumen": "Planificación indicativa sin órdenes obligatorias."
+ },
+ "reserva-estrategica": {
+  "nombre": "Reserva estratégica",
+  "resumen": "Reservas estratégicas de petróleo y materias primas."
+ },
+ "racionamiento": {
+  "nombre": "Racionamiento",
+  "resumen": "Racionamiento de alimentos y combustible."
+ },
+ "acuerdos-de-suministro": {
+  "nombre": "Acuerdos de suministro",
+  "resumen": "Acuerdos de suministro a largo plazo."
+ },
+ "diversificacion-de-proveedores": {
+  "nombre": "Diversificación de proveedores",
+  "resumen": "Diversificación de proveedores de materias primas."
+ },
+ "reservas-criticas": {
+  "nombre": "Reservas críticas",
+  "resumen": "Reservas de minerales críticos."
+ },
+ "cadena-de-suministro-segura": {
+  "nombre": "Cadena de suministro segura",
+  "resumen": "Cadenas de suministro protegidas frente a crisis."
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "cohete-de-sondeo": {
+  "nombre": "Cohete de sondeo",
+  "resumen": "Cohetes de sondeo para medir la alta atmósfera."
+ },
+ "cohete-tactico": {
+  "nombre": "Cohete táctico",
+  "resumen": "Cohetes tácticos de combustible sólido listos para el disparo inmediato."
+ },
+ "misil-balistico-tactico": {
+  "nombre": "Misil balístico táctico",
+  "resumen": "Misiles balísticos de corto alcance para el frente: Honest John, Scud."
+ },
+ "motor-de-etapas-segmentadas": {
+  "nombre": "Motor de etapas segmentadas",
+  "resumen": "Motores de segmentos para grandes lanzadores y misiles."
+ },
+ "propulsante-de-alta-energia": {
+  "nombre": "Propulsante de alta energía",
+  "resumen": "Propulsantes compuestos de perclorato amónico, aluminio y polibutadieno de alto impulso."
+ },
+ "cohete-de-almacenamiento-prolongado": {
+  "nombre": "Cohete de almacenamiento prolongado",
+  "resumen": "Motores que se almacenan años listos para el disparo."
+ },
+ "propulsante-insensible": {
+  "nombre": "Propulsante insensible",
+  "resumen": "Propulsantes que no estallan por impactos o fuego."
+ },
+ "motor-de-gran-empuje": {
+  "nombre": "Motor de gran empuje",
+  "resumen": "Motores de gran empuje para misiles intercontinentales."
+ },
+ "motor-reencendible": {
+  "nombre": "Motor reencendible",
+  "resumen": "Motores que pueden apagarse y volver a encenderse."
+ },
+ "motor-de-combustion-escalonada": {
+  "nombre": "Motor de combustión escalonada",
+  "resumen": "Combustión escalonada de alto rendimiento: RD-170."
+ },
+ "motor-de-flujo-completo": {
+  "nombre": "Motor de flujo completo",
+  "resumen": "Motores de combustión escalonada de flujo completo: Raptor."
+ },
+ "escudo-ablativo": {
+  "nombre": "Escudo ablativo",
+  "resumen": "Escudos que se consumen protegiendo la cápsula del calor."
+ },
+ "misil-balistico-de-alcance-medio": {
+  "nombre": "Misil balístico de alcance medio",
+  "resumen": "Misiles balísticos de 1000 a 3000 km de alcance: Júpiter, SS-4."
+ },
+ "vehiculo-de-reentrada": {
+  "nombre": "Vehículo de reentrada",
+  "resumen": "Vehículos diseñados para reentrar en la atmósfera."
+ },
+ "reentrada-de-precision": {
+  "nombre": "Reentrada de precisión",
+  "resumen": "Vehículos de reentrada que caen sobre el blanco con un error de cientos de metros."
+ },
+ "vehiculo-maniobrable": {
+  "nombre": "Vehículo maniobrable",
+  "resumen": "Vehículos de reentrada que maniobran en la atmósfera para esquivar defensas."
+ },
+ "reentrada-hipersonica-planeadora": {
+  "nombre": "Reentrada hipersónica planeadora",
+  "resumen": "Planeadores que tras la reentrada vuelan a velocidad hipersónica y cambian de rumbo."
+ },
+ "satelite-fotografico": {
+  "nombre": "Satélite fotográfico",
+  "resumen": "Primeros satélites que fotografían la superficie terrestre desde órbita."
+ },
+ "satelite-de-observacion-militar": {
+  "nombre": "Satélite de observación militar",
+  "resumen": "Satélites militares de observación de la superficie."
+ },
+ "transmision-digital-de-imagen": {
+  "nombre": "Transmisión digital de imagen",
+  "resumen": "Imágenes transmitidas digitalmente desde órbita: KH-11."
+ },
+ "resolucion-submetrica": {
+  "nombre": "Resolución submétrica",
+  "resumen": "Satélites que distinguen objetos de menos de un metro desde órbita."
+ },
+ "radar-de-apertura-sintetica-orbital": {
+  "nombre": "Radar de apertura sintética orbital",
+  "resumen": "Radar de apertura sintética en órbita que obtiene imágenes de noche y a través de las nubes: Lacrosse, TerraSAR-X."
+ },
+ "constelacion-de-revisita-rapida": {
+  "nombre": "Constelación de revisita rápida",
+  "resumen": "Constelaciones que revisitan el mismo punto varias veces al día."
+ },
+ "satelite-pasivo": {
+  "nombre": "Satélite pasivo",
+  "resumen": "Globos metalizados en órbita que reflejan señales de radio: Echo 1."
+ },
+ "comunicacion-militar-protegida": {
+  "nombre": "Comunicación militar protegida",
+  "resumen": "Comunicaciones militares por satélite protegidas."
+ },
+ "constelacion-de-orbita-baja": {
+  "nombre": "Constelación de órbita baja",
+  "resumen": "Constelaciones de órbita baja que dan cobertura telefónica global: Iridium."
+ },
+ "enlace-optico-entre-satelites": {
+  "nombre": "Enlace óptico entre satélites",
+  "resumen": "Enlaces láser entre satélites que forman una red sin estaciones terrestres."
+ },
+ "navegacion-doppler-orbital": {
+  "nombre": "Navegación Doppler orbital",
+  "resumen": "Navegación por efecto Doppler de una señal de satélite, para submarinos lanzamisiles: Transit."
+ },
+ "constelacion-de-navegacion": {
+  "nombre": "Constelación de navegación",
+  "resumen": "Constelaciones de satélites de navegación: GPS, GLONASS."
+ },
+ "senal-militar-cifrada": {
+  "nombre": "Señal militar cifrada",
+  "resumen": "Señal de navegación cifrada y más precisa reservada a las fuerzas armadas."
+ },
+ "precision-centimetrica": {
+  "nombre": "Precisión centimétrica",
+  "resumen": "Precisión centimétrica con correcciones diferenciales y señales de varias frecuencias."
+ },
+ "navegacion-resistente-a-interferencia": {
+  "nombre": "Navegación resistente a interferencia",
+  "resumen": "Navegación por satélite resistente a interferencias e imitaciones de señal."
+ },
+ "inspeccion-orbital": {
+  "nombre": "Inspección orbital",
+  "resumen": "Satélites que se acercan a otros para inspeccionarlos desde órbita."
+ },
+ "interceptacion-cinetica-orbital": {
+  "nombre": "Interceptación cinética orbital",
+  "resumen": "Interceptación cinética de satélites por impacto directo."
+ },
+ "perturbacion-de-satelites": {
+  "nombre": "Perturbación de satélites",
+  "resumen": "Perturbación electrónica o láser de satélites sin destruirlos."
+ },
+ "negacion-orbital-sostenida": {
+  "nombre": "Negación orbital sostenida",
+  "resumen": "Capacidad sostenida de negar el uso del espacio al adversario."
+ },
+ "deteccion-de-fogonazo": {
+  "nombre": "Detección de fogonazo",
+  "resumen": "Satélites que detectan el lanzamiento de misiles por el calor del motor."
+ },
+ "constelacion-de-alerta": {
+  "nombre": "Constelación de alerta",
+  "resumen": "Constelaciones de satélites infrarrojos de alerta temprana: DSP."
+ },
+ "seguimiento-en-fase-de-ascenso": {
+  "nombre": "Seguimiento en fase de ascenso",
+  "resumen": "Seguimiento del misil durante el ascenso para predecir su trayectoria."
+ },
+ "seguimiento-de-trayectoria-completa": {
+  "nombre": "Seguimiento de trayectoria completa",
+  "resumen": "Seguimiento de toda la trayectoria del misil desde órbita."
+ },
+ "transferencia-de-carga": {
+  "nombre": "Transferencia de carga",
+  "resumen": "Naves de carga automáticas que abastecen estaciones orbitales: Progress (1978)."
+ },
+ "servicio-en-orbita": {
+  "nombre": "Servicio en órbita",
+  "resumen": "Servicio y reparación de satélites en órbita: misiones de reparación del Hubble."
+ },
+ "repostaje-orbital": {
+  "nombre": "Repostaje orbital",
+  "resumen": "Repostaje de satélites en órbita para prolongar su vida."
+ },
+ "laser-de-alta-energia": {
+  "nombre": "Láser de alta energía",
+  "resumen": "Láseres químicos de alta energía para defensa antimisil: MIRACL, Airborne Laser."
+ },
+ "arma-de-energia-dirigida-de-teatro": {
+  "nombre": "Arma de energía dirigida de teatro",
+  "resumen": "Armas de energía dirigida para defensa de teatro."
+ },
+ "energia-dirigida-embarcada": {
+  "nombre": "Energía dirigida embarcada",
+  "resumen": "Láseres embarcados en buques contra drones y embarcaciones: LaWS."
+ },
+ "lanzador-de-bajo-coste": {
+  "nombre": "Lanzador de bajo coste",
+  "resumen": "Lanzadores de bajo coste con primeras etapas recuperables: Falcon 9."
+ },
+ "lanzador-totalmente-reutilizable": {
+  "nombre": "Lanzador totalmente reutilizable",
+  "resumen": "Lanzador cuyas dos etapas se recuperan y reutilizan: Starship."
+ }
+}

@@ -1,0 +1,100 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ electronica | (existente) | #888888
+@@ inf-simulacion | Simulación
+juego-de-mesa-de-estado-mayor | ~1824 | I | Juego de mesa de estado mayor | curvas-nivel | Kriegsspiel: juego de guerra prusiano para formar oficiales. |
+simulacion-analogica | ~1950 | I | Simulación analógica | juego-de-mesa-de-estado-mayor, calculadora-mecanica | Simuladores analógicos de vuelo y tiro, como el Link Trainer. |
+simulacion-por-computador | ~1968 | I | Simulación por computador | simulacion-analogica, computador-transistores, sketchpad | Simulación de operaciones y armas por ordenador. |
+adiestramiento-sintetico | ~1988 | I | Adiestramiento sintético | simulacion-por-computador, microprocesador | Adiestramiento de tripulaciones en simuladores realistas. |
+simulacion-distribuida | ~2004 | I | Simulación distribuida | adiestramiento-sintetico, computacion-paralela | Simuladores conectados en red para ejercicios conjuntos: SIMNET. |
+gemelo-digital | ~2020 | I | Gemelo digital | simulacion-distribuida, computacion-distribuida | Gemelos digitales de sistemas reales para predecir su comportamiento. |
+@@ ele-optica | Óptica y puntería
+telemetro-optico | ~1905 | I | Telémetro óptico | prismaticos | Telémetros de coincidencia que miden la distancia al blanco. |
+visor-de-punteria | ~1930 | I | Visor de puntería | telemetro-optico, optica-de-precision | Visores ópticos para cañones, ametralladoras y bombarderos. |
+estabilizacion-de-linea-de-mira | ~1955 | I | Estabilización de línea de mira | visor-de-punteria, vision-nocturna-pasiva | Estabilización de la línea de mira para disparar en movimiento. |
+designacion-laser | ~1968 | I | Designación láser | estabilizacion-de-linea-de-mira, infrarrojo-de-barrido, laser | Designadores láser que marcan el blanco a las armas guiadas. |
+punteria-asistida | ~1985 | I | Puntería asistida | designacion-laser, imagen-termica, ccd | Calculadores balísticos que corrigen la puntería. |
+punteria-automatica | ~2005 | I | Puntería automática | punteria-asistida, matriz-de-plano-focal | Sistemas de tiro que siguen y disparan automáticamente al blanco detectado. |
+@@ ele-inteligencia | Inteligencia de señales
+interceptacion-de-radio | ~1914 | I | Interceptación de radio | radiotelegrafia | Escucha sistemática de radio enemiga desde 1914. |
+radiogoniometria | ~1935 | I | Radiogoniometría | interceptacion-de-radio, radio-de-valvulas | Localización de emisoras enemigas por radiogoniometría. |
+interceptacion-a-gran-escala | ~1950 | I | Interceptación a gran escala | radiogoniometria, radioenlace-microondas | Estaciones de interceptación de señales a gran escala. |
+analisis-automatizado-de-trafico | ~1975 | I | Análisis automatizado de tráfico | interceptacion-a-gran-escala, enlace-de-datos-tactico, computador-transistores | Análisis automático del tráfico: quién habla con quién, cuándo y cuánto. |
+interceptacion-de-banda-ancha | ~1995 | I | Interceptación de banda ancha | analisis-automatizado-de-trafico, salto-de-frecuencia | Interceptación simultánea de bandas anchas del espectro. |
+analisis-masivo | ~2012 | I | Análisis masivo | interceptacion-de-banda-ancha, malla-resistente | Análisis masivo de comunicaciones interceptadas. |
+@@ ele-sensores | Sensores ópticos e infrarrojos
+optica-de-precision | ~1915 | I | Óptica de precisión | radiotelegrafia, efecto-fotoelectrico | Prismáticos, periscopios y telémetros de óptica de calidad. |
+vision-nocturna-pasiva | ~1944 | I | Visión nocturna pasiva | optica-de-precision, radio-de-campana, iconoscopio | Intensificadores de imagen que amplifican la luz de las estrellas. |
+infrarrojo-de-barrido | ~1958 | I | Infrarrojo de barrido | vision-nocturna-pasiva, radioenlace-microondas | Detectores infrarrojos con espejos de barrido que forman una imagen térmica línea a línea. |
+imagen-termica | ~1972 | I | Imagen térmica | infrarrojo-de-barrido, enlace-de-datos-tactico, ccd | Cámaras térmicas (FLIR) que ven el calor de vehículos y personas de noche y a través del humo. |
+matriz-de-plano-focal | ~1986 | I | Matriz de plano focal | imagen-termica, salto-de-frecuencia | Matrices de detectores infrarrojos sin barrido mecánico: imagen térmica nítida y compacta. |
+imagen-multiespectral | ~2000 | I | Imagen multiespectral | matriz-de-plano-focal, enlace-de-banda-ancha, sensor-cmos | Imagen en varias bandas del espectro que distingue materiales y camuflajes. |
+imagen-hiperespectral | ~2016 | I | Imagen hiperespectral | imagen-multiespectral, malla-resistente | Cientos de bandas espectrales por píxel: identifica materiales concretos. |
+@@ ele-computacion | Computación
+calculadora-mecanica | ~1928 | I | Calculadora mecánica | radio-de-valvulas, tabuladora | Máquinas de cálculo electromecánicas para tablas de tiro y contabilidad, como el analizador diferencial de Bush (1931). |
+radar-de-contrabateria | ~1978 | S | Radar de contrabatería | radar-transhorizonte, microprocesador | Radares que siguen los proyectiles enemigos y calculan la posición de sus baterías. |
+computacion-paralela | ~1996 | I | Computación paralela | ordenador-personal, enlace-de-banda-ancha | Superordenadores con miles de procesadores trabajando en paralelo. |
+computacion-distribuida | ~2008 | I | Computación distribuida | computacion-paralela, enlace-de-banda-ancha, computacion-nube | Cálculo repartido entre muchos ordenadores conectados por red: clústeres y centros de datos. |
+computacion-de-alto-rendimiento | ~2018 | I | Computación de alto rendimiento | computacion-distribuida, malla-resistente | Superordenadores con aceleradores gráficos que alcanzan la exaescala. |
+@@ ele-guiado | Guiado y navegación
+giroscopo-de-precision | ~1930 | I | Giróscopo de precisión | calculadora-mecanica, girocompas | Giróscopos mecánicos de precisión para pilotos automáticos y dirección de tiro. |
+plataforma-estabilizada | ~1960 | I | Plataforma estabilizada | navegacion-inercial, computador-transistores, laser | Plataformas giroestabilizadas que mantienen una referencia fija para el guiado de misiles. |
+inercial-de-anillo-laser | ~1974 | I | Inercial de anillo láser | plataforma-estabilizada, miniordenador | Giróscopos de anillo láser sin piezas móviles, más precisos y fiables. |
+guiado-por-contorno-del-terreno | ~1984 | I | Guiado por contorno del terreno | inercial-de-anillo-laser, microprocesador | El misil compara el relieve que sobrevuela con un mapa almacenado (TERCOM). |
+guiado-por-satelite | ~1994 | I | Guiado por satélite | guiado-por-contorno-del-terreno, ordenador-personal, giroscopo-mems | Corrección continua de la trayectoria con receptores GPS. |
+interceptor-de-fase-media | ~1995 | S | Interceptor de fase media | propulsante-de-alta-energia, constelacion-de-alerta, guiado-por-satelite | Misiles que interceptan cabezas nucleares fuera de la atmósfera. |
+guiado-hibrido | ~2008 | I | Guiado híbrido | guiado-por-satelite, computacion-paralela, gps | Combinación de inercial, satélite e imagen del terreno para no depender de una sola fuente. |
+navegacion-sin-satelite | ~2024 | I | Navegación sin satélite | guiado-hibrido, computacion-de-alto-rendimiento | Navegación por gravedad, magnetismo o visión cuando el GPS está perturbado. |
+@@ inf-redes | Redes
+conmutacion-de-circuitos | ~1940 | I | Conmutación de circuitos | calculadora-mecanica, conmutador-strowger | Redes telefónicas y de télex que reservan un circuito por comunicación. |
+red-de-area-extensa | ~1980 | I | Red de área extensa | arpanet, microprocesador, internet | Redes de datos que unen ordenadores entre ciudades y países. |
+interconexion-abierta | ~1990 | I | Interconexión abierta | red-de-area-extensa, ordenador-personal, web | Normas abiertas (TCP/IP, modelo OSI) que hacen interoperables las redes de distintos fabricantes. |
+red-de-banda-ancha | ~2000 | I | Red de banda ancha | interconexion-abierta, computacion-paralela, adsl | Fibra y ADSL llevan conexiones de alta velocidad a hogares y empresas. |
+red-definida-por-software | ~2014 | I | Red definida por software | red-de-banda-ancha, computacion-distribuida | La red se configura por programa en lugar de equipo a equipo. |
+@@ ele-radar | Radar
+radar-de-vigilancia | ~1941 | I | Radar de vigilancia | radar, radio-de-campana, magnetron | Radares de alerta de largo alcance como la cadena Chain Home británica. |
+radar-tactico-desplegable | ~1941 | S | Radar táctico desplegable | radar-de-vigilancia | Radares transportables que se despliegan en campaña para vigilancia y dirección de tiro. |
+radar-de-direccion-de-tiro | ~1948 | I | Radar de dirección de tiro | radar-de-vigilancia, radio-de-campana, tubo-ondas-progresivas | Radares centimétricos que guían cañones y misiles hacia su blanco. |
+radar-doppler | ~1958 | I | Radar Doppler | radar-de-direccion-de-tiro, radioenlace-microondas, transistor-silicio | El efecto Doppler separa los blancos en movimiento del eco del suelo. |
+radar-transhorizonte | ~1968 | I | Radar transhorizonte | radar-doppler, enlace-de-datos-tactico | Ondas reflejadas en la ionosfera que detectan blancos a miles de kilómetros. |
+alerta-aerea-temprana-aerotransportada | ~1977 | S | Alerta aérea temprana aerotransportada | radar-transhorizonte, transporte-estrategico, mando-automatizado | Aviones con gran radar giratorio que vigilan y dirigen la batalla aérea: E-3 Sentry. |
+barrido-electronico-pasivo | ~1980 | I | Barrido electrónico pasivo | radar-transhorizonte, enlace-de-datos-tactico | Antena fija que orienta el haz electrónicamente con desfasadores. |
+barrido-electronico-activo | ~1994 | I | Barrido electrónico activo | barrido-electronico-pasivo, salto-de-frecuencia | Cada elemento de la antena tiene su propio módulo emisor-receptor: varios haces a la vez. |
+radar-multifuncion | ~2010 | I | Radar multifunción | barrido-electronico-activo, enlace-de-banda-ancha, nitruro-galio-potencia | Un solo radar vigila, sigue, guía misiles y hace guerra electrónica a la vez. |
+radar-fotonico | ~2026 | I | Radar fotónico | radar-multifuncion, malla-resistente | Radares que generan y procesan la señal con láseres y fibra óptica; en investigación. |
+@@ ele-guerra-electronica | Guerra electrónica
+interferencia-de-barrido | ~1942 | I | Interferencia de barrido | radar-de-vigilancia, calculadora-mecanica, magnetron | Emisores que barren las frecuencias del radar enemigo; también tiras de aluminio (Window). |
+contramedidas-de-ruido | ~1955 | I | Contramedidas de ruido | interferencia-de-barrido, radar-de-direccion-de-tiro, eniac, transistor-silicio | Perturbadores de ruido embarcados en aviones para cegar radares. |
+engano-electronico | ~1968 | I | Engaño electrónico | contramedidas-de-ruido, radar-transhorizonte, miniordenador | Señales falsas que hacen ver al radar blancos inexistentes o mal situados. |
+supresion-electronica-de-defensas | ~1980 | I | Supresión electrónica de defensas | engano-electronico, barrido-electronico-pasivo, microprocesador | Misiles antirradar y perturbadores que neutralizan la defensa antiaérea enemiga. |
+contramedidas-adaptativas | ~1994 | I | Contramedidas adaptativas | supresion-electronica-de-defensas, barrido-electronico-activo, ordenador-personal, radio-definida-software | Contramedidas que analizan la amenaza y eligen la respuesta en tiempo real. |
+ataque-electronico-dirigido | ~2010 | I | Ataque electrónico dirigido | contramedidas-adaptativas, radar-multifuncion, computacion-distribuida | Ataque electrónico concentrado sobre un emisor concreto con antenas de barrido electrónico. |
+dominio-del-espectro | ~2026 | I | Dominio del espectro | ataque-electronico-dirigido, radar-fotonico, computacion-de-alto-rendimiento | Control integral del espectro electromagnético como dominio de combate. |
+@@ inf-mando | Mando y control digital
+centro-de-operaciones | ~1944 | I | Centro de operaciones | calculadora-mecanica, radio-de-campana, radar | Salas de operaciones con mapas y comunicaciones centralizadas, como los centros de información de combate. |
+mando-automatizado | ~1962 | I | Mando automatizado | centro-de-operaciones, computador-transistores, radioenlace-microondas | Sistemas informáticos de mando como el SAGE de defensa aérea estadounidense. |
+imagen-unica-de-situacion | ~1980 | I | Imagen única de situación | mando-automatizado, microprocesador, salto-de-frecuencia, internet | Todos los mandos ven el mismo cuadro de situación actualizado. |
+mando-en-red | ~1996 | I | Mando en red | imagen-unica-de-situacion, computacion-paralela, enlace-de-banda-ancha, gps | Sensores, mandos y armas conectados en red: guerra centrada en red. |
+fusion-multidominio | ~2012 | I | Fusión multidominio | mando-en-red, computacion-distribuida, malla-resistente | Fusión de datos de tierra, mar, aire, espacio y ciberespacio en un solo cuadro. |
+mando-asistido | ~2026 | I | Mando asistido | fusion-multidominio, computacion-de-alto-rendimiento, malla-resistente | Inteligencia artificial que propone opciones al mando. |
+@@ inf-datos | Tratamiento de datos
+proceso-por-lotes | ~1955 | I | Proceso por lotes | tabuladora, eniac | Procesamiento por lotes de nóminas, censos y logística en grandes ordenadores. |
+almacen-de-datos | ~1992 | I | Almacén de datos | base-relacional, ordenador-personal | Almacenes de datos que reúnen información de toda una organización para su análisis. |
+datos-masivos | ~2008 | I | Datos masivos | almacen-de-datos, computacion-paralela, mapreduce | Tratamiento de volúmenes masivos de datos repartidos entre muchas máquinas. |
+tratamiento-en-tiempo-real | ~2020 | I | Tratamiento en tiempo real | datos-masivos, computacion-distribuida | Tratamiento de flujos de datos en tiempo real. |
+@@ inf-ciberdefensa | Ciberdefensa
+control-de-acceso | ~1975 | I | Control de acceso | arpanet, tiempo-compartido | Contraseñas, permisos y registros de acceso en los sistemas compartidos. |
+deteccion-de-intrusiones | ~1999 | I | Detección de intrusiones | cortafuegos, interconexion-abierta, criptografia-eliptica, ssl | Sistemas que vigilan el tráfico y avisan de patrones de ataque. |
+respuesta-automatizada | ~2010 | I | Respuesta automatizada | deteccion-de-intrusiones, red-de-banda-ancha, criptografia-eliptica | Detección y contención automáticas de incidentes en segundos. |
+proteccion-de-infraestructura-critica | ~2012 | S | Protección de infraestructura crítica | respuesta-automatizada, renovable-a-escala | Protección de redes eléctricas, agua y comunicaciones contra ataques físicos y digitales. |
+arquitectura-de-confianza-cero | ~2020 | I | Arquitectura de confianza cero | respuesta-automatizada, red-definida-por-software, cifrado-homomorfico, https-generalizado | Nunca se confía en nada por estar dentro de la red: cada acceso se verifica. |
+@@ inf-ciberataque | Operaciones digitales ofensivas
+intrusion-oportunista | ~1985 | I | Intrusión oportunista | red-de-area-extensa, clave-publica, internet | Intrusiones aprovechando contraseñas débiles y fallos conocidos. |
+explotacion-dirigida | ~1998 | I | Explotación dirigida | intrusion-oportunista, interconexion-abierta, criptografia-eliptica, gusano-morris | Ataques preparados contra un objetivo concreto con vulnerabilidades específicas. |
+persistencia-en-red-ajena | ~2008 | I | Persistencia en red ajena | explotacion-dirigida, red-de-banda-ancha, criptografia-eliptica | Programas que permanecen ocultos durante años dentro de redes ajenas. |
+negacion-de-la-red-electrica | ~2016 | S | Negación de la red eléctrica | ciberarma, renovable-a-escala | Ataques digitales que dejan sin electricidad regiones enteras: Ucrania (2015). |
+interrupcion-de-servicios-esenciales | ~2018 | S | Interrupción de servicios esenciales | ciberarma, medicina-de-precision | Ataques que interrumpen hospitales y servicios esenciales: WannaCry (2017). |
+campana-sostenida | ~2024 | I | Campaña sostenida | ciberarma, red-definida-por-software, cifrado-homomorfico | Campañas prolongadas que combinan intrusión, sabotaje y desinformación. |
+@@ inf-ia | Inteligencia artificial
+vehiculo-submarino-no-tripulado | ~2010 | S | Vehículo submarino no tripulado | red-de-vigilancia-submarina, maquinas-vectores-soporte | Vehículos submarinos autónomos para reconocimiento y minas. |
+@@ inf-criptografia | Criptografía
+cifrado-homomorfico | ~2014 | I | Cifrado homomórfico | criptografia-eliptica, computacion-distribuida, red-de-banda-ancha, aes | Permite operar con datos cifrados sin descifrarlos; esquema de Gentry (2009). |

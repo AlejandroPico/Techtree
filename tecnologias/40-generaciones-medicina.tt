@@ -1,0 +1,60 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ medicina | (existente) | #888888
+@@ soc-sanidad | Sanidad
+higiene-publica | ~1900 | I | Higiene pública | teoria-germinal | Agua potable, alcantarillado e inspección sanitaria. |
+medicina-de-precision | ~2005 | I | Medicina de precisión | tomografia, formacion-continua, secuenciacion | Tratamientos adaptados al perfil genético de cada paciente. |
+sanidad-preventiva-de-datos | ~2022 | I | Sanidad preventiva de datos | medicina-de-precision, educacion-digital | Prevención sanitaria basada en el análisis de datos de salud. |
+@@ med-cirugia | Cirugía de guerra
+cirugia-de-campana | ~1900 | I | Cirugía de campaña | radiografia | Amputaciones y curas en hospitales de campaña al comenzar el siglo XX. |
+cirugia-de-urgencia | ~1916 | I | Cirugía de urgencia | cirugia-de-campana | Desbridamiento precoz de heridas e irrigación antiséptica: método Carrel-Dakin. |
+cirugia-reglada-de-retaguardia | ~1938 | I | Cirugía reglada de retaguardia | cirugia-de-urgencia | Hospitales quirúrgicos de retaguardia organizados. |
+cirugia-especializada | ~1955 | I | Cirugía especializada | cirugia-reglada-de-retaguardia | Especialidades quirúrgicas: neurocirugía, cirugía torácica y vascular. |
+cirugia-asistida-por-imagen | ~1974 | I | Cirugía asistida por imagen | cirugia-especializada | Cirugía guiada por imagen en tiempo real. |
+@@ med-epidemias | Salud pública
+higiene-de-campana | ~1900 | I | Higiene de campaña | teoria-germinal | Higiene de campamentos y control del agua contra el tifus y la disentería. |
+vacunacion-sistematica | ~1922 | I | Vacunación sistemática | higiene-de-campana, higiene-publica, vacuna-bcg | Vacunación sistemática de tropas y población. |
+control-epidemiologico | ~1946 | I | Control epidemiológico | vacunacion-sistematica, penicilina-industrial | Control epidemiológico organizado: DDT contra el tifus y la malaria. |
+erradicacion-de-endemias | ~1965 | I | Erradicación de endemias | control-epidemiologico, sistema-nacional-salud, oms | Campañas internacionales de erradicación de enfermedades endémicas. |
+vigilancia-epidemiologica | ~1985 | I | Vigilancia epidemiológica | erradicacion-de-endemias, tomografia, erradicacion-viruela | Vigilancia epidemiológica permanente. |
+respuesta-rapida-a-brotes | ~2005 | I | Respuesta rápida a brotes | vigilancia-epidemiologica, tomografia, secuenciacion-masiva | Equipos internacionales de respuesta rápida a brotes. |
+vigilancia-genomica-de-patogenos | ~2024 | I | Vigilancia genómica de patógenos | respuesta-rapida-a-brotes, sanidad-preventiva-de-datos | Secuenciación genómica de patógenos en vigilancia. |
+@@ med-trauma | Atención al herido
+primeros-auxilios-2 | ~1900 | I | Primeros auxilios | cirugia-de-campana, primeros-auxilios | Primeros auxilios: vendajes de urgencia y torniquete. |
+clasificacion-de-heridos | ~1915 | I | Clasificación de heridos | primeros-auxilios-2, cirugia-de-campana, grupos-sanguineos | Clasificación de heridos por gravedad: triaje. |
+control-de-hemorragias-en-el-punto | ~1985 | I | Control de hemorragias en el punto | rcp, cirugia-asistida-por-imagen | Torniquetes y hemostáticos en el punto de la herida. |
+soporte-vital-de-combate | ~2004 | I | Soporte vital de combate | control-de-hemorragias-en-el-punto, laparoscopia | Protocolos de soporte vital de combate: TCCC. |
+soporte-vital-prolongado | ~2026 | I | Soporte vital prolongado | soporte-vital-de-combate, cirugia-robotica | Soporte vital prolongado cuando la evacuación se retrasa. |
+@@ med-evacuacion | Evacuación sanitaria
+camillero-y-tren-sanitario | ~1901 | I | Camillero y tren sanitario | ferrocarril-militar, automovil | Camilleros y trenes hospital para evacuar heridos. |
+ambulancia-motorizada | ~1917 | I | Ambulancia motorizada | camillero-y-tren-sanitario, ferrocarril-militar, avion-metalico | Ambulancias motorizadas en la Primera Guerra Mundial. |
+evacuacion-por-carretera-organizada | ~1940 | I | Evacuación por carretera organizada | ambulancia-motorizada, transporte-motorizado, helicoptero | Evacuación por carretera organizada por escalones. |
+evacuacion-por-helicoptero | ~1953 | I | Evacuación por helicóptero | evacuacion-por-carretera-organizada, cadena-de-suministro | Evacuación de heridos en helicóptero desde la guerra de Corea. |
+cadena-de-evacuacion-escalonada | ~1970 | I | Cadena de evacuación escalonada | evacuacion-por-helicoptero, contenedor | Cadena escalonada de evacuación del frente a la retaguardia. |
+evacuacion-aerea-estrategica | ~1990 | I | Evacuación aérea estratégica | cadena-de-evacuacion-escalonada, logistica-informatizada | Evacuación aérea estratégica a hospitales nacionales. |
+evacuacion-con-soporte-en-ruta | ~2012 | I | Evacuación con soporte en ruta | evacuacion-aerea-estrategica, logistica-predictiva | Cuidados intensivos durante el traslado. |
+@@ med-farmacos | Farmacología
+farmacopea-basica | ~1902 | I | Farmacopea básica | aspirina | Farmacopea básica de comienzos de siglo: opiáceos, quinina y aspirina. |
+antisepticos-de-guerra | ~1918 | I | Antisépticos de guerra | farmacopea-basica, quimica-de-sintesis, salvarsan | Antisépticos usados en heridas de guerra. |
+antibioticos-de-amplio-espectro | ~1958 | I | Antibióticos de amplio espectro | penicilina-industrial, petroquimica-integrada | Antibióticos de amplio espectro: tetraciclinas y cloranfenicol. |
+farmacologia-dirigida | ~1976 | I | Farmacología dirigida | antibioticos-de-amplio-espectro, catalisis-avanzada, anticuerpos-monoclonales | Fármacos diseñados contra una diana molecular concreta. |
+farmacos-de-sintesis-dirigida | ~1994 | I | Fármacos de síntesis dirigida | farmacologia-dirigida, quimica-fina | Diseño racional de fármacos por ordenador. |
+terapias-biologicas | ~2012 | I | Terapias biológicas | farmacos-de-sintesis-dirigida, quimica-verde | Anticuerpos monoclonales y otras terapias biológicas. |
+@@ med-rehabilitacion | Rehabilitación
+convalecencia-organizada | ~1904 | I | Convalecencia organizada | primeros-auxilios-2, invalidos | Convalecencia organizada en hospitales de retaguardia. |
+rehabilitacion-funcional | ~1920 | I | Rehabilitación funcional | convalecencia-organizada, clasificacion-de-heridos | Rehabilitación funcional y fisioterapia. |
+protesis-y-readaptacion | ~1946 | I | Prótesis y readaptación | rehabilitacion-funcional, banco-sangre | Prótesis y readaptación de mutilados de guerra. |
+rehabilitacion-intensiva | ~1968 | I | Rehabilitación intensiva | protesis-y-readaptacion, rcp, protesis-cadera | Rehabilitación intensiva tras lesiones graves. |
+protesis-avanzadas | ~1992 | I | Prótesis avanzadas | rehabilitacion-intensiva, control-de-hemorragias-en-el-punto | Prótesis avanzadas con microprocesador. |
+rehabilitacion-asistida | ~2014 | I | Rehabilitación asistida | protesis-avanzadas, soporte-vital-de-combate | Rehabilitación asistida por robots y exoesqueletos. |
+@@ med-investigacion | Investigación biomédica
+laboratorio-clinico | ~1908 | I | Laboratorio clínico | academia-nacional, placa-petri | Laboratorios clínicos en hospitales. |
+investigacion-biomedica | ~1936 | I | Investigación biomédica | laboratorio-clinico, laboratorio-estatal | Institutos de investigación biomédica. |
+biologia-molecular-aplicada | ~1978 | I | Biología molecular aplicada | ensayo-aleatorizado, agencia-de-proyectos-avanzados, adn-recombinante | Biología molecular aplicada a la medicina. |
+genomica-aplicada | ~1998 | I | Genómica aplicada | biologia-molecular-aplicada, investigacion-publico-privada, secuenciacion | Genómica aplicada a la medicina. |
+biomedicina-computacional | ~2018 | I | Biomedicina computacional | genomica-aplicada, red-internacional-de-investigacion, crispr, genoma-humano | Biomedicina computacional. |
+@@ med-psiquiatria | Salud mental
+reconocimiento-del-agotamiento-de-combate | ~1917 | I | Reconocimiento del agotamiento de combate | higiene-publica, corazon-soldado | El «shell shock» se reconoce como trastorno en la Primera Guerra Mundial. |
+atencion-de-proximidad | ~1943 | I | Atención de proximidad | reconocimiento-del-agotamiento-de-combate, penicilina-industrial | Atención psiquiátrica cerca del frente con pronto regreso a la unidad. |
+atencion-estructurada | ~1965 | I | Atención estructurada | atencion-de-proximidad, sistema-nacional-salud, benzodiacepinas | Atención psiquiátrica estructurada para combatientes. |
+programas-de-apoyo-continuado | ~1988 | I | Programas de apoyo continuado | atencion-estructurada, tomografia, fluoxetina | Programas de apoyo continuado; el trastorno de estrés postraumático entra en los manuales (1980). |
+atencion-integrada | ~2010 | I | Atención integrada | programas-de-apoyo-continuado, medicina-de-precision | Atención integrada en salud mental. |

@@ -1,0 +1,126 @@
+{
+ "acero-al-carbono": {
+  "nombre": "Acero al carbono",
+  "resumen": "Acero corriente producido en masa en convertidores y hornos Siemens-Martin: la base material de ferrocarriles, buques y cañones."
+ },
+ "acero-aleado-2": {
+  "nombre": "Acero aleado",
+  "resumen": "Aceros al níquel, cromo y molibdeno para blindajes, cañones y motores; la Primera Guerra Mundial dispara su demanda."
+ },
+ "acero-de-alta-resistencia": {
+  "nombre": "Acero de alta resistencia",
+  "resumen": "Aceros templados y revenidos de alta resistencia que permiten estructuras más ligeras en carros, aviones y puentes."
+ },
+ "aleaciones-ligeras": {
+  "nombre": "Aleaciones ligeras",
+  "resumen": "Aleaciones de aluminio, magnesio y titanio producidas a escala industrial para la aviación de posguerra."
+ },
+ "compuestos-metalicos": {
+  "nombre": "Compuestos metálicos",
+  "resumen": "Aleaciones solidificadas direccionalmente y monocristalinas para turbinas que trabajan por encima de su punto de fusión con refrigeración interna."
+ },
+ "materiales-compuestos-avanzados": {
+  "nombre": "Materiales compuestos avanzados",
+  "resumen": "Fibra de carbono y resinas epoxi en estructuras primarias: alas, fuselajes y palas de rotor."
+ },
+ "compuestos-de-matriz-ceramica": {
+  "nombre": "Compuestos de matriz cerámica",
+  "resumen": "Fibras cerámicas en matriz cerámica que soportan 1300 °C; toberas, frenos y piezas calientes de turbina."
+ },
+ "metamateriales-estructurales": {
+  "nombre": "Metamateriales estructurales",
+  "resumen": "Estructuras con geometría interna diseñada que obtienen propiedades mecánicas que ningún material macizo tiene; aún experimentales."
+ },
+ "quimica-de-sintesis": {
+  "nombre": "Química de síntesis",
+  "resumen": "Industria química basada en la síntesis: colorantes, amoníaco Haber-Bosch, explosivos y fármacos producidos en grandes plantas."
+ },
+ "polimeros": {
+  "nombre": "Polímeros",
+  "resumen": "Plásticos y fibras sintéticas a escala industrial: nailon, PVC, polietileno y caucho sintético para la guerra."
+ },
+ "petroquimica-integrada": {
+  "nombre": "Petroquímica integrada",
+  "resumen": "Complejos que transforman el petróleo en cientos de productos intermedios: plásticos, disolventes, fertilizantes y fibras."
+ },
+ "catalisis-avanzada": {
+  "nombre": "Catálisis avanzada",
+  "resumen": "Catalizadores diseñados (zeolitas, metalocenos) que hacen reacciones más selectivas y baratas."
+ },
+ "quimica-fina": {
+  "nombre": "Química fina",
+  "resumen": "Producción de moléculas complejas de alto valor y bajo volumen: principios activos, pigmentos especiales, aditivos."
+ },
+ "quimica-verde": {
+  "nombre": "Química verde",
+  "resumen": "Procesos que reducen residuos, disolventes tóxicos y consumo energético desde el diseño de la reacción."
+ },
+ "sintesis-dirigida": {
+  "nombre": "Síntesis dirigida",
+  "resumen": "Síntesis planificada con ayuda de bases de datos, robots de laboratorio e inteligencia artificial."
+ },
+ "produccion-en-cadena": {
+  "nombre": "Producción en cadena",
+  "resumen": "Montaje en serie con piezas intercambiables y puestos especializados, antes de la cadena móvil."
+ },
+ "produccion-de-guerra": {
+  "nombre": "Producción de guerra",
+  "resumen": "Conversión de la industria civil a producción militar masiva: miles de aviones, carros y buques Liberty al año."
+ },
+ "control-de-calidad-estadistico": {
+  "nombre": "Control de calidad estadístico",
+  "resumen": "Muestreo estadístico y gráficos de control para mantener la calidad en series largas."
+ },
+ "produccion-ajustada": {
+  "nombre": "Producción ajustada",
+  "resumen": "Sistema Toyota: producción justo a tiempo, cero existencias y mejora continua."
+ },
+ "celula-flexible": {
+  "nombre": "Célula flexible",
+  "resumen": "Células de máquinas de control numérico y robots que cambian de producto sin parar la línea."
+ },
+ "fabricacion-integrada": {
+  "nombre": "Fabricación integrada",
+  "resumen": "Diseño, planificación y fabricación conectados por un mismo sistema informático (CIM)."
+ },
+ "fabricacion-aditiva": {
+  "nombre": "Fabricación aditiva",
+  "resumen": "Impresión 3D de piezas finales en metal y polímero para series cortas y repuestos."
+ },
+ "mineria-mecanizada": {
+  "nombre": "Minería mecanizada",
+  "resumen": "Perforadoras neumáticas, explosivos y transporte mecánico en la minería subterránea."
+ },
+ "recuperacion-asistida": {
+  "nombre": "Recuperación asistida",
+  "resumen": "Inyección de agua, gas o vapor para extraer el petróleo que queda en el yacimiento."
+ },
+ "extraccion-de-tierras-raras": {
+  "nombre": "Extracción de tierras raras",
+  "resumen": "Extracción y separación de tierras raras para imanes, láseres y electrónica."
+ },
+ "reciclado-estrategico": {
+  "nombre": "Reciclado estratégico",
+  "resumen": "Recuperación sistemática de metales críticos de residuos electrónicos y baterías."
+ },
+ "control-mecanico": {
+  "nombre": "Control mecánico",
+  "resumen": "Levas, reguladores y temporizadores mecánicos que encadenan operaciones sin intervención humana."
+ },
+ "control-por-reles": {
+  "nombre": "Control por relés",
+  "resumen": "Armarios de relés que gobiernan secuencias de máquinas y procesos."
+ },
+ "celula-robotizada": {
+  "nombre": "Célula robotizada",
+  "resumen": "Varios robots coordinados en una estación de trabajo cerrada: soldadura y pintura de carrocerías."
+ },
+ "planta-automatizada": {
+  "nombre": "Planta automatizada",
+  "resumen": "Plantas gobernadas por autómatas programables y sistemas de supervisión con pocos operarios."
+ },
+ "planta-autonoma": {
+  "nombre": "Planta autónoma",
+  "resumen": "Fábricas que ajustan su producción solas con sensores, visión artificial y aprendizaje automático."
+ }
+}

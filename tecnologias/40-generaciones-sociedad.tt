@@ -1,0 +1,67 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ sociedad | (existente) | #888888
+@@ soc-educacion | Educación
+alfabetizacion-general | ~1900 | I | Alfabetización general | ley-educacion | Escuela primaria para la mayoría de la población. |
+escolarizacion-obligatoria | ~1920 | I | Escolarización obligatoria | alfabetizacion-general, radiodifusion | Escuela obligatoria hasta los 12-14 años en casi toda Europa. |
+ensenanza-tecnica | ~1940 | I | Enseñanza técnica | escolarizacion-obligatoria | Formación profesional técnica a gran escala para la industria. |
+universidad-de-masas | ~1960 | I | Universidad de masas | ensenanza-tecnica | Acceso masivo a la universidad tras la Segunda Guerra Mundial. |
+formacion-continua | ~1985 | I | Formación continua | universidad-de-masas, internet | Formación a lo largo de toda la vida laboral. |
+educacion-digital | ~2010 | I | Educación digital | formacion-continua | Enseñanza apoyada en ordenadores, plataformas digitales y cursos en línea. |
+@@ eco-banca | Banca
+banca-comercial | ~1900 | I | Banca comercial | banco-central | Bancos comerciales que captan depósitos y conceden créditos a empresas. |
+banco-central-moderno | ~1920 | I | Banco central moderno | banca-comercial | Bancos centrales que fijan tipos de interés y regulan el crédito. |
+banca-de-inversion | ~1945 | I | Banca de inversión | banco-central-moderno | Banca de inversión que financia grandes empresas y emisiones. |
+banca-internacional | ~1970 | I | Banca internacional | banca-de-inversion, computador-transistores | Banca internacional y mercado de eurodólares. |
+banca-electronica | ~1995 | I | Banca electrónica | banca-internacional, internet | Banca electrónica por teléfono e internet. |
+pagos-instantaneos | ~2015 | I | Pagos instantáneos | banca-electronica | Pagos instantáneos entre cuentas en segundos. |
+@@ eco-comercio | Comercio exterior
+comercio-bilateral | ~1900 | I | Comercio bilateral | banca-comercial, cobden-chevalier | Comercio exterior regulado por tratados bilaterales. |
+acuerdos-arancelarios | ~1947 | I | Acuerdos arancelarios | comercio-bilateral, banca-de-inversion | Acuerdo General sobre Aranceles y Comercio (GATT). |
+zona-de-libre-comercio | ~1965 | I | Zona de libre comercio | acuerdos-arancelarios, banca-de-inversion, contenedor | Zonas de libre comercio y uniones aduaneras. |
+cadena-de-valor-global | ~1990 | I | Cadena de valor global | zona-de-libre-comercio, banca-internacional, internet | Producción repartida en cadenas de valor globales. |
+comercio-digital | ~2010 | I | Comercio digital | cadena-de-valor-global, banca-electronica | Comercio digital transfronterizo. |
+comercio-resiliente | ~2024 | I | Comercio resiliente | comercio-digital, pagos-instantaneos | Diversificación de proveedores para resistir crisis. |
+@@ eco-capital | Mercados de capital
+bolsa-de-valores | ~1900 | I | Bolsa de valores | banca-comercial, bolsa-londres | Bolsas de valores donde cotizan acciones y obligaciones. |
+mercado-de-deuda-publica | ~1930 | I | Mercado de deuda pública | bolsa-de-valores, banco-central-moderno | Mercados de deuda pública. |
+mercado-de-derivados | ~1975 | I | Mercado de derivados | mercado-de-deuda-publica, banca-internacional, internet | Mercados organizados de futuros y opciones. |
+mercado-electronico | ~1995 | I | Mercado electrónico | mercado-de-derivados, banca-electronica | Bolsas electrónicas sin parqué. |
+negociacion-algoritmica | ~2010 | I | Negociación algorítmica | mercado-electronico, banca-electronica | Negociación algorítmica de alta frecuencia. |
+@@ eco-industrial | Política industrial
+fomento-arancelario | ~1900 | I | Fomento arancelario | arancel-proteccionista | Aranceles que protegen la industria nacional naciente. |
+complejo-industrial-dirigido | ~1938 | I | Complejo industrial dirigido | fomento-arancelario, recaudacion-centralizada, cadena-montaje | Complejos industriales dirigidos por el Estado. |
+reconversion-de-posguerra | ~1950 | I | Reconversión de posguerra | complejo-industrial-dirigido, recaudacion-centralizada, produccion-de-guerra | Reconversión de la industria tras la guerra. |
+campeones-nacionales | ~1970 | I | Campeones nacionales | reconversion-de-posguerra, impuesto-sobre-el-valor-anadido, produccion-ajustada | Grandes empresas nacionales apoyadas por el Estado. |
+politica-de-innovacion | ~1995 | I | Política de innovación | campeones-nacionales, administracion-tributaria-informatizada, celula-flexible | Política de innovación y apoyo a la investigación empresarial. |
+autonomia-estrategica | ~2020 | I | Autonomía estratégica | politica-de-innovacion, fiscalidad-internacional, fabricacion-aditiva | Autonomía estratégica en sectores críticos. |
+@@ soc-investigacion | Instituciones de investigación
+academia-nacional | ~1900 | I | Academia nacional | alfabetizacion-general, laboratorio-industrial | Academias nacionales de ciencias que asesoran al Estado. |
+laboratorio-estatal | ~1930 | I | Laboratorio estatal | academia-nacional, escolarizacion-obligatoria, premios-nobel | Laboratorios estatales de investigación. |
+complejo-cientifico-militar | ~1945 | I | Complejo científico-militar | laboratorio-estatal, ensenanza-tecnica | Alianza de ciencia, industria y ejército nacida en la Segunda Guerra Mundial. |
+agencia-de-proyectos-avanzados | ~1958 | I | Agencia de proyectos avanzados | complejo-cientifico-militar, ensenanza-tecnica | Agencias que financian proyectos de alto riesgo: ARPA (1958). |
+investigacion-publico-privada | ~1985 | I | Investigación público-privada | agencia-de-proyectos-avanzados, formacion-continua | Investigación conjunta de universidades, Estado y empresas. |
+red-internacional-de-investigacion | ~2010 | I | Red internacional de investigación | investigacion-publico-privada, educacion-digital | Grandes redes internacionales de investigación. |
+@@ eco-infraestructura | Infraestructura de transporte
+red-ferroviaria | ~1900 | I | Red ferroviaria | acero-al-carbono, plan-freycinet | Red ferroviaria nacional como columna vertebral económica. |
+red-de-carreteras | ~1930 | I | Red de carreteras | red-ferroviaria, acero-aleado-2, autopista | Redes de carreteras para el transporte motorizado. |
+corredores-logisticos | ~2010 | I | Corredores logísticos | alta-velocidad, compuestos-de-matriz-ceramica | Corredores logísticos que combinan puertos, ferrocarril y carretera. |
+@@ eco-fiscalidad | Fiscalidad
+impuesto-sobre-la-renta | ~1913 | I | Impuesto sobre la renta | banca-comercial, impuesto-renta-pitt | Impuesto sobre la renta personal: Estados Unidos lo aprueba en 1913. |
+recaudacion-centralizada | ~1935 | I | Recaudación centralizada | impuesto-sobre-la-renta, banco-central-moderno, contabilidad-nacional | Recaudación centralizada de impuestos. |
+impuesto-sobre-el-valor-anadido | ~1958 | I | Impuesto sobre el valor añadido | recaudacion-centralizada, banca-de-inversion, computador-transistores | Impuesto sobre el valor añadido, ideado en Francia (1954). |
+administracion-tributaria-informatizada | ~1980 | I | Administración tributaria informatizada | impuesto-sobre-el-valor-anadido, banca-internacional | Administración tributaria informatizada. |
+fiscalidad-internacional | ~2005 | I | Fiscalidad internacional | administracion-tributaria-informatizada, banca-electronica | Normas fiscales internacionales contra la evasión. |
+fiscalidad-de-datos | ~2022 | I | Fiscalidad de datos | fiscalidad-internacional, pagos-instantaneos | Fiscalidad de la economía digital y de los datos. |
+@@ eco-planificacion | Planificación económica
+plan-quinquenal | ~1928 | I | Plan quinquenal | impuesto-sobre-la-renta | Primer plan quinquenal soviético: industrialización dirigida. |
+asignacion-centralizada | ~1945 | I | Asignación centralizada | plan-quinquenal, recaudacion-centralizada, contabilidad-nacional | Asignación centralizada de recursos y precios fijados por el Estado. |
+planificacion-sectorial | ~1960 | I | Planificación sectorial | asignacion-centralizada, impuesto-sobre-el-valor-anadido, computador-transistores | Planificación por sectores industriales. |
+planificacion-asistida-por-calculo | ~1975 | I | Planificación asistida por cálculo | planificacion-sectorial, impuesto-sobre-el-valor-anadido | Planificación asistida por modelos matemáticos y ordenadores. |
+planificacion-indicativa | ~1990 | I | Planificación indicativa | planificacion-asistida-por-calculo, administracion-tributaria-informatizada | Planificación indicativa sin órdenes obligatorias. |
+@@ eco-recursos | Gestión de recursos estratégicos
+reserva-estrategica | ~1930 | I | Reserva estratégica | comercio-bilateral, pozo-petroleo | Reservas estratégicas de petróleo y materias primas. |
+racionamiento | ~1940 | I | Racionamiento | reserva-estrategica, comercio-bilateral | Racionamiento de alimentos y combustible. |
+acuerdos-de-suministro | ~1960 | I | Acuerdos de suministro | racionamiento, acuerdos-arancelarios | Acuerdos de suministro a largo plazo. |
+diversificacion-de-proveedores | ~1980 | I | Diversificación de proveedores | acuerdos-de-suministro, zona-de-libre-comercio | Diversificación de proveedores de materias primas. |
+reservas-criticas | ~2005 | I | Reservas críticas | diversificacion-de-proveedores, cadena-de-valor-global | Reservas de minerales críticos. |
+cadena-de-suministro-segura | ~2022 | I | Cadena de suministro segura | reservas-criticas, comercio-digital | Cadenas de suministro protegidas frente a crisis. |

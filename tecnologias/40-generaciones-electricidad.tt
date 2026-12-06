@@ -1,0 +1,15 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ electricidad | (existente) | #888888
+@@ ele-radio | Radio y enlace
+radio-de-valvulas | ~1920 | I | Radio de válvulas | radiotelegrafia, superheterodino | Emisores y receptores de válvulas que transmiten voz y no solo Morse. |
+radio-de-campana | ~1938 | I | Radio de campaña | radio-de-valvulas, frecuencia-modulada | Equipos portátiles robustos para comunicar unidades en combate, como el walkie-talkie SCR-300. |
+enlace-de-datos-tactico | ~1966 | I | Enlace de datos táctico | radioenlace-microondas, ofdm | Transmisión de datos digitales entre unidades militares: Link 11 y sucesores. |
+salto-de-frecuencia | ~1980 | I | Salto de frecuencia | enlace-de-datos-tactico | La emisora cambia de frecuencia cientos de veces por segundo para evitar escuchas e interferencias. |
+enlace-de-banda-ancha | ~1996 | I | Enlace de banda ancha | salto-de-frecuencia, radio-definida-software | Enlaces militares de alta capacidad que transmiten vídeo y datos en tiempo real. |
+malla-resistente | ~2012 | I | Malla resistente | enlace-de-banda-ancha | Redes de radio en malla que se reorganizan solas si cae un nodo. |
+@@ ind-energia | Energía eléctrica
+termica-de-gran-escala | ~1946 | I | Térmica de gran escala | red-interconectada, acero-de-alta-resistencia, presa-hoover | Grandes centrales térmicas de carbón y fuelóleo con turbinas de cientos de megavatios. |
+hidroelectrica-de-embalse | ~1958 | I | Hidroeléctrica de embalse | termica-de-gran-escala, aleaciones-ligeras, central-nuclear | Grandes presas con embalse que regulan el caudal y producen electricidad a gran escala. |
+nuclear-civil | ~1970 | I | Nuclear civil | hidroelectrica-de-embalse, superaleaciones, ciclo-combinado | Parque de centrales nucleares de agua ligera conectadas a la red nacional. |
+renovable-a-escala | ~2004 | I | Renovable a escala | ciclo-combinado, materiales-compuestos-avanzados | Eólica y solar fotovoltaica instaladas en gigavatios gracias a la caída de su coste. |
+red-inteligente | ~2018 | I | Red inteligente | renovable-a-escala, compuestos-de-matriz-ceramica, bateria-red | Red con contadores digitales, gestión de la demanda y almacenamiento en baterías. |

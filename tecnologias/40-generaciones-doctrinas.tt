@@ -1,0 +1,57 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ doctrinas | Doctrinas militares | #a08070
+@@ doc-tie | Doctrina terrestre
+infanteria-de-masas | ~1900 | I | Infantería de masas | ferrocarril-militar, mision-auftragstaktik | Ejércitos de reclutas en masa que atacan en formación cerrada con apoyo de artillería: la doctrina de 1914. |
+guerra-de-trincheras | ~1915 | I | Guerra de trincheras | infanteria-de-masas, ferrocarril-militar, radio-voz | Líneas fortificadas continuas, ataques tras bombardeos prolongados y desgaste: el Frente Occidental. |
+guerra-movil | ~1936 | I | Guerra móvil | guerra-de-trincheras, transporte-motorizado, tanque | Concentración de carros, aviación y radio para romper y explotar en profundidad: la guerra relámpago alemana. |
+armas-combinadas | ~1943 | I | Armas combinadas | guerra-movil, transporte-motorizado | Infantería, carros, artillería e ingenieros integrados en grupos de combate que se apoyan mutuamente. |
+defensa-elastica-en-profundidad | ~1960 | I | Defensa elástica en profundidad | armas-combinadas, cadena-de-suministro | Defensa escalonada que cede terreno para desgastar al atacante y contraatacar sus flancos. |
+batalla-aeroterrestre | ~1982 | I | Batalla aeroterrestre | defensa-elastica-en-profundidad, contenedor | AirLand Battle: ataque simultáneo al frente y a la retaguardia enemiga con fuego aéreo y terrestre. |
+maniobra-distribuida | ~2005 | I | Maniobra distribuida | batalla-aeroterrestre, logistica-informatizada, gps | Pequeñas unidades dispersas y conectadas que se concentran solo para atacar. |
+combate-multidominio | ~2022 | I | Combate multidominio | maniobra-distribuida, logistica-predictiva | Operaciones coordinadas en tierra, mar, aire, espacio y ciberespacio. |
+@@ doc-mar | Doctrina naval
+flota-de-batalla | ~1900 | I | Flota de batalla | casco-acero, poder-naval-mahan | Flotas de acorazados que buscan la batalla decisiva, según la teoría del poder naval de Mahan. |
+guerra-de-corso | ~1915 | I | Guerra de corso | flota-de-batalla, casco-acero, dreadnought | Ataque al comercio enemigo con submarinos y cruceros auxiliares. |
+escolta-de-convoyes | ~1941 | I | Escolta de convoyes | guerra-de-corso, casco-soldado, portaaviones | Mercantes agrupados con escolta antisubmarina: batalla del Atlántico. |
+proyeccion-aeronaval | ~1955 | I | Proyección aeronaval | escolta-de-convoyes, casco-soldado, submarino-nuclear | El portaaviones como núcleo de la flota para golpear en tierra y en el mar. |
+disuasion-submarina | ~1968 | I | Disuasión submarina | proyeccion-aeronaval, casco-de-bloques | Submarinos lanzamisiles ocultos en el océano como garantía de represalia nuclear. |
+doctrina-naval-integrada | ~1968 | S | Doctrina naval integrada | disuasion-submarina, sonar-remolcado | Coordinación de superficie, submarinos y aviación naval en una sola doctrina. |
+control-del-mar-en-red | ~1995 | I | Control del mar en red | disuasion-submarina, casco-de-firma-reducida | Control del mar mediante buques, aviones y sensores conectados. |
+negacion-de-area-maritima | ~2015 | I | Negación de área marítima | control-del-mar-en-red, casco-modular | Misiles y submarinos costeros que impiden acercarse a una flota superior. |
+@@ doc-contrainsurgencia | Contrainsurgencia
+pacificacion-colonial | ~1900 | I | Pacificación colonial | fusil-cerrojo, small-wars | Control del territorio colonial con columnas y puestos. |
+guerra-irregular | ~1945 | I | Guerra irregular | pacificacion-colonial, fusil-semiautomatico, helicoptero | Guerrilla y lucha contra la guerrilla tras la Segunda Guerra Mundial. |
+contrainsurgencia-poblacional | ~1960 | I | Contrainsurgencia poblacional | guerra-irregular, fusil-asalto | Ganarse a la población para aislar a la insurgencia: Malasia. |
+estabilizacion | ~1995 | I | Estabilización | contrainsurgencia-poblacional, chaleco-antibalas | Operaciones de estabilización tras el conflicto. |
+asesoramiento-y-capacitacion | ~2010 | I | Asesoramiento y capacitación | estabilizacion, soldado-en-red | Formar, equipar y asesorar a las fuerzas armadas locales. |
+@@ doc-air | Doctrina aérea
+reconocimiento-aereo | ~1914 | I | Reconocimiento aéreo | avion | La aviación como ojos del ejército: reconocimiento y corrección del tiro artillero. |
+superioridad-aerea | ~1940 | I | Superioridad aérea | reconocimiento-aereo, avion-metalico, caza | Destruir la aviación enemiga para dominar el cielo antes de cualquier otra misión. |
+bombardeo-estrategico | ~1943 | I | Bombardeo estratégico | superioridad-aerea, ala-laminar | Bombardeo de industria y ciudades para quebrar la capacidad de guerra enemiga, según Douhet. |
+apoyo-aereo-cercano | ~1950 | I | Apoyo aéreo cercano | bombardeo-estrategico, ala-flecha, b-29 | Aviones que atacan objetivos cercanos a las tropas propias en coordinación con ellas. |
+supresion-de-defensas | ~1972 | I | Supresión de defensas | apoyo-aereo-cercano, geometria-variable, bomba-laser | Neutralizar radares y misiles antiaéreos antes de atacar: misiones Wild Weasel. |
+campana-de-precision | ~1991 | I | Campaña de precisión | supresion-de-defensas, mandos-electricos | Campañas de bombas guiadas contra centros de gravedad: Guerra del Golfo (1991). |
+negacion-de-area-aerea | ~2012 | I | Negación de área aérea | campana-de-precision, ala-adaptativa | Defensas antiaéreas que niegan el uso del espacio aéreo propio al adversario. |
+@@ doc-montania | Guerra en terreno difícil
+tropas-de-montana | ~1915 | I | Tropas de montaña | fusil-cerrojo, alpini | Unidades alpinas especializadas: Alpini, Gebirgsjäger. |
+guerra-artica | ~1940 | I | Guerra ártica | tropas-de-montana, fusil-semiautomatico | Combate con frío extremo, esquís y trineos: guerra de Invierno. |
+guerra-en-selva | ~1950 | I | Guerra en selva | guerra-artica, fusil-asalto | Patrullas, emboscadas y abastecimiento aéreo en selva. |
+guerra-en-desierto | ~1967 | I | Guerra en desierto | guerra-en-selva, fusil-asalto | Movilidad, abastecimiento de agua y navegación en desierto: el Afrika Korps y el LRDG. |
+guerra-urbana | ~1993 | I | Guerra urbana | guerra-en-desierto, chaleco-antibalas | Combate casa por casa en ciudades, con equipos pequeños y apoyo de fuego directo. |
+combate-subterraneo | ~2015 | I | Combate subterráneo | guerra-urbana, soldado-en-red | Combate en túneles e instalaciones subterráneas. |
+@@ doc-ciber | Doctrina digital
+seguridad-de-las-comunicaciones | ~1950 | I | Seguridad de las comunicaciones | maquina-enigma | Protección de comunicaciones contra escucha (COMSEC). |
+guerra-de-la-informacion | ~1990 | I | Guerra de la información | seguridad-de-las-comunicaciones, cortafuegos, internet | La información como arma: guerra de mando y control. |
+operaciones-en-el-ciberespacio | ~2005 | I | Operaciones en el ciberespacio | guerra-de-la-informacion, deteccion-de-intrusiones | El ciberespacio como ámbito de operaciones militares con mandos propios. |
+defensa-activa-en-red | ~2018 | I | Defensa activa en red | operaciones-en-el-ciberespacio, respuesta-automatizada | Actuar contra la amenaza en redes ajenas antes de que ataque. |
+@@ doc-disuasion | Doctrina de disuasión
+represalia-masiva | ~1954 | I | Represalia masiva | bomba-termonuclear | Amenaza de represalia nuclear total ante cualquier agresión (doctrina Dulles). |
+respuesta-flexible | ~1962 | I | Respuesta flexible | represalia-masiva, miniaturizacion-de-ojivas, misil-submarino | Respuesta graduada, convencional o nuclear, según la escala de la agresión. |
+capacidad-de-segundo-golpe | ~1968 | I | Capacidad de segundo golpe | respuesta-flexible, miniaturizacion-de-ojivas | Fuerzas nucleares que sobreviven a un primer ataque y aseguran la represalia. |
+estabilidad-estrategica | ~1980 | I | Estabilidad estratégica | capacidad-de-segundo-golpe, ojivas-multiples | Control de armamentos y equilibrio para evitar la guerra por accidente. |
+disuasion-integrada | ~2010 | I | Disuasión integrada | estabilidad-estrategica, ojiva-de-potencia-seleccionable | Disuasión que combina nuclear, convencional, espacio y ciberespacio. |
+@@ doc-esp | Doctrina espacial
+reconocimiento-desde-orbita | ~1960 | I | Reconocimiento desde órbita | satelite-fotografico, satelite-espia | Uso de satélites de reconocimiento para la planificación estratégica. |
+apoyo-espacial-a-la-fuerza | ~1980 | I | Apoyo espacial a la fuerza | reconocimiento-desde-orbita, transmision-digital-de-imagen | Satélites de comunicaciones, navegación y alerta integrados en las operaciones. |
+dependencia-orbital-reconocida | ~1995 | I | Dependencia orbital reconocida | apoyo-espacial-a-la-fuerza, resolucion-submetrica, gps | Las fuerzas armadas reconocen que dependen del espacio para combatir. |
+resiliencia-orbital | ~2012 | I | Resiliencia orbital | dependencia-orbital-reconocida, radar-de-apertura-sintetica-orbital | Constelaciones redundantes que soportan ataques a satélites. |

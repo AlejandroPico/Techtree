@@ -1,0 +1,212 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ militar | (existente) | #888888
+@@ tie-logistica | Logística terrestre
+ferrocarril-militar | ~1900 | I | Ferrocarril militar | camion | Uso del ferrocarril para mover y abastecer ejércitos. |
+transporte-motorizado | ~1930 | I | Transporte motorizado | ferrocarril-militar, cadena-montaje | Columnas de camiones que llevan munición y combustible a las unidades de vanguardia, sustituyendo a carros y caballos. |
+base-naval-de-escuadra | ~1930 | S | Base naval de escuadra | compartimentacion, transporte-motorizado | Bases con diques, talleres, depósitos y defensas capaces de sostener una escuadra entera: Scapa Flow, Pearl Harbor. |
+cadena-de-suministro | ~1944 | I | Cadena de suministro | transporte-motorizado, produccion-de-guerra | Cadenas logísticas organizadas a escala continental: Red Ball Express. |
+logistica-informatizada | ~1985 | I | Logística informatizada | contenedor, produccion-ajustada | Inventario y transporte gestionados por ordenador. |
+logistica-predictiva | ~2010 | I | Logística predictiva | logistica-informatizada, fabricacion-integrada, gps | Anticipación de necesidades con análisis de datos. |
+@@ mar-logistica | Logística naval
+carboneras-y-estaciones | ~1900 | I | Carboneras y estaciones | barco-vapor | Carboneras y estaciones de carbón para la flota. |
+reabastecimiento-en-la-mar | ~1940 | I | Reabastecimiento en la mar | carboneras-y-estaciones, compartimentacion, buque-diesel | Reabastecimiento de combustible y munición en la mar sin entrar en puerto. |
+tren-logistico-de-escuadra | ~1958 | I | Tren logístico de escuadra | reabastecimiento-en-la-mar, casco-soldado, contenedor | Flotas de buques auxiliares que acompañan a la escuadra. |
+buque-de-apoyo-polivalente | ~1978 | I | Buque de apoyo polivalente | tren-logistico-de-escuadra, casco-de-bloques | Buques que llevan combustible, munición y víveres a la vez. |
+sostenimiento-expedicionario | ~2000 | I | Sostenimiento expedicionario | buque-de-apoyo-polivalente, casco-de-firma-reducida | Sostenimiento de fuerzas navales lejos de sus bases. |
+logistica-naval-distribuida | ~2020 | I | Logística naval distribuida | sostenimiento-expedicionario, casco-modular | Logística naval repartida entre muchos buques pequeños. |
+@@ mar-propulsion | Propulsión naval
+turbina-de-vapor | ~1904 | I | Turbina de vapor | acero-al-carbono, turbina-gas | Turbinas de vapor en buques de guerra, como el Dreadnought. |
+caldera-de-alta-presion | ~1930 | I | Caldera de alta presión | turbina-de-vapor, acero-aleado-2, buque-diesel | Calderas de alta presión que mejoran el rendimiento de las turbinas. |
+propulsion-diesel | ~1945 | I | Propulsión diésel | caldera-de-alta-presion, acero-de-alta-resistencia | Motores diésel en buques de guerra: autonomía mucho mayor que el vapor, clave en submarinos y escoltas. |
+turbina-de-gas-naval | ~1968 | I | Turbina de gas naval | propulsion-diesel, superaleaciones, motor-sin-escobillas | Turbinas derivadas de motores de avión: arranque rápido y menos peso. |
+propulsion-integrada-electrica | ~1990 | I | Propulsión integrada eléctrica | turbina-de-gas-naval, compuestos-metalicos | Los motores generan electricidad y motores eléctricos mueven las hélices. |
+propulsion-hibrida | ~2010 | I | Propulsión híbrida | propulsion-integrada-electrica, compuestos-de-matriz-ceramica | Combinación de diésel, turbina de gas y baterías. |
+propulsion-silenciosa | ~2026 | I | Propulsión silenciosa | propulsion-hibrida, metamateriales-estructurales | Propulsión diseñada para minimizar el ruido radiado. |
+@@ mar-minas | Minas y contramedidas
+mina-de-contacto | ~1904 | I | Mina de contacto | torpedo | Minas fondeadas que estallan cuando un casco toca sus antenas o detonadores de cuerno. |
+mina-de-influencia | ~1939 | I | Mina de influencia | mina-de-contacto, sonar | Minas que detectan el campo magnético o el ruido del buque. |
+dragado-mecanico | ~1950 | I | Dragado mecánico | mina-de-influencia, sonar | Dragaminas que cortan con cables y cizallas los orinques de las minas fondeadas. |
+caza-de-minas-por-sonar | ~1972 | I | Caza de minas por sonar | dragado-mecanico, sonar-remolcado, robot-industrial | Cazaminas de casco no magnético que localizan minas una a una con sonar de alta frecuencia. |
+contramedidas-no-tripuladas | ~1998 | I | Contramedidas no tripuladas | caza-de-minas-por-sonar, red-de-vigilancia-submarina | Robots submarinos que identifican y destruyen minas. |
+barrido-autonomo | ~2020 | I | Barrido autónomo | contramedidas-no-tripuladas, deteccion-multiestatica | Drones de superficie y submarinos que barren y neutralizan minas sin poner en riesgo dotaciones. |
+@@ air-motor | Motores aeronáuticos
+motor-de-piston-refrigerado | ~1910 | I | Motor de pistón refrigerado | acero-al-carbono, quimica-de-sintesis, motor-rotativo | Motores de pistón rotativos y en línea de la primera aviación militar. |
+base-aerea-de-despliegue | ~1944 | S | Base aérea de despliegue | turborreactor, cadena-de-suministro | Aeródromos de campaña con pistas prefabricadas, combustible y mantenimiento. |
+postcombustion-eficiente | ~1972 | I | Postcombustión eficiente | turbofan, superaleaciones, petroquimica-integrada, turbofan-alto-indice | Motores con postcombustión que consumen menos y permiten vuelo supersónico prolongado. |
+motor-de-ciclo-variable | ~2010 | I | Motor de ciclo variable | turbofan-alto-indice, compuestos-de-matriz-ceramica, quimica-verde | Motores que cambian su ciclo según el régimen de vuelo. |
+@@ mar-submarino | Submarinos
+submarino-de-patrulla | ~1912 | I | Submarino de patrulla | casco-acero, turbina-de-vapor, motor-diesel | Submarinos diésel-eléctricos de patrulla costera. |
+submarino-oceanico | ~1940 | I | Submarino oceánico | submarino-de-patrulla, casco-soldado, caldera-de-alta-presion | Submarinos oceánicos de largo radio de acción: Tipo VII y Tipo IX. |
+casco-hidrodinamico | ~1955 | I | Casco hidrodinámico | submarino-oceanico, casco-soldado, propulsion-diesel, reactor-naval | Casco en forma de lágrima para navegar sumergido: USS Albacore. |
+submarino-silencioso | ~1988 | I | Submarino silencioso | misil-submarino, casco-de-firma-reducida, turbina-de-gas-naval | Submarinos con cascos desacoplados, motores sobre suspensiones y hélice de bomba: clases Seawolf y Akula. |
+propulsion-independiente-del-aire | ~2004 | I | Propulsión independiente del aire | submarino-silencioso, casco-de-firma-reducida, propulsion-integrada-electrica | Pilas de combustible o motores Stirling que permiten semanas sumergido sin reactor. |
+submarino-no-tripulado | ~2026 | I | Submarino no tripulado | propulsion-independiente-del-aire, casco-compuesto, propulsion-silenciosa | Grandes vehículos submarinos sin tripulación para vigilancia y minado de larga duración. |
+@@ air-as | Munición aire-suelo
+bomba-de-caida-libre | ~1912 | I | Bomba de caída libre | tnt | Bombas lanzadas a mano o desde soportes simples por los primeros aviones militares. |
+bomba-pesada | ~1940 | I | Bomba pesada | bomba-de-caida-libre, giroscopo-de-precision | Bombas de gran peso y bombas rompedoras para el bombardeo estratégico: Tallboy, Grand Slam. |
+bomba-planeadora | ~1958 | I | Bomba planeadora | bomba-pesada, navegacion-inercial, bomba-guiada | Bombas con alas que planean decenas de kilómetros hacia el blanco. |
+municion-de-ataque-directo | ~2004 | I | Munición de ataque directo | bomba-gps, guiado-por-satelite | Kits de guiado GPS que convierten bombas comunes en armas de precisión: JDAM. |
+municion-merodeadora | ~2018 | I | Munición merodeadora | municion-de-ataque-directo, guiado-hibrido | Munición que espera sobre la zona antes de atacar. |
+@@ tie-ingenieria | Ingeniería de campaña
+fortificacion-de-campana | ~1914 | I | Fortificación de campaña | puente-colgante-acero | Trincheras, alambradas y refugios de la guerra de posiciones. |
+puente-movil | ~1940 | I | Puente móvil | fortificacion-de-campana, vehiculo-de-cadenas | Puentes prefabricados de montaje rápido como el Bailey. |
+desminado-mecanizado | ~1958 | I | Desminado mecanizado | puente-movil, transporte-blindado | Rodillos y mayales que abren pasillos en campos de minas. |
+puente-de-asalto-mecanizado | ~1958 | S | Puente de asalto mecanizado | desminado-mecanizado, transporte-blindado | Puentes lanzados desde vehículos acorazados para cruzar ríos y zanjas bajo el fuego. |
+ingenieria-de-asalto | ~1975 | I | Ingeniería de asalto | desminado-mecanizado, vehiculo-de-combate-de-infanteria, robot-industrial | Vehículos de ingenieros para romper obstáculos bajo el fuego. |
+movilidad-asistida | ~1995 | I | Movilidad asistida | ingenieria-de-asalto, plataforma-modular | Equipos que dan movilidad a la fuerza en cualquier terreno. |
+ingenieria-robotizada | ~2015 | I | Ingeniería robotizada | movilidad-asistida, vehiculo-en-red | Robots terrestres para desactivar explosivos, abrir pasillos y fortificar sin exponer a los zapadores. |
+@@ tie-antiaerea | Defensa antiaérea de campaña
+canon-antiaereo | ~1915 | I | Cañón antiaéreo | canon-75 | Cañones de tiro rápido adaptados para disparar contra aviones. |
+direccion-de-tiro-antiaerea | ~1940 | I | Dirección de tiro antiaérea | canon-antiaereo, radar, cohete-de-sondeo | Predictores mecánicos y radar que calculan el punto de encuentro. |
+antiaerea-movil | ~1970 | I | Antiaérea móvil | misil-tierra-aire, radar-transhorizonte, motor-de-etapas-segmentadas | Misiles antiaéreos sobre vehículos que acompañan a las tropas. |
+bateria-antimisil-de-teatro | ~1975 | S | Batería antimisil de teatro | antiaerea-movil, radar-transhorizonte, miniordenador | Baterías antiaéreas capaces de interceptar misiles balísticos de teatro: Patriot. |
+defensa-de-punto | ~1988 | I | Defensa de punto | antiaerea-movil, barrido-electronico-pasivo, propulsante-de-alta-energia | Sistemas de corto alcance que protegen un objetivo concreto. |
+defensa-en-capas | ~2005 | I | Defensa en capas | defensa-de-punto, barrido-electronico-activo, cohete-de-almacenamiento-prolongado | Capas de alcance largo, medio y corto integradas. |
+defensa-contra-saturacion | ~2022 | I | Defensa contra saturación | defensa-en-capas, radar-multifuncion, propulsante-insensible, defensa-antimisiles | Defensas contra ataques masivos de drones y misiles baratos. |
+@@ mar-anfibio | Guerra anfibia
+desembarco-por-lanchas | ~1915 | I | Desembarco por lanchas | casco-acero, motor-diesel | Desembarcos con lanchas remolcadas y botes desde buques de guerra, con grandes pérdidas: Galípoli (1915). |
+buque-de-desembarco | ~1943 | I | Buque de desembarco | desembarco-por-lanchas, casco-soldado, vehiculo-de-cadenas, helicoptero | Buques que varan en la playa y desembarcan carros por una rampa en la proa: LST, Normandía. |
+asalto-vertical | ~1960 | I | Asalto vertical | buque-de-desembarco, casco-soldado, transporte-blindado, aerodeslizador | Desembarco de tropas en helicópteros desde buques, sin pasar por la playa: Suez (1956). |
+buque-de-asalto-polivalente | ~1980 | I | Buque de asalto polivalente | asalto-vertical, casco-de-bloques, vehiculo-de-combate-de-infanteria | Buques de asalto con cubierta de vuelo y dique inundable. |
+desembarco-desde-el-horizonte | ~2000 | I | Desembarco desde el horizonte | buque-de-asalto-polivalente, casco-de-firma-reducida, plataforma-modular | Desembarco desde buques fuera del alcance de la costa. |
+asalto-distribuido | ~2022 | I | Asalto distribuido | desembarco-desde-el-horizonte, casco-modular, vehiculo-en-red | Pequeñas unidades dispersas apoyadas desde el mar. |
+@@ air-aa | Munición aire-aire
+ametralladora-sincronizada | ~1915 | I | Ametralladora sincronizada | motor-de-piston-refrigerado, optica-de-precision, ametralladora | Mecanismo que dispara a través de la hélice: Fokker E.I. |
+canon-de-aviacion | ~1940 | I | Cañón de aviación | ametralladora-sincronizada, sobrealimentador, optica-de-precision, radar | Cañones de 20 a 30 mm en aviones de caza, más potentes que las ametralladoras. |
+misil-de-guia-radarica | ~1965 | I | Misil de guía radárica | misil-aire-aire, turbofan, infrarrojo-de-barrido | Misiles que siguen el eco del radar del avión lanzador hasta el blanco: AIM-7 Sparrow. |
+misil-de-largo-alcance | ~1980 | I | Misil de largo alcance | misil-de-guia-radarica, postcombustion-eficiente, imagen-termica | Misiles de más de 100 km de alcance con radar propio en la fase final: AIM-54 Phoenix. |
+misil-de-alta-maniobrabilidad | ~1998 | I | Misil de alta maniobrabilidad | misil-de-largo-alcance, turbofan-alto-indice, matriz-de-plano-focal | Misiles de muy alta maniobrabilidad con visor en el casco. |
+misil-de-red | ~2018 | I | Misil de red | misil-de-alta-maniobrabilidad, motor-de-ciclo-variable, imagen-hiperespectral | Misiles guiados con datos de sensores de otras plataformas conectadas en red. |
+@@ tie-mecanizacion | Mecanización
+traccion-mecanica | ~1916 | I | Tracción mecánica | produccion-en-cadena, tanque | Tractores de artillería y camiones que sustituyen al caballo. |
+vehiculo-de-cadenas | ~1934 | I | Vehículo de cadenas | traccion-mecanica, cadena-montaje | Semiorugas y vehículos de cadenas que llevan tropas y remolcan cañones campo a través: Sd.Kfz. 251, M3. |
+transporte-blindado | ~1948 | I | Transporte blindado | vehiculo-de-cadenas, produccion-de-guerra | Vehículos acorazados para transportar infantería: M113. |
+artilleria-autopropulsada | ~1958 | S | Artillería autopropulsada | canon-antitanque, transporte-blindado | Obuses montados sobre chasis de carro que se mueven con las fuerzas acorazadas. |
+vehiculo-de-combate-de-infanteria | ~1966 | I | Vehículo de combate de infantería | transporte-blindado, control-de-calidad-estadistico | La infantería combate desde su vehículo armado: BMP-1, Marder. |
+plataforma-modular | ~1988 | I | Plataforma modular | vehiculo-de-combate-de-infanteria, celula-flexible | Una misma base de vehículo con variantes para distintas misiones. |
+vehiculo-en-red | ~2006 | I | Vehículo en red | plataforma-modular, fabricacion-integrada, gps | Vehículos con sensores y comunicaciones integradas en la red de mando. |
+vehiculo-opcionalmente-tripulado | ~2026 | I | Vehículo opcionalmente tripulado | vehiculo-en-red, fabricacion-aditiva | Vehículos de combate que pueden operar con tripulación o controlados a distancia. |
+@@ mar-sonar | Guerra antisubmarina
+hidrofono | ~1916 | I | Hidrófono | radiotelegrafia, ecosonda | Micrófonos submarinos que escuchan hélices de submarinos. |
+sonar-de-casco | ~1952 | I | Sonar de casco | sonar, radioenlace-microondas, eniac | Sonares activos de baja frecuencia montados en una cúpula bajo la quilla: SQS-23, SQS-26. |
+sonar-remolcado | ~1968 | I | Sonar remolcado | sonar-de-casco, enlace-de-datos-tactico, miniordenador, transistor-silicio | Sonares remolcados lejos del ruido del propio buque. |
+fragata-antisubmarina | ~1970 | S | Fragata antisubmarina | sonar-remolcado, casco-de-bloques, patrulla-con-sonoboyas | Fragatas especializadas en lucha antisubmarina con sonar y helicóptero embarcado. |
+proceso-de-senal-digital | ~1982 | I | Proceso de señal digital | sonar-remolcado, salto-de-frecuencia, microprocesador | Procesado digital de la señal acústica que separa el ruido de un submarino del ruido del mar. |
+red-de-vigilancia-submarina | ~1996 | I | Red de vigilancia submarina | proceso-de-senal-digital, enlace-de-banda-ancha, ordenador-personal, dsp | Cadenas de hidrófonos tendidas en el fondo oceánico que escuchan submarinos a cientos de kilómetros: SOSUS. |
+deteccion-multiestatica | ~2014 | I | Detección multiestática | red-de-vigilancia-submarina, malla-resistente, computacion-distribuida | Varios emisores y receptores repartidos detectan submarinos silenciosos. |
+@@ tie-blindaje | Blindaje
+blindaje-remachado | ~1917 | I | Blindaje remachado | acero-al-carbono, acero-aleado | Planchas de acero unidas con remaches: los primeros carros de combate. |
+blindaje-soldado | ~1936 | I | Blindaje soldado | blindaje-remachado, acero-de-alta-resistencia, ceramica-tecnica-alumina | Blindaje soldado, más resistente y sin remaches que salten al impacto. |
+blindaje-inclinado | ~1943 | I | Blindaje inclinado | blindaje-soldado, acero-de-alta-resistencia | Planchas inclinadas que aumentan el espesor efectivo; el T-34 soviético. |
+blindaje-compuesto | ~1970 | I | Blindaje compuesto | blindaje-inclinado, superaleaciones, kevlar | Capas de cerámica, acero y otros materiales: blindaje Chobham. |
+blindaje-reactivo | ~1982 | I | Blindaje reactivo | blindaje-compuesto, compuestos-metalicos | Placas explosivas que desbaratan el chorro de las cargas huecas. |
+proteccion-activa | ~2000 | I | Protección activa | blindaje-reactivo, materiales-compuestos-avanzados | Sistemas que detectan e interceptan el proyectil antes de que impacte. |
+proteccion-multicapa | ~2018 | I | Protección multicapa | proteccion-activa, compuestos-de-matriz-ceramica | Combinación de pasivo, reactivo y activo con gestión de firmas. |
+@@ tie-especiales | Fuerzas especiales
+tropas-de-asalto | ~1917 | I | Tropas de asalto | fusil-cerrojo, radio-voz | Tropas de asalto alemanas que se infiltran en las trincheras enemigas (1917-1918). |
+comandos | ~1940 | I | Comandos | tropas-de-asalto, fusil-semiautomatico | Comandos británicos para incursiones costeras en la Segunda Guerra Mundial. |
+fuerzas-aerotransportadas | ~1944 | I | Fuerzas aerotransportadas | comandos, fusil-semiautomatico | Paracaidistas y tropas aerotransportadas en planeador: Creta, Arnhem. |
+operaciones-especiales-permanentes | ~1962 | I | Operaciones especiales permanentes | fuerzas-aerotransportadas, fusil-asalto | Fuerzas de operaciones especiales permanentes: Boinas Verdes, SAS. |
+accion-directa-de-precision | ~1985 | I | Acción directa de precisión | operaciones-especiales-permanentes, chaleco-antibalas | Acciones directas de precisión contra objetivos de alto valor. |
+operaciones-de-bajo-perfil | ~2005 | I | Operaciones de bajo perfil | accion-directa-de-precision, soldado-en-red, gps | Operaciones encubiertas de bajo perfil. |
+fuerzas-integradas-multidominio | ~2022 | I | Fuerzas integradas multidominio | operaciones-de-bajo-perfil, soldado-en-red | Fuerzas especiales integradas en todos los dominios. |
+@@ air-bombardero | Bombardeo estratégico
+bombardero-bimotor | ~1917 | I | Bombardero bimotor | motor-de-piston-refrigerado, avion-metalico | Bombarderos bimotores: Gotha. |
+bombardero-pesado | ~1938 | I | Bombardero pesado | bombardero-bimotor, sobrealimentador, turborreactor | Bombarderos cuatrimotores: B-17, Lancaster. |
+bombardero-a-reaccion | ~1954 | I | Bombardero a reacción | b-29, turborreactor | Bombarderos a reacción: B-47, B-52. |
+bombardero-supersonico | ~1964 | I | Bombardero supersónico | bombardero-a-reaccion, turbofan | Bombarderos supersónicos: B-58. |
+bombardero-de-firma-reducida | ~1989 | I | Bombardero de firma reducida | bombardero-supersonico, turbofan-alto-indice, avion-furtivo | Bombardero de firma reducida: B-2. |
+plataforma-de-ataque-de-largo-alcance | ~2015 | I | Plataforma de ataque de largo alcance | bombardero-de-firma-reducida, motor-de-ciclo-variable | Plataformas de ataque de largo alcance: B-21. |
+@@ tie-canon | Artillería de tubo
+obus-de-campana | ~1918 | I | Obús de campaña | canon-75, acero-aleado-2 | Obuses de tiro curvo para artillería de campaña. |
+canon-antitanque | ~1939 | I | Cañón antitanque | obus-de-campana, acero-de-alta-resistencia, carburo-tungsteno | Cañones de alta velocidad especializados contra carros. |
+canon-de-anima-lisa | ~1960 | I | Cañón de ánima lisa | canon-antitanque, aleaciones-ligeras | Cañones de ánima lisa de carro que disparan proyectiles estabilizados por aletas. |
+carro-de-combate-principal | ~1962 | S | Carro de combate principal | blindaje-inclinado, canon-de-anima-lisa, transporte-blindado | Carro de combate que sustituye a los ligeros, medios y pesados: Leopard 1, T-62. |
+municion-de-energia-cinetica | ~1975 | I | Munición de energía cinética | canon-de-anima-lisa, superaleaciones | Penetradores de tungsteno o uranio empobrecido a más de 1500 m/s. |
+municion-guiada-de-artilleria | ~1990 | I | Munición guiada de artillería | municion-de-energia-cinetica, compuestos-metalicos | Proyectiles de artillería con guiado láser o GPS: Copperhead, Excalibur. |
+canon-de-largo-alcance | ~2010 | I | Cañón de largo alcance | municion-guiada-de-artilleria, compuestos-de-matriz-ceramica, gps | Tubos largos y proyectiles asistidos que superan los 70 km. |
+@@ tie-atgm | Armas contracarro
+fusil-antitanque | ~1918 | I | Fusil antitanque | quimica-de-sintesis, fusil-cerrojo | Fusil antitanque de gran calibre: Mauser T-Gewehr. |
+guia-semiautomatica | ~1970 | I | Guía semiautomática | misil-anticarro, petroquimica-integrada | Misiles guiados por hilo en los que el tirador solo mantiene la mira sobre el blanco: TOW, MILAN. |
+dispara-y-olvida | ~1988 | I | Dispara y olvida | guia-semiautomatica, catalisis-avanzada | Misiles que se guían solos tras el disparo: Javelin. |
+ataque-por-el-techo | ~2000 | I | Ataque por el techo | dispara-y-olvida, quimica-fina | Misiles que atacan el carro por el techo, su punto más débil. |
+contracarro-de-infanteria-ligera | ~2018 | I | Contracarro de infantería ligera | ataque-por-el-techo, quimica-verde | Armas contracarro ligeras para un solo infante. |
+@@ mar-patrulla | Patrulla marítima
+hidroavion-de-patrulla | ~1918 | I | Hidroavión de patrulla | sonar | Hidroaviones que patrullan contra submarinos. |
+avion-de-patrulla-de-largo-alcance | ~1942 | I | Avión de patrulla de largo alcance | hidroavion-de-patrulla, sonar, radar | Aviones de patrulla de largo alcance que cierran el hueco del Atlántico: Liberator. |
+patrulla-con-sonoboyas | ~1958 | I | Patrulla con sonoboyas | avion-de-patrulla-de-largo-alcance, sonar-de-casco | Aviones que lanzan sonoboyas para localizar submarinos. |
+patrulla-con-proceso-digital | ~1980 | I | Patrulla con proceso digital | patrulla-con-sonoboyas, sonar-remolcado | Aviones de patrulla con procesado digital de sonoboyas: P-3C Orion. |
+patrulla-no-tripulada | ~2010 | I | Patrulla no tripulada | patrulla-con-proceso-digital, red-de-vigilancia-submarina | Drones de patrulla marítima. |
+@@ mar-casco | Casco y estructura naval
+compartimentacion | ~1920 | I | Compartimentación | casco-acero, acero-aleado-2 | Compartimentos estancos que mantienen a flote un buque dañado. |
+casco-soldado | ~1940 | I | Casco soldado | compartimentacion, acero-de-alta-resistencia | Cascos soldados en lugar de remachados: más ligeros y rápidos de construir. |
+destructor-de-escolta | ~1942 | S | Destructor de escolta | casco-soldado, caldera-de-alta-presion, sonar | Destructores dedicados a escoltar convoyes con sonar, cargas de profundidad y armas antiaéreas. |
+casco-de-bloques | ~1962 | I | Casco de bloques | casco-soldado, superaleaciones | El buque se construye en grandes bloques prefabricados que luego se unen. |
+casco-de-firma-reducida | ~1985 | I | Casco de firma reducida | casco-de-bloques, compuestos-metalicos, fibra-carbono | Formas y materiales que reducen la firma radar del buque. |
+casco-modular | ~2005 | I | Casco modular | casco-de-firma-reducida, materiales-compuestos-avanzados | Buques con espacios estándar donde se embarcan módulos de misión intercambiables: clase Absalon, LCS. |
+casco-compuesto | ~2024 | I | Casco compuesto | casco-modular, metamateriales-estructurales | Cascos de materiales compuestos para buques ligeros. |
+@@ mar-artilleria | Artillería naval
+direccion-de-tiro-centralizada | ~1925 | I | Dirección de tiro centralizada | dreadnought, obus-de-campana | Telémetros y calculadoras centralizan el tiro de toda la batería. |
+artilleria-polivalente | ~1942 | I | Artillería polivalente | direccion-de-tiro-centralizada, canon-antitanque, radar | Cañones que sirven contra buques y contra aviones. |
+montaje-automatico | ~1960 | I | Montaje automático | artilleria-polivalente, canon-de-anima-lisa, computador-transistores | Montajes automáticos de tiro rápido sin sirvientes en la torre. |
+municion-naval-guiada | ~1990 | I | Munición naval guiada | montaje-automatico, municion-guiada-de-artilleria | Proyectiles navales con guiado por GPS o láser que alcanzan blancos en tierra con precisión. |
+artilleria-de-apoyo-de-largo-alcance | ~2012 | I | Artillería de apoyo de largo alcance | municion-naval-guiada, canon-de-largo-alcance, gps | Cañones navales de largo alcance para apoyar a tropas en tierra. |
+@@ air-transporte | Transporte aéreo
+transporte-ligero | ~1930 | I | Transporte ligero | motor-de-piston-refrigerado, avion-metalico | Aviones ligeros de transporte militar para enlace y abastecimiento. |
+transporte-de-asalto | ~1943 | I | Transporte de asalto | transporte-ligero, sobrealimentador, dc-3 | Aviones y planeadores para lanzar paracaidistas. |
+reabastecimiento-en-vuelo | ~1955 | I | Reabastecimiento en vuelo | transporte-de-asalto, turborreactor, turbohelice | Reabastecimiento de combustible en vuelo con manguera o pértiga: alcance ilimitado. |
+transporte-estrategico | ~1960 | I | Transporte estratégico | reabastecimiento-en-vuelo, turbofan | Transportes estratégicos de largo alcance: C-141. |
+transporte-de-gran-capacidad | ~1974 | I | Transporte de gran capacidad | transporte-estrategico, postcombustion-eficiente, turbofan-alto-indice | Aviones de transporte de gran capacidad que llevan carros enteros: C-5 Galaxy, An-124. |
+puente-aereo-integrado | ~1998 | I | Puente aéreo integrado | transporte-de-gran-capacidad, turbofan-alto-indice | Puentes aéreos coordinados a escala mundial con aviones de transporte y reabastecedores. |
+@@ air-dron | Sistemas no tripulados aéreos
+blanco-radiocontrolado | ~1935 | I | Blanco radiocontrolado | radio-de-valvulas, radio-voz | Aviones radiocontrolados para prácticas de tiro. |
+dron-de-reconocimiento | ~1960 | I | Dron de reconocimiento | blanco-radiocontrolado, radioenlace-microondas, servomecanismos | Drones de reconocimiento sobre territorio enemigo: Ryan Firebee. |
+dron-de-vigilancia-persistente | ~1990 | I | Dron de vigilancia persistente | dron-de-reconocimiento, salto-de-frecuencia, retropropagacion | Drones de gran autonomía que vigilan durante horas. |
+dron-tactico-de-bajo-coste | ~2014 | I | Dron táctico de bajo coste | dron-armado, malla-resistente, alexnet, dron-cuadricoptero | Drones baratos de uso táctico, a menudo derivados de modelos comerciales. |
+enjambre-coordinado | ~2022 | I | Enjambre coordinado | dron-tactico-de-bajo-coste, malla-resistente, modelo-lenguaje | Grupos de drones que se coordinan entre sí sin control individual. |
+@@ mar-aeronaval | Aviación embarcada
+portaaviones-de-escuadra | ~1936 | I | Portaaviones de escuadra | portaaviones, compartimentacion, avion-metalico | Portaaviones diseñados como tales, con hangares y grupos aéreos. |
+cubierta-angulada-y-catapulta | ~1952 | I | Cubierta angulada y catapulta | portaaviones-de-escuadra, casco-soldado, ala-flecha, turborreactor | Cubierta en ángulo y catapulta de vapor para operar reactores. |
+ala-embarcada-polivalente | ~1974 | I | Ala embarcada polivalente | cubierta-angulada-y-catapulta, casco-de-bloques, geometria-variable | Grupos aéreos embarcados de aviones polivalentes que hacen caza, ataque y reconocimiento: F/A-18. |
+catapulta-electromagnetica | ~2005 | I | Catapulta electromagnética | ala-embarcada-polivalente, casco-modular, ala-adaptativa | Catapultas electromagnéticas que sustituyen al vapor y dosifican el empuje según el avión: portaaviones Gerald R. Ford. |
+@@ air-caza | Caza
+caza-monoplano | ~1936 | I | Caza monoplano | caza, sobrealimentador, avion-metalico, spitfire-merlin | Cazas monoplanos: Bf 109, Spitfire. |
+caza-supersonico | ~1955 | I | Caza supersónico | me-262, turborreactor, ala-flecha | Cazas supersónicos: F-100, MiG-19. |
+caza-polivalente | ~1974 | I | Caza polivalente | caza-supersonico, postcombustion-eficiente, geometria-variable, mandos-electricos | Cazas polivalentes: F-16. |
+caza-de-superioridad | ~1985 | I | Caza de superioridad | caza-polivalente, turbofan-alto-indice, mandos-electricos | Cazas de superioridad aérea: F-15, Su-27. |
+caza-de-baja-observabilidad | ~2005 | I | Caza de baja observabilidad | caza-de-superioridad, turbofan-alto-indice, ala-adaptativa | Cazas de baja observabilidad: F-22, F-35. |
+@@ tie-cohete | Artillería de cohetes
+cohete-de-saturacion | ~1939 | I | Cohete de saturación | cohete-de-sondeo, motor-cohete-liquido | Cohetes de artillería disparados en salvas: Katiusha y Nebelwerfer. |
+lanzacohetes-multiple | ~1950 | I | Lanzacohetes múltiple | cohete-de-saturacion, jato | Lanzadores sobre camión que disparan decenas de cohetes en segundos. |
+cohete-de-largo-alcance | ~1968 | I | Cohete de largo alcance | lanzacohetes-multiple, motor-de-etapas-segmentadas | Cohetes de artillería de más de 50 km de alcance. |
+lanzador-modular | ~1985 | I | Lanzador modular | cohete-de-largo-alcance, propulsante-de-alta-energia | Lanzadores de contenedores intercambiables: MLRS. |
+cohete-guiado-de-saturacion | ~2000 | I | Cohete guiado de saturación | lanzador-modular, cohete-de-almacenamiento-prolongado, gps | Cohetes de saturación con guiado GPS que convierten el fuego de área en fuego de precisión: GMLRS. |
+fuego-de-precision-en-profundidad | ~2018 | I | Fuego de precisión en profundidad | cohete-guiado-de-saturacion, propulsante-insensible | Ataques de precisión a cientos de kilómetros desde lanzadores móviles. |
+@@ air-aerodinamica | Aerodinámica
+ala-laminar | ~1942 | I | Ala laminar | avion-metalico, acero-de-alta-resistencia | Perfiles que mantienen flujo laminar y reducen la resistencia: P-51 Mustang. |
+geometria-variable | ~1970 | I | Geometría variable | ala-delta, superaleaciones | Alas que cambian su flecha en vuelo: extendidas para despegar y en flecha para volar rápido: F-111, Tornado. |
+ala-adaptativa | ~2005 | I | Ala adaptativa | mandos-electricos, materiales-compuestos-avanzados | Alas que modifican su curvatura y forma en vuelo para adaptarse a cada régimen. |
+configuracion-sin-cola | ~2024 | I | Configuración sin cola | ala-adaptativa, metamateriales-estructurales, materiales-compuestos-avion | Aeronaves sin derivas verticales, controladas por superficies en el ala y empuje vectorial: furtividad máxima. |
+@@ air-furtividad | Firma reducida
+camuflaje-activo | ~1943 | I | Camuflaje activo | ala-laminar, radar-de-vigilancia, radar | Contraluces y pinturas para hacer menos visible el avión. |
+absorcion-de-radar | ~1965 | I | Absorción de radar | camuflaje-activo, ala-delta, radar-doppler, fibra-carbono | Pinturas y materiales que absorben las ondas de radar en lugar de reflejarlas. |
+configuracion-continua | ~1990 | I | Configuración continua | avion-furtivo, mandos-electricos, barrido-electronico-pasivo | Formas continuas y curvas calculadas por ordenador para reducir la firma radar: B-2 Spirit. |
+gestion-de-firma-completa | ~2008 | I | Gestión de firma completa | configuracion-continua, ala-adaptativa, barrido-electronico-activo | Control conjunto de firmas radar, infrarroja y acústica. |
+@@ air-helicoptero | Helicópteros
+helicoptero-de-transporte | ~1952 | I | Helicóptero de transporte | helicoptero, turborreactor | Helicópteros de transporte de tropas y carga con motores de turbina: H-21, UH-1. |
+helicoptero-de-ataque | ~1966 | I | Helicóptero de ataque | helicoptero-de-transporte, turbofan | Helicópteros armados para apoyo cercano: AH-1 Cobra. |
+rotor-rigido | ~1980 | I | Rotor rígido | helicoptero-de-ataque, postcombustion-eficiente | Rotores sin articulaciones de batimiento: más maniobrables. |
+rotor-compuesto-de-alta-velocidad | ~2018 | I | Rotor compuesto de alta velocidad | convertiplano, motor-de-ciclo-variable, materiales-compuestos-avion | Helicópteros de alta velocidad con rotores coaxiales y hélice propulsora. |
+@@ mar-misil | Misil naval
+misil-antibuque | ~1958 | I | Misil antibuque | cohete-tactico, navegacion-inercial, misil-crucero | Misiles contra buques; el Styx hunde el destructor Eilat en 1967. |
+lanzamiento-vertical | ~1980 | I | Lanzamiento vertical | misil-antibuque, propulsante-de-alta-energia, inercial-de-anillo-laser | Celdas verticales de lanzamiento en la cubierta: Mk 41. |
+crucero-lanzamisiles-2 | ~1982 | S | Crucero lanzamisiles | lanzamiento-vertical, barrido-electronico-pasivo | Cruceros armados con misiles antiaéreos y antibuque: clases Ticonderoga y Slava. |
+misil-de-crucero-embarcado | ~1988 | I | Misil de crucero embarcado | lanzamiento-vertical, propulsante-de-alta-energia, guiado-por-contorno-del-terreno, misil-crucero-moderno | Misiles de crucero lanzados desde buques y submarinos. |
+ataque-en-profundidad-desde-el-mar | ~2002 | I | Ataque en profundidad desde el mar | misil-de-crucero-embarcado, cohete-de-almacenamiento-prolongado, guiado-por-satelite, gps | Ataque a objetivos en tierra desde el mar a gran distancia. |
+misil-antibuque-de-largo-alcance | ~2018 | I | Misil antibuque de largo alcance | ataque-en-profundidad-desde-el-mar, propulsante-insensible, guiado-hibrido | Misiles antibuque de varios cientos de kilómetros. |
+@@ tie-infanteria | Equipo de infantería
+equipo-individual-integrado | ~1970 | I | Equipo individual integrado | fusil-asalto, control-de-calidad-estadistico, kevlar | Uniforme, casco, chaleco y equipo pensados como sistema. |
+soldado-en-red | ~2005 | I | Soldado en red | chaleco-antibalas, fabricacion-integrada, gps | Soldado con radio, posicionamiento y visores enlazados con su unidad. |
+equipo-asistido | ~2025 | I | Equipo asistido | soldado-en-red, fabricacion-aditiva | Exoesqueletos, visores aumentados y armas con control de tiro. |
+@@ air-hipersonico | Vuelo hipersónico
+estatorreactor-de-combustion-supersonica | ~1990 | I | Estatorreactor de combustión supersónica | x-15, postcombustion-eficiente, reentrada-de-precision | Estatorreactores de combustión supersónica. |

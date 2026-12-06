@@ -1,0 +1,86 @@
+{
+ "mascara-de-filtro": {
+  "nombre": "Máscara de filtro",
+  "resumen": "Máscaras con filtro de carbón activo contra gases de guerra, introducidas en 1915-1917."
+ },
+ "traje-protector": {
+  "nombre": "Traje protector",
+  "resumen": "Trajes impermeables de caucho contra agentes vesicantes."
+ },
+ "defensa-civil": {
+  "nombre": "Defensa civil",
+  "resumen": "Refugios, alarmas, evacuación y formación de la población ante bombardeos y ataques nucleares."
+ },
+ "sobrepresion-en-vehiculo": {
+  "nombre": "Sobrepresión en vehículo",
+  "resumen": "Vehículos con sobrepresión de aire filtrado que impiden la entrada de agentes."
+ },
+ "descontaminacion-de-campana": {
+  "nombre": "Descontaminación de campaña",
+  "resumen": "Descontaminación de personal y equipos en campaña."
+ },
+ "proteccion-permeable-ligera": {
+  "nombre": "Protección permeable ligera",
+  "resumen": "Trajes permeables ligeros con carbón activo que dejan transpirar."
+ },
+ "proteccion-integrada": {
+  "nombre": "Protección integrada",
+  "resumen": "Protección integrada en uniforme, vehículos e instalaciones."
+ },
+ "deteccion-quimica-de-campana": {
+  "nombre": "Detección química de campaña",
+  "resumen": "Equipos químicos de campaña para identificar gases."
+ },
+ "deteccion-por-papel-reactivo": {
+  "nombre": "Detección por papel reactivo",
+  "resumen": "Papeles que cambian de color en contacto con agentes químicos."
+ },
+ "espectrometria-de-campana": {
+  "nombre": "Espectrometría de campaña",
+  "resumen": "Detectores portátiles por espectrometría de movilidad iónica que identifican agentes químicos en segundos."
+ },
+ "deteccion-a-distancia": {
+  "nombre": "Detección a distancia",
+  "resumen": "Detección de nubes químicas a distancia por infrarrojo."
+ },
+ "deteccion-biologica-rapida": {
+  "nombre": "Detección biológica rápida",
+  "resumen": "Identificación rápida de bacterias y virus en campaña mediante inmunoensayo y PCR."
+ },
+ "vigilancia-ambiental-continua": {
+  "nombre": "Vigilancia ambiental continua",
+  "resumen": "Redes de sensores que vigilan continuamente el aire en busca de agentes químicos, biológicos y radiactivos."
+ },
+ "cabeza-quimica": {
+  "nombre": "Cabeza química",
+  "resumen": "Proyectiles, bombas y cabezas de cohete cargados con agentes químicos."
+ },
+ "cabeza-biologica": {
+  "nombre": "Cabeza biológica",
+  "resumen": "Municiones cargadas con agentes biológicos; prohibidas por la Convención de 1972."
+ },
+ "agente-binario": {
+  "nombre": "Agente binario",
+  "resumen": "Agentes binarios: dos componentes inocuos que se mezclan en vuelo."
+ },
+ "antidoto-de-campana": {
+  "nombre": "Antídoto de campaña",
+  "resumen": "Antídotos de campaña contra agentes químicos: atropina y oximas."
+ },
+ "profilaxis-masiva": {
+  "nombre": "Profilaxis masiva",
+  "resumen": "Profilaxis masiva con antibióticos y vacunas frente a agentes biológicos."
+ },
+ "vacuna-de-respuesta-rapida": {
+  "nombre": "Vacuna de respuesta rápida",
+  "resumen": "Desarrollo rápido de vacunas ante amenazas biológicas nuevas."
+ },
+ "produccion-de-vacuna-a-escala": {
+  "nombre": "Producción de vacuna a escala",
+  "resumen": "Capacidad industrial para producir vacunas a gran escala en una emergencia."
+ },
+ "plataforma-de-respuesta-en-semanas": {
+  "nombre": "Plataforma de respuesta en semanas",
+  "resumen": "Plataformas de ARN mensajero y vectores virales que producen vacunas en semanas."
+ }
+}

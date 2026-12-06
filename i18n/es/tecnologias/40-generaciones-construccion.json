@@ -1,0 +1,22 @@
+{
+ "vivienda-social": {
+  "nombre": "Vivienda social",
+  "resumen": "Vivienda social construida por el Estado o los municipios."
+ },
+ "planificacion-urbana": {
+  "nombre": "Planificación urbana",
+  "resumen": "Planificación urbana con zonificación y planes generales."
+ },
+ "transporte-metropolitano": {
+  "nombre": "Transporte metropolitano",
+  "resumen": "Redes de metro y cercanías metropolitanas."
+ },
+ "ciudad-eficiente": {
+  "nombre": "Ciudad eficiente",
+  "resumen": "Ciudades que optimizan energía, agua y transporte."
+ },
+ "ciudad-instrumentada": {
+  "nombre": "Ciudad instrumentada",
+  "resumen": "Ciudades con sensores que vigilan tráfico, contaminación y servicios."
+ }
+}

@@ -1,7 +1,0 @@
-# Importado de Blue Marble Crisis con tools/importar_bmc.py. Fechas de juego, sin contrastar.
-@ comunicacion | (existente) | #888888
-@@ soc-medios | Medios y opinión
-bmc-soc-medios-g0 | ~1900 | I | Prensa de masas | rotativa | Periódicos de gran tirada y precio bajo que llegan a millones de lectores. Fecha orientativa; línea tomada de Blue Marble Crisis. |
-bmc-soc-medios-g2 | ~1950 | I | Televisión | radiodifusion, radioenlace-microondas, television-electronica | La televisión se convierte en el principal medio de masas. Fecha orientativa; línea tomada de Blue Marble Crisis. |
-bmc-soc-medios-g4 | ~2000 | I | Medios en red | television-satelite, bmc-ele-radio-g6, web | Prensa, radio y televisión migran a la red. Fecha orientativa; línea tomada de Blue Marble Crisis. |
-bmc-soc-medios-g5 | ~2015 | I | Medios personalizados | bmc-soc-medios-g4, bmc-ele-radio-g7, redes-sociales | Contenidos elegidos para cada persona por algoritmos de recomendación. Fecha orientativa; línea tomada de Blue Marble Crisis. |

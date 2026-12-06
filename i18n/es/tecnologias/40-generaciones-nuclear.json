@@ -1,0 +1,94 @@
+{
+ "reactor-de-investigacion": {
+  "nombre": "Reactor de investigación",
+  "resumen": "Reactores de investigación para producir isótopos y estudiar materiales."
+ },
+ "reactor-compacto": {
+  "nombre": "Reactor compacto",
+  "resumen": "Reactores compactos para buques y bases aisladas."
+ },
+ "reactor-de-seguridad-pasiva": {
+  "nombre": "Reactor de seguridad pasiva",
+  "resumen": "Reactores que se enfrían solos ante un fallo, sin bombas ni operadores: AP1000, ESBWR."
+ },
+ "custodia-centralizada": {
+  "nombre": "Custodia centralizada",
+  "resumen": "Control centralizado de las armas nucleares por la autoridad civil."
+ },
+ "enlace-de-autorizacion": {
+  "nombre": "Enlace de autorización",
+  "resumen": "Procedimientos de autorización y regla de dos personas para el lanzamiento."
+ },
+ "silo-endurecido": {
+  "nombre": "Silo endurecido",
+  "resumen": "Silos de hormigón armado que protegen los misiles intercontinentales de un ataque."
+ },
+ "enlace-de-accion-permisiva": {
+  "nombre": "Enlace de acción permisiva",
+  "resumen": "Bloqueos electrónicos que impiden el uso sin código: PAL."
+ },
+ "mando-resistente": {
+  "nombre": "Mando resistente",
+  "resumen": "Mando nuclear capaz de funcionar tras un primer ataque."
+ },
+ "custodia-distribuida": {
+  "nombre": "Custodia distribuida",
+  "resumen": "Custodia distribuida y verificable de las armas nucleares."
+ },
+ "dispositivo-de-implosion-mejorada": {
+  "nombre": "Dispositivo de implosión mejorada",
+  "resumen": "Implosión con núcleo levitado que mejora el rendimiento."
+ },
+ "miniaturizacion-de-ojivas": {
+  "nombre": "Miniaturización de ojivas",
+  "resumen": "Ojivas lo bastante pequeñas para misiles y proyectiles de artillería."
+ },
+ "triada-estrategica-completa": {
+  "nombre": "Tríada estratégica completa",
+  "resumen": "Misiles terrestres, submarinos lanzamisiles y bombarderos como tres vías de represalia nuclear."
+ },
+ "ojiva-de-potencia-seleccionable": {
+  "nombre": "Ojiva de potencia seleccionable",
+  "resumen": "Ojivas de potencia seleccionable antes del lanzamiento."
+ },
+ "deteccion-sismica-de-ensayos": {
+  "nombre": "Detección sísmica de ensayos",
+  "resumen": "Detección sísmica de ensayos nucleares subterráneos."
+ },
+ "vigilancia-atmosferica": {
+  "nombre": "Vigilancia atmosférica",
+  "resumen": "Detección de radionúclidos en la atmósfera tras un ensayo nuclear."
+ },
+ "inspeccion-internacional": {
+  "nombre": "Inspección internacional",
+  "resumen": "Inspecciones del Organismo Internacional de Energía Atómica."
+ },
+ "verificacion-por-satelite": {
+  "nombre": "Verificación por satélite",
+  "resumen": "Verificación de tratados desde satélite."
+ },
+ "vigilancia-continua": {
+  "nombre": "Vigilancia continua",
+  "resumen": "Red de vigilancia continua del Tratado de Prohibición Completa."
+ },
+ "reactor-de-larga-duracion": {
+  "nombre": "Reactor de larga duración",
+  "resumen": "Reactores navales con núcleos de larga vida que reducen las recargas."
+ },
+ "reactor-naval-silencioso": {
+  "nombre": "Reactor naval silencioso",
+  "resumen": "Reactores con circulación natural para reducir el ruido."
+ },
+ "reactor-de-vida-de-casco": {
+  "nombre": "Reactor de vida de casco",
+  "resumen": "Núcleos que duran toda la vida del buque sin recarga."
+ },
+ "centrifugacion-avanzada": {
+  "nombre": "Centrifugación avanzada",
+  "resumen": "Centrífugas de fibra de carbono más rápidas y eficientes."
+ },
+ "separacion-por-laser": {
+  "nombre": "Separación por láser",
+  "resumen": "Separación de isótopos mediante láseres sintonizados."
+ }
+}

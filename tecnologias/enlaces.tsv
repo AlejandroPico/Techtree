@@ -1529,105 +1529,105 @@ presa-arco	Q890545	Presa de arco	Arch dam	Kölnbreinspeicher.jpg
 canal-castilla	Q1032560	Canal de Castilla	Canal de Castilla	Canal de Castilla.jpg				
 depuradora					Manchester	53.48	-2.24	texto
 desalinizacion	Q272175	Ósmosis inversa	Reverse osmosis	PlantaSchemaFiction.png				
-bmc-bio-biotecnologia-g4	Q862838	Biología sintética	Synthetic biology					
-bmc-soc-medios-g2	Q289	Televisión	Television	LG smart TV.jpg				
-bmc-doc-tie-g1	Q241059	Guerra de trincheras	Trench warfare	Bundesarchiv Bild 136-B0560, Frankreich, Kavalleristen im Schützengraben.jpg				
-bmc-doc-tie-g3	Q1418029	Armas combinadas	Combined arms					
-bmc-doc-contrainsurgencia-g1	Q6073630	Guerra irregular	Irregular warfare					
-bmc-doc-air-g0	Q3306321	Reconocimiento aéreo	Aerial reconnaissance	Akustische Luftaufklärung der deutschen Feldartillerie 1917.jpg				
-bmc-doc-air-g1	Q898788	Superioridad aérea	Air supremacy					
-bmc-doc-air-g2	Q841418	Bombardeo estratégico	Strategic bombing					
-bmc-doc-air-g3	Q1050818	Apoyo aéreo cercano	Close air support	US soldiers on the tigris river.jpg				
-bmc-doc-montania-g1	Q4379451	Guerra ártica	Cold-weather warfare	Navy Seals Winter warfare at Mammoth Mountain, California, in December 2014.jpg				
-bmc-doc-montania-g4	Q860251	Guerra urbana	Urban warfare	Soviet Artillery Urban Training by John F. Hessenauer Jr., 1982.jpg				
-bmc-doc-ciber-g0	Q5154228	Seguridad de las comunicaciones	Communications security					
-bmc-doc-ciber-g1	Q911036	Guerra de la información	Information warfare					
-bmc-ele-radio-g1	Q124850401	Radio de válvulas						
-bmc-inf-simulacion-g0					Prusia	52.5	13.4	texto
-bmc-inf-simulacion-g5	Q25099680	Gemelo digital	Digital twin					
-bmc-ele-inteligencia-g1	Q1367488	Radiogoniometría	Direction finding					
-bmc-ele-sensores-g5	Q1761440	Imagen multiespectral						
-bmc-ele-computacion-g0	Q211586	Calculadora mecánica	Mechanical calculator	Mechanical-calculator-Brunsviga-15-01.jpg	Normandía	49.183333333	-0.35	wikidata-lugar
-bmc-ele-computacion-g6	Q232661	Computación paralela	Parallel computing					
-bmc-ele-computacion-g7	Q180634	Computación distribuida	Distributed computing					
-bmc-ele-computacion-g8	Q1190465	Computación de alto rendimiento	High-performance computing					
-bmc-inf-redes-g0	Q506273	Conmutación de circuitos	Circuit switching					
-bmc-ele-radar-g1					Reino Unido	53.0	-1.8	texto
-bmc-ele-radar-g3	Q1334213	Radar Doppler	Doppler radar	Doppler Weather Radar - NOAA.jpg				
-bmc-inf-mando-g1					Estados Unidos	39.0	-98.0	texto
-bmc-inf-datos-g3	Q193351	Almacén de datos	Data warehouse	Data warehouse overview.JPG				
-bmc-inf-ciberdefensa-g0	Q228502	Control de acceso	Access control	Budapest Airport 02 26 14 585000.jpeg				
-bmc-app-apagon					Ucrania	49.0	31.0	texto
-bmc-app-uuv	Q2496586	Vehículo submarino no tripulado	Unmanned underwater vehicle	Autonomous Underwater Vehicule Alistar 3000 - Eca 2.jpg				
-bmc-inf-criptografia-g5	Q2154943	Cifrado homomórfico	Homomorphic encryption					
-bmc-app-misil-tactico	Q392399	Misil balístico táctico	Tactical ballistic missile	Atacms 02.jpg				
-bmc-app-misil-medio	Q369330	Misil balístico de alcance medio	Medium-range ballistic missile	MRBM-IRBM.jpg				
-bmc-ind-siderurgia-g0	Q967996	Acero al carbono	Carbon steel					
-bmc-ind-siderurgia-g1	Q1070521	Acero aleado	Alloy steel					
-bmc-ind-montaje-g0	Q215768	Producción en cadena	Mass production	Hyundai car assembly line.jpg				
-bmc-int-agentes-g2					Reino Unido	53.0	-1.8	texto
-bmc-cin-personal-g1	Q302088	Clasificación de documentos	Document classification					
-bmc-int-criptoanalisis-g1					Reino Unido	53.0	-1.8	texto
-bmc-int-escucha-g2					Reino Unido	53.0	-1.8	texto
-bmc-soc-sanidad-g0	Q5897638	Higiene pública						
-bmc-med-epidemias-g4	Q5382704	Vigilancia epidemiológica	Epidemiological surveillance					
-bmc-med-trauma-g0	Q133981	Primeros auxilios	First aid					
-bmc-med-evacuacion-g3					Corea	36.5	127.8	texto
-bmc-med-investigacion-g0	Q2296168	Laboratorio clínico	Medical laboratory	Clinical Pathology Blood Testing Laboratory in Navi Mumbai, India.jpg				
-bmc-tie-logistica-g2	Q1824206	Cadena de suministro	Supply chain	Disintermediation graphic.PNG				
-bmc-mar-propulsion-g0	Q189859	Turbina de vapor	Steam turbine	Dampfturbine Laeufer01.jpg				
-bmc-air-as-g2	Q680879	Bomba planeadora	Glide bomb	Boeing GBU-39 Small Diameter Bomb.jpg				
-bmc-air-as-g6	Q15832656	Munición merodeadora	Loitering munition	2023 IRGC Aerospace Force achievements Exhibition in Qom (33).jpg				
-bmc-tie-ingenieria-g1	Q787417	Puente móvil	Moveable bridge	Joensuun kanava.jpg				
-bmc-app-artilleria-autopropulsada	Q2000908	Artillería autopropulsada	Self-propelled artillery	2s7 by Edward L Cooper.jpg				
-bmc-tie-mecanizacion-g3	Q202825	Vehículo de combate de infantería	Infantry fighting vehicle	BMP-2 NVA.JPG				
-bmc-mar-sonar-g0	Q798062	Hidrófono	Hydrophone	Схема к статье «Гидрофон». Военная энциклопедия Сытина (Санкт-Петербург, 1911-1915).jpg				
-bmc-tie-blindaje-g2					URSS	55.75	37.62	texto
-bmc-tie-blindaje-g3	Q966330	Blindaje compuesto	Composite armour					
-bmc-tie-blindaje-g4	Q1052411	Blindaje reactivo	Reactive armour	PT-91 Twardy NTW 5 93 8.jpg				
-bmc-tie-especiales-g1					Reino Unido	53.0	-1.8	texto
-bmc-tie-especiales-g2	Q864306	Fuerzas aerotransportadas	Airborne forces	60th Troop Carrier Group - Aldermaston.jpg	Creta	35.24	24.8	texto
-bmc-air-bombardero-g1	Q3534114	Bombardero pesado	Heavy bomber	Tu-142MR-1990.jpg				
-bmc-tie-canon-g2	Q1370129	Cañón antitanque	Anti-tank gun	Enemy shell landing close to 6-pound gun, North African Campaign, WWII (36845603260).jpg				
-bmc-app-carro-principal	Q920182	Carro de combate principal	Main battle tank	M1 Abrams noBG.jpg				
-bmc-tie-atgm-g3					Milán	45.46	9.19	texto
-bmc-tie-atgm-g4	Q868511	Dispara y olvida	Fire-and-forget					
-bmc-app-destructor	Q1499623	Destructor de escolta	Destroyer escort	USS Evarts (DE-5) underway at sea in 1944.jpg				
-bmc-air-transporte-g2	Q142804	Reabastecimiento en vuelo	Aerial refueling	R3Y Tradewind refuelling.jpg				
-bmc-mar-aeronaval-g4	Q868705	Catapulta electromagnética	Mass driver					
-bmc-air-caza-g4	Q850403	Caza polivalente	Multirole combat aircraft					
-bmc-tie-cohete-g1	Q506219	Lanzacohetes múltiple	Multiple rocket launcher	Oganj 2.JPG				
-bmc-air-furtividad-g0	Q196295	Camuflaje activo	Active camouflage					
-bmc-air-helicoptero-g2	Q753058	Helicóptero de ataque	Attack helicopter	Apache Helicopter Firing Rockets MOD 45154922.jpg				
-bmc-air-helicoptero-g3	Q2915184	Rotor rígido	Rigid rotor					
-bmc-mar-misil-g0	Q643532	Misil antibuque	Anti-ship missile	AGM-84 Harpoon launched from USS Leahy (CG-16).jpg				
-bmc-nuc-reactor-g1	Q1438105	Reactor de investigación	Research reactor					
-bmc-soc-movilizacion-g1	Q1476218	Economía de guerra	War economy					
-bmc-pol-partidos-g1	Q3896851	Partido de masas	Mass party					
-bmc-pol-orden-g2	Q2101516	Policía política						
-bmc-pol-diplomacia-g2	Q353979	Diplomacia cultural	Cultural diplomacy					
-bmc-pol-diplomacia-g3	Q1758100	Diplomacia pública	Public diplomacy					
-bmc-act-fundar-servicio					Reino Unido	53.0	-1.8	texto
-bmc-act-ley-secretos	Q99477026	Ley de secretos oficiales						
-bmc-act-reconversion	Q9067269	Reconversión industrial						
-bmc-soc-servicios-g1					Estados Unidos	39.0	-98.0	texto
-bmc-soc-informacion-g2	Q163698	Guerra psicológica	Psychological warfare					
-bmc-soc-derechos-g1	Q2915476	Derechos laborales	Labor rights					
-bmc-soc-derechos-g2	Q316254	Igualdad ante la ley	Equality before the law	Place de la République - Égalité.jpg				
-bmc-soc-derechos-g4	Q456632	Protección de datos personales	Information privacy					
-bmc-soc-derechos-g5	Q113462	Derechos digitales	Digital rights	HumanRightsLogo.svg				
-bmc-eco-banca-g2	Q319845	Banca de inversión	Investment banking					
-bmc-eco-banca-g4	Q20057314	Banca electrónica						
-bmc-eco-comercio-g0	Q256330	Comercio bilateral	Bilateral trade					
-bmc-eco-comercio-g2	Q3929782	Zona de libre comercio	Free-trade zone					
-bmc-eco-capital-g0	Q11691	Bolsa de valores	Stock exchange	NY stock exchange traders floor LC-U9-10548-6.jpg				
-bmc-eco-capital-g2	Q1934287	Mercado de derivados	Derivatives market					
-bmc-eco-fiscalidad-g0	Q179222	Impuesto sobre la renta	Income tax		Estados Unidos	39.0	-98.0	texto
-bmc-eco-fiscalidad-g2					Francia	46.6	2.4	texto
-bmc-eco-fiscalidad-g4	Q1513250	Fiscalidad internacional	International taxation					
-bmc-eco-planificacion-g0	Q2916326	Plan quinquenal	Five-year plan		URSS	55.75	37.62	texto
-bmc-eco-planificacion-g4	Q441635	Planificación indicativa	Indicative planning					
-bmc-eco-recursos-g1	Q843478	Racionamiento	Rationing	U.S. gas rationing stamps 1974.jpg				
+biologia-sintetica	Q862838	Biología sintética	Synthetic biology					
+television	Q289	Televisión	Television	LG smart TV.jpg				
+guerra-de-trincheras	Q241059	Guerra de trincheras	Trench warfare	Bundesarchiv Bild 136-B0560, Frankreich, Kavalleristen im Schützengraben.jpg				
+armas-combinadas	Q1418029	Armas combinadas	Combined arms					
+guerra-irregular	Q6073630	Guerra irregular	Irregular warfare					
+reconocimiento-aereo	Q3306321	Reconocimiento aéreo	Aerial reconnaissance	Akustische Luftaufklärung der deutschen Feldartillerie 1917.jpg				
+superioridad-aerea	Q898788	Superioridad aérea	Air supremacy					
+bombardeo-estrategico	Q841418	Bombardeo estratégico	Strategic bombing					
+apoyo-aereo-cercano	Q1050818	Apoyo aéreo cercano	Close air support	US soldiers on the tigris river.jpg				
+guerra-artica	Q4379451	Guerra ártica	Cold-weather warfare	Navy Seals Winter warfare at Mammoth Mountain, California, in December 2014.jpg				
+guerra-urbana	Q860251	Guerra urbana	Urban warfare	Soviet Artillery Urban Training by John F. Hessenauer Jr., 1982.jpg				
+seguridad-de-las-comunicaciones	Q5154228	Seguridad de las comunicaciones	Communications security					
+guerra-de-la-informacion	Q911036	Guerra de la información	Information warfare					
+radio-de-valvulas	Q124850401	Radio de válvulas						
+juego-de-mesa-de-estado-mayor					Prusia	52.5	13.4	texto
+gemelo-digital	Q25099680	Gemelo digital	Digital twin					
+radiogoniometria	Q1367488	Radiogoniometría	Direction finding					
+imagen-multiespectral	Q1761440	Imagen multiespectral						
+calculadora-mecanica	Q211586	Calculadora mecánica	Mechanical calculator	Mechanical-calculator-Brunsviga-15-01.jpg	Normandía	49.183333333	-0.35	wikidata-lugar
+computacion-paralela	Q232661	Computación paralela	Parallel computing					
+computacion-distribuida	Q180634	Computación distribuida	Distributed computing					
+computacion-de-alto-rendimiento	Q1190465	Computación de alto rendimiento	High-performance computing					
+conmutacion-de-circuitos	Q506273	Conmutación de circuitos	Circuit switching					
+radar-de-vigilancia					Reino Unido	53.0	-1.8	texto
+radar-doppler	Q1334213	Radar Doppler	Doppler radar	Doppler Weather Radar - NOAA.jpg				
+mando-automatizado					Estados Unidos	39.0	-98.0	texto
+almacen-de-datos	Q193351	Almacén de datos	Data warehouse	Data warehouse overview.JPG				
+control-de-acceso	Q228502	Control de acceso	Access control	Budapest Airport 02 26 14 585000.jpeg				
+negacion-de-la-red-electrica					Ucrania	49.0	31.0	texto
+vehiculo-submarino-no-tripulado	Q2496586	Vehículo submarino no tripulado	Unmanned underwater vehicle	Autonomous Underwater Vehicule Alistar 3000 - Eca 2.jpg				
+cifrado-homomorfico	Q2154943	Cifrado homomórfico	Homomorphic encryption					
+misil-balistico-tactico	Q392399	Misil balístico táctico	Tactical ballistic missile	Atacms 02.jpg				
+misil-balistico-de-alcance-medio	Q369330	Misil balístico de alcance medio	Medium-range ballistic missile	MRBM-IRBM.jpg				
+acero-al-carbono	Q967996	Acero al carbono	Carbon steel					
+acero-aleado-2	Q1070521	Acero aleado	Alloy steel					
+produccion-en-cadena	Q215768	Producción en cadena	Mass production	Hyundai car assembly line.jpg				
+red-clandestina-de-guerra					Reino Unido	53.0	-1.8	texto
+clasificacion-de-documentos	Q302088	Clasificación de documentos	Document classification					
+analisis-de-claves-de-campana					Reino Unido	53.0	-1.8	texto
+estacion-de-escucha-permanente					Reino Unido	53.0	-1.8	texto
+higiene-publica	Q5897638	Higiene pública						
+vigilancia-epidemiologica	Q5382704	Vigilancia epidemiológica	Epidemiological surveillance					
+primeros-auxilios-2	Q133981	Primeros auxilios	First aid					
+evacuacion-por-helicoptero					Corea	36.5	127.8	texto
+laboratorio-clinico	Q2296168	Laboratorio clínico	Medical laboratory	Clinical Pathology Blood Testing Laboratory in Navi Mumbai, India.jpg				
+cadena-de-suministro	Q1824206	Cadena de suministro	Supply chain	Disintermediation graphic.PNG				
+turbina-de-vapor	Q189859	Turbina de vapor	Steam turbine	Dampfturbine Laeufer01.jpg				
+bomba-planeadora	Q680879	Bomba planeadora	Glide bomb	Boeing GBU-39 Small Diameter Bomb.jpg				
+municion-merodeadora	Q15832656	Munición merodeadora	Loitering munition	2023 IRGC Aerospace Force achievements Exhibition in Qom (33).jpg				
+puente-movil	Q787417	Puente móvil	Moveable bridge	Joensuun kanava.jpg				
+artilleria-autopropulsada	Q2000908	Artillería autopropulsada	Self-propelled artillery	2s7 by Edward L Cooper.jpg				
+vehiculo-de-combate-de-infanteria	Q202825	Vehículo de combate de infantería	Infantry fighting vehicle	BMP-2 NVA.JPG				
+hidrofono	Q798062	Hidrófono	Hydrophone	Схема к статье «Гидрофон». Военная энциклопедия Сытина (Санкт-Петербург, 1911-1915).jpg				
+blindaje-inclinado					URSS	55.75	37.62	texto
+blindaje-compuesto	Q966330	Blindaje compuesto	Composite armour					
+blindaje-reactivo	Q1052411	Blindaje reactivo	Reactive armour	PT-91 Twardy NTW 5 93 8.jpg				
+comandos					Reino Unido	53.0	-1.8	texto
+fuerzas-aerotransportadas	Q864306	Fuerzas aerotransportadas	Airborne forces	60th Troop Carrier Group - Aldermaston.jpg	Creta	35.24	24.8	texto
+bombardero-pesado	Q3534114	Bombardero pesado	Heavy bomber	Tu-142MR-1990.jpg				
+canon-antitanque	Q1370129	Cañón antitanque	Anti-tank gun	Enemy shell landing close to 6-pound gun, North African Campaign, WWII (36845603260).jpg				
+carro-de-combate-principal	Q920182	Carro de combate principal	Main battle tank	M1 Abrams noBG.jpg				
+guia-semiautomatica					Milán	45.46	9.19	texto
+dispara-y-olvida	Q868511	Dispara y olvida	Fire-and-forget					
+destructor-de-escolta	Q1499623	Destructor de escolta	Destroyer escort	USS Evarts (DE-5) underway at sea in 1944.jpg				
+reabastecimiento-en-vuelo	Q142804	Reabastecimiento en vuelo	Aerial refueling	R3Y Tradewind refuelling.jpg				
+catapulta-electromagnetica	Q868705	Catapulta electromagnética	Mass driver					
+caza-polivalente	Q850403	Caza polivalente	Multirole combat aircraft					
+lanzacohetes-multiple	Q506219	Lanzacohetes múltiple	Multiple rocket launcher	Oganj 2.JPG				
+camuflaje-activo	Q196295	Camuflaje activo	Active camouflage					
+helicoptero-de-ataque	Q753058	Helicóptero de ataque	Attack helicopter	Apache Helicopter Firing Rockets MOD 45154922.jpg				
+rotor-rigido	Q2915184	Rotor rígido	Rigid rotor					
+misil-antibuque	Q643532	Misil antibuque	Anti-ship missile	AGM-84 Harpoon launched from USS Leahy (CG-16).jpg				
+reactor-de-investigacion	Q1438105	Reactor de investigación	Research reactor					
+economia-de-guerra	Q1476218	Economía de guerra	War economy					
+partido-de-masas	Q3896851	Partido de masas	Mass party					
+policia-politica	Q2101516	Policía política						
+diplomacia-cultural	Q353979	Diplomacia cultural	Cultural diplomacy					
+diplomacia-publica	Q1758100	Diplomacia pública	Public diplomacy					
+fundar-un-servicio-de-inteligencia					Reino Unido	53.0	-1.8	texto
+ley-de-secretos-oficiales	Q99477026	Ley de secretos oficiales						
+reconversion-industrial	Q9067269	Reconversión industrial						
+pensiones-publicas					Estados Unidos	39.0	-98.0	texto
+guerra-psicologica	Q163698	Guerra psicológica	Psychological warfare					
+derechos-laborales	Q2915476	Derechos laborales	Labor rights					
+igualdad-ante-la-ley	Q316254	Igualdad ante la ley	Equality before the law	Place de la République - Égalité.jpg				
+proteccion-de-datos-personales	Q456632	Protección de datos personales	Information privacy					
+derechos-digitales	Q113462	Derechos digitales	Digital rights	HumanRightsLogo.svg				
+banca-de-inversion	Q319845	Banca de inversión	Investment banking					
+banca-electronica	Q20057314	Banca electrónica						
+comercio-bilateral	Q256330	Comercio bilateral	Bilateral trade					
+zona-de-libre-comercio	Q3929782	Zona de libre comercio	Free-trade zone					
+bolsa-de-valores	Q11691	Bolsa de valores	Stock exchange	NY stock exchange traders floor LC-U9-10548-6.jpg				
+mercado-de-derivados	Q1934287	Mercado de derivados	Derivatives market					
+impuesto-sobre-la-renta	Q179222	Impuesto sobre la renta	Income tax		Estados Unidos	39.0	-98.0	texto
+impuesto-sobre-el-valor-anadido					Francia	46.6	2.4	texto
+fiscalidad-internacional	Q1513250	Fiscalidad internacional	International taxation					
+plan-quinquenal	Q2916326	Plan quinquenal	Five-year plan		URSS	55.75	37.62	texto
+planificacion-indicativa	Q441635	Planificación indicativa	Indicative planning					
+racionamiento	Q843478	Racionamiento	Rationing	U.S. gas rationing stamps 1974.jpg				
 falange-sumeria					Sumer	31.3	45.6	texto
 ejercito-permanente	Q1365383	Ejército permanente	Standing army					
 tactica-carros					Egipto	26.8	30.8	texto

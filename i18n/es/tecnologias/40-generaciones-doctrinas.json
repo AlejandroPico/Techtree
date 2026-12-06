@@ -1,0 +1,190 @@
+{
+ "infanteria-de-masas": {
+  "nombre": "Infantería de masas",
+  "resumen": "Ejércitos de reclutas en masa que atacan en formación cerrada con apoyo de artillería: la doctrina de 1914."
+ },
+ "guerra-de-trincheras": {
+  "nombre": "Guerra de trincheras",
+  "resumen": "Líneas fortificadas continuas, ataques tras bombardeos prolongados y desgaste: el Frente Occidental."
+ },
+ "guerra-movil": {
+  "nombre": "Guerra móvil",
+  "resumen": "Concentración de carros, aviación y radio para romper y explotar en profundidad: la guerra relámpago alemana."
+ },
+ "armas-combinadas": {
+  "nombre": "Armas combinadas",
+  "resumen": "Infantería, carros, artillería e ingenieros integrados en grupos de combate que se apoyan mutuamente."
+ },
+ "defensa-elastica-en-profundidad": {
+  "nombre": "Defensa elástica en profundidad",
+  "resumen": "Defensa escalonada que cede terreno para desgastar al atacante y contraatacar sus flancos."
+ },
+ "batalla-aeroterrestre": {
+  "nombre": "Batalla aeroterrestre",
+  "resumen": "AirLand Battle: ataque simultáneo al frente y a la retaguardia enemiga con fuego aéreo y terrestre."
+ },
+ "maniobra-distribuida": {
+  "nombre": "Maniobra distribuida",
+  "resumen": "Pequeñas unidades dispersas y conectadas que se concentran solo para atacar."
+ },
+ "combate-multidominio": {
+  "nombre": "Combate multidominio",
+  "resumen": "Operaciones coordinadas en tierra, mar, aire, espacio y ciberespacio."
+ },
+ "flota-de-batalla": {
+  "nombre": "Flota de batalla",
+  "resumen": "Flotas de acorazados que buscan la batalla decisiva, según la teoría del poder naval de Mahan."
+ },
+ "guerra-de-corso": {
+  "nombre": "Guerra de corso",
+  "resumen": "Ataque al comercio enemigo con submarinos y cruceros auxiliares."
+ },
+ "escolta-de-convoyes": {
+  "nombre": "Escolta de convoyes",
+  "resumen": "Mercantes agrupados con escolta antisubmarina: batalla del Atlántico."
+ },
+ "proyeccion-aeronaval": {
+  "nombre": "Proyección aeronaval",
+  "resumen": "El portaaviones como núcleo de la flota para golpear en tierra y en el mar."
+ },
+ "disuasion-submarina": {
+  "nombre": "Disuasión submarina",
+  "resumen": "Submarinos lanzamisiles ocultos en el océano como garantía de represalia nuclear."
+ },
+ "doctrina-naval-integrada": {
+  "nombre": "Doctrina naval integrada",
+  "resumen": "Coordinación de superficie, submarinos y aviación naval en una sola doctrina."
+ },
+ "control-del-mar-en-red": {
+  "nombre": "Control del mar en red",
+  "resumen": "Control del mar mediante buques, aviones y sensores conectados."
+ },
+ "negacion-de-area-maritima": {
+  "nombre": "Negación de área marítima",
+  "resumen": "Misiles y submarinos costeros que impiden acercarse a una flota superior."
+ },
+ "pacificacion-colonial": {
+  "nombre": "Pacificación colonial",
+  "resumen": "Control del territorio colonial con columnas y puestos."
+ },
+ "guerra-irregular": {
+  "nombre": "Guerra irregular",
+  "resumen": "Guerrilla y lucha contra la guerrilla tras la Segunda Guerra Mundial."
+ },
+ "contrainsurgencia-poblacional": {
+  "nombre": "Contrainsurgencia poblacional",
+  "resumen": "Ganarse a la población para aislar a la insurgencia: Malasia."
+ },
+ "estabilizacion": {
+  "nombre": "Estabilización",
+  "resumen": "Operaciones de estabilización tras el conflicto."
+ },
+ "asesoramiento-y-capacitacion": {
+  "nombre": "Asesoramiento y capacitación",
+  "resumen": "Formar, equipar y asesorar a las fuerzas armadas locales."
+ },
+ "reconocimiento-aereo": {
+  "nombre": "Reconocimiento aéreo",
+  "resumen": "La aviación como ojos del ejército: reconocimiento y corrección del tiro artillero."
+ },
+ "superioridad-aerea": {
+  "nombre": "Superioridad aérea",
+  "resumen": "Destruir la aviación enemiga para dominar el cielo antes de cualquier otra misión."
+ },
+ "bombardeo-estrategico": {
+  "nombre": "Bombardeo estratégico",
+  "resumen": "Bombardeo de industria y ciudades para quebrar la capacidad de guerra enemiga, según Douhet."
+ },
+ "apoyo-aereo-cercano": {
+  "nombre": "Apoyo aéreo cercano",
+  "resumen": "Aviones que atacan objetivos cercanos a las tropas propias en coordinación con ellas."
+ },
+ "supresion-de-defensas": {
+  "nombre": "Supresión de defensas",
+  "resumen": "Neutralizar radares y misiles antiaéreos antes de atacar: misiones Wild Weasel."
+ },
+ "campana-de-precision": {
+  "nombre": "Campaña de precisión",
+  "resumen": "Campañas de bombas guiadas contra centros de gravedad: Guerra del Golfo (1991)."
+ },
+ "negacion-de-area-aerea": {
+  "nombre": "Negación de área aérea",
+  "resumen": "Defensas antiaéreas que niegan el uso del espacio aéreo propio al adversario."
+ },
+ "tropas-de-montana": {
+  "nombre": "Tropas de montaña",
+  "resumen": "Unidades alpinas especializadas: Alpini, Gebirgsjäger."
+ },
+ "guerra-artica": {
+  "nombre": "Guerra ártica",
+  "resumen": "Combate con frío extremo, esquís y trineos: guerra de Invierno."
+ },
+ "guerra-en-selva": {
+  "nombre": "Guerra en selva",
+  "resumen": "Patrullas, emboscadas y abastecimiento aéreo en selva."
+ },
+ "guerra-en-desierto": {
+  "nombre": "Guerra en desierto",
+  "resumen": "Movilidad, abastecimiento de agua y navegación en desierto: el Afrika Korps y el LRDG."
+ },
+ "guerra-urbana": {
+  "nombre": "Guerra urbana",
+  "resumen": "Combate casa por casa en ciudades, con equipos pequeños y apoyo de fuego directo."
+ },
+ "combate-subterraneo": {
+  "nombre": "Combate subterráneo",
+  "resumen": "Combate en túneles e instalaciones subterráneas."
+ },
+ "seguridad-de-las-comunicaciones": {
+  "nombre": "Seguridad de las comunicaciones",
+  "resumen": "Protección de comunicaciones contra escucha (COMSEC)."
+ },
+ "guerra-de-la-informacion": {
+  "nombre": "Guerra de la información",
+  "resumen": "La información como arma: guerra de mando y control."
+ },
+ "operaciones-en-el-ciberespacio": {
+  "nombre": "Operaciones en el ciberespacio",
+  "resumen": "El ciberespacio como ámbito de operaciones militares con mandos propios."
+ },
+ "defensa-activa-en-red": {
+  "nombre": "Defensa activa en red",
+  "resumen": "Actuar contra la amenaza en redes ajenas antes de que ataque."
+ },
+ "represalia-masiva": {
+  "nombre": "Represalia masiva",
+  "resumen": "Amenaza de represalia nuclear total ante cualquier agresión (doctrina Dulles)."
+ },
+ "respuesta-flexible": {
+  "nombre": "Respuesta flexible",
+  "resumen": "Respuesta graduada, convencional o nuclear, según la escala de la agresión."
+ },
+ "capacidad-de-segundo-golpe": {
+  "nombre": "Capacidad de segundo golpe",
+  "resumen": "Fuerzas nucleares que sobreviven a un primer ataque y aseguran la represalia."
+ },
+ "estabilidad-estrategica": {
+  "nombre": "Estabilidad estratégica",
+  "resumen": "Control de armamentos y equilibrio para evitar la guerra por accidente."
+ },
+ "disuasion-integrada": {
+  "nombre": "Disuasión integrada",
+  "resumen": "Disuasión que combina nuclear, convencional, espacio y ciberespacio."
+ },
+ "reconocimiento-desde-orbita": {
+  "nombre": "Reconocimiento desde órbita",
+  "resumen": "Uso de satélites de reconocimiento para la planificación estratégica."
+ },
+ "apoyo-espacial-a-la-fuerza": {
+  "nombre": "Apoyo espacial a la fuerza",
+  "resumen": "Satélites de comunicaciones, navegación y alerta integrados en las operaciones."
+ },
+ "dependencia-orbital-reconocida": {
+  "nombre": "Dependencia orbital reconocida",
+  "resumen": "Las fuerzas armadas reconocen que dependen del espacio para combatir."
+ },
+ "resiliencia-orbital": {
+  "nombre": "Resiliencia orbital",
+  "resumen": "Constelaciones redundantes que soportan ataques a satélites."
+ }
+}

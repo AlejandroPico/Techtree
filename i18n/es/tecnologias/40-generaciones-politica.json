@@ -1,0 +1,250 @@
+{
+ "servicio-militar-general": {
+  "nombre": "Servicio militar general",
+  "resumen": "Servicio militar obligatorio para todos los varones."
+ },
+ "economia-de-guerra": {
+  "nombre": "Economía de guerra",
+  "resumen": "Economía nacional subordinada a la guerra: racionamiento, control de precios y trabajo dirigido."
+ },
+ "movilizacion-total": {
+  "nombre": "Movilización total",
+  "resumen": "Movilización de toda la sociedad, incluidas las mujeres en la industria."
+ },
+ "reserva-profesional": {
+  "nombre": "Reserva profesional",
+  "resumen": "Reservistas profesionales en lugar de reclutamiento."
+ },
+ "movilizacion-selectiva": {
+  "nombre": "Movilización selectiva",
+  "resumen": "Movilización selectiva según perfiles profesionales."
+ },
+ "resiliencia-civil": {
+  "nombre": "Resiliencia civil",
+  "resumen": "Preparación de la población civil ante crisis y conflictos."
+ },
+ "administracion-de-notables": {
+  "nombre": "Administración de notables",
+  "resumen": "Administración en manos de notables y clientelas locales."
+ },
+ "funcion-publica-profesional": {
+  "nombre": "Función pública profesional",
+  "resumen": "Funcionarios de carrera seleccionados por oposición."
+ },
+ "administracion-de-guerra": {
+  "nombre": "Administración de guerra",
+  "resumen": "Ministerios y juntas extraordinarios que dirigen la economía de guerra."
+ },
+ "administracion-de-bienestar": {
+  "nombre": "Administración de bienestar",
+  "resumen": "Administración que gestiona sanidad, pensiones y educación universales."
+ },
+ "administracion-descentralizada": {
+  "nombre": "Administración descentralizada",
+  "resumen": "Transferencia de competencias a regiones y municipios."
+ },
+ "administracion-informatizada": {
+  "nombre": "Administración informatizada",
+  "resumen": "Administración pública informatizada."
+ },
+ "administracion-digital": {
+  "nombre": "Administración digital",
+  "resumen": "Trámites administrativos por internet."
+ },
+ "administracion-basada-en-datos": {
+  "nombre": "Administración basada en datos",
+  "resumen": "Administración que decide con análisis de datos."
+ },
+ "prensa-afin": {
+  "nombre": "Prensa afín",
+  "resumen": "Periódicos afines al gobierno."
+ },
+ "oficina-de-propaganda-de-guerra": {
+  "nombre": "Oficina de propaganda de guerra",
+  "resumen": "Oficinas oficiales de propaganda de guerra: Comité Creel (1917)."
+ },
+ "propaganda-radiofonica": {
+  "nombre": "Propaganda radiofónica",
+  "resumen": "Propaganda radiofónica de masas."
+ },
+ "propaganda-de-masas": {
+  "nombre": "Propaganda de masas",
+  "resumen": "Propaganda de masas con cine, radio y prensa controlados."
+ },
+ "propaganda-televisada": {
+  "nombre": "Propaganda televisada",
+  "resumen": "Propaganda televisada."
+ },
+ "guerra-politica": {
+  "nombre": "Guerra política",
+  "resumen": "Uso coordinado de propaganda, diplomacia y apoyo encubierto para debilitar al adversario."
+ },
+ "sondeo-de-opinion-publica": {
+  "nombre": "Sondeo de opinión pública",
+  "resumen": "Sondeos de opinión pública permanentes."
+ },
+ "comunicacion-politica-segmentada": {
+  "nombre": "Comunicación política segmentada",
+  "resumen": "Comunicación política segmentada por grupos de votantes."
+ },
+ "comunicacion-politica-automatizada": {
+  "nombre": "Comunicación política automatizada",
+  "resumen": "Comunicación política automatizada."
+ },
+ "notables-y-clientelas": {
+  "nombre": "Notables y clientelas",
+  "resumen": "Política de notables y clientelas locales."
+ },
+ "partido-de-masas": {
+  "nombre": "Partido de masas",
+  "resumen": "Partidos de masas con afiliados y prensa propia."
+ },
+ "partido-unico": {
+  "nombre": "Partido único",
+  "resumen": "Régimen de partido único."
+ },
+ "sistema-de-partidos-estable": {
+  "nombre": "Sistema de partidos estable",
+  "resumen": "Sistema de partidos estable."
+ },
+ "representacion-proporcional-consolidada": {
+  "nombre": "Representación proporcional consolidada",
+  "resumen": "Representación proporcional consolidada."
+ },
+ "financiacion-regulada-de-partidos": {
+  "nombre": "Financiación regulada de partidos",
+  "resumen": "Financiación pública y regulada de partidos."
+ },
+ "participacion-digital": {
+  "nombre": "Participación digital",
+  "resumen": "Participación política por medios digitales."
+ },
+ "policia-gubernativa": {
+  "nombre": "Policía gubernativa",
+  "resumen": "Policía gubernativa al servicio del gobierno."
+ },
+ "orden-publico-de-emergencia": {
+  "nombre": "Orden público de emergencia",
+  "resumen": "Medidas de orden público de emergencia."
+ },
+ "policia-politica": {
+  "nombre": "Policía política",
+  "resumen": "Policía política que persigue a la oposición."
+ },
+ "orden-publico-de-posguerra": {
+  "nombre": "Orden público de posguerra",
+  "resumen": "Reorganización del orden público tras la guerra."
+ },
+ "policia-de-proximidad": {
+  "nombre": "Policía de proximidad",
+  "resumen": "Policía de proximidad integrada en el barrio."
+ },
+ "gestion-de-concentraciones-masivas": {
+  "nombre": "Gestión de concentraciones masivas",
+  "resumen": "Gestión de concentraciones masivas."
+ },
+ "orden-publico-con-medios-tecnicos": {
+  "nombre": "Orden público con medios técnicos",
+  "resumen": "Orden público con cámaras y medios técnicos."
+ },
+ "gestion-de-crisis-internas": {
+  "nombre": "Gestión de crisis internas",
+  "resumen": "Gestión de crisis internas."
+ },
+ "legaciones-y-cancillerias": {
+  "nombre": "Legaciones y cancillerías",
+  "resumen": "Legaciones y cancillerías tradicionales."
+ },
+ "servicio-exterior-profesional": {
+  "nombre": "Servicio exterior profesional",
+  "resumen": "Servicio exterior profesional por oposición."
+ },
+ "diplomacia-cultural": {
+  "nombre": "Diplomacia cultural",
+  "resumen": "Diplomacia cultural: institutos y becas."
+ },
+ "diplomacia-publica": {
+  "nombre": "Diplomacia pública",
+  "resumen": "Diplomacia dirigida a la opinión pública extranjera."
+ },
+ "influencia-mediante-ayuda-exterior": {
+  "nombre": "Influencia mediante ayuda exterior",
+  "resumen": "Influencia mediante ayuda al desarrollo."
+ },
+ "influencia-en-foros-multilaterales": {
+  "nombre": "Influencia en foros multilaterales",
+  "resumen": "Influencia en organismos multilaterales."
+ },
+ "influencia-exterior-en-red": {
+  "nombre": "Influencia exterior en red",
+  "resumen": "Influencia exterior en redes."
+ },
+ "seguro-obrero": {
+  "nombre": "Seguro obrero",
+  "resumen": "Seguros obligatorios de accidente y enfermedad para obreros."
+ },
+ "pensiones-publicas": {
+  "nombre": "Pensiones públicas",
+  "resumen": "Pensiones públicas de jubilación como la Social Security estadounidense (1935)."
+ },
+ "estado-de-bienestar": {
+  "nombre": "Estado de bienestar",
+  "resumen": "Estado de bienestar: sanidad, pensiones y desempleo para todos, según el informe Beveridge."
+ },
+ "servicios-universales": {
+  "nombre": "Servicios universales",
+  "resumen": "Servicios públicos universales de educación, sanidad y protección social."
+ },
+ "renta-y-transferencias": {
+  "nombre": "Renta y transferencias",
+  "resumen": "Transferencias de renta a hogares con bajos ingresos."
+ },
+ "servicios-digitales": {
+  "nombre": "Servicios digitales",
+  "resumen": "Servicios sociales tramitados por medios digitales."
+ },
+ "propaganda-de-guerra": {
+  "nombre": "Propaganda de guerra",
+  "resumen": "Propaganda de guerra oficial en prensa y carteles."
+ },
+ "radio-exterior": {
+  "nombre": "Radio exterior",
+  "resumen": "Emisoras de radio dirigidas al extranjero: BBC World Service."
+ },
+ "guerra-psicologica": {
+  "nombre": "Guerra psicológica",
+  "resumen": "Guerra psicológica contra la moral del enemigo."
+ },
+ "influencia-en-redes": {
+  "nombre": "Influencia en redes",
+  "resumen": "Operaciones de influencia en redes sociales."
+ },
+ "influencia-automatizada": {
+  "nombre": "Influencia automatizada",
+  "resumen": "Influencia automatizada con cuentas falsas e inteligencia artificial."
+ },
+ "sufragio-ampliado": {
+  "nombre": "Sufragio ampliado",
+  "resumen": "Sufragio universal masculino y extensión del voto a las mujeres tras la Primera Guerra Mundial."
+ },
+ "derechos-laborales": {
+  "nombre": "Derechos laborales",
+  "resumen": "Reconocimiento de sindicatos, jornada y negociación colectiva."
+ },
+ "igualdad-ante-la-ley": {
+  "nombre": "Igualdad ante la ley",
+  "resumen": "Igualdad formal ante la ley y fin de la segregación legal."
+ },
+ "derechos-de-minorias": {
+  "nombre": "Derechos de minorías",
+  "resumen": "Protección legal de minorías étnicas, religiosas y sexuales."
+ },
+ "proteccion-de-datos-personales": {
+  "nombre": "Protección de datos personales",
+  "resumen": "Leyes de protección de datos personales."
+ },
+ "derechos-digitales": {
+  "nombre": "Derechos digitales",
+  "resumen": "Derechos de privacidad y libertad en el entorno digital."
+ }
+}

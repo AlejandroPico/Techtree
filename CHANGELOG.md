@@ -1,5 +1,19 @@
 # Historial
 
+## 0.20.0 · 6 de diciembre de 2026
+
+- Enciclopedia nueva (fase E00 del plan).
+  - Artículos en Markdown con cabecera YAML en `enciclopedia/es/<ámbito>/<id>.md`, compilados y validados por `tools/build_enciclopedia.py` (extensión y figuras mínimas según el nivel, enlaces internos y fuentes). Ficha resumen con imagen, índice de secciones, figuras de Wikimedia Commons con autor y licencia, galerías, tablas, citas numeradas y fuentes al final. Los avances sin artículo muestran una página generada con sus datos, sus fuentes y sus relaciones en el árbol.
+  - Índice lateral con una sección «Artículos desarrollados» y un punto junto a cada avance que ya tiene artículo (lleno si está completo, hueco si es borrador). En móvil, el índice se abre con el botón de menú.
+  - Lectura en voz alta en el centro de la barra superior, como en Relitree: botón redondo de reproducir y pausar, párrafo anterior y siguiente, detener y ajustes de voz, velocidad, tono y volumen. Resalta el párrafo que lee, empieza desde el texto seleccionado y salta al párrafo que se pulse.
+  - Ajustes de texto junto a cerrar: tamaño de letra, interlineado, espacio entre párrafos, tipo de letra (Literata, DM Sans, Atkinson Hyperlegible o Georgia), ancho del texto (completo, amplio, medio o estrecho) y restablecer.
+  - Plan de desarrollo en `enciclopedia/PLAN.md`, generado por `tools/plan_enciclopedia.py`: 152 fases ordenadas por época y, dentro de cada una, por grupos de ámbitos; 5.560 artículos en tres niveles (152 mayores, 870 artículos y 4.529 entradas) y 9 temas transversales, unos 5,8 millones de palabras. Normas de redacción en `AGENTS.md`.
+  - Artículo piloto: «Percusión con percutor duro» (6.068 palabras, 11 imágenes de Commons, 4 esquemas propios y 19 fuentes): física de la fractura concoidea, las tres variantes del golpe, la geometría de la plataforma, la anatomía de la lasca en vistas ventral, dorsal y lateral, las rocas, Lomekwi 3, Dikika, el Olduvayense, primates que golpean piedras, arqueología experimental y su herencia hasta los pedernales de fusil.
+- Ficha renovada: fija junto al borde (ya no se arrastra), con la foto del avance o, si no la tiene, un icono de su tipo; descripción más legible, entradilla del artículo cuando existe, cuántos avances la sostienen y cuántos hace posibles, y un botón destacado «Leer el artículo».
+- La capa «Inventos independientes» viene apagada y sus líneas son más finas y de un tono más apagado. Es la que unía con un azul intenso los avances logrados por separado en varios lugares (por ejemplo, el trigo y la cebada con el arroz, el mijo o el maíz, o los turborreactores de Whittle y de Von Ohain).
+- Techtree es un proyecto independiente: los 777 identificadores, las notas y los comentarios heredados de otro proyecto se han renombrado o eliminado (los archivos `40-bmc-*.tt` pasan a `40-generaciones-*.tt`), junto con las 68 acciones de gobierno que no eran avances técnicos y el importador que los generó. Un test lo vigila.
+- 18.417 avances (5.551 revisados), 19.220 requisitos, 30 ámbitos y 264 subámbitos.
+
 ## 0.19.1 · 5 de diciembre de 2026
 
 - La capa de Wikidata (12.866 avances sin revisar) viene apagada por defecto en todas las visualizaciones; se enciende desde «Capas» y la elección se recuerda. Se usa una clave de almacenamiento nueva para que el cambio también llegue a quien ya la tenía encendida.
@@ -11,7 +25,7 @@
   - Arrastre: en el cronograma, arriba y abajo acerca y aleja y a los lados estira el tiempo; en el cono y los estratos, arriba y abajo recorre el eje vertical; en las vistas planas, acerca y aleja.
   - Doble clic: restablece la vista.
   - El SVG es vectorial de verdad: las vistas se vuelven a dibujar sobre un contexto que escribe SVG (`src/svgctx.ts`); el cronograma, que es WebGL, se retraza con franjas, enlaces, tarjetas, rótulos y regla.
-- Estratos navegables: al pulsar el nombre de una época se aísla y, otra vez, se entra en ella con una cámara casi cenital; W/S, A/D y Q/E la recorren como en un videojuego, las flechas giran y hay botones para pasar a la época anterior o siguiente. El cono también responde a WASD.
+- Estratos navegables: al pulsar el nombre de una época se aísla y, otra vez, se entra en ella con una cámara casi cenital; W/S, A/D y Q/E la recorren con el teclado, las flechas giran y hay botones para pasar a la época anterior o siguiente. El cono también responde a WASD.
 - Árbol genealógico: el origen común se puede pulsar (muestra cuántas raíces hay y vuelve al árbol completo) y las hojas de la capa sin revisar van más juntas, para que exoplanetas, buques y aviones no abran huecos enormes.
 - Búsqueda avanzada: rango de años, persona (con sugerencias), tipo, ámbito, solo con lugar, solo inventos independientes y solo revisados; los resultados se pueden resaltar en cualquier vista o usar como filtro.
 - Seis visualizaciones nuevas: red de fuerzas, cuerdas entre ámbitos, línea de vida por persona (con contemporáneos), ritmo de innovación (avances por siglo en escala logarítmica), vías muertas (con su relevo probable) y mapa del mundo de invenciones (con deslizador temporal; costas de Natural Earth en `public/mundo.json`).
@@ -150,33 +164,32 @@
 
 ## 0.7.0 · 28 de noviembre de 2026
 
-- F1a.4 · Antecedentes anteriores a 1900 de las familias de Blue Marble Crisis, en `tecnologias/41`–`45`: doctrina terrestre (de la falange sumeria y la guerra de carros a la legión de cohortes, el tercio, la división, el cuerpo de ejército, Clausewitz y el mando por misión), naval (espolón, línea de batalla, guerra de corso, Mahan, Jeune École), aérea (globos de Fleurus y del sitio de París), montaña y contrainsurgencia; inteligencia y cifra (escítala, César, Al-Kindi, nomenclátor, Alberti, Vigenère, gabinetes negros, Kasiski, Kerckhoffs, Walsingham, Fouché, Ojrana); política (burocracia egipcia, satrapías, provincias romanas, consejos, intendentes, prefecturas, parlamentos, constituciones, sufragio, policía, diplomacia de Amarna a La Haya, servicio militar, seguros sociales); economía, educación y sanidad militar (Larrey, triaje, Pirogov, Letterman).
-- Cada primera generación del juego pide ahora su antecedente histórico (`PRE1900` en `tools/importar_bmc.py`): ya no arrancan de un ancla genérica.
+- F1a.4 · Antecedentes anteriores a 1900 de las líneas por generaciones del siglo XX, en `tecnologias/41`–`45`: doctrina terrestre (de la falange sumeria y la guerra de carros a la legión de cohortes, el tercio, la división, el cuerpo de ejército, Clausewitz y el mando por misión), naval (espolón, línea de batalla, guerra de corso, Mahan, Jeune École), aérea (globos de Fleurus y del sitio de París), montaña y contrainsurgencia; inteligencia y cifra (escítala, César, Al-Kindi, nomenclátor, Alberti, Vigenère, gabinetes negros, Kasiski, Kerckhoffs, Walsingham, Fouché, Ojrana); política (burocracia egipcia, satrapías, provincias romanas, consejos, intendentes, prefecturas, parlamentos, constituciones, sufragio, policía, diplomacia de Amarna a La Haya, servicio militar, seguros sociales); economía, educación y sanidad militar (Larrey, triaje, Pirogov, Letterman).
+- Cada primera generación pide ahora su antecedente histórico: ya no arranca de un ancla genérica.
 - Revisado `game/data/units/unit_tree.json`: sus modelos históricos entran como avances en carriles nuevos (`tecnologias/46-tipos-unidades.tt`): tipos de buque de guerra (cañonero, monitor, crucero acorazado y protegido, torpedero, cazatorpedero de Villaamil, destructor, predreadnought, crucero de batalla, ligero y pesado, corbeta y fragata de escolta, portaaviones de escolta, nuclear y STOVL, Aegis…), vehículos blindados (autoametralladora, Renault FT, carro medio y pesado, cazacarros, carro de combate principal, blindaje compuesto, MRAP), aeronaves militares y unidades (infantería de marina, ingenieros, academia de artillería, paracaidistas). Se omiten sus variantes y mejoras de juego.
 - Corregido: el fusil antitanque ya no pide carga hueca.
 - 4.804 avances, 7.774 requisitos, 248 subámbitos.
 
 ## 0.6.0 · 28 de noviembre de 2026
 
-- F1a.3 · Resúmenes reales para los 777 nodos que vienen de Blue Marble Crisis (líneas, aplicaciones y medidas de gobierno), con ejemplos históricos concretos, en `tools/bmc_textos.txt` (`id del juego | resumen | año opcional`). El importador los lee y aplica el año si se indica (p. ej. Kriegsspiel, 1824).
+- F1a.3 · Resúmenes reales para las 777 líneas por generaciones del siglo XX, con ejemplos históricos concretos (p. ej. Kriegsspiel, 1824).
 - Una generación fundida con un avance propio solo hereda requisitos de su propia familia: fuera enlaces como submarino nuclear ← propulsión diésel, avión ← acero al carbono, láser ← hidroeléctrica de embalse, CRISPR ← química verde. Quitados también Wikipedia de la educación y el robot industrial del montaje de los años 40.
 - 4.554 avances y 7.340 requisitos.
 
 ## 0.5.0 · 28 de noviembre de 2026
 
-- F1a.1 · Ámbitos unificados: de 40 a 29. Las familias de Blue Marble Crisis pasan a ser subámbitos dentro del ámbito propio que les corresponde (Armamento y guerra, Electrónica e informática, Cohetería y espacio, Física y energía nuclear, Medicina, Economía y organización…). Ámbitos nuevos solo para lo que no existía: Industria, Defensa NBQ, Doctrinas militares, Inteligencia y contrainteligencia, Política y sociedad.
+- F1a.1 · Ámbitos unificados: de 40 a 29. Las líneas por generaciones pasan a ser subámbitos dentro del ámbito propio que les corresponde (Armamento y guerra, Electrónica e informática, Cohetería y espacio, Física y energía nuclear, Medicina, Economía y organización…). Ámbitos nuevos solo para lo que no existía: Industria, Defensa NBQ, Doctrinas militares, Inteligencia y contrainteligencia, Política y sociedad.
 - Astronáutica sale de Transporte y forma «Cohetería y espacio»; la energía nuclear y la fusión salen de Energía y forman «Física y energía nuclear». Renombrados: «Medicina», «Física», «Armamento y guerra».
-- F1a.2 · 189 nodos del juego fundidos con avances propios o con otros nodos del juego (fusil de cerrojo, radar, Enigma, ENIAC, submarino nuclear, turborreactor, centrifugadora…); el avance propio hereda sus requisitos.
-- Árboles cosidos: 550 enlaces del juego hacia el árbol propio y 173 en sentido contrario (antes, 37 y 0). Las aplicaciones van al carril de la familia de la que nacen y las medidas de gobierno a «Medidas de gobierno».
+- F1a.2 · 189 avances repetidos fundidos con otros (fusil de cerrojo, radar, Enigma, ENIAC, submarino nuclear, turborreactor, centrifugadora…); el avance propio hereda sus requisitos.
+- Ampliación cosida al resto del árbol: 550 enlaces en un sentido y 173 en el otro (antes, 37 y 0). Las aplicaciones van al carril de la familia de la que nacen y las medidas de gobierno a «Medidas de gobierno».
 - Fusionados dos duplicados propios (lentes blandas, espectroscopio) y renombrados cuatro nombres repetidos.
 - Formato: líneas `+ id | requisitos` para ampliar requisitos desde otro archivo. Tests nuevos: el árbol es una sola pieza y cada familia importada está enlazada con el árbol propio.
 
 ## 0.4.0 · 16 de noviembre de 2026
 
-- Importado el árbol tecnológico de Blue Marble Crisis (1900–2026): 966 avances en 16 ámbitos nuevos y 152 subámbitos (uno por familia de desarrollo). Total: 4.745 avances y 7.393 requisitos.
+- Gran ampliación del siglo XX a hoy (1900–2026): 966 avances en 16 ámbitos nuevos y 152 subámbitos (uno por familia de desarrollo). Total: 4.745 avances y 7.393 requisitos.
 - Ámbitos nuevos: guerra terrestre, naval y aérea, cohetería y espacio, física nuclear, defensa NBQ, electrónica y sensores, informática y guerra digital, industria, economía, sociedad, medicina y sanidad, doctrinas militares, inteligencia, contrainteligencia, política y gobierno.
 - Se traen las generaciones de cada línea, las aplicaciones entre familias y las acciones de gobierno; no las 2.480 «mejoras» (seguridad, custodia, rendimiento…) ni los 38 nodos posteriores a 2026.
-- `tools/importar_bmc.py` repite la importación cuando cambie el juego.
 
 ## 0.3.0 · 16 de noviembre de 2026
 

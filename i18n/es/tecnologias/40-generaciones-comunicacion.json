@@ -1,0 +1,18 @@
+{
+ "prensa-de-masas": {
+  "nombre": "Prensa de masas",
+  "resumen": "Periódicos de gran tirada y precio bajo que llegan a millones de lectores."
+ },
+ "television": {
+  "nombre": "Televisión",
+  "resumen": "La televisión se convierte en el principal medio de masas."
+ },
+ "medios-en-red": {
+  "nombre": "Medios en red",
+  "resumen": "Prensa, radio y televisión migran a la red."
+ },
+ "medios-personalizados": {
+  "nombre": "Medios personalizados",
+  "resumen": "Contenidos elegidos para cada persona por algoritmos de recomendación."
+ }
+}

@@ -1,0 +1,714 @@
+{
+ "ferrocarril-militar": {
+  "nombre": "Ferrocarril militar",
+  "resumen": "Uso del ferrocarril para mover y abastecer ejércitos."
+ },
+ "transporte-motorizado": {
+  "nombre": "Transporte motorizado",
+  "resumen": "Columnas de camiones que llevan munición y combustible a las unidades de vanguardia, sustituyendo a carros y caballos."
+ },
+ "base-naval-de-escuadra": {
+  "nombre": "Base naval de escuadra",
+  "resumen": "Bases con diques, talleres, depósitos y defensas capaces de sostener una escuadra entera: Scapa Flow, Pearl Harbor."
+ },
+ "cadena-de-suministro": {
+  "nombre": "Cadena de suministro",
+  "resumen": "Cadenas logísticas organizadas a escala continental: Red Ball Express."
+ },
+ "logistica-informatizada": {
+  "nombre": "Logística informatizada",
+  "resumen": "Inventario y transporte gestionados por ordenador."
+ },
+ "logistica-predictiva": {
+  "nombre": "Logística predictiva",
+  "resumen": "Anticipación de necesidades con análisis de datos."
+ },
+ "carboneras-y-estaciones": {
+  "nombre": "Carboneras y estaciones",
+  "resumen": "Carboneras y estaciones de carbón para la flota."
+ },
+ "reabastecimiento-en-la-mar": {
+  "nombre": "Reabastecimiento en la mar",
+  "resumen": "Reabastecimiento de combustible y munición en la mar sin entrar en puerto."
+ },
+ "tren-logistico-de-escuadra": {
+  "nombre": "Tren logístico de escuadra",
+  "resumen": "Flotas de buques auxiliares que acompañan a la escuadra."
+ },
+ "buque-de-apoyo-polivalente": {
+  "nombre": "Buque de apoyo polivalente",
+  "resumen": "Buques que llevan combustible, munición y víveres a la vez."
+ },
+ "sostenimiento-expedicionario": {
+  "nombre": "Sostenimiento expedicionario",
+  "resumen": "Sostenimiento de fuerzas navales lejos de sus bases."
+ },
+ "logistica-naval-distribuida": {
+  "nombre": "Logística naval distribuida",
+  "resumen": "Logística naval repartida entre muchos buques pequeños."
+ },
+ "turbina-de-vapor": {
+  "nombre": "Turbina de vapor",
+  "resumen": "Turbinas de vapor en buques de guerra, como el Dreadnought."
+ },
+ "caldera-de-alta-presion": {
+  "nombre": "Caldera de alta presión",
+  "resumen": "Calderas de alta presión que mejoran el rendimiento de las turbinas."
+ },
+ "propulsion-diesel": {
+  "nombre": "Propulsión diésel",
+  "resumen": "Motores diésel en buques de guerra: autonomía mucho mayor que el vapor, clave en submarinos y escoltas."
+ },
+ "turbina-de-gas-naval": {
+  "nombre": "Turbina de gas naval",
+  "resumen": "Turbinas derivadas de motores de avión: arranque rápido y menos peso."
+ },
+ "propulsion-integrada-electrica": {
+  "nombre": "Propulsión integrada eléctrica",
+  "resumen": "Los motores generan electricidad y motores eléctricos mueven las hélices."
+ },
+ "propulsion-hibrida": {
+  "nombre": "Propulsión híbrida",
+  "resumen": "Combinación de diésel, turbina de gas y baterías."
+ },
+ "propulsion-silenciosa": {
+  "nombre": "Propulsión silenciosa",
+  "resumen": "Propulsión diseñada para minimizar el ruido radiado."
+ },
+ "mina-de-contacto": {
+  "nombre": "Mina de contacto",
+  "resumen": "Minas fondeadas que estallan cuando un casco toca sus antenas o detonadores de cuerno."
+ },
+ "mina-de-influencia": {
+  "nombre": "Mina de influencia",
+  "resumen": "Minas que detectan el campo magnético o el ruido del buque."
+ },
+ "dragado-mecanico": {
+  "nombre": "Dragado mecánico",
+  "resumen": "Dragaminas que cortan con cables y cizallas los orinques de las minas fondeadas."
+ },
+ "caza-de-minas-por-sonar": {
+  "nombre": "Caza de minas por sonar",
+  "resumen": "Cazaminas de casco no magnético que localizan minas una a una con sonar de alta frecuencia."
+ },
+ "contramedidas-no-tripuladas": {
+  "nombre": "Contramedidas no tripuladas",
+  "resumen": "Robots submarinos que identifican y destruyen minas."
+ },
+ "barrido-autonomo": {
+  "nombre": "Barrido autónomo",
+  "resumen": "Drones de superficie y submarinos que barren y neutralizan minas sin poner en riesgo dotaciones."
+ },
+ "motor-de-piston-refrigerado": {
+  "nombre": "Motor de pistón refrigerado",
+  "resumen": "Motores de pistón rotativos y en línea de la primera aviación militar."
+ },
+ "base-aerea-de-despliegue": {
+  "nombre": "Base aérea de despliegue",
+  "resumen": "Aeródromos de campaña con pistas prefabricadas, combustible y mantenimiento."
+ },
+ "postcombustion-eficiente": {
+  "nombre": "Postcombustión eficiente",
+  "resumen": "Motores con postcombustión que consumen menos y permiten vuelo supersónico prolongado."
+ },
+ "motor-de-ciclo-variable": {
+  "nombre": "Motor de ciclo variable",
+  "resumen": "Motores que cambian su ciclo según el régimen de vuelo."
+ },
+ "submarino-de-patrulla": {
+  "nombre": "Submarino de patrulla",
+  "resumen": "Submarinos diésel-eléctricos de patrulla costera."
+ },
+ "submarino-oceanico": {
+  "nombre": "Submarino oceánico",
+  "resumen": "Submarinos oceánicos de largo radio de acción: Tipo VII y Tipo IX."
+ },
+ "casco-hidrodinamico": {
+  "nombre": "Casco hidrodinámico",
+  "resumen": "Casco en forma de lágrima para navegar sumergido: USS Albacore."
+ },
+ "submarino-silencioso": {
+  "nombre": "Submarino silencioso",
+  "resumen": "Submarinos con cascos desacoplados, motores sobre suspensiones y hélice de bomba: clases Seawolf y Akula."
+ },
+ "propulsion-independiente-del-aire": {
+  "nombre": "Propulsión independiente del aire",
+  "resumen": "Pilas de combustible o motores Stirling que permiten semanas sumergido sin reactor."
+ },
+ "submarino-no-tripulado": {
+  "nombre": "Submarino no tripulado",
+  "resumen": "Grandes vehículos submarinos sin tripulación para vigilancia y minado de larga duración."
+ },
+ "bomba-de-caida-libre": {
+  "nombre": "Bomba de caída libre",
+  "resumen": "Bombas lanzadas a mano o desde soportes simples por los primeros aviones militares."
+ },
+ "bomba-pesada": {
+  "nombre": "Bomba pesada",
+  "resumen": "Bombas de gran peso y bombas rompedoras para el bombardeo estratégico: Tallboy, Grand Slam."
+ },
+ "bomba-planeadora": {
+  "nombre": "Bomba planeadora",
+  "resumen": "Bombas con alas que planean decenas de kilómetros hacia el blanco."
+ },
+ "municion-de-ataque-directo": {
+  "nombre": "Munición de ataque directo",
+  "resumen": "Kits de guiado GPS que convierten bombas comunes en armas de precisión: JDAM."
+ },
+ "municion-merodeadora": {
+  "nombre": "Munición merodeadora",
+  "resumen": "Munición que espera sobre la zona antes de atacar."
+ },
+ "fortificacion-de-campana": {
+  "nombre": "Fortificación de campaña",
+  "resumen": "Trincheras, alambradas y refugios de la guerra de posiciones."
+ },
+ "puente-movil": {
+  "nombre": "Puente móvil",
+  "resumen": "Puentes prefabricados de montaje rápido como el Bailey."
+ },
+ "desminado-mecanizado": {
+  "nombre": "Desminado mecanizado",
+  "resumen": "Rodillos y mayales que abren pasillos en campos de minas."
+ },
+ "puente-de-asalto-mecanizado": {
+  "nombre": "Puente de asalto mecanizado",
+  "resumen": "Puentes lanzados desde vehículos acorazados para cruzar ríos y zanjas bajo el fuego."
+ },
+ "ingenieria-de-asalto": {
+  "nombre": "Ingeniería de asalto",
+  "resumen": "Vehículos de ingenieros para romper obstáculos bajo el fuego."
+ },
+ "movilidad-asistida": {
+  "nombre": "Movilidad asistida",
+  "resumen": "Equipos que dan movilidad a la fuerza en cualquier terreno."
+ },
+ "ingenieria-robotizada": {
+  "nombre": "Ingeniería robotizada",
+  "resumen": "Robots terrestres para desactivar explosivos, abrir pasillos y fortificar sin exponer a los zapadores."
+ },
+ "canon-antiaereo": {
+  "nombre": "Cañón antiaéreo",
+  "resumen": "Cañones de tiro rápido adaptados para disparar contra aviones."
+ },
+ "direccion-de-tiro-antiaerea": {
+  "nombre": "Dirección de tiro antiaérea",
+  "resumen": "Predictores mecánicos y radar que calculan el punto de encuentro."
+ },
+ "antiaerea-movil": {
+  "nombre": "Antiaérea móvil",
+  "resumen": "Misiles antiaéreos sobre vehículos que acompañan a las tropas."
+ },
+ "bateria-antimisil-de-teatro": {
+  "nombre": "Batería antimisil de teatro",
+  "resumen": "Baterías antiaéreas capaces de interceptar misiles balísticos de teatro: Patriot."
+ },
+ "defensa-de-punto": {
+  "nombre": "Defensa de punto",
+  "resumen": "Sistemas de corto alcance que protegen un objetivo concreto."
+ },
+ "defensa-en-capas": {
+  "nombre": "Defensa en capas",
+  "resumen": "Capas de alcance largo, medio y corto integradas."
+ },
+ "defensa-contra-saturacion": {
+  "nombre": "Defensa contra saturación",
+  "resumen": "Defensas contra ataques masivos de drones y misiles baratos."
+ },
+ "desembarco-por-lanchas": {
+  "nombre": "Desembarco por lanchas",
+  "resumen": "Desembarcos con lanchas remolcadas y botes desde buques de guerra, con grandes pérdidas: Galípoli (1915)."
+ },
+ "buque-de-desembarco": {
+  "nombre": "Buque de desembarco",
+  "resumen": "Buques que varan en la playa y desembarcan carros por una rampa en la proa: LST, Normandía."
+ },
+ "asalto-vertical": {
+  "nombre": "Asalto vertical",
+  "resumen": "Desembarco de tropas en helicópteros desde buques, sin pasar por la playa: Suez (1956)."
+ },
+ "buque-de-asalto-polivalente": {
+  "nombre": "Buque de asalto polivalente",
+  "resumen": "Buques de asalto con cubierta de vuelo y dique inundable."
+ },
+ "desembarco-desde-el-horizonte": {
+  "nombre": "Desembarco desde el horizonte",
+  "resumen": "Desembarco desde buques fuera del alcance de la costa."
+ },
+ "asalto-distribuido": {
+  "nombre": "Asalto distribuido",
+  "resumen": "Pequeñas unidades dispersas apoyadas desde el mar."
+ },
+ "ametralladora-sincronizada": {
+  "nombre": "Ametralladora sincronizada",
+  "resumen": "Mecanismo que dispara a través de la hélice: Fokker E.I."
+ },
+ "canon-de-aviacion": {
+  "nombre": "Cañón de aviación",
+  "resumen": "Cañones de 20 a 30 mm en aviones de caza, más potentes que las ametralladoras."
+ },
+ "misil-de-guia-radarica": {
+  "nombre": "Misil de guía radárica",
+  "resumen": "Misiles que siguen el eco del radar del avión lanzador hasta el blanco: AIM-7 Sparrow."
+ },
+ "misil-de-largo-alcance": {
+  "nombre": "Misil de largo alcance",
+  "resumen": "Misiles de más de 100 km de alcance con radar propio en la fase final: AIM-54 Phoenix."
+ },
+ "misil-de-alta-maniobrabilidad": {
+  "nombre": "Misil de alta maniobrabilidad",
+  "resumen": "Misiles de muy alta maniobrabilidad con visor en el casco."
+ },
+ "misil-de-red": {
+  "nombre": "Misil de red",
+  "resumen": "Misiles guiados con datos de sensores de otras plataformas conectadas en red."
+ },
+ "traccion-mecanica": {
+  "nombre": "Tracción mecánica",
+  "resumen": "Tractores de artillería y camiones que sustituyen al caballo."
+ },
+ "vehiculo-de-cadenas": {
+  "nombre": "Vehículo de cadenas",
+  "resumen": "Semiorugas y vehículos de cadenas que llevan tropas y remolcan cañones campo a través: Sd.Kfz. 251, M3."
+ },
+ "transporte-blindado": {
+  "nombre": "Transporte blindado",
+  "resumen": "Vehículos acorazados para transportar infantería: M113."
+ },
+ "artilleria-autopropulsada": {
+  "nombre": "Artillería autopropulsada",
+  "resumen": "Obuses montados sobre chasis de carro que se mueven con las fuerzas acorazadas."
+ },
+ "vehiculo-de-combate-de-infanteria": {
+  "nombre": "Vehículo de combate de infantería",
+  "resumen": "La infantería combate desde su vehículo armado: BMP-1, Marder."
+ },
+ "plataforma-modular": {
+  "nombre": "Plataforma modular",
+  "resumen": "Una misma base de vehículo con variantes para distintas misiones."
+ },
+ "vehiculo-en-red": {
+  "nombre": "Vehículo en red",
+  "resumen": "Vehículos con sensores y comunicaciones integradas en la red de mando."
+ },
+ "vehiculo-opcionalmente-tripulado": {
+  "nombre": "Vehículo opcionalmente tripulado",
+  "resumen": "Vehículos de combate que pueden operar con tripulación o controlados a distancia."
+ },
+ "hidrofono": {
+  "nombre": "Hidrófono",
+  "resumen": "Micrófonos submarinos que escuchan hélices de submarinos."
+ },
+ "sonar-de-casco": {
+  "nombre": "Sonar de casco",
+  "resumen": "Sonares activos de baja frecuencia montados en una cúpula bajo la quilla: SQS-23, SQS-26."
+ },
+ "sonar-remolcado": {
+  "nombre": "Sonar remolcado",
+  "resumen": "Sonares remolcados lejos del ruido del propio buque."
+ },
+ "fragata-antisubmarina": {
+  "nombre": "Fragata antisubmarina",
+  "resumen": "Fragatas especializadas en lucha antisubmarina con sonar y helicóptero embarcado."
+ },
+ "proceso-de-senal-digital": {
+  "nombre": "Proceso de señal digital",
+  "resumen": "Procesado digital de la señal acústica que separa el ruido de un submarino del ruido del mar."
+ },
+ "red-de-vigilancia-submarina": {
+  "nombre": "Red de vigilancia submarina",
+  "resumen": "Cadenas de hidrófonos tendidas en el fondo oceánico que escuchan submarinos a cientos de kilómetros: SOSUS."
+ },
+ "deteccion-multiestatica": {
+  "nombre": "Detección multiestática",
+  "resumen": "Varios emisores y receptores repartidos detectan submarinos silenciosos."
+ },
+ "blindaje-remachado": {
+  "nombre": "Blindaje remachado",
+  "resumen": "Planchas de acero unidas con remaches: los primeros carros de combate."
+ },
+ "blindaje-soldado": {
+  "nombre": "Blindaje soldado",
+  "resumen": "Blindaje soldado, más resistente y sin remaches que salten al impacto."
+ },
+ "blindaje-inclinado": {
+  "nombre": "Blindaje inclinado",
+  "resumen": "Planchas inclinadas que aumentan el espesor efectivo; el T-34 soviético."
+ },
+ "blindaje-compuesto": {
+  "nombre": "Blindaje compuesto",
+  "resumen": "Capas de cerámica, acero y otros materiales: blindaje Chobham."
+ },
+ "blindaje-reactivo": {
+  "nombre": "Blindaje reactivo",
+  "resumen": "Placas explosivas que desbaratan el chorro de las cargas huecas."
+ },
+ "proteccion-activa": {
+  "nombre": "Protección activa",
+  "resumen": "Sistemas que detectan e interceptan el proyectil antes de que impacte."
+ },
+ "proteccion-multicapa": {
+  "nombre": "Protección multicapa",
+  "resumen": "Combinación de pasivo, reactivo y activo con gestión de firmas."
+ },
+ "tropas-de-asalto": {
+  "nombre": "Tropas de asalto",
+  "resumen": "Tropas de asalto alemanas que se infiltran en las trincheras enemigas (1917-1918)."
+ },
+ "comandos": {
+  "nombre": "Comandos",
+  "resumen": "Comandos británicos para incursiones costeras en la Segunda Guerra Mundial."
+ },
+ "fuerzas-aerotransportadas": {
+  "nombre": "Fuerzas aerotransportadas",
+  "resumen": "Paracaidistas y tropas aerotransportadas en planeador: Creta, Arnhem."
+ },
+ "operaciones-especiales-permanentes": {
+  "nombre": "Operaciones especiales permanentes",
+  "resumen": "Fuerzas de operaciones especiales permanentes: Boinas Verdes, SAS."
+ },
+ "accion-directa-de-precision": {
+  "nombre": "Acción directa de precisión",
+  "resumen": "Acciones directas de precisión contra objetivos de alto valor."
+ },
+ "operaciones-de-bajo-perfil": {
+  "nombre": "Operaciones de bajo perfil",
+  "resumen": "Operaciones encubiertas de bajo perfil."
+ },
+ "fuerzas-integradas-multidominio": {
+  "nombre": "Fuerzas integradas multidominio",
+  "resumen": "Fuerzas especiales integradas en todos los dominios."
+ },
+ "bombardero-bimotor": {
+  "nombre": "Bombardero bimotor",
+  "resumen": "Bombarderos bimotores: Gotha."
+ },
+ "bombardero-pesado": {
+  "nombre": "Bombardero pesado",
+  "resumen": "Bombarderos cuatrimotores: B-17, Lancaster."
+ },
+ "bombardero-a-reaccion": {
+  "nombre": "Bombardero a reacción",
+  "resumen": "Bombarderos a reacción: B-47, B-52."
+ },
+ "bombardero-supersonico": {
+  "nombre": "Bombardero supersónico",
+  "resumen": "Bombarderos supersónicos: B-58."
+ },
+ "bombardero-de-firma-reducida": {
+  "nombre": "Bombardero de firma reducida",
+  "resumen": "Bombardero de firma reducida: B-2."
+ },
+ "plataforma-de-ataque-de-largo-alcance": {
+  "nombre": "Plataforma de ataque de largo alcance",
+  "resumen": "Plataformas de ataque de largo alcance: B-21."
+ },
+ "obus-de-campana": {
+  "nombre": "Obús de campaña",
+  "resumen": "Obuses de tiro curvo para artillería de campaña."
+ },
+ "canon-antitanque": {
+  "nombre": "Cañón antitanque",
+  "resumen": "Cañones de alta velocidad especializados contra carros."
+ },
+ "canon-de-anima-lisa": {
+  "nombre": "Cañón de ánima lisa",
+  "resumen": "Cañones de ánima lisa de carro que disparan proyectiles estabilizados por aletas."
+ },
+ "carro-de-combate-principal": {
+  "nombre": "Carro de combate principal",
+  "resumen": "Carro de combate que sustituye a los ligeros, medios y pesados: Leopard 1, T-62."
+ },
+ "municion-de-energia-cinetica": {
+  "nombre": "Munición de energía cinética",
+  "resumen": "Penetradores de tungsteno o uranio empobrecido a más de 1500 m/s."
+ },
+ "municion-guiada-de-artilleria": {
+  "nombre": "Munición guiada de artillería",
+  "resumen": "Proyectiles de artillería con guiado láser o GPS: Copperhead, Excalibur."
+ },
+ "canon-de-largo-alcance": {
+  "nombre": "Cañón de largo alcance",
+  "resumen": "Tubos largos y proyectiles asistidos que superan los 70 km."
+ },
+ "fusil-antitanque": {
+  "nombre": "Fusil antitanque",
+  "resumen": "Fusil antitanque de gran calibre: Mauser T-Gewehr."
+ },
+ "guia-semiautomatica": {
+  "nombre": "Guía semiautomática",
+  "resumen": "Misiles guiados por hilo en los que el tirador solo mantiene la mira sobre el blanco: TOW, MILAN."
+ },
+ "dispara-y-olvida": {
+  "nombre": "Dispara y olvida",
+  "resumen": "Misiles que se guían solos tras el disparo: Javelin."
+ },
+ "ataque-por-el-techo": {
+  "nombre": "Ataque por el techo",
+  "resumen": "Misiles que atacan el carro por el techo, su punto más débil."
+ },
+ "contracarro-de-infanteria-ligera": {
+  "nombre": "Contracarro de infantería ligera",
+  "resumen": "Armas contracarro ligeras para un solo infante."
+ },
+ "hidroavion-de-patrulla": {
+  "nombre": "Hidroavión de patrulla",
+  "resumen": "Hidroaviones que patrullan contra submarinos."
+ },
+ "avion-de-patrulla-de-largo-alcance": {
+  "nombre": "Avión de patrulla de largo alcance",
+  "resumen": "Aviones de patrulla de largo alcance que cierran el hueco del Atlántico: Liberator."
+ },
+ "patrulla-con-sonoboyas": {
+  "nombre": "Patrulla con sonoboyas",
+  "resumen": "Aviones que lanzan sonoboyas para localizar submarinos."
+ },
+ "patrulla-con-proceso-digital": {
+  "nombre": "Patrulla con proceso digital",
+  "resumen": "Aviones de patrulla con procesado digital de sonoboyas: P-3C Orion."
+ },
+ "patrulla-no-tripulada": {
+  "nombre": "Patrulla no tripulada",
+  "resumen": "Drones de patrulla marítima."
+ },
+ "compartimentacion": {
+  "nombre": "Compartimentación",
+  "resumen": "Compartimentos estancos que mantienen a flote un buque dañado."
+ },
+ "casco-soldado": {
+  "nombre": "Casco soldado",
+  "resumen": "Cascos soldados en lugar de remachados: más ligeros y rápidos de construir."
+ },
+ "destructor-de-escolta": {
+  "nombre": "Destructor de escolta",
+  "resumen": "Destructores dedicados a escoltar convoyes con sonar, cargas de profundidad y armas antiaéreas."
+ },
+ "casco-de-bloques": {
+  "nombre": "Casco de bloques",
+  "resumen": "El buque se construye en grandes bloques prefabricados que luego se unen."
+ },
+ "casco-de-firma-reducida": {
+  "nombre": "Casco de firma reducida",
+  "resumen": "Formas y materiales que reducen la firma radar del buque."
+ },
+ "casco-modular": {
+  "nombre": "Casco modular",
+  "resumen": "Buques con espacios estándar donde se embarcan módulos de misión intercambiables: clase Absalon, LCS."
+ },
+ "casco-compuesto": {
+  "nombre": "Casco compuesto",
+  "resumen": "Cascos de materiales compuestos para buques ligeros."
+ },
+ "direccion-de-tiro-centralizada": {
+  "nombre": "Dirección de tiro centralizada",
+  "resumen": "Telémetros y calculadoras centralizan el tiro de toda la batería."
+ },
+ "artilleria-polivalente": {
+  "nombre": "Artillería polivalente",
+  "resumen": "Cañones que sirven contra buques y contra aviones."
+ },
+ "montaje-automatico": {
+  "nombre": "Montaje automático",
+  "resumen": "Montajes automáticos de tiro rápido sin sirvientes en la torre."
+ },
+ "municion-naval-guiada": {
+  "nombre": "Munición naval guiada",
+  "resumen": "Proyectiles navales con guiado por GPS o láser que alcanzan blancos en tierra con precisión."
+ },
+ "artilleria-de-apoyo-de-largo-alcance": {
+  "nombre": "Artillería de apoyo de largo alcance",
+  "resumen": "Cañones navales de largo alcance para apoyar a tropas en tierra."
+ },
+ "transporte-ligero": {
+  "nombre": "Transporte ligero",
+  "resumen": "Aviones ligeros de transporte militar para enlace y abastecimiento."
+ },
+ "transporte-de-asalto": {
+  "nombre": "Transporte de asalto",
+  "resumen": "Aviones y planeadores para lanzar paracaidistas."
+ },
+ "reabastecimiento-en-vuelo": {
+  "nombre": "Reabastecimiento en vuelo",
+  "resumen": "Reabastecimiento de combustible en vuelo con manguera o pértiga: alcance ilimitado."
+ },
+ "transporte-estrategico": {
+  "nombre": "Transporte estratégico",
+  "resumen": "Transportes estratégicos de largo alcance: C-141."
+ },
+ "transporte-de-gran-capacidad": {
+  "nombre": "Transporte de gran capacidad",
+  "resumen": "Aviones de transporte de gran capacidad que llevan carros enteros: C-5 Galaxy, An-124."
+ },
+ "puente-aereo-integrado": {
+  "nombre": "Puente aéreo integrado",
+  "resumen": "Puentes aéreos coordinados a escala mundial con aviones de transporte y reabastecedores."
+ },
+ "blanco-radiocontrolado": {
+  "nombre": "Blanco radiocontrolado",
+  "resumen": "Aviones radiocontrolados para prácticas de tiro."
+ },
+ "dron-de-reconocimiento": {
+  "nombre": "Dron de reconocimiento",
+  "resumen": "Drones de reconocimiento sobre territorio enemigo: Ryan Firebee."
+ },
+ "dron-de-vigilancia-persistente": {
+  "nombre": "Dron de vigilancia persistente",
+  "resumen": "Drones de gran autonomía que vigilan durante horas."
+ },
+ "dron-tactico-de-bajo-coste": {
+  "nombre": "Dron táctico de bajo coste",
+  "resumen": "Drones baratos de uso táctico, a menudo derivados de modelos comerciales."
+ },
+ "enjambre-coordinado": {
+  "nombre": "Enjambre coordinado",
+  "resumen": "Grupos de drones que se coordinan entre sí sin control individual."
+ },
+ "portaaviones-de-escuadra": {
+  "nombre": "Portaaviones de escuadra",
+  "resumen": "Portaaviones diseñados como tales, con hangares y grupos aéreos."
+ },
+ "cubierta-angulada-y-catapulta": {
+  "nombre": "Cubierta angulada y catapulta",
+  "resumen": "Cubierta en ángulo y catapulta de vapor para operar reactores."
+ },
+ "ala-embarcada-polivalente": {
+  "nombre": "Ala embarcada polivalente",
+  "resumen": "Grupos aéreos embarcados de aviones polivalentes que hacen caza, ataque y reconocimiento: F/A-18."
+ },
+ "catapulta-electromagnetica": {
+  "nombre": "Catapulta electromagnética",
+  "resumen": "Catapultas electromagnéticas que sustituyen al vapor y dosifican el empuje según el avión: portaaviones Gerald R. Ford."
+ },
+ "caza-monoplano": {
+  "nombre": "Caza monoplano",
+  "resumen": "Cazas monoplanos: Bf 109, Spitfire."
+ },
+ "caza-supersonico": {
+  "nombre": "Caza supersónico",
+  "resumen": "Cazas supersónicos: F-100, MiG-19."
+ },
+ "caza-polivalente": {
+  "nombre": "Caza polivalente",
+  "resumen": "Cazas polivalentes: F-16."
+ },
+ "caza-de-superioridad": {
+  "nombre": "Caza de superioridad",
+  "resumen": "Cazas de superioridad aérea: F-15, Su-27."
+ },
+ "caza-de-baja-observabilidad": {
+  "nombre": "Caza de baja observabilidad",
+  "resumen": "Cazas de baja observabilidad: F-22, F-35."
+ },
+ "cohete-de-saturacion": {
+  "nombre": "Cohete de saturación",
+  "resumen": "Cohetes de artillería disparados en salvas: Katiusha y Nebelwerfer."
+ },
+ "lanzacohetes-multiple": {
+  "nombre": "Lanzacohetes múltiple",
+  "resumen": "Lanzadores sobre camión que disparan decenas de cohetes en segundos."
+ },
+ "cohete-de-largo-alcance": {
+  "nombre": "Cohete de largo alcance",
+  "resumen": "Cohetes de artillería de más de 50 km de alcance."
+ },
+ "lanzador-modular": {
+  "nombre": "Lanzador modular",
+  "resumen": "Lanzadores de contenedores intercambiables: MLRS."
+ },
+ "cohete-guiado-de-saturacion": {
+  "nombre": "Cohete guiado de saturación",
+  "resumen": "Cohetes de saturación con guiado GPS que convierten el fuego de área en fuego de precisión: GMLRS."
+ },
+ "fuego-de-precision-en-profundidad": {
+  "nombre": "Fuego de precisión en profundidad",
+  "resumen": "Ataques de precisión a cientos de kilómetros desde lanzadores móviles."
+ },
+ "ala-laminar": {
+  "nombre": "Ala laminar",
+  "resumen": "Perfiles que mantienen flujo laminar y reducen la resistencia: P-51 Mustang."
+ },
+ "geometria-variable": {
+  "nombre": "Geometría variable",
+  "resumen": "Alas que cambian su flecha en vuelo: extendidas para despegar y en flecha para volar rápido: F-111, Tornado."
+ },
+ "ala-adaptativa": {
+  "nombre": "Ala adaptativa",
+  "resumen": "Alas que modifican su curvatura y forma en vuelo para adaptarse a cada régimen."
+ },
+ "configuracion-sin-cola": {
+  "nombre": "Configuración sin cola",
+  "resumen": "Aeronaves sin derivas verticales, controladas por superficies en el ala y empuje vectorial: furtividad máxima."
+ },
+ "camuflaje-activo": {
+  "nombre": "Camuflaje activo",
+  "resumen": "Contraluces y pinturas para hacer menos visible el avión."
+ },
+ "absorcion-de-radar": {
+  "nombre": "Absorción de radar",
+  "resumen": "Pinturas y materiales que absorben las ondas de radar en lugar de reflejarlas."
+ },
+ "configuracion-continua": {
+  "nombre": "Configuración continua",
+  "resumen": "Formas continuas y curvas calculadas por ordenador para reducir la firma radar: B-2 Spirit."
+ },
+ "gestion-de-firma-completa": {
+  "nombre": "Gestión de firma completa",
+  "resumen": "Control conjunto de firmas radar, infrarroja y acústica."
+ },
+ "helicoptero-de-transporte": {
+  "nombre": "Helicóptero de transporte",
+  "resumen": "Helicópteros de transporte de tropas y carga con motores de turbina: H-21, UH-1."
+ },
+ "helicoptero-de-ataque": {
+  "nombre": "Helicóptero de ataque",
+  "resumen": "Helicópteros armados para apoyo cercano: AH-1 Cobra."
+ },
+ "rotor-rigido": {
+  "nombre": "Rotor rígido",
+  "resumen": "Rotores sin articulaciones de batimiento: más maniobrables."
+ },
+ "rotor-compuesto-de-alta-velocidad": {
+  "nombre": "Rotor compuesto de alta velocidad",
+  "resumen": "Helicópteros de alta velocidad con rotores coaxiales y hélice propulsora."
+ },
+ "misil-antibuque": {
+  "nombre": "Misil antibuque",
+  "resumen": "Misiles contra buques; el Styx hunde el destructor Eilat en 1967."
+ },
+ "lanzamiento-vertical": {
+  "nombre": "Lanzamiento vertical",
+  "resumen": "Celdas verticales de lanzamiento en la cubierta: Mk 41."
+ },
+ "crucero-lanzamisiles-2": {
+  "nombre": "Crucero lanzamisiles",
+  "resumen": "Cruceros armados con misiles antiaéreos y antibuque: clases Ticonderoga y Slava."
+ },
+ "misil-de-crucero-embarcado": {
+  "nombre": "Misil de crucero embarcado",
+  "resumen": "Misiles de crucero lanzados desde buques y submarinos."
+ },
+ "ataque-en-profundidad-desde-el-mar": {
+  "nombre": "Ataque en profundidad desde el mar",
+  "resumen": "Ataque a objetivos en tierra desde el mar a gran distancia."
+ },
+ "misil-antibuque-de-largo-alcance": {
+  "nombre": "Misil antibuque de largo alcance",
+  "resumen": "Misiles antibuque de varios cientos de kilómetros."
+ },
+ "equipo-individual-integrado": {
+  "nombre": "Equipo individual integrado",
+  "resumen": "Uniforme, casco, chaleco y equipo pensados como sistema."
+ },
+ "soldado-en-red": {
+  "nombre": "Soldado en red",
+  "resumen": "Soldado con radio, posicionamiento y visores enlazados con su unidad."
+ },
+ "equipo-asistido": {
+  "nombre": "Equipo asistido",
+  "resumen": "Exoesqueletos, visores aumentados y armas con control de tiro."
+ },
+ "estatorreactor-de-combustion-supersonica": {
+  "nombre": "Estatorreactor de combustión supersónica",
+  "resumen": "Estatorreactores de combustión supersónica."
+ }
+}

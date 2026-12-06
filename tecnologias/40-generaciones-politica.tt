@@ -1,0 +1,73 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ politica | Política y sociedad | #a07f5f
+@@ soc-movilizacion | Movilización civil
+servicio-militar-general | ~1900 | I | Servicio militar general | alfabetizacion-general, ferrocarril-publico | Servicio militar obligatorio para todos los varones. |
+economia-de-guerra | ~1917 | I | Economía de guerra | servicio-militar-general, alfabetizacion-general | Economía nacional subordinada a la guerra: racionamiento, control de precios y trabajo dirigido. |
+movilizacion-total | ~1941 | I | Movilización total | economia-de-guerra, ensenanza-tecnica, radiodifusion | Movilización de toda la sociedad, incluidas las mujeres en la industria. |
+reserva-profesional | ~1975 | I | Reserva profesional | movilizacion-total, universidad-de-masas | Reservistas profesionales en lugar de reclutamiento. |
+movilizacion-selectiva | ~2000 | I | Movilización selectiva | reserva-profesional, formacion-continua | Movilización selectiva según perfiles profesionales. |
+resiliencia-civil | ~2020 | I | Resiliencia civil | movilizacion-selectiva, educacion-digital | Preparación de la población civil ante crisis y conflictos. |
+@@ pol-administracion | Administración del Estado
+administracion-de-notables | ~1900 | I | Administración de notables | tabuladora | Administración en manos de notables y clientelas locales. |
+funcion-publica-profesional | ~1918 | I | Función pública profesional | administracion-de-notables, alfabetizacion-general | Funcionarios de carrera seleccionados por oposición. |
+administracion-de-guerra | ~1940 | I | Administración de guerra | funcion-publica-profesional, escolarizacion-obligatoria | Ministerios y juntas extraordinarios que dirigen la economía de guerra. |
+administracion-de-bienestar | ~1955 | I | Administración de bienestar | administracion-de-guerra, ensenanza-tecnica, computador-transistores | Administración que gestiona sanidad, pensiones y educación universales. |
+administracion-descentralizada | ~1972 | I | Administración descentralizada | administracion-de-bienestar, universidad-de-masas | Transferencia de competencias a regiones y municipios. |
+administracion-informatizada | ~1990 | I | Administración informatizada | administracion-descentralizada, formacion-continua, internet | Administración pública informatizada. |
+administracion-digital | ~2008 | I | Administración digital | administracion-informatizada, formacion-continua | Trámites administrativos por internet. |
+administracion-basada-en-datos | ~2026 | I | Administración basada en datos | administracion-digital, educacion-digital | Administración que decide con análisis de datos. |
+@@ pol-propaganda | Propaganda y opinión pública
+prensa-afin | ~1900 | I | Prensa afín | prensa-de-masas, rotativa | Periódicos afines al gobierno. |
+oficina-de-propaganda-de-guerra | ~1915 | I | Oficina de propaganda de guerra | prensa-afin, prensa-de-masas | Oficinas oficiales de propaganda de guerra: Comité Creel (1917). |
+propaganda-radiofonica | ~1932 | I | Propaganda radiofónica | oficina-de-propaganda-de-guerra, radiodifusion, television-electronica | Propaganda radiofónica de masas. |
+propaganda-de-masas | ~1943 | I | Propaganda de masas | propaganda-radiofonica, radiodifusion | Propaganda de masas con cine, radio y prensa controlados. |
+propaganda-televisada | ~1960 | I | Propaganda televisada | propaganda-de-masas, television | Propaganda televisada. |
+guerra-politica | ~1962 | S | Guerra política | propaganda-televisada, desinformacion-de-posguerra, red-permanente-en-el-exterior | Uso coordinado de propaganda, diplomacia y apoyo encubierto para debilitar al adversario. |
+sondeo-de-opinion-publica | ~1978 | I | Sondeo de opinión pública | propaganda-televisada, television-satelite | Sondeos de opinión pública permanentes. |
+comunicacion-politica-segmentada | ~2000 | I | Comunicación política segmentada | sondeo-de-opinion-publica, medios-en-red | Comunicación política segmentada por grupos de votantes. |
+comunicacion-politica-automatizada | ~2020 | I | Comunicación política automatizada | comunicacion-politica-segmentada, medios-personalizados, redes-sociales | Comunicación política automatizada. |
+@@ pol-partidos | Partidos y representación
+notables-y-clientelas | ~1900 | I | Notables y clientelas | partido-masas | Política de notables y clientelas locales. |
+partido-de-masas | ~1918 | I | Partido de masas | notables-y-clientelas, administracion-de-notables | Partidos de masas con afiliados y prensa propia. |
+partido-unico | ~1935 | I | Partido único | partido-de-masas, funcion-publica-profesional | Régimen de partido único. |
+sistema-de-partidos-estable | ~1950 | I | Sistema de partidos estable | partido-unico, administracion-de-guerra | Sistema de partidos estable. |
+representacion-proporcional-consolidada | ~1970 | I | Representación proporcional consolidada | sistema-de-partidos-estable, administracion-de-bienestar | Representación proporcional consolidada. |
+financiacion-regulada-de-partidos | ~1990 | I | Financiación regulada de partidos | representacion-proporcional-consolidada, administracion-descentralizada | Financiación pública y regulada de partidos. |
+participacion-digital | ~2015 | I | Participación digital | financiacion-regulada-de-partidos, administracion-digital | Participación política por medios digitales. |
+@@ pol-orden | Control interno y orden público
+policia-gubernativa | ~1900 | I | Policía gubernativa | administracion-de-notables, identificacion-criminal | Policía gubernativa al servicio del gobierno. |
+orden-publico-de-emergencia | ~1917 | I | Orden público de emergencia | policia-gubernativa, administracion-de-notables, radio-voz | Medidas de orden público de emergencia. |
+policia-politica | ~1936 | I | Policía política | orden-publico-de-emergencia, funcion-publica-profesional | Policía política que persigue a la oposición. |
+orden-publico-de-posguerra | ~1950 | I | Orden público de posguerra | policia-politica, administracion-de-guerra | Reorganización del orden público tras la guerra. |
+policia-de-proximidad | ~1972 | I | Policía de proximidad | orden-publico-de-posguerra, administracion-descentralizada | Policía de proximidad integrada en el barrio. |
+gestion-de-concentraciones-masivas | ~1990 | I | Gestión de concentraciones masivas | policia-de-proximidad, administracion-informatizada | Gestión de concentraciones masivas. |
+orden-publico-con-medios-tecnicos | ~2008 | I | Orden público con medios técnicos | gestion-de-concentraciones-masivas, administracion-digital | Orden público con cámaras y medios técnicos. |
+gestion-de-crisis-internas | ~2026 | I | Gestión de crisis internas | orden-publico-con-medios-tecnicos, administracion-basada-en-datos | Gestión de crisis internas. |
+@@ pol-diplomacia | Diplomacia pública e influencia exterior
+legaciones-y-cancillerias | ~1900 | I | Legaciones y cancillerías | conferencia-haya | Legaciones y cancillerías tradicionales. |
+servicio-exterior-profesional | ~1925 | I | Servicio exterior profesional | legaciones-y-cancillerias, funcion-publica-profesional, propaganda-de-guerra, radiodifusion | Servicio exterior profesional por oposición. |
+diplomacia-cultural | ~1948 | I | Diplomacia cultural | servicio-exterior-profesional, administracion-de-guerra, radio-exterior | Diplomacia cultural: institutos y becas. |
+diplomacia-publica | ~1968 | I | Diplomacia pública | diplomacia-cultural, administracion-de-bienestar, guerra-psicologica | Diplomacia dirigida a la opinión pública extranjera. |
+influencia-mediante-ayuda-exterior | ~1985 | I | Influencia mediante ayuda exterior | diplomacia-publica, administracion-descentralizada, internet | Influencia mediante ayuda al desarrollo. |
+influencia-en-foros-multilaterales | ~2002 | I | Influencia en foros multilaterales | influencia-mediante-ayuda-exterior, administracion-informatizada, diplomacia-publica | Influencia en organismos multilaterales. |
+influencia-exterior-en-red | ~2022 | I | Influencia exterior en red | influencia-en-foros-multilaterales, administracion-digital, influencia-en-redes | Influencia exterior en redes. |
+@@ soc-servicios | Servicios sociales
+seguro-obrero | ~1905 | I | Seguro obrero | seguro-enfermedad | Seguros obligatorios de accidente y enfermedad para obreros. |
+pensiones-publicas | ~1935 | I | Pensiones públicas | seguro-obrero, recaudacion-centralizada | Pensiones públicas de jubilación como la Social Security estadounidense (1935). |
+estado-de-bienestar | ~1948 | I | Estado de bienestar | pensiones-publicas, recaudacion-centralizada | Estado de bienestar: sanidad, pensiones y desempleo para todos, según el informe Beveridge. |
+servicios-universales | ~1970 | I | Servicios universales | estado-de-bienestar, impuesto-sobre-el-valor-anadido, computador-transistores | Servicios públicos universales de educación, sanidad y protección social. |
+renta-y-transferencias | ~1995 | I | Renta y transferencias | servicios-universales, administracion-tributaria-informatizada | Transferencias de renta a hogares con bajos ingresos. |
+servicios-digitales | ~2015 | I | Servicios digitales | renta-y-transferencias, fiscalidad-internacional | Servicios sociales tramitados por medios digitales. |
+@@ soc-informacion | Operaciones de información
+propaganda-de-guerra | ~1914 | I | Propaganda de guerra | prensa-de-masas, rotativa | Propaganda de guerra oficial en prensa y carteles. |
+radio-exterior | ~1938 | I | Radio exterior | propaganda-de-guerra, radiodifusion, television-electronica | Emisoras de radio dirigidas al extranjero: BBC World Service. |
+guerra-psicologica | ~1950 | I | Guerra psicológica | radio-exterior, television | Guerra psicológica contra la moral del enemigo. |
+influencia-en-redes | ~2010 | I | Influencia en redes | diplomacia-publica, medios-en-red, redes-sociales | Operaciones de influencia en redes sociales. |
+influencia-automatizada | ~2022 | I | Influencia automatizada | influencia-en-redes, medios-personalizados | Influencia automatizada con cuentas falsas e inteligencia artificial. |
+@@ soc-derechos | Derechos civiles
+sufragio-ampliado | ~1918 | I | Sufragio ampliado | alfabetizacion-general, sufragio-femenino | Sufragio universal masculino y extensión del voto a las mujeres tras la Primera Guerra Mundial. |
+derechos-laborales | ~1936 | I | Derechos laborales | sufragio-ampliado, escolarizacion-obligatoria, radiodifusion | Reconocimiento de sindicatos, jornada y negociación colectiva. |
+igualdad-ante-la-ley | ~1960 | I | Igualdad ante la ley | derechos-laborales, universidad-de-masas | Igualdad formal ante la ley y fin de la segregación legal. |
+derechos-de-minorias | ~1975 | I | Derechos de minorías | igualdad-ante-la-ley, universidad-de-masas, internet | Protección legal de minorías étnicas, religiosas y sexuales. |
+proteccion-de-datos-personales | ~2000 | I | Protección de datos personales | derechos-de-minorias, formacion-continua | Leyes de protección de datos personales. |
+derechos-digitales | ~2020 | I | Derechos digitales | proteccion-de-datos-personales, educacion-digital | Derechos de privacidad y libertad en el entorno digital. |

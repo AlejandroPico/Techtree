@@ -1,0 +1,82 @@
+{
+ "calculo-leibniz": {
+  "nombre": "Cálculo de Leibniz",
+  "resumen": "Notación diferencial dx y el signo ∫, desarrollados sin conocer las fluxiones de Newton; publicado en 1684."
+ },
+ "cero-babilonio": {
+  "nombre": "Cero posicional babilonio",
+  "resumen": "Doble cuña que marca una posición vacía en los números sexagesimales; no se usaba al final ni sola."
+ },
+ "logaritmos-burgi": {
+  "nombre": "Tablas de progresiones de Bürgi",
+  "resumen": "Logaritmos concebidos hacia 1588 y publicados en Praga en 1620, sin relación con los de Napier."
+ },
+ "geometria-bolyai": {
+  "nombre": "Geometría absoluta de Bolyai",
+  "resumen": "Geometría sin el postulado de las paralelas, publicada como apéndice al libro de su padre, sin conocer la obra de Lobachevski."
+ },
+ "teletrofono-meucci": {
+  "nombre": "Teletrófono de Meucci",
+  "resumen": "Aparato electromagnético para transmitir la voz construido en Nueva York; su aviso de patente de 1871 caducó por falta de pago."
+ },
+ "telefono-gray": {
+  "nombre": "Teléfono de Elisha Gray",
+  "resumen": "Transmisor de líquido descrito en un aviso de patente presentado el mismo día que la solicitud de Bell."
+ },
+ "radio-popov": {
+  "nombre": "Receptor de Popov",
+  "resumen": "Receptor con cohesor presentado en San Petersburgo, que registraba tormentas y señales sin conocer el trabajo de Marconi."
+ },
+ "bombilla-swan": {
+  "nombre": "Lámpara de Swan",
+  "resumen": "Lámpara de filamento de carbono mostrada en Newcastle meses antes que la de Edison; acabaron fundando una empresa común."
+ },
+ "oxigeno-priestley": {
+  "nombre": "Oxígeno de Priestley",
+  "resumen": "«Aire desflogistizado» obtenido calentando óxido de mercurio; Scheele lo había aislado antes, pero no publicó hasta 1777."
+ },
+ "tabla-meyer": {
+  "nombre": "Tabla periódica de Meyer",
+  "resumen": "Ordenación periódica por volúmenes atómicos, preparada a la vez que la de Mendeléyev."
+ },
+ "seleccion-wallace": {
+  "nombre": "Selección natural según Wallace",
+  "resumen": "Ensayo de Ternate, escrito sin conocer el trabajo de Darwin; los dos se leyeron juntos en la Sociedad Linneana de Londres."
+ },
+ "anestesia-long": {
+  "nombre": "Éter de Crawford Long",
+  "resumen": "Extirpación de un tumor con éter en Georgia (Estados Unidos), cuatro años antes que Morton; no lo publicó hasta 1849."
+ },
+ "momias-chinchorro": {
+  "nombre": "Momias chinchorro",
+  "resumen": "Momificación artificial en la costa de Chile y Perú, dos milenios antes que en Egipto."
+ },
+ "ley-mariotte": {
+  "nombre": "Ley de Mariotte",
+  "resumen": "Relación entre presión y volumen del aire, hallada en Francia sin conocer la de Boyle."
+ },
+ "turborreactor-ohain": {
+  "nombre": "Turborreactor de Von Ohain",
+  "resumen": "El He S 3 funcionó en septiembre de 1937 sin conocer el motor de Whittle y voló en el He 178 en 1939."
+ },
+ "reloj-calculador": {
+  "nombre": "Reloj calculador de Schickard",
+  "resumen": "Máquina de sumar y restar descrita en cartas a Kepler, veinte años antes de la pascalina."
+ },
+ "clave-publica-gchq": {
+  "nombre": "Cifrado no secreto del GCHQ",
+  "resumen": "James Ellis lo concibió y Clifford Cocks lo hizo realidad en 1973; quedó clasificado hasta 1997."
+ },
+ "maser-basov": {
+  "nombre": "Máser de Básov y Prójorov",
+  "resumen": "Propuesta soviética de amplificador molecular, desarrollada a la vez que el máser de Townes."
+ },
+ "fotografia-florence": {
+  "nombre": "Fotografía de Hércules Florence",
+  "resumen": "En Campinas (Brasil) fijó imágenes con nitrato de plata y llamó al proceso «photographie», sin contacto con los inventores europeos."
+ },
+ "hierro-africa": {
+  "nombre": "Hierro en el África occidental",
+  "resumen": "Hornos de Termit y de la cultura Nok; se debate si fue un invento propio o llegó desde el norte."
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "juego-de-mesa-de-estado-mayor": {
+  "nombre": "Juego de mesa de estado mayor",
+  "resumen": "Kriegsspiel: juego de guerra prusiano para formar oficiales."
+ },
+ "simulacion-analogica": {
+  "nombre": "Simulación analógica",
+  "resumen": "Simuladores analógicos de vuelo y tiro, como el Link Trainer."
+ },
+ "simulacion-por-computador": {
+  "nombre": "Simulación por computador",
+  "resumen": "Simulación de operaciones y armas por ordenador."
+ },
+ "adiestramiento-sintetico": {
+  "nombre": "Adiestramiento sintético",
+  "resumen": "Adiestramiento de tripulaciones en simuladores realistas."
+ },
+ "simulacion-distribuida": {
+  "nombre": "Simulación distribuida",
+  "resumen": "Simuladores conectados en red para ejercicios conjuntos: SIMNET."
+ },
+ "gemelo-digital": {
+  "nombre": "Gemelo digital",
+  "resumen": "Gemelos digitales de sistemas reales para predecir su comportamiento."
+ },
+ "telemetro-optico": {
+  "nombre": "Telémetro óptico",
+  "resumen": "Telémetros de coincidencia que miden la distancia al blanco."
+ },
+ "visor-de-punteria": {
+  "nombre": "Visor de puntería",
+  "resumen": "Visores ópticos para cañones, ametralladoras y bombarderos."
+ },
+ "estabilizacion-de-linea-de-mira": {
+  "nombre": "Estabilización de línea de mira",
+  "resumen": "Estabilización de la línea de mira para disparar en movimiento."
+ },
+ "designacion-laser": {
+  "nombre": "Designación láser",
+  "resumen": "Designadores láser que marcan el blanco a las armas guiadas."
+ },
+ "punteria-asistida": {
+  "nombre": "Puntería asistida",
+  "resumen": "Calculadores balísticos que corrigen la puntería."
+ },
+ "punteria-automatica": {
+  "nombre": "Puntería automática",
+  "resumen": "Sistemas de tiro que siguen y disparan automáticamente al blanco detectado."
+ },
+ "interceptacion-de-radio": {
+  "nombre": "Interceptación de radio",
+  "resumen": "Escucha sistemática de radio enemiga desde 1914."
+ },
+ "radiogoniometria": {
+  "nombre": "Radiogoniometría",
+  "resumen": "Localización de emisoras enemigas por radiogoniometría."
+ },
+ "interceptacion-a-gran-escala": {
+  "nombre": "Interceptación a gran escala",
+  "resumen": "Estaciones de interceptación de señales a gran escala."
+ },
+ "analisis-automatizado-de-trafico": {
+  "nombre": "Análisis automatizado de tráfico",
+  "resumen": "Análisis automático del tráfico: quién habla con quién, cuándo y cuánto."
+ },
+ "interceptacion-de-banda-ancha": {
+  "nombre": "Interceptación de banda ancha",
+  "resumen": "Interceptación simultánea de bandas anchas del espectro."
+ },
+ "analisis-masivo": {
+  "nombre": "Análisis masivo",
+  "resumen": "Análisis masivo de comunicaciones interceptadas."
+ },
+ "optica-de-precision": {
+  "nombre": "Óptica de precisión",
+  "resumen": "Prismáticos, periscopios y telémetros de óptica de calidad."
+ },
+ "vision-nocturna-pasiva": {
+  "nombre": "Visión nocturna pasiva",
+  "resumen": "Intensificadores de imagen que amplifican la luz de las estrellas."
+ },
+ "infrarrojo-de-barrido": {
+  "nombre": "Infrarrojo de barrido",
+  "resumen": "Detectores infrarrojos con espejos de barrido que forman una imagen térmica línea a línea."
+ },
+ "imagen-termica": {
+  "nombre": "Imagen térmica",
+  "resumen": "Cámaras térmicas (FLIR) que ven el calor de vehículos y personas de noche y a través del humo."
+ },
+ "matriz-de-plano-focal": {
+  "nombre": "Matriz de plano focal",
+  "resumen": "Matrices de detectores infrarrojos sin barrido mecánico: imagen térmica nítida y compacta."
+ },
+ "imagen-multiespectral": {
+  "nombre": "Imagen multiespectral",
+  "resumen": "Imagen en varias bandas del espectro que distingue materiales y camuflajes."
+ },
+ "imagen-hiperespectral": {
+  "nombre": "Imagen hiperespectral",
+  "resumen": "Cientos de bandas espectrales por píxel: identifica materiales concretos."
+ },
+ "calculadora-mecanica": {
+  "nombre": "Calculadora mecánica",
+  "resumen": "Máquinas de cálculo electromecánicas para tablas de tiro y contabilidad, como el analizador diferencial de Bush (1931)."
+ },
+ "radar-de-contrabateria": {
+  "nombre": "Radar de contrabatería",
+  "resumen": "Radares que siguen los proyectiles enemigos y calculan la posición de sus baterías."
+ },
+ "computacion-paralela": {
+  "nombre": "Computación paralela",
+  "resumen": "Superordenadores con miles de procesadores trabajando en paralelo."
+ },
+ "computacion-distribuida": {
+  "nombre": "Computación distribuida",
+  "resumen": "Cálculo repartido entre muchos ordenadores conectados por red: clústeres y centros de datos."
+ },
+ "computacion-de-alto-rendimiento": {
+  "nombre": "Computación de alto rendimiento",
+  "resumen": "Superordenadores con aceleradores gráficos que alcanzan la exaescala."
+ },
+ "giroscopo-de-precision": {
+  "nombre": "Giróscopo de precisión",
+  "resumen": "Giróscopos mecánicos de precisión para pilotos automáticos y dirección de tiro."
+ },
+ "plataforma-estabilizada": {
+  "nombre": "Plataforma estabilizada",
+  "resumen": "Plataformas giroestabilizadas que mantienen una referencia fija para el guiado de misiles."
+ },
+ "inercial-de-anillo-laser": {
+  "nombre": "Inercial de anillo láser",
+  "resumen": "Giróscopos de anillo láser sin piezas móviles, más precisos y fiables."
+ },
+ "guiado-por-contorno-del-terreno": {
+  "nombre": "Guiado por contorno del terreno",
+  "resumen": "El misil compara el relieve que sobrevuela con un mapa almacenado (TERCOM)."
+ },
+ "guiado-por-satelite": {
+  "nombre": "Guiado por satélite",
+  "resumen": "Corrección continua de la trayectoria con receptores GPS."
+ },
+ "interceptor-de-fase-media": {
+  "nombre": "Interceptor de fase media",
+  "resumen": "Misiles que interceptan cabezas nucleares fuera de la atmósfera."
+ },
+ "guiado-hibrido": {
+  "nombre": "Guiado híbrido",
+  "resumen": "Combinación de inercial, satélite e imagen del terreno para no depender de una sola fuente."
+ },
+ "navegacion-sin-satelite": {
+  "nombre": "Navegación sin satélite",
+  "resumen": "Navegación por gravedad, magnetismo o visión cuando el GPS está perturbado."
+ },
+ "conmutacion-de-circuitos": {
+  "nombre": "Conmutación de circuitos",
+  "resumen": "Redes telefónicas y de télex que reservan un circuito por comunicación."
+ },
+ "red-de-area-extensa": {
+  "nombre": "Red de área extensa",
+  "resumen": "Redes de datos que unen ordenadores entre ciudades y países."
+ },
+ "interconexion-abierta": {
+  "nombre": "Interconexión abierta",
+  "resumen": "Normas abiertas (TCP/IP, modelo OSI) que hacen interoperables las redes de distintos fabricantes."
+ },
+ "red-de-banda-ancha": {
+  "nombre": "Red de banda ancha",
+  "resumen": "Fibra y ADSL llevan conexiones de alta velocidad a hogares y empresas."
+ },
+ "red-definida-por-software": {
+  "nombre": "Red definida por software",
+  "resumen": "La red se configura por programa en lugar de equipo a equipo."
+ },
+ "radar-de-vigilancia": {
+  "nombre": "Radar de vigilancia",
+  "resumen": "Radares de alerta de largo alcance como la cadena Chain Home británica."
+ },
+ "radar-tactico-desplegable": {
+  "nombre": "Radar táctico desplegable",
+  "resumen": "Radares transportables que se despliegan en campaña para vigilancia y dirección de tiro."
+ },
+ "radar-de-direccion-de-tiro": {
+  "nombre": "Radar de dirección de tiro",
+  "resumen": "Radares centimétricos que guían cañones y misiles hacia su blanco."
+ },
+ "radar-doppler": {
+  "nombre": "Radar Doppler",
+  "resumen": "El efecto Doppler separa los blancos en movimiento del eco del suelo."
+ },
+ "radar-transhorizonte": {
+  "nombre": "Radar transhorizonte",
+  "resumen": "Ondas reflejadas en la ionosfera que detectan blancos a miles de kilómetros."
+ },
+ "alerta-aerea-temprana-aerotransportada": {
+  "nombre": "Alerta aérea temprana aerotransportada",
+  "resumen": "Aviones con gran radar giratorio que vigilan y dirigen la batalla aérea: E-3 Sentry."
+ },
+ "barrido-electronico-pasivo": {
+  "nombre": "Barrido electrónico pasivo",
+  "resumen": "Antena fija que orienta el haz electrónicamente con desfasadores."
+ },
+ "barrido-electronico-activo": {
+  "nombre": "Barrido electrónico activo",
+  "resumen": "Cada elemento de la antena tiene su propio módulo emisor-receptor: varios haces a la vez."
+ },
+ "radar-multifuncion": {
+  "nombre": "Radar multifunción",
+  "resumen": "Un solo radar vigila, sigue, guía misiles y hace guerra electrónica a la vez."
+ },
+ "radar-fotonico": {
+  "nombre": "Radar fotónico",
+  "resumen": "Radares que generan y procesan la señal con láseres y fibra óptica; en investigación."
+ },
+ "interferencia-de-barrido": {
+  "nombre": "Interferencia de barrido",
+  "resumen": "Emisores que barren las frecuencias del radar enemigo; también tiras de aluminio (Window)."
+ },
+ "contramedidas-de-ruido": {
+  "nombre": "Contramedidas de ruido",
+  "resumen": "Perturbadores de ruido embarcados en aviones para cegar radares."
+ },
+ "engano-electronico": {
+  "nombre": "Engaño electrónico",
+  "resumen": "Señales falsas que hacen ver al radar blancos inexistentes o mal situados."
+ },
+ "supresion-electronica-de-defensas": {
+  "nombre": "Supresión electrónica de defensas",
+  "resumen": "Misiles antirradar y perturbadores que neutralizan la defensa antiaérea enemiga."
+ },
+ "contramedidas-adaptativas": {
+  "nombre": "Contramedidas adaptativas",
+  "resumen": "Contramedidas que analizan la amenaza y eligen la respuesta en tiempo real."
+ },
+ "ataque-electronico-dirigido": {
+  "nombre": "Ataque electrónico dirigido",
+  "resumen": "Ataque electrónico concentrado sobre un emisor concreto con antenas de barrido electrónico."
+ },
+ "dominio-del-espectro": {
+  "nombre": "Dominio del espectro",
+  "resumen": "Control integral del espectro electromagnético como dominio de combate."
+ },
+ "centro-de-operaciones": {
+  "nombre": "Centro de operaciones",
+  "resumen": "Salas de operaciones con mapas y comunicaciones centralizadas, como los centros de información de combate."
+ },
+ "mando-automatizado": {
+  "nombre": "Mando automatizado",
+  "resumen": "Sistemas informáticos de mando como el SAGE de defensa aérea estadounidense."
+ },
+ "imagen-unica-de-situacion": {
+  "nombre": "Imagen única de situación",
+  "resumen": "Todos los mandos ven el mismo cuadro de situación actualizado."
+ },
+ "mando-en-red": {
+  "nombre": "Mando en red",
+  "resumen": "Sensores, mandos y armas conectados en red: guerra centrada en red."
+ },
+ "fusion-multidominio": {
+  "nombre": "Fusión multidominio",
+  "resumen": "Fusión de datos de tierra, mar, aire, espacio y ciberespacio en un solo cuadro."
+ },
+ "mando-asistido": {
+  "nombre": "Mando asistido",
+  "resumen": "Inteligencia artificial que propone opciones al mando."
+ },
+ "proceso-por-lotes": {
+  "nombre": "Proceso por lotes",
+  "resumen": "Procesamiento por lotes de nóminas, censos y logística en grandes ordenadores."
+ },
+ "almacen-de-datos": {
+  "nombre": "Almacén de datos",
+  "resumen": "Almacenes de datos que reúnen información de toda una organización para su análisis."
+ },
+ "datos-masivos": {
+  "nombre": "Datos masivos",
+  "resumen": "Tratamiento de volúmenes masivos de datos repartidos entre muchas máquinas."
+ },
+ "tratamiento-en-tiempo-real": {
+  "nombre": "Tratamiento en tiempo real",
+  "resumen": "Tratamiento de flujos de datos en tiempo real."
+ },
+ "control-de-acceso": {
+  "nombre": "Control de acceso",
+  "resumen": "Contraseñas, permisos y registros de acceso en los sistemas compartidos."
+ },
+ "deteccion-de-intrusiones": {
+  "nombre": "Detección de intrusiones",
+  "resumen": "Sistemas que vigilan el tráfico y avisan de patrones de ataque."
+ },
+ "respuesta-automatizada": {
+  "nombre": "Respuesta automatizada",
+  "resumen": "Detección y contención automáticas de incidentes en segundos."
+ },
+ "proteccion-de-infraestructura-critica": {
+  "nombre": "Protección de infraestructura crítica",
+  "resumen": "Protección de redes eléctricas, agua y comunicaciones contra ataques físicos y digitales."
+ },
+ "arquitectura-de-confianza-cero": {
+  "nombre": "Arquitectura de confianza cero",
+  "resumen": "Nunca se confía en nada por estar dentro de la red: cada acceso se verifica."
+ },
+ "intrusion-oportunista": {
+  "nombre": "Intrusión oportunista",
+  "resumen": "Intrusiones aprovechando contraseñas débiles y fallos conocidos."
+ },
+ "explotacion-dirigida": {
+  "nombre": "Explotación dirigida",
+  "resumen": "Ataques preparados contra un objetivo concreto con vulnerabilidades específicas."
+ },
+ "persistencia-en-red-ajena": {
+  "nombre": "Persistencia en red ajena",
+  "resumen": "Programas que permanecen ocultos durante años dentro de redes ajenas."
+ },
+ "negacion-de-la-red-electrica": {
+  "nombre": "Negación de la red eléctrica",
+  "resumen": "Ataques digitales que dejan sin electricidad regiones enteras: Ucrania (2015)."
+ },
+ "interrupcion-de-servicios-esenciales": {
+  "nombre": "Interrupción de servicios esenciales",
+  "resumen": "Ataques que interrumpen hospitales y servicios esenciales: WannaCry (2017)."
+ },
+ "campana-sostenida": {
+  "nombre": "Campaña sostenida",
+  "resumen": "Campañas prolongadas que combinan intrusión, sabotaje y desinformación."
+ },
+ "vehiculo-submarino-no-tripulado": {
+  "nombre": "Vehículo submarino no tripulado",
+  "resumen": "Vehículos submarinos autónomos para reconocimiento y minas."
+ },
+ "cifrado-homomorfico": {
+  "nombre": "Cifrado homomórfico",
+  "resumen": "Permite operar con datos cifrados sin descifrarlos; esquema de Gentry (2009)."
+ }
+}

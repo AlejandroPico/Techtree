@@ -1,0 +1,366 @@
+{
+ "informadores-locales": {
+  "nombre": "Informadores locales",
+  "resumen": "Informadores locales pagados en territorios de interés."
+ },
+ "agentes-de-enlace": {
+  "nombre": "Agentes de enlace",
+  "resumen": "Agentes de enlace tras las líneas enemigas en la Primera Guerra Mundial."
+ },
+ "red-clandestina-de-guerra": {
+  "nombre": "Red clandestina de guerra",
+  "resumen": "Redes clandestinas de guerra, como las del SOE británico o la Orquesta Roja."
+ },
+ "red-permanente-en-el-exterior": {
+  "nombre": "Red permanente en el exterior",
+  "resumen": "Redes permanentes de agentes en el extranjero durante la Guerra Fría."
+ },
+ "red-compartimentada": {
+  "nombre": "Red compartimentada",
+  "resumen": "Redes compartimentadas en células para limitar los daños de una captura."
+ },
+ "agentes-de-perfil-discreto": {
+  "nombre": "Agentes de perfil discreto",
+  "resumen": "Agentes de perfil discreto sin cobertura diplomática."
+ },
+ "red-de-colaboradores-civiles": {
+  "nombre": "Red de colaboradores civiles",
+  "resumen": "Colaboradores civiles en empresas y organizaciones."
+ },
+ "red-de-contactos-digitales": {
+  "nombre": "Red de contactos digitales",
+  "resumen": "Contacto y captación de fuentes mediante redes digitales."
+ },
+ "cifrado-manual-de-libreta": {
+  "nombre": "Cifrado manual de libreta",
+  "resumen": "Libretas de un solo uso y códigos manuales."
+ },
+ "cifrado-de-red-de-campana": {
+  "nombre": "Cifrado de red de campaña",
+  "resumen": "Máquinas de cifra para redes de campaña: SIGABA, Typex."
+ },
+ "cifrado-electronico-de-linea": {
+  "nombre": "Cifrado electrónico de línea",
+  "resumen": "Cifradores electrónicos de líneas telefónicas y de datos."
+ },
+ "seguridad-integral-de-las-comunicaciones": {
+  "nombre": "Seguridad integral de las comunicaciones",
+  "resumen": "Protección conjunta de cifrado, emisiones y transmisiones del Estado."
+ },
+ "cifrado-de-extremo-a-extremo-generalizado": {
+  "nombre": "Cifrado de extremo a extremo generalizado",
+  "resumen": "Cifrado de extremo a extremo en mensajería masiva."
+ },
+ "juramento-de-reserva": {
+  "nombre": "Juramento de reserva",
+  "resumen": "Juramento de guardar secreto para funcionarios."
+ },
+ "clasificacion-de-documentos": {
+  "nombre": "Clasificación de documentos",
+  "resumen": "Clasificación de documentos por grados de secreto."
+ },
+ "compartimentacion-por-niveles": {
+  "nombre": "Compartimentación por niveles",
+  "resumen": "Compartimentación: cada persona sabe solo lo que necesita."
+ },
+ "aparato-de-control-interno": {
+  "nombre": "Aparato de control interno",
+  "resumen": "Aparato estatal de vigilancia, censura y represión de la disidencia."
+ },
+ "habilitacion-de-seguridad": {
+  "nombre": "Habilitación de seguridad",
+  "resumen": "Habilitaciones de seguridad tras investigación del candidato."
+ },
+ "control-de-acceso-a-instalaciones": {
+  "nombre": "Control de acceso a instalaciones",
+  "resumen": "Control físico y electrónico de acceso a instalaciones."
+ },
+ "revision-periodica-de-habilitaciones": {
+  "nombre": "Revisión periódica de habilitaciones",
+  "resumen": "Revisión periódica de las habilitaciones de seguridad."
+ },
+ "acceso-de-minimo-privilegio": {
+  "nombre": "Acceso de mínimo privilegio",
+  "resumen": "Cada persona accede solo a lo imprescindible para su trabajo."
+ },
+ "descifrado-manual-de-claves": {
+  "nombre": "Descifrado manual de claves",
+  "resumen": "Romper a mano cifrados diplomáticos y militares con análisis de frecuencias y diccionarios de claves."
+ },
+ "analisis-de-claves-de-campana": {
+  "nombre": "Análisis de claves de campaña",
+  "resumen": "Ruptura sistemática de las claves de campaña: el telegrama Zimmermann, descifrado por la Sala 40 británica (1917)."
+ },
+ "descifrado-por-computador": {
+  "nombre": "Descifrado por computador",
+  "resumen": "Ordenadores dedicados al criptoanálisis en las agencias de señales: los primeros superordenadores de la NSA."
+ },
+ "analisis-criptografico-masivo": {
+  "nombre": "Análisis criptográfico masivo",
+  "resumen": "Análisis criptográfico a gran escala con centros de cálculo especializados."
+ },
+ "analisis-distribuido-de-claves": {
+  "nombre": "Análisis distribuido de claves",
+  "resumen": "Búsqueda de claves repartida entre miles de máquinas: el reto DES roto en 1998."
+ },
+ "analisis-criptografico-de-nueva-generacion": {
+  "nombre": "Análisis criptográfico de nueva generación",
+  "resumen": "Criptoanálisis con hardware especializado y técnicas poscuánticas."
+ },
+ "lectura-sistematica-de-prensa": {
+  "nombre": "Lectura sistemática de prensa",
+  "resumen": "Lectura sistemática de prensa extranjera."
+ },
+ "escucha-de-radiodifusion-exterior": {
+  "nombre": "Escucha de radiodifusión exterior",
+  "resumen": "Escucha de emisoras extranjeras: Foreign Broadcast Monitoring Service (1941)."
+ },
+ "seguimiento-de-publicaciones-tecnicas": {
+  "nombre": "Seguimiento de publicaciones técnicas",
+  "resumen": "Seguimiento de revistas y publicaciones técnicas."
+ },
+ "seguimiento-de-medios-internacionales": {
+  "nombre": "Seguimiento de medios internacionales",
+  "resumen": "Seguimiento sistemático de medios internacionales."
+ },
+ "rastreo-de-fuentes-en-red": {
+  "nombre": "Rastreo de fuentes en red",
+  "resumen": "Rastreo sistemático de fuentes en internet."
+ },
+ "fuentes-abiertas-a-gran-escala": {
+  "nombre": "Fuentes abiertas a gran escala",
+  "resumen": "Explotación automatizada de redes sociales, imágenes comerciales y datos públicos a escala masiva."
+ },
+ "documentacion-de-viaje-de-cobertura": {
+  "nombre": "Documentación de viaje de cobertura",
+  "resumen": "Pasaportes y documentos de viaje con identidad falsa."
+ },
+ "identidad-tapadera-de-guerra": {
+  "nombre": "Identidad tapadera de guerra",
+  "resumen": "Identidades falsas para agentes en tiempo de guerra."
+ },
+ "identidad-de-larga-duracion": {
+  "nombre": "Identidad de larga duración",
+  "resumen": "Identidades mantenidas durante años con biografía completa."
+ },
+ "cobertura-empresarial": {
+  "nombre": "Cobertura empresarial",
+  "resumen": "Empresas pantalla como cobertura de actividades de inteligencia."
+ },
+ "cobertura-respaldada-por-registros": {
+  "nombre": "Cobertura respaldada por registros",
+  "resumen": "Coberturas respaldadas por registros oficiales falsificados."
+ },
+ "cobertura-de-archivo-consolidada": {
+  "nombre": "Cobertura de archivo consolidada",
+  "resumen": "Coberturas consolidadas en archivos y bases de datos."
+ },
+ "identidad-digital-de-cobertura": {
+  "nombre": "Identidad digital de cobertura",
+  "resumen": "Identidades digitales coherentes en redes y registros."
+ },
+ "escucha-telegrafica": {
+  "nombre": "Escucha telegráfica",
+  "resumen": "Pinchazo de líneas telegráficas y lectura de cables submarinos."
+ },
+ "interceptacion-de-radio-de-campana": {
+  "nombre": "Interceptación de radio de campaña",
+  "resumen": "Interceptación sistemática de radio de campaña en la Primera Guerra Mundial."
+ },
+ "estacion-de-escucha-permanente": {
+  "nombre": "Estación de escucha permanente",
+  "resumen": "Estaciones fijas de escucha, como las «Y stations» británicas que alimentaban Bletchley Park."
+ },
+ "interceptacion-de-microondas": {
+  "nombre": "Interceptación de microondas",
+  "resumen": "Interceptación de enlaces de microondas con antenas próximas a su trayecto."
+ },
+ "escucha-de-banda-ancha": {
+  "nombre": "Escucha de banda ancha",
+  "resumen": "Escucha de banda ancha de comunicaciones por satélite: red ECHELON."
+ },
+ "escucha-desde-plataforma-orbital": {
+  "nombre": "Escucha desde plataforma orbital",
+  "resumen": "Satélites de escucha electrónica en órbita geoestacionaria."
+ },
+ "escucha-de-trafico-digital": {
+  "nombre": "Escucha de tráfico digital",
+  "resumen": "Interceptación de tráfico digital en cables y centros de datos."
+ },
+ "escucha-de-espectro-completo": {
+  "nombre": "Escucha de espectro completo",
+  "resumen": "Escucha simultánea de todo el espectro radioeléctrico."
+ },
+ "oficina-de-estudios": {
+  "nombre": "Oficina de estudios",
+  "resumen": "Oficinas de estudios que reúnen información sobre potencias extranjeras."
+ },
+ "seccion-de-analisis-de-estado-mayor": {
+  "nombre": "Sección de análisis de estado mayor",
+  "resumen": "Secciones de análisis de inteligencia en los estados mayores."
+ },
+ "fusion-de-fuentes-en-tiempo-de-guerra": {
+  "nombre": "Fusión de fuentes en tiempo de guerra",
+  "resumen": "Fusión de fuentes (escucha, agentes, fotografía) en tiempo de guerra."
+ },
+ "analisis-asistido-por-maquina": {
+  "nombre": "Análisis asistido por máquina",
+  "resumen": "Análisis asistido por máquinas de tarjetas perforadas y ordenadores."
+ },
+ "archivo-estructurado-de-inteligencia": {
+  "nombre": "Archivo estructurado de inteligencia",
+  "resumen": "Archivos estructurados e indexados de inteligencia."
+ },
+ "fusion-automatizada-de-fuentes": {
+  "nombre": "Fusión automatizada de fuentes",
+  "resumen": "Sistemas que cruzan automáticamente escuchas, imágenes y fuentes humanas en centros de fusión de inteligencia."
+ },
+ "analisis-de-datos-masivos": {
+  "nombre": "Análisis de datos masivos",
+  "resumen": "Análisis de grandes volúmenes de datos para encontrar patrones."
+ },
+ "deteccion-de-sumergibles-desde-orbita": {
+  "nombre": "Detección de sumergibles desde órbita",
+  "resumen": "Detección de submarinos desde satélites por estelas y anomalías de superficie."
+ },
+ "analisis-asistido-por-modelos": {
+  "nombre": "Análisis asistido por modelos",
+  "resumen": "Análisis de inteligencia asistido por modelos de lenguaje."
+ },
+ "rumor-dirigido": {
+  "nombre": "Rumor dirigido",
+  "resumen": "Rumores difundidos para confundir al enemigo."
+ },
+ "engano-operativo": {
+  "nombre": "Engaño operativo",
+  "resumen": "Engaño operativo sobre el lugar del próximo ataque."
+ },
+ "plan-de-engano-estrategico": {
+  "nombre": "Plan de engaño estratégico",
+  "resumen": "Planes de engaño estratégico como la operación Fortitude (1944)."
+ },
+ "desinformacion-de-posguerra": {
+  "nombre": "Desinformación de posguerra",
+  "resumen": "Desinformación en la posguerra y la Guerra Fría."
+ },
+ "campana-de-desinformacion-sostenida": {
+  "nombre": "Campaña de desinformación sostenida",
+  "resumen": "Campañas de desinformación sostenidas durante años."
+ },
+ "desinformacion-en-medios-electronicos": {
+  "nombre": "Desinformación en medios electrónicos",
+  "resumen": "Desinformación difundida por medios electrónicos."
+ },
+ "desinformacion-en-red": {
+  "nombre": "Desinformación en red",
+  "resumen": "Desinformación en redes sociales."
+ },
+ "desinformacion-automatizada": {
+  "nombre": "Desinformación automatizada",
+  "resumen": "Desinformación generada automáticamente con inteligencia artificial."
+ },
+ "camara-de-reconocimiento": {
+  "nombre": "Cámara de reconocimiento",
+  "resumen": "Cámaras fotográficas adaptadas al reconocimiento militar."
+ },
+ "fotografia-aerea-sistematica": {
+  "nombre": "Fotografía aérea sistemática",
+  "resumen": "Fotografía aérea sistemática del frente con cartografía de trincheras."
+ },
+ "camara-de-gran-altitud": {
+  "nombre": "Cámara de gran altitud",
+  "resumen": "Cámaras de gran altitud con objetivos de focal larga."
+ },
+ "camara-de-alta-resolucion": {
+  "nombre": "Cámara de alta resolución",
+  "resumen": "Cámaras de alta resolución en aviones espía como el U-2."
+ },
+ "avion-de-reconocimiento-de-gran-altitud": {
+  "nombre": "Avión de reconocimiento de gran altitud",
+  "resumen": "Aviones que fotografían desde más de 20 km de altura, fuera del alcance de los cazas: U-2."
+ },
+ "imagen-digital-de-reconocimiento": {
+  "nombre": "Imagen digital de reconocimiento",
+  "resumen": "Imagen digital de reconocimiento transmitida en tiempo casi real."
+ },
+ "imagen-multiespectral-de-reconocimiento": {
+  "nombre": "Imagen multiespectral de reconocimiento",
+  "resumen": "Imagen multiespectral para detectar camuflajes y actividad."
+ },
+ "imagen-persistente-de-revisita-rapida": {
+  "nombre": "Imagen persistente de revisita rápida",
+  "resumen": "Imagen persistente con revisita frecuente desde constelaciones."
+ },
+ "servicio-de-vigilancia-interior": {
+  "nombre": "Servicio de vigilancia interior",
+  "resumen": "Servicios de vigilancia interior contra espías: MI5 (1909)."
+ },
+ "contravigilancia-de-guerra": {
+  "nombre": "Contravigilancia de guerra",
+  "resumen": "Contravigilancia en tiempo de guerra; el sistema de dobles agentes Double Cross."
+ },
+ "deteccion-de-escuchas": {
+  "nombre": "Detección de escuchas",
+  "resumen": "Barridos electrónicos para detectar micrófonos ocultos."
+ },
+ "servicio-de-contravigilancia": {
+  "nombre": "Servicio de contravigilancia",
+  "resumen": "Servicio especializado en detectar seguimientos y vigilancias de inteligencia extranjera."
+ },
+ "control-tecnico-de-instalaciones": {
+  "nombre": "Control técnico de instalaciones",
+  "resumen": "Control técnico de emisiones de instalaciones sensibles: TEMPEST."
+ },
+ "auditoria-interna-sistematica": {
+  "nombre": "Auditoría interna sistemática",
+  "resumen": "Auditoría interna sistemática de la seguridad."
+ },
+ "deteccion-de-anomalias-internas": {
+  "nombre": "Detección de anomalías internas",
+  "resumen": "Detección de comportamientos anómalos de personal propio."
+ },
+ "acceso-no-autorizado-a-sistemas": {
+  "nombre": "Acceso no autorizado a sistemas",
+  "resumen": "Primeros accesos no autorizados a sistemas de tiempo compartido."
+ },
+ "intrusion-en-red-de-datos": {
+  "nombre": "Intrusión en red de datos",
+  "resumen": "Intrusión en redes de datos: el caso del «cuco» de Clifford Stoll (1986)."
+ },
+ "intrusion-dirigida-a-objetivos": {
+  "nombre": "Intrusión dirigida a objetivos",
+  "resumen": "Intrusión dirigida contra objetivos concretos."
+ },
+ "acceso-persistente-a-redes-ajenas": {
+  "nombre": "Acceso persistente a redes ajenas",
+  "resumen": "Acceso persistente a redes ajenas durante años sin ser detectado."
+ },
+ "intrusion-por-la-cadena-de-suministro": {
+  "nombre": "Intrusión por la cadena de suministro",
+  "resumen": "Intrusión a través de proveedores y actualizaciones de software."
+ },
+ "campana-de-intrusion-estrategica": {
+  "nombre": "Campaña de intrusión estratégica",
+  "resumen": "Campañas de intrusión digital contra objetivos estratégicos de otro Estado."
+ },
+ "campana-de-acceso-sostenido": {
+  "nombre": "Campaña de acceso sostenido",
+  "resumen": "Campañas de acceso sostenido con varias vías de entrada."
+ },
+ "segregacion-de-redes": {
+  "nombre": "Segregación de redes",
+  "resumen": "Separación física de redes clasificadas."
+ },
+ "perimetro-reforzado": {
+  "nombre": "Perímetro reforzado",
+  "resumen": "Perímetro de red reforzado con cortafuegos."
+ },
+ "supervision-del-trafico-interno": {
+  "nombre": "Supervisión del tráfico interno",
+  "resumen": "Supervisión del tráfico interno de la red."
+ },
+ "segmentacion-estricta": {
+  "nombre": "Segmentación estricta",
+  "resumen": "Segmentación estricta de redes en zonas aisladas."
+ }
+}

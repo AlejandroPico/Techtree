@@ -1,0 +1,98 @@
+# Requisitos que unen las líneas por generaciones con el resto del árbol.
++ ak-47 | produccion-de-guerra
++ ala-flecha | ala-laminar
++ alphafold | alexnet, biomedicina-computacional
++ alunizaje | vehiculo-de-reentrada
++ arpanet | conmutacion-de-circuitos, agencia-de-proyectos-avanzados
++ avion-furtivo | absorcion-de-radar, barrido-electronico-pasivo
++ b-29 | bombardero-pesado
++ banco-sangre | clasificacion-de-heridos
++ base-relacional | proceso-por-lotes
++ bateria-red | renovable-a-escala
++ bazuca | fusil-antitanque
++ bitcoin | banca-electronica, criptografia-eliptica
++ black-scholes | mercado-de-deuda-publica
++ bomba-gps | guiado-por-satelite
++ bomba-laser | bomba-planeadora
++ bomba-termonuclear | dispositivo-de-implosion-mejorada
++ bombe | calculadora-mecanica, analisis-de-claves-de-campana
++ cadena-montaje | produccion-en-cadena
++ cajero-automatico | banca-de-inversion
++ capsula-comercial | reentrada-hipersonica-planeadora
++ central-nuclear | reactor-de-investigacion
++ chaleco-antibalas | equipo-individual-integrado
++ ciberarma | persistencia-en-red-ajena, red-de-banda-ancha
++ clave-publica | cifrado-electronico-de-linea
++ cohete-reutilizable | motor-de-combustion-escalonada
++ comercio-electronico | banca-internacional, cadena-de-valor-global
++ congreso-dartmouth | complejo-cientifico-militar
++ contabilidad-nacional | plan-quinquenal
++ contenedor | cadena-de-suministro
++ control-numerico | control-por-reles
++ convertiplano | rotor-rigido
++ corona-recuperacion | satelite-fotografico
++ cortafuegos | control-de-acceso
++ craqueo-termico | quimica-de-sintesis
++ deep-blue | computacion-paralela
++ defensa-antimisiles | radar-multifuncion
++ dron-armado | dron-de-vigilancia-persistente, constelacion-de-orbita-baja
++ dron-cuadricoptero | dron-armado
++ elementos-finitos | simulacion-analogica
++ eniac | calculadora-mecanica
++ ensayo-aleatorizado | investigacion-biomedica
++ erradicacion-viruela | erradicacion-de-endemias
++ estacion-internacional | investigacion-publico-privada
++ fugaku | computacion-de-alto-rendimiento
++ genoma-humano | investigacion-publico-privada
++ gps | senal-militar-cifrada
++ gran-colisionador | investigacion-publico-privada
++ https-generalizado | respuesta-automatizada
++ jato | cohete-de-sondeo
++ jeep | produccion-de-guerra, vehiculo-de-cadenas
++ laparoscopia | cirugia-asistida-por-imagen
++ mandos-electricos | geometria-variable
++ mapreduce | almacen-de-datos
++ maquina-enigma | cifrado-manual-de-libreta
++ me-262 | caza-monoplano
++ megaconstelacion | lanzador-de-bajo-coste
++ misil-aire-aire | canon-de-aviacion, vision-nocturna-pasiva
++ misil-crucero | giroscopo-de-precision
++ misil-crucero-moderno | plataforma-estabilizada, inercial-de-anillo-laser
++ misil-hipersonico | estatorreactor-de-combustion-supersonica, guiado-hibrido
++ misil-intercontinental | motor-de-gran-empuje, escudo-ablativo, navegacion-inercial
++ misil-submarino | represalia-masiva
++ misil-tierra-aire | direccion-de-tiro-antiaerea
++ motor-hidrogeno | motor-de-gran-empuje
++ nasa | complejo-cientifico-militar
++ navegacion-inercial | giroscopo-de-precision
++ no-proliferacion | vigilancia-atmosferica
++ ojivas-multiples | capacidad-de-segundo-golpe, plataforma-estabilizada, vehiculo-de-reentrada, miniaturizacion-de-ojivas
++ oms | control-epidemiologico
++ penicilina-industrial | antisepticos-de-guerra, higiene-publica
++ pgp | clave-publica
++ portacontenedores-celular | casco-de-bloques
++ radar-control-aereo | radar-de-vigilancia
++ radar-meteorologico | radar-de-direccion-de-tiro
++ radiodifusion | prensa-de-masas
++ radioenlace-microondas | radio-de-campana
++ reactor-modular | reactor-de-seguridad-pasiva
++ redes-sociales | medios-en-red
++ satelite-espia | infrarrojo-de-barrido, analisis-asistido-por-maquina, camara-de-alta-resolucion
++ seat-600 | control-de-calidad-estadistico
++ sistema-nacional-salud | administracion-de-guerra, pensiones-publicas
++ sobrealimentador | motor-de-piston-refrigerado
++ sonar | hidrofono
++ ssl | clave-publica
++ supercargador | renovable-a-escala
++ superpetrolero | propulsion-diesel
++ syncom | satelite-pasivo
++ tarjeta-credito | banca-de-inversion
++ teledeteccion | corona-recuperacion
++ telefonia-1g | enlace-de-datos-tactico
++ television-satelite | satelite-pasivo, television
++ titan-supercomputador | computacion-distribuida
++ transbordador | propulsante-de-alta-energia
++ uci | banco-sangre
++ v2 | giroscopo-de-precision
++ video-en-linea | medios-en-red
++ watson | computacion-distribuida

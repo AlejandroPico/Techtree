@@ -36,7 +36,7 @@ turborreactor-ohain | 1937-09 | I | Turborreactor de Von Ohain | turbina-gas, ac
 @@ calculo-mecanico | Cálculo mecánico
 reloj-calculador | 1623 | I | Reloj calculador de Schickard | engranaje-reloj | Máquina de sumar y restar descrita en cartas a Kepler, veinte años antes de la pascalina. | Wilhelm Schickard
 @@ software | Software
-clave-publica-gchq | 1973 | C | Cifrado no secreto del GCHQ | teoria-informacion, bmc-cin-cifrado-g3 | James Ellis lo concibió y Clifford Cocks lo hizo realidad en 1973; quedó clasificado hasta 1997. | James Ellis, Clifford Cocks, Malcolm Williamson
+clave-publica-gchq | 1973 | C | Cifrado no secreto del GCHQ | teoria-informacion, cifrado-electronico-de-linea | James Ellis lo concibió y Clifford Cocks lo hizo realidad en 1973; quedó clasificado hasta 1997. | James Ellis, Clifford Cocks, Malcolm Williamson
 @@ laser | Láser y máser
 maser-basov | 1955 | I | Máser de Básov y Prójorov | emision-estimulada, radar | Propuesta soviética de amplificador molecular, desarrollada a la vez que el máser de Townes. | Nikolái Básov, Aleksandr Prójorov
 @ comunicacion | Comunicación | #b08ad6

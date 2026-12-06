@@ -19,6 +19,7 @@ Salida
   public/data/textos/<idioma>/nombres.json           nombres (segunda carga)
   public/data/textos/<idioma>/detalle-<ambito>.json  resúmenes, bajo demanda al abrir una ficha
   public/data/techtree.json, techtree.db             exportación completa en español (JSON y SQLite)
+  public/data/enciclopedia/                          artículos, medios e índice (tools/build_enciclopedia.py)
 
 Valida: ids únicos, requisitos existentes, requisito no posterior al avance, ausencia de ciclos.
 """
@@ -214,6 +215,10 @@ def main():
     c.executemany('INSERT INTO technology VALUES(?,?,?,?,?,?,?,?,?,?,?)', [(n['id'], n['name'], n['year'], n['date'], int(n['approx']), n['kind'], n['domain'], n['sub'], n['summary'], n['people'], int(n['unreviewed'])) for n in nodes])
     c.executemany('INSERT INTO requirement VALUES(?,?)', [(n['id'], r) for n in nodes for r in n['requires']])
     c.commit(); c.execute('VACUUM'); c.close(); (OUT / 'techtree.db').write_bytes(tmp.read_bytes()); shutil.rmtree(tmp.parent, ignore_errors=True)
+    # 5. Enciclopedia: artículos en Markdown con su índice (tools/build_enciclopedia.py).
+    sys.path.insert(0, str(ROOT / 'tools')); from build_enciclopedia import build as build_enc
+    enc_errors = build_enc(set(node_index))
+    if enc_errors: print('\n'.join(enc_errors)); print(f'\n{len(enc_errors)} errores en la enciclopedia'); sys.exit(1)
     print(f"{sum(1 for n in nodes if n['unreviewed'])} de Wikidata sin revisar · ", end='')
     print(f"{len(nodes)} tecnologías · {sum(len(n['requires']) for n in nodes)} requisitos · {len(subs)} subámbitos · {len(domains)} ámbitos")
 

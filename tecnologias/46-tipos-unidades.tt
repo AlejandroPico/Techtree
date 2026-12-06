@@ -1,4 +1,4 @@
-# F1a.4 · Tipos de buque, vehículo, aeronave y unidad militar, a partir del árbol de unidades de Blue Marble Crisis
+# F1a.4 · Tipos de buque, vehículo, aeronave y unidad militar
 # (game/data/units/unit_tree.json): solo modelos históricos, sin variantes de juego ni mejoras.
 @ militar | Armamento y guerra | #c25b4a
 @@ unidades | Unidades y cuerpos
@@ -6,7 +6,7 @@ infanteria-marina | 1537 | S | Infantería de marina | tercio, galeon | Carlos I
 cuerpo-ingenieros | 1711 | S | Cuerpo de ingenieros militares | paralelas-vauban, academia | España crea el Real Cuerpo de Ingenieros con Verboom para fortificar, cartografiar y construir; los zapadores se organizan como tropa a lo largo del siglo XVIII. | Jorge Próspero de Verboom
 colegio-artilleria | 1764 | S | Academia de artillería | artilleria-regimental, academia | El Real Colegio de Artillería de Segovia forma oficiales en matemáticas, química y balística: la artillería pasa a ser un arma científica. | Félix Gazola
 legion-extranjera | 1831 | S | Legión Extranjera | cuerpo-ejercito | Francia recluta voluntarios extranjeros para sus guerras coloniales; España crea su Legión en 1920. | Luis Felipe I
-paracaidistas | 1930 | S | Tropas paracaidistas | paracaidas, bmc-air-transporte-g0 | La URSS lanza un pelotón en paracaídas en unas maniobras cerca de Vorónezh; Alemania los usa en masa en 1940 (Eben-Emael, Creta). |
+paracaidistas | 1930 | S | Tropas paracaidistas | paracaidas, transporte-ligero | La URSS lanza un pelotón en paracaídas en unas maniobras cerca de Vorónezh; Alemania los usa en masa en 1940 (Eben-Emael, Creta). |
 @@ buques-guerra | Tipos de buque de guerra
 canonero-vapor | 1854 | I | Cañonero de vapor | helice, canon-acero | Buques pequeños de hélice con uno o dos cañones pesados para operar en aguas poco profundas; el Reino Unido construye cientos para la guerra de Crimea. |
 monitor | 1862 | I | Monitor | acorazado, helice | El USS Monitor de Ericsson lleva dos cañones en una torre giratoria sobre un casco casi a ras del agua; su duelo con el Virginia inaugura el combate entre acorazados. | John Ericsson
@@ -16,51 +16,51 @@ crucero-protegido | 1883 | I | Crucero protegido | casco-acero, canon-rayado | E
 cazatorpedero | 1887 | I | Cazatorpedero | torpedero, crucero-protegido | El Destructor de Fernando Villaamil, más grande, rápido y armado que los torpederos, se considera el antecedente del destructor. | Fernando Villaamil
 predreadnought | 1892 | I | Acorazado predreadnought | acorazado, casco-acero, canon-acero | La clase Royal Sovereign fija el acorazado de finales de siglo: cuatro cañones pesados en barbetas, artillería secundaria y unas 14.000 t. |
 destructor | 1893 | I | Destructor | cazatorpedero, caldera-multitubular | Los británicos HMS Havock y Hornet («destructores de torpederos») sustituyen a los torpederos y acaban siendo los escoltas de la flota. | Alfred Yarrow
-buque-minador | 1904 | I | Buque minador | bmc-mar-minas-g0 | Buques que fondean campos de minas; en la guerra ruso-japonesa el Amur hunde con sus minas dos acorazados japoneses. |
+buque-minador | 1904 | I | Buque minador | mina-de-contacto | Buques que fondean campos de minas; en la guerra ruso-japonesa el Amur hunde con sus minas dos acorazados japoneses. |
 crucero-batalla | 1908 | I | Crucero de batalla | dreadnought, turbinia | El Invincible tiene cañones de acorazado y velocidad de crucero a costa del blindaje; tres de ellos estallan en Jutlandia (1916). | John Fisher
 crucero-ligero | 1913 | I | Crucero ligero | crucero-protegido, turbinia | Cruceros rápidos de unas 3.500 t con turbinas y combustible líquido para explorar y dirigir destructores: clase Arethusa. |
-dragaminas | 1915 | I | Dragaminas | bmc-mar-minas-g0, barco-vapor | Pesqueros de arrastre y buques construidos a propósito arrastran cables que cortan los orinques de las minas fondeadas. |
+dragaminas | 1915 | I | Dragaminas | mina-de-contacto, barco-vapor | Pesqueros de arrastre y buques construidos a propósito arrastran cables que cortan los orinques de las minas fondeadas. |
 crucero-pesado | 1928 | I | Crucero pesado | crucero-ligero, tratado-naval-washington | Cruceros de 10.000 t y cañones de 203 mm, el máximo que permite el tratado de Washington. |
-corbeta-escolta | 1940 | I | Corbeta de escolta | sonar, bmc-mar-propulsion-g1 | La clase Flower, basada en un ballenero, se construye en masa para escoltar convoyes en el Atlántico. |
-acorazado-rapido | 1940 | I | Acorazado rápido | dreadnought, bmc-mar-propulsion-g1 | Acorazados de más de 28 nudos que pueden acompañar a los portaaviones: Richelieu, North Carolina, Iowa. |
-portaaviones-escolta | 1941 | I | Portaaviones de escolta | portaaviones, bmc-mar-casco-g2 | Mercantes con cubierta de vuelo, como el HMS Audacity o la clase Casablanca, que cierran el hueco aéreo del Atlántico. |
+corbeta-escolta | 1940 | I | Corbeta de escolta | sonar, caldera-de-alta-presion | La clase Flower, basada en un ballenero, se construye en masa para escoltar convoyes en el Atlántico. |
+acorazado-rapido | 1940 | I | Acorazado rápido | dreadnought, caldera-de-alta-presion | Acorazados de más de 28 nudos que pueden acompañar a los portaaviones: Richelieu, North Carolina, Iowa. |
+portaaviones-escolta | 1941 | I | Portaaviones de escolta | portaaviones, casco-soldado | Mercantes con cubierta de vuelo, como el HMS Audacity o la clase Casablanca, que cierran el hueco aéreo del Atlántico. |
 fragata-escolta | 1942 | I | Fragata de escolta | corbeta-escolta | La clase River, más grande y oceánica que las corbetas, recupera el nombre de fragata para los escoltas antisubmarinos. |
-lst | 1942 | I | Buque de desembarco de carros | bmc-mar-anfibio-g0, motor-diesel | El LST varado en la playa abre la proa y desembarca carros por una rampa; se construyen más de 1.000. |
+lst | 1942 | I | Buque de desembarco de carros | desembarco-por-lanchas, motor-diesel | El LST varado en la playa abre la proa y desembarca carros por una rampa; se construyen más de 1.000. |
 crucero-lanzamisiles | 1955 | I | Crucero lanzamisiles | crucero-pesado, misil-tierra-aire | El USS Boston sustituye una torre por lanzadores de misiles Terrier: el misil empieza a desplazar al cañón. |
-superportaaviones | 1955 | I | Superportaaviones | bmc-mar-aeronaval-g2 | La clase Forrestal, de 60.000 t, se diseña con cubierta en ángulo, catapultas de vapor y espejo de aterrizaje para aviones a reacción. |
-lancha-misilera | 1959 | I | Lancha lanzamisiles | bmc-mar-misil-g0 | Las lanchas soviéticas Komar llevan dos misiles antibuque; en 1967 una egipcia hunde el destructor israelí Eilat. |
+superportaaviones | 1955 | I | Superportaaviones | cubierta-angulada-y-catapulta | La clase Forrestal, de 60.000 t, se diseña con cubierta en ángulo, catapultas de vapor y espejo de aterrizaje para aviones a reacción. |
+lancha-misilera | 1959 | I | Lancha lanzamisiles | misil-antibuque | Las lanchas soviéticas Komar llevan dos misiles antibuque; en 1967 una egipcia hunde el destructor israelí Eilat. |
 portaaviones-nuclear | 1961 | I | Portaaviones nuclear | superportaaviones, reactor-naval | El USS Enterprise, con ocho reactores, puede navegar años sin repostar. |
-portahelicopteros-asalto | 1961 | I | Portahelicópteros de asalto | bmc-mar-anfibio-g2 | La clase Iwo Jima desembarca a los marines en helicóptero; le siguen los buques de asalto anfibio con dique (Tarawa, 1976). |
+portahelicopteros-asalto | 1961 | I | Portahelicópteros de asalto | asalto-vertical | La clase Iwo Jima desembarca a los marines en helicóptero; le siguen los buques de asalto anfibio con dique (Tarawa, 1976). |
 portaaviones-stovl | 1980 | I | Portaaviones ligero de despegue corto | despegue-vertical, portaaviones-escolta | El HMS Invincible lleva Harrier de despegue vertical y una rampa de salto; España lo imita con el Príncipe de Asturias (1988). |
-crucero-aegis | 1983 | I | Buque de defensa aérea en red | crucero-lanzamisiles, bmc-mar-misil-g1 | El USS Ticonderoga integra el radar de antenas fijas SPY-1 y el sistema Aegis, que sigue cientos de blancos a la vez. |
-fragata-furtiva | 1996 | I | Fragata furtiva | bmc-mar-casco-g4 | La clase La Fayette inclina sus superficies y oculta sus equipos para reducir la firma radar. |
+crucero-aegis | 1983 | I | Buque de defensa aérea en red | crucero-lanzamisiles, lanzamiento-vertical | El USS Ticonderoga integra el radar de antenas fijas SPY-1 y el sistema Aegis, que sigue cientos de blancos a la vez. |
+fragata-furtiva | 1996 | I | Fragata furtiva | casco-de-firma-reducida | La clase La Fayette inclina sus superficies y oculta sus equipos para reducir la firma radar. |
 @@ mar-submarino | Submarinos
-submarino-xxi | 1944 | I | Submarino Tipo XXI | bmc-mar-submarino-g1, motor-diesel | Submarino alemán de casco hidrodinámico, baterías triples y snorkel, diseñado para navegar sumergido: modelo de los submarinos de posguerra. |
+submarino-xxi | 1944 | I | Submarino Tipo XXI | submarino-oceanico, motor-diesel | Submarino alemán de casco hidrodinámico, baterías triples y snorkel, diseñado para navegar sumergido: modelo de los submarinos de posguerra. |
 submarino-lanzamisiles-nuclear | 1960 | I | Submarino nuclear lanzamisiles | submarino-nuclear, misil-submarino | El USS George Washington lleva 16 misiles Polaris y patrulla oculto durante meses: base de la disuasión nuclear. |
 @@ blindados | Vehículos blindados
 autoametralladora | 1902 | I | Autoametralladora | automovil, ametralladora | El Motor War Car de Simms lleva blindaje y dos ametralladoras; en 1914 los Rolls-Royce blindados se usan en Flandes y Oriente Próximo. | Frederick Simms
 carro-ligero-torreta | 1917 | I | Carro con torreta giratoria | tanque | El Renault FT, con motor atrás, conductor delante y torreta que gira 360°, fija la disposición de casi todos los carros posteriores. | Louis Renault
 tanqueta | 1928 | I | Tanqueta | carro-ligero-torreta | Vehículos de cadenas de una o dos plazas para exploración: Carden-Loyd británica, copiada en media Europa. |
-carro-medio | 1940 | I | Carro medio | carro-ligero-torreta, bmc-tie-blindaje-g1, motor-diesel | El T-34 combina blindaje inclinado, cañón de 76 mm, motor diésel y cadenas anchas; el Sherman y el Panzer IV completan la generación. |
+carro-medio | 1940 | I | Carro medio | carro-ligero-torreta, blindaje-soldado, motor-diesel | El T-34 combina blindaje inclinado, cañón de 76 mm, motor diésel y cadenas anchas; el Sherman y el Panzer IV completan la generación. |
 carro-pesado | 1942 | I | Carro pesado | carro-medio | Carros de 50 a 70 t con blindaje grueso y cañón de alta velocidad: Tiger, IS-2. |
-cazacarros | 1943 | I | Cazacarros | carro-medio, bmc-tie-canon-g2 | Vehículos con un cañón contracarro potente en casemata o torreta abierta: StuG III, Jagdpanther, M10. |
-vehiculo-anfibio | 1941 | I | Vehículo anfibio de desembarco | bmc-mar-anfibio-g0, bmc-tie-mecanizacion-g1 | El LVT, derivado de un vehículo de rescate para pantanos, lleva a los marines sobre los arrecifes del Pacífico. | Donald Roebling
-carro-combate-principal | 1960 | I | Carro de combate principal | carro-pesado, bmc-tie-canon-g3 | Un solo tipo sustituye a los carros medios y pesados: M60, T-62, Leopard 1. |
-obus-autopropulsado | 1963 | I | Obús autopropulsado | bmc-tie-mecanizacion-g2 | El M109 monta un obús de 155 mm en torre cerrada sobre cadenas: la artillería acompaña a las unidades acorazadas. |
-carro-blindaje-compuesto | 1979 | I | Carro con blindaje compuesto | carro-combate-principal, bmc-tie-blindaje-g3 | Leopard 2 y M1 Abrams llevan blindaje de capas cerámicas y metálicas, dirección de tiro digital y estabilización completa. |
-mrap | 2007 | I | Vehículo resistente a minas | bmc-tie-mecanizacion-g5 | Casco en V que desvía la explosión de minas y artefactos improvisados; EE. UU. compra más de 20.000 para Irak y Afganistán. |
+cazacarros | 1943 | I | Cazacarros | carro-medio, canon-antitanque | Vehículos con un cañón contracarro potente en casemata o torreta abierta: StuG III, Jagdpanther, M10. |
+vehiculo-anfibio | 1941 | I | Vehículo anfibio de desembarco | desembarco-por-lanchas, vehiculo-de-cadenas | El LVT, derivado de un vehículo de rescate para pantanos, lleva a los marines sobre los arrecifes del Pacífico. | Donald Roebling
+carro-combate-principal | 1960 | I | Carro de combate principal | carro-pesado, canon-de-anima-lisa | Un solo tipo sustituye a los carros medios y pesados: M60, T-62, Leopard 1. |
+obus-autopropulsado | 1963 | I | Obús autopropulsado | transporte-blindado | El M109 monta un obús de 155 mm en torre cerrada sobre cadenas: la artillería acompaña a las unidades acorazadas. |
+carro-blindaje-compuesto | 1979 | I | Carro con blindaje compuesto | carro-combate-principal, blindaje-compuesto | Leopard 2 y M1 Abrams llevan blindaje de capas cerámicas y metálicas, dirección de tiro digital y estabilización completa. |
+mrap | 2007 | I | Vehículo resistente a minas | vehiculo-en-red | Casco en V que desvía la explosión de minas y artefactos improvisados; EE. UU. compra más de 20.000 para Irak y Afganistán. |
 @@ aeronaves-militares | Tipos de aeronave militar
 bombardeo-aereo | 1911-11 | T | Primer bombardeo aéreo | avion | Giulio Gavotti lanza a mano cuatro granadas sobre un oasis libio desde un monoplano Etrich Taube. | Giulio Gavotti
 bombardero-cuatrimotor | 1914 | I | Bombardero cuatrimotor | avion, bombardeo-aereo | El Ilia Muromets de Sikorsky, nacido como avión de pasajeros, es el primer bombardero pesado. | Ígor Sikorski
 avion-torpedero | 1915 | I | Avión torpedero | hidroavion, torpedo | Un hidroavión británico Short 184 hunde un buque turco con un torpedo lanzado desde el aire en los Dardanelos. |
-bombardero-picado | 1936 | I | Bombardero en picado | avion-metalico, bmc-air-as-g0 | El Junkers Ju 87 lanza la bomba al final de un picado casi vertical con frenos de aire: precisión sin miras complejas. |
-avion-asalto-blindado | 1941 | I | Avión de asalto blindado | avion-metalico, bmc-air-aa-g1 | El Il-2 Shturmovik, con la cabina y el motor dentro de una bañera blindada, es el avión militar más fabricado de la historia. | Serguéi Iliushin
-caza-nocturno | 1940 | I | Caza nocturno con radar | radar, bmc-air-caza-g1 | El Bristol Beaufighter lleva un radar de interceptación que permite derribar bombarderos de noche. |
+bombardero-picado | 1936 | I | Bombardero en picado | avion-metalico, bomba-de-caida-libre | El Junkers Ju 87 lanza la bomba al final de un picado casi vertical con frenos de aire: precisión sin miras complejas. |
+avion-asalto-blindado | 1941 | I | Avión de asalto blindado | avion-metalico, canon-de-aviacion | El Il-2 Shturmovik, con la cabina y el motor dentro de una bañera blindada, es el avión militar más fabricado de la historia. | Serguéi Iliushin
+caza-nocturno | 1940 | I | Caza nocturno con radar | radar, caza-monoplano | El Bristol Beaufighter lleva un radar de interceptación que permite derribar bombarderos de noche. |
 avion-alerta-temprana | 1945 | I | Avión de alerta temprana | radar | El TBM-3W lleva un radar en una góndola bajo el fuselaje para detectar aviones kamikaze más allá del horizonte del buque. |
-caza-polivalente-phantom | 1960 | I | Cazabombardero polivalente | bmc-air-caza-g3, misil-aire-aire | El F-4 Phantom II, armado solo con misiles en sus primeras versiones, hace interceptación, ataque y reconocimiento. |
-helicoptero-antisubmarino | 1961 | I | Helicóptero antisubmarino | bmc-air-helicoptero-g1, sonar | El Sea King lleva sonar calable, torpedos y turbinas; puede buscar submarinos de forma autónoma desde un buque. |
+caza-polivalente-phantom | 1960 | I | Cazabombardero polivalente | caza-supersonico, misil-aire-aire | El F-4 Phantom II, armado solo con misiles en sus primeras versiones, hace interceptación, ataque y reconocimiento. |
+helicoptero-antisubmarino | 1961 | I | Helicóptero antisubmarino | helicoptero-de-transporte, sonar | El Sea King lleva sonar calable, torpedos y turbinas; puede buscar submarinos de forma autónoma desde un buque. |
 awacs | 1977 | I | Avión de alerta y control | avion-alerta-temprana, computador-transistores | El E-3 Sentry, con su radar en un plato giratorio sobre el fuselaje, vigila cientos de kilómetros y dirige a los cazas. |
-avion-apoyo-cercano | 1977 | I | Avión de apoyo cercano | avion-asalto-blindado, bmc-air-aa-g1 | El A-10 Thunderbolt II se construye alrededor de un cañón de 30 mm contra carros, con la cabina en una bañera de titanio. |
+avion-apoyo-cercano | 1977 | I | Avión de apoyo cercano | avion-asalto-blindado, canon-de-aviacion | El A-10 Thunderbolt II se construye alrededor de un cañón de 30 mm contra carros, con la cabina en una bañera de titanio. |
 @ politica | Política y sociedad | #a07f5f
 @@ pol-diplomacia | Diplomacia pública e influencia exterior
 tratado-naval-washington | 1922 | S | Tratado naval de Washington | conferencia-haya, dreadnought | EE. UU., Reino Unido, Japón, Francia e Italia limitan sus acorazados en la proporción 5:5:3 y fijan el tamaño máximo de los cruceros. |

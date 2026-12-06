@@ -1,0 +1,198 @@
+{
+ "higiene-publica": {
+  "nombre": "Higiene pública",
+  "resumen": "Agua potable, alcantarillado e inspección sanitaria."
+ },
+ "medicina-de-precision": {
+  "nombre": "Medicina de precisión",
+  "resumen": "Tratamientos adaptados al perfil genético de cada paciente."
+ },
+ "sanidad-preventiva-de-datos": {
+  "nombre": "Sanidad preventiva de datos",
+  "resumen": "Prevención sanitaria basada en el análisis de datos de salud."
+ },
+ "cirugia-de-campana": {
+  "nombre": "Cirugía de campaña",
+  "resumen": "Amputaciones y curas en hospitales de campaña al comenzar el siglo XX."
+ },
+ "cirugia-de-urgencia": {
+  "nombre": "Cirugía de urgencia",
+  "resumen": "Desbridamiento precoz de heridas e irrigación antiséptica: método Carrel-Dakin."
+ },
+ "cirugia-reglada-de-retaguardia": {
+  "nombre": "Cirugía reglada de retaguardia",
+  "resumen": "Hospitales quirúrgicos de retaguardia organizados."
+ },
+ "cirugia-especializada": {
+  "nombre": "Cirugía especializada",
+  "resumen": "Especialidades quirúrgicas: neurocirugía, cirugía torácica y vascular."
+ },
+ "cirugia-asistida-por-imagen": {
+  "nombre": "Cirugía asistida por imagen",
+  "resumen": "Cirugía guiada por imagen en tiempo real."
+ },
+ "higiene-de-campana": {
+  "nombre": "Higiene de campaña",
+  "resumen": "Higiene de campamentos y control del agua contra el tifus y la disentería."
+ },
+ "vacunacion-sistematica": {
+  "nombre": "Vacunación sistemática",
+  "resumen": "Vacunación sistemática de tropas y población."
+ },
+ "control-epidemiologico": {
+  "nombre": "Control epidemiológico",
+  "resumen": "Control epidemiológico organizado: DDT contra el tifus y la malaria."
+ },
+ "erradicacion-de-endemias": {
+  "nombre": "Erradicación de endemias",
+  "resumen": "Campañas internacionales de erradicación de enfermedades endémicas."
+ },
+ "vigilancia-epidemiologica": {
+  "nombre": "Vigilancia epidemiológica",
+  "resumen": "Vigilancia epidemiológica permanente."
+ },
+ "respuesta-rapida-a-brotes": {
+  "nombre": "Respuesta rápida a brotes",
+  "resumen": "Equipos internacionales de respuesta rápida a brotes."
+ },
+ "vigilancia-genomica-de-patogenos": {
+  "nombre": "Vigilancia genómica de patógenos",
+  "resumen": "Secuenciación genómica de patógenos en vigilancia."
+ },
+ "primeros-auxilios-2": {
+  "nombre": "Primeros auxilios",
+  "resumen": "Primeros auxilios: vendajes de urgencia y torniquete."
+ },
+ "clasificacion-de-heridos": {
+  "nombre": "Clasificación de heridos",
+  "resumen": "Clasificación de heridos por gravedad: triaje."
+ },
+ "control-de-hemorragias-en-el-punto": {
+  "nombre": "Control de hemorragias en el punto",
+  "resumen": "Torniquetes y hemostáticos en el punto de la herida."
+ },
+ "soporte-vital-de-combate": {
+  "nombre": "Soporte vital de combate",
+  "resumen": "Protocolos de soporte vital de combate: TCCC."
+ },
+ "soporte-vital-prolongado": {
+  "nombre": "Soporte vital prolongado",
+  "resumen": "Soporte vital prolongado cuando la evacuación se retrasa."
+ },
+ "camillero-y-tren-sanitario": {
+  "nombre": "Camillero y tren sanitario",
+  "resumen": "Camilleros y trenes hospital para evacuar heridos."
+ },
+ "ambulancia-motorizada": {
+  "nombre": "Ambulancia motorizada",
+  "resumen": "Ambulancias motorizadas en la Primera Guerra Mundial."
+ },
+ "evacuacion-por-carretera-organizada": {
+  "nombre": "Evacuación por carretera organizada",
+  "resumen": "Evacuación por carretera organizada por escalones."
+ },
+ "evacuacion-por-helicoptero": {
+  "nombre": "Evacuación por helicóptero",
+  "resumen": "Evacuación de heridos en helicóptero desde la guerra de Corea."
+ },
+ "cadena-de-evacuacion-escalonada": {
+  "nombre": "Cadena de evacuación escalonada",
+  "resumen": "Cadena escalonada de evacuación del frente a la retaguardia."
+ },
+ "evacuacion-aerea-estrategica": {
+  "nombre": "Evacuación aérea estratégica",
+  "resumen": "Evacuación aérea estratégica a hospitales nacionales."
+ },
+ "evacuacion-con-soporte-en-ruta": {
+  "nombre": "Evacuación con soporte en ruta",
+  "resumen": "Cuidados intensivos durante el traslado."
+ },
+ "farmacopea-basica": {
+  "nombre": "Farmacopea básica",
+  "resumen": "Farmacopea básica de comienzos de siglo: opiáceos, quinina y aspirina."
+ },
+ "antisepticos-de-guerra": {
+  "nombre": "Antisépticos de guerra",
+  "resumen": "Antisépticos usados en heridas de guerra."
+ },
+ "antibioticos-de-amplio-espectro": {
+  "nombre": "Antibióticos de amplio espectro",
+  "resumen": "Antibióticos de amplio espectro: tetraciclinas y cloranfenicol."
+ },
+ "farmacologia-dirigida": {
+  "nombre": "Farmacología dirigida",
+  "resumen": "Fármacos diseñados contra una diana molecular concreta."
+ },
+ "farmacos-de-sintesis-dirigida": {
+  "nombre": "Fármacos de síntesis dirigida",
+  "resumen": "Diseño racional de fármacos por ordenador."
+ },
+ "terapias-biologicas": {
+  "nombre": "Terapias biológicas",
+  "resumen": "Anticuerpos monoclonales y otras terapias biológicas."
+ },
+ "convalecencia-organizada": {
+  "nombre": "Convalecencia organizada",
+  "resumen": "Convalecencia organizada en hospitales de retaguardia."
+ },
+ "rehabilitacion-funcional": {
+  "nombre": "Rehabilitación funcional",
+  "resumen": "Rehabilitación funcional y fisioterapia."
+ },
+ "protesis-y-readaptacion": {
+  "nombre": "Prótesis y readaptación",
+  "resumen": "Prótesis y readaptación de mutilados de guerra."
+ },
+ "rehabilitacion-intensiva": {
+  "nombre": "Rehabilitación intensiva",
+  "resumen": "Rehabilitación intensiva tras lesiones graves."
+ },
+ "protesis-avanzadas": {
+  "nombre": "Prótesis avanzadas",
+  "resumen": "Prótesis avanzadas con microprocesador."
+ },
+ "rehabilitacion-asistida": {
+  "nombre": "Rehabilitación asistida",
+  "resumen": "Rehabilitación asistida por robots y exoesqueletos."
+ },
+ "laboratorio-clinico": {
+  "nombre": "Laboratorio clínico",
+  "resumen": "Laboratorios clínicos en hospitales."
+ },
+ "investigacion-biomedica": {
+  "nombre": "Investigación biomédica",
+  "resumen": "Institutos de investigación biomédica."
+ },
+ "biologia-molecular-aplicada": {
+  "nombre": "Biología molecular aplicada",
+  "resumen": "Biología molecular aplicada a la medicina."
+ },
+ "genomica-aplicada": {
+  "nombre": "Genómica aplicada",
+  "resumen": "Genómica aplicada a la medicina."
+ },
+ "biomedicina-computacional": {
+  "nombre": "Biomedicina computacional",
+  "resumen": "Biomedicina computacional."
+ },
+ "reconocimiento-del-agotamiento-de-combate": {
+  "nombre": "Reconocimiento del agotamiento de combate",
+  "resumen": "El «shell shock» se reconoce como trastorno en la Primera Guerra Mundial."
+ },
+ "atencion-de-proximidad": {
+  "nombre": "Atención de proximidad",
+  "resumen": "Atención psiquiátrica cerca del frente con pronto regreso a la unidad."
+ },
+ "atencion-estructurada": {
+  "nombre": "Atención estructurada",
+  "resumen": "Atención psiquiátrica estructurada para combatientes."
+ },
+ "programas-de-apoyo-continuado": {
+  "nombre": "Programas de apoyo continuado",
+  "resumen": "Programas de apoyo continuado; el trastorno de estrés postraumático entra en los manuales (1980)."
+ },
+ "atencion-integrada": {
+  "nombre": "Atención integrada",
+  "resumen": "Atención integrada en salud mental."
+ }
+}

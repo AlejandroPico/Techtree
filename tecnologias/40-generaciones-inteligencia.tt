@@ -1,0 +1,106 @@
+# Siglos XIX a XXI: líneas de desarrollo por generaciones. Fechas orientativas (marcadas con ~), pendientes de contrastar.
+@ inteligencia | Inteligencia y contrainteligencia | #7f7fa0
+@@ int-agentes | Red de informadores
+informadores-locales | ~1900 | I | Informadores locales | policia-fouche | Informadores locales pagados en territorios de interés. |
+agentes-de-enlace | ~1914 | I | Agentes de enlace | informadores-locales, alfabetizacion-general, radio-voz | Agentes de enlace tras las líneas enemigas en la Primera Guerra Mundial. |
+red-clandestina-de-guerra | ~1939 | I | Red clandestina de guerra | agentes-de-enlace, escolarizacion-obligatoria | Redes clandestinas de guerra, como las del SOE británico o la Orquesta Roja. |
+red-permanente-en-el-exterior | ~1950 | I | Red permanente en el exterior | red-clandestina-de-guerra, ensenanza-tecnica | Redes permanentes de agentes en el extranjero durante la Guerra Fría. |
+red-compartimentada | ~1965 | I | Red compartimentada | red-permanente-en-el-exterior, ensenanza-tecnica | Redes compartimentadas en células para limitar los daños de una captura. |
+agentes-de-perfil-discreto | ~1985 | I | Agentes de perfil discreto | red-compartimentada, universidad-de-masas | Agentes de perfil discreto sin cobertura diplomática. |
+red-de-colaboradores-civiles | ~2003 | I | Red de colaboradores civiles | agentes-de-perfil-discreto, formacion-continua | Colaboradores civiles en empresas y organizaciones. |
+red-de-contactos-digitales | ~2020 | I | Red de contactos digitales | red-de-colaboradores-civiles, educacion-digital | Contacto y captación de fuentes mediante redes digitales. |
+@@ cin-cifrado | Cifrado de las comunicaciones propias
+cifrado-manual-de-libreta | ~1900 | I | Cifrado manual de libreta | codigo-telegrafico | Libretas de un solo uso y códigos manuales. |
+cifrado-de-red-de-campana | ~1944 | I | Cifrado de red de campaña | maquina-enigma, bombe | Máquinas de cifra para redes de campaña: SIGABA, Typex. |
+cifrado-electronico-de-linea | ~1962 | I | Cifrado electrónico de línea | cifrado-de-red-de-campana, bombe | Cifradores electrónicos de líneas telefónicas y de datos. |
+seguridad-integral-de-las-comunicaciones | ~1962 | S | Seguridad integral de las comunicaciones | cifrado-electronico-de-linea, radioenlace-microondas | Protección conjunta de cifrado, emisiones y transmisiones del Estado. |
+cifrado-de-extremo-a-extremo-generalizado | ~2014 | I | Cifrado de extremo a extremo generalizado | criptografia-eliptica | Cifrado de extremo a extremo en mensajería masiva. |
+@@ cin-personal | Seguridad de personal
+juramento-de-reserva | ~1901 | I | Juramento de reserva | tabuladora | Juramento de guardar secreto para funcionarios. |
+clasificacion-de-documentos | ~1918 | I | Clasificación de documentos | juramento-de-reserva, administracion-de-notables | Clasificación de documentos por grados de secreto. |
+compartimentacion-por-niveles | ~1942 | I | Compartimentación por niveles | clasificacion-de-documentos, funcion-publica-profesional | Compartimentación: cada persona sabe solo lo que necesita. |
+aparato-de-control-interno | ~1942 | S | Aparato de control interno | policia-politica, compartimentacion-por-niveles | Aparato estatal de vigilancia, censura y represión de la disidencia. |
+habilitacion-de-seguridad | ~1955 | I | Habilitación de seguridad | compartimentacion-por-niveles, administracion-de-guerra | Habilitaciones de seguridad tras investigación del candidato. |
+control-de-acceso-a-instalaciones | ~1972 | I | Control de acceso a instalaciones | habilitacion-de-seguridad, administracion-de-bienestar | Control físico y electrónico de acceso a instalaciones. |
+revision-periodica-de-habilitaciones | ~1995 | I | Revisión periódica de habilitaciones | control-de-acceso-a-instalaciones, administracion-informatizada | Revisión periódica de las habilitaciones de seguridad. |
+acceso-de-minimo-privilegio | ~2015 | I | Acceso de mínimo privilegio | revision-periodica-de-habilitaciones, administracion-digital | Cada persona accede solo a lo imprescindible para su trabajo. |
+@@ int-criptoanalisis | Criptoanálisis
+descifrado-manual-de-claves | ~1902 | I | Descifrado manual de claves | criptografia-militar-kerckhoffs | Romper a mano cifrados diplomáticos y militares con análisis de frecuencias y diccionarios de claves. |
+analisis-de-claves-de-campana | ~1917 | I | Análisis de claves de campaña | descifrado-manual-de-claves | Ruptura sistemática de las claves de campaña: el telegrama Zimmermann, descifrado por la Sala 40 británica (1917). |
+descifrado-por-computador | ~1961 | I | Descifrado por computador | colossus, computador-transistores, bombe | Ordenadores dedicados al criptoanálisis en las agencias de señales: los primeros superordenadores de la NSA. |
+analisis-criptografico-masivo | ~1979 | I | Análisis criptográfico masivo | descifrado-por-computador, microprocesador, des | Análisis criptográfico a gran escala con centros de cálculo especializados. |
+analisis-distribuido-de-claves | ~1998 | I | Análisis distribuido de claves | analisis-criptografico-masivo, computacion-paralela, clave-publica | Búsqueda de claves repartida entre miles de máquinas: el reto DES roto en 1998. |
+analisis-criptografico-de-nueva-generacion | ~2020 | I | Análisis criptográfico de nueva generación | analisis-distribuido-de-claves, computacion-de-alto-rendimiento, cifrado-homomorfico, gpu-centro-datos | Criptoanálisis con hardware especializado y técnicas poscuánticas. |
+@@ int-fuentes-abiertas | Inteligencia de fuentes abiertas
+lectura-sistematica-de-prensa | ~1903 | I | Lectura sistemática de prensa | prensa-de-masas, rotativa | Lectura sistemática de prensa extranjera. |
+escucha-de-radiodifusion-exterior | ~1939 | I | Escucha de radiodifusión exterior | lectura-sistematica-de-prensa, radiodifusion | Escucha de emisoras extranjeras: Foreign Broadcast Monitoring Service (1941). |
+seguimiento-de-publicaciones-tecnicas | ~1955 | I | Seguimiento de publicaciones técnicas | escucha-de-radiodifusion-exterior, television | Seguimiento de revistas y publicaciones técnicas. |
+seguimiento-de-medios-internacionales | ~1975 | I | Seguimiento de medios internacionales | seguimiento-de-publicaciones-tecnicas, television-satelite | Seguimiento sistemático de medios internacionales. |
+rastreo-de-fuentes-en-red | ~1998 | I | Rastreo de fuentes en red | seguimiento-de-medios-internacionales, television-satelite, buscador | Rastreo sistemático de fuentes en internet. |
+fuentes-abiertas-a-gran-escala | ~2012 | I | Fuentes abiertas a gran escala | rastreo-de-fuentes-en-red, medios-en-red | Explotación automatizada de redes sociales, imágenes comerciales y datos públicos a escala masiva. |
+@@ int-tapadera | Identidades tapadera
+documentacion-de-viaje-de-cobertura | ~1905 | I | Documentación de viaje de cobertura | informadores-locales, administracion-de-notables, imprenta | Pasaportes y documentos de viaje con identidad falsa. |
+identidad-tapadera-de-guerra | ~1917 | I | Identidad tapadera de guerra | documentacion-de-viaje-de-cobertura, agentes-de-enlace, administracion-de-notables | Identidades falsas para agentes en tiempo de guerra. |
+identidad-de-larga-duracion | ~1943 | I | Identidad de larga duración | identidad-tapadera-de-guerra, red-clandestina-de-guerra, funcion-publica-profesional | Identidades mantenidas durante años con biografía completa. |
+cobertura-empresarial | ~1958 | I | Cobertura empresarial | identidad-de-larga-duracion, red-permanente-en-el-exterior, administracion-de-guerra, computador-transistores | Empresas pantalla como cobertura de actividades de inteligencia. |
+cobertura-respaldada-por-registros | ~1974 | I | Cobertura respaldada por registros | cobertura-empresarial, red-compartimentada, administracion-de-bienestar | Coberturas respaldadas por registros oficiales falsificados. |
+cobertura-de-archivo-consolidada | ~1992 | I | Cobertura de archivo consolidada | cobertura-respaldada-por-registros, agentes-de-perfil-discreto, administracion-descentralizada | Coberturas consolidadas en archivos y bases de datos. |
+identidad-digital-de-cobertura | ~2010 | I | Identidad digital de cobertura | cobertura-de-archivo-consolidada, red-de-colaboradores-civiles, administracion-informatizada | Identidades digitales coherentes en redes y registros. |
+@@ int-escucha | Escucha de comunicaciones
+escucha-telegrafica | ~1906 | I | Escucha telegráfica | radiotelegrafia | Pinchazo de líneas telegráficas y lectura de cables submarinos. |
+interceptacion-de-radio-de-campana | ~1918 | I | Interceptación de radio de campaña | escucha-telegrafica, radiotelegrafia, interceptacion-de-radio | Interceptación sistemática de radio de campaña en la Primera Guerra Mundial. |
+estacion-de-escucha-permanente | ~1940 | I | Estación de escucha permanente | interceptacion-de-radio-de-campana, radio-de-campana, radiogoniometria | Estaciones fijas de escucha, como las «Y stations» británicas que alimentaban Bletchley Park. |
+interceptacion-de-microondas | ~1955 | I | Interceptación de microondas | estacion-de-escucha-permanente, radioenlace-microondas, interceptacion-a-gran-escala | Interceptación de enlaces de microondas con antenas próximas a su trayecto. |
+escucha-de-banda-ancha | ~1972 | I | Escucha de banda ancha | interceptacion-de-microondas, enlace-de-datos-tactico, interceptacion-a-gran-escala, satelite-comunicaciones | Escucha de banda ancha de comunicaciones por satélite: red ECHELON. |
+escucha-desde-plataforma-orbital | ~1988 | I | Escucha desde plataforma orbital | escucha-de-banda-ancha, salto-de-frecuencia, analisis-automatizado-de-trafico, internet | Satélites de escucha electrónica en órbita geoestacionaria. |
+escucha-de-trafico-digital | ~2004 | I | Escucha de tráfico digital | escucha-desde-plataforma-orbital, enlace-de-banda-ancha, interceptacion-de-banda-ancha | Interceptación de tráfico digital en cables y centros de datos. |
+escucha-de-espectro-completo | ~2024 | I | Escucha de espectro completo | escucha-de-trafico-digital, malla-resistente, analisis-masivo | Escucha simultánea de todo el espectro radioeléctrico. |
+@@ int-analisis | Análisis de inteligencia
+oficina-de-estudios | ~1907 | I | Oficina de estudios | tabuladora | Oficinas de estudios que reúnen información sobre potencias extranjeras. |
+seccion-de-analisis-de-estado-mayor | ~1920 | I | Sección de análisis de estado mayor | oficina-de-estudios, tabuladora | Secciones de análisis de inteligencia en los estados mayores. |
+fusion-de-fuentes-en-tiempo-de-guerra | ~1941 | I | Fusión de fuentes en tiempo de guerra | seccion-de-analisis-de-estado-mayor, calculadora-mecanica, tabuladora | Fusión de fuentes (escucha, agentes, fotografía) en tiempo de guerra. |
+analisis-asistido-por-maquina | ~1958 | I | Análisis asistido por máquina | fusion-de-fuentes-en-tiempo-de-guerra, computador-transistores, tabuladora | Análisis asistido por máquinas de tarjetas perforadas y ordenadores. |
+archivo-estructurado-de-inteligencia | ~1975 | I | Archivo estructurado de inteligencia | analisis-asistido-por-maquina, miniordenador, proceso-por-lotes | Archivos estructurados e indexados de inteligencia. |
+fusion-automatizada-de-fuentes | ~1993 | I | Fusión automatizada de fuentes | archivo-estructurado-de-inteligencia, ordenador-personal, base-relacional | Sistemas que cruzan automáticamente escuchas, imágenes y fuentes humanas en centros de fusión de inteligencia. |
+analisis-de-datos-masivos | ~2010 | I | Análisis de datos masivos | fusion-automatizada-de-fuentes, computacion-distribuida, almacen-de-datos, mapreduce | Análisis de grandes volúmenes de datos para encontrar patrones. |
+deteccion-de-sumergibles-desde-orbita | ~2012 | S | Detección de sumergibles desde órbita | radar-de-apertura-sintetica-orbital, red-de-vigilancia-submarina, analisis-de-datos-masivos | Detección de submarinos desde satélites por estelas y anomalías de superficie. |
+analisis-asistido-por-modelos | ~2026 | I | Análisis asistido por modelos | analisis-de-datos-masivos, computacion-de-alto-rendimiento, tratamiento-en-tiempo-real, modelo-lenguaje | Análisis de inteligencia asistido por modelos de lenguaje. |
+@@ cin-engano | Desinformación y engaño
+rumor-dirigido | ~1907 | I | Rumor dirigido | prensa-afin, canones-cuaqueros | Rumores difundidos para confundir al enemigo. |
+engano-operativo | ~1917 | I | Engaño operativo | rumor-dirigido, propaganda-de-guerra, prensa-afin | Engaño operativo sobre el lugar del próximo ataque. |
+plan-de-engano-estrategico | ~1943 | I | Plan de engaño estratégico | engano-operativo, radio-exterior, propaganda-radiofonica, radiodifusion | Planes de engaño estratégico como la operación Fortitude (1944). |
+desinformacion-de-posguerra | ~1957 | I | Desinformación de posguerra | plan-de-engano-estrategico, guerra-psicologica, propaganda-de-masas | Desinformación en la posguerra y la Guerra Fría. |
+campana-de-desinformacion-sostenida | ~1975 | I | Campaña de desinformación sostenida | desinformacion-de-posguerra, diplomacia-publica, propaganda-televisada | Campañas de desinformación sostenidas durante años. |
+desinformacion-en-medios-electronicos | ~1995 | I | Desinformación en medios electrónicos | campana-de-desinformacion-sostenida, diplomacia-publica, sondeo-de-opinion-publica | Desinformación difundida por medios electrónicos. |
+desinformacion-en-red | ~2012 | I | Desinformación en red | desinformacion-en-medios-electronicos, influencia-en-redes, comunicacion-politica-segmentada, redes-sociales | Desinformación en redes sociales. |
+desinformacion-automatizada | ~2026 | I | Desinformación automatizada | desinformacion-en-red, influencia-automatizada, comunicacion-politica-automatizada | Desinformación generada automáticamente con inteligencia artificial. |
+@@ int-fotografia | Fotografía y sensores de espionaje
+camara-de-reconocimiento | ~1909 | I | Cámara de reconocimiento | palomas-fotografas | Cámaras fotográficas adaptadas al reconocimiento militar. |
+fotografia-aerea-sistematica | ~1918 | I | Fotografía aérea sistemática | camara-de-reconocimiento, optica-de-precision | Fotografía aérea sistemática del frente con cartografía de trincheras. |
+camara-de-gran-altitud | ~1944 | I | Cámara de gran altitud | fotografia-aerea-sistematica, optica-de-precision, camara-35mm | Cámaras de gran altitud con objetivos de focal larga. |
+camara-de-alta-resolucion | ~1957 | I | Cámara de alta resolución | camara-de-gran-altitud, vision-nocturna-pasiva | Cámaras de alta resolución en aviones espía como el U-2. |
+avion-de-reconocimiento-de-gran-altitud | ~1957 | S | Avión de reconocimiento de gran altitud | camara-de-alta-resolucion, ala-flecha, turborreactor | Aviones que fotografían desde más de 20 km de altura, fuera del alcance de los cazas: U-2. |
+imagen-digital-de-reconocimiento | ~1980 | I | Imagen digital de reconocimiento | satelite-espia, imagen-termica, transmision-digital-de-imagen, ccd | Imagen digital de reconocimiento transmitida en tiempo casi real. |
+imagen-multiespectral-de-reconocimiento | ~2000 | I | Imagen multiespectral de reconocimiento | imagen-digital-de-reconocimiento, matriz-de-plano-focal, radar-de-apertura-sintetica-orbital | Imagen multiespectral para detectar camuflajes y actividad. |
+imagen-persistente-de-revisita-rapida | ~2018 | I | Imagen persistente de revisita rápida | imagen-multiespectral-de-reconocimiento, imagen-hiperespectral, constelacion-de-revisita-rapida | Imagen persistente con revisita frecuente desde constelaciones. |
+@@ cin-deteccion | Detección de intrusos y vigilancia interna
+servicio-de-vigilancia-interior | ~1910 | I | Servicio de vigilancia interior | juramento-de-reserva, radio-voz | Servicios de vigilancia interior contra espías: MI5 (1909). |
+contravigilancia-de-guerra | ~1940 | I | Contravigilancia de guerra | servicio-de-vigilancia-interior, clasificacion-de-documentos, optica-de-precision | Contravigilancia en tiempo de guerra; el sistema de dobles agentes Double Cross. |
+deteccion-de-escuchas | ~1958 | I | Detección de escuchas | contravigilancia-de-guerra, habilitacion-de-seguridad, vision-nocturna-pasiva | Barridos electrónicos para detectar micrófonos ocultos. |
+servicio-de-contravigilancia | ~1958 | S | Servicio de contravigilancia | deteccion-de-escuchas, habilitacion-de-seguridad | Servicio especializado en detectar seguimientos y vigilancias de inteligencia extranjera. |
+control-tecnico-de-instalaciones | ~1975 | I | Control técnico de instalaciones | deteccion-de-escuchas, control-de-acceso-a-instalaciones, infrarrojo-de-barrido | Control técnico de emisiones de instalaciones sensibles: TEMPEST. |
+auditoria-interna-sistematica | ~1994 | I | Auditoría interna sistemática | control-tecnico-de-instalaciones, control-de-acceso-a-instalaciones, matriz-de-plano-focal | Auditoría interna sistemática de la seguridad. |
+deteccion-de-anomalias-internas | ~2012 | I | Detección de anomalías internas | auditoria-interna-sistematica, revision-periodica-de-habilitaciones, imagen-multiespectral | Detección de comportamientos anómalos de personal propio. |
+@@ int-intrusion | Intrusión informática
+acceso-no-autorizado-a-sistemas | ~1969 | I | Acceso no autorizado a sistemas | arpanet | Primeros accesos no autorizados a sistemas de tiempo compartido. |
+intrusion-en-red-de-datos | ~1982 | I | Intrusión en red de datos | acceso-no-autorizado-a-sistemas, red-de-area-extensa, internet | Intrusión en redes de datos: el caso del «cuco» de Clifford Stoll (1986). |
+intrusion-dirigida-a-objetivos | ~1993 | I | Intrusión dirigida a objetivos | intrusion-en-red-de-datos, interconexion-abierta, intrusion-oportunista | Intrusión dirigida contra objetivos concretos. |
+acceso-persistente-a-redes-ajenas | ~2003 | I | Acceso persistente a redes ajenas | intrusion-dirigida-a-objetivos, red-de-banda-ancha, explotacion-dirigida | Acceso persistente a redes ajenas durante años sin ser detectado. |
+intrusion-por-la-cadena-de-suministro | ~2012 | I | Intrusión por la cadena de suministro | acceso-persistente-a-redes-ajenas, red-de-banda-ancha, persistencia-en-red-ajena | Intrusión a través de proveedores y actualizaciones de software. |
+campana-de-intrusion-estrategica | ~2012 | S | Campaña de intrusión estratégica | intrusion-por-la-cadena-de-suministro, persistencia-en-red-ajena | Campañas de intrusión digital contra objetivos estratégicos de otro Estado. |
+campana-de-acceso-sostenido | ~2022 | I | Campaña de acceso sostenido | intrusion-por-la-cadena-de-suministro, red-definida-por-software, ciberarma | Campañas de acceso sostenido con varias vías de entrada. |
+@@ cin-redes | Endurecimiento de redes propias
+segregacion-de-redes | ~1977 | I | Segregación de redes | control-de-acceso, cifrado-electronico-de-linea, internet | Separación física de redes clasificadas. |
+perimetro-reforzado | ~1991 | I | Perímetro reforzado | segregacion-de-redes, cortafuegos, clave-publica | Perímetro de red reforzado con cortafuegos. |
+supervision-del-trafico-interno | ~2001 | I | Supervisión del tráfico interno | perimetro-reforzado, deteccion-de-intrusiones, criptografia-eliptica | Supervisión del tráfico interno de la red. |
+segmentacion-estricta | ~2012 | I | Segmentación estricta | supervision-del-trafico-interno, respuesta-automatizada, criptografia-eliptica | Segmentación estricta de redes en zonas aisladas. |
