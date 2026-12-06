@@ -65,15 +65,15 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E02 · Paleolítico 1/7 · Piedra, fuego y subsistencia
 
-1 de 7 completos.
+7 de 7 completos.
 
 - [x] A · [Percusión con percutor duro](es/litica/percusion-dura.md) · completo, 6.068 palabras
-- [ ] A · [Industria olduvayense (Modo 1)](es/litica/olduvayense.md)
-- [ ] A · [Hogares estructurados](es/litica/hogar.md)
-- [ ] A · [Lanza de madera](es/litica/lanza-madera.md)
-- [ ] A · [Núcleo preparado Levallois (Modo 3)](es/litica/levallois.md)
-- [ ] A · [Palo cavador](es/litica/palo-cavador.md)
-- [ ] A · [Preparación de pigmento ocre](es/litica/ocre.md)
+- [x] A · [Industria olduvayense (Modo 1)](es/litica/olduvayense.md) · completo, 6.039 palabras
+- [x] A · [Hogares estructurados](es/litica/hogar.md) · completo, 6.054 palabras
+- [x] A · [Lanza de madera](es/litica/lanza-madera.md) · completo, 6.069 palabras
+- [x] A · [Núcleo preparado Levallois (Modo 3)](es/litica/levallois.md) · completo, 6.035 palabras
+- [x] A · [Palo cavador](es/litica/palo-cavador.md) · completo, 6.006 palabras
+- [x] A · [Preparación de pigmento ocre](es/litica/ocre.md) · completo, 6.019 palabras
 
 ### Fase E03 · Paleolítico 2/7 · Piedra, fuego y subsistencia
 

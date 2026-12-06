@@ -1,5 +1,16 @@
 # Historial
 
+## 0.23.0 · 6 de diciembre de 2026
+
+- Enciclopedia, fase E02 terminada (Paleolítico 1/7 · Piedra, fuego y subsistencia): seis artículos mayores nuevos, cada uno con más de 6.000 palabras, al menos ocho figuras (fotografías de Wikimedia Commons y esquemas propios) y fuentes numeradas:
+  - «Industria olduvayense (Modo 1)»: definición, historia de la investigación desde los Leakey, talla y estrategias de explotación, Lokalalei 2C, la tipología de Mary Leakey y su crítica, usos, yacimientos de África y Eurasia, autores, el paso al Achelense y debates abiertos.
+  - «Hogares estructurados»: del fuego al hogar, Wonderwerk, los hogares «fantasma» de Gesher Benot Ya'aqov, Zhoukoudian, Qesem, los hogares neandertales del Abric Romaní y Kebara, el debate sobre el encendido, formas de hogar, funciones, el modelo de Binford, Pincevent y Sibudu.
+  - «Lanza de madera»: Clacton, Schöningen (con su nueva datación de 2025), Lehringen, fabricación, propiedades de la madera, experimentos de lanzamiento, huellas en los huesos, etnografía y los chimpancés de Fongoli.
+  - «Núcleo preparado Levallois (Modo 3)»: el concepto de Boëda, los métodos preferencial, recurrentes y de punta, la física de la lasca predeterminada, productos, origen en Kapthurin, Nor Geghi, Attirampakkam, Jebel Irhoud, el Levallois nubio, Tabun y el Musteriense.
+  - «Palo cavador»: órganos subterráneos de reserva, Swartkrans, Kalambo Falls, Poggetti Vecchi, Border Cave, las piedras perforadas, la hipótesis de la abuela y el paso a la agricultura.
+  - «Preparación de pigmento ocre»: minerales y química del color, el taller de Blombos, adhesivos, protección de la piel, dibujo y grabado, Kathu Pan, Olorgesailie, Twin Rivers, Pinnacle Point, los neandertales, enterramientos, la mina de Lion Cavern y el debate sobre el pensamiento simbólico.
+- 21 esquemas propios nuevos en `enciclopedia/medios/`.
+
 ## 0.22.0 · 6 de diciembre de 2026
 
 - Enciclopedia, fase E01 terminada: nueve temas generales completos (más de 36.000 palabras, 45 figuras entre fotografías de Wikimedia Commons y esquemas propios, y fuentes numeradas): «Cómo leer el árbol tecnológico», «Qué es una tecnología», «Inventos independientes, difusión y transferencia», «Cómo se fecha una tecnología», «Vías muertas, tecnologías superadas y pseudociencias», «Las grandes eras de la técnica», «Las materias primas de la humanidad», «Arqueología experimental y reconstrucción de técnicas» y un glosario general.
