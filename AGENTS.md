@@ -35,3 +35,26 @@ El reparto de artículos está en `enciclopedia/PLAN.md`, generado por `tools/pl
 **Rigor.** Fechas, cifras y nombres se contrastan con fuentes académicas o institucionales antes de marcar el artículo como completo. Se distinguen los datos de las interpretaciones y se citan las posturas enfrentadas.
 
 **Al cerrar una fase.** Ejecutar `python tools/build_enciclopedia.py --palabras`, `python tools/plan_enciclopedia.py`, `npm test` y `npm run build`; anotar la entrega en `CHANGELOG.md` y `tareas.md`, y dar los comandos de git y de ejecución local.
+
+## Trabajo por fases y en paralelo (para cualquier agente)
+
+El estado de la enciclopedia no depende de ninguna conversación: está en el repositorio.
+
+- `enciclopedia/PROGRESO.md` — una línea por fase con su estado (`[x]` hecha, `n/total` artículos completos, «en curso: …»). **Es lo primero que se lee** para saber dónde estamos.
+- `enciclopedia/PLAN.md` — la lista de artículos de cada fase, con su nivel y su ruta.
+- `enciclopedia/EN-CURSO.md` — reservas: qué fase está trabajando cada agente.
+- Los tres primeros se regeneran con `python tools/plan_enciclopedia.py` a partir de las cabeceras de los artículos; no se editan a mano (salvo `EN-CURSO.md`).
+
+**Cómo tomar una fase**
+1. Leer este archivo, `tareas.md`, `enciclopedia/PROGRESO.md` y `enciclopedia/EN-CURSO.md`.
+2. Elegir la primera fase pendiente que no esté reservada (o la que indique el propietario) y añadir en `EN-CURSO.md` la línea `- E07 · <nombre del agente> · desde AAAA-MM-DD`. Si se trabaja con git, crear la rama `enc/E07`.
+3. Escribir solo los archivos de esa fase: los artículos de su lista en `PLAN.md` y sus medios en `enciclopedia/medios/` con el id del artículo como prefijo (`<id>-<tema>.svg`). Así dos agentes en fases distintas nunca tocan el mismo archivo.
+4. Cada artículo se marca `estado: completo` solo cuando cumple las normas de arriba (extensión, figuras, fuentes contrastadas). Lo que quede a medias se deja como `estado: borrador`.
+
+**Cómo cerrar una fase**
+1. `python tools/build_enciclopedia.py --palabras` (recuentos), `python tools/plan_enciclopedia.py` (plan y progreso), `npm test` y `npm run build`.
+2. Borrar la reserva de `EN-CURSO.md`.
+3. Archivos compartidos, solo al cerrar y con cambios mínimos: una entrada en `CHANGELOG.md`, la línea de estado de F3 en `tareas.md` y, si el propietario lo pide, la versión en `package.json`, `package-lock.json` y el historial de `src/about.ts` con su texto en `i18n/*/interfaz.json`. Si dos agentes cierran a la vez, el segundo regenera `PLAN.md` y `PROGRESO.md` con el script en lugar de fusionarlos a mano.
+4. Dar al propietario los comandos de PowerShell para subir (git) y, aparte, los de ejecución local.
+
+**Temas transversales.** Van en `enciclopedia/es/temas/<slug>.md` con `nivel: T`; el índice los muestra en «Temas generales» y se enlazan con `[[temas/<slug>|texto]]`.

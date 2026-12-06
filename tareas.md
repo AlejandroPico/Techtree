@@ -2,13 +2,17 @@
 
 Pizarra de trabajo. Las fases terminadas se eliminan de aquí y quedan en [CHANGELOG.md](CHANGELOG.md).
 
+## Dónde estamos (leer primero)
+
+- **Enciclopedia:** el estado fase a fase está en [enciclopedia/PROGRESO.md](enciclopedia/PROGRESO.md) (generado), la lista de artículos de cada fase en [enciclopedia/PLAN.md](enciclopedia/PLAN.md) y las fases reservadas por cada agente en [enciclopedia/EN-CURSO.md](enciclopedia/EN-CURSO.md). Cómo tomar, trabajar y cerrar una fase: [AGENTS.md](AGENTS.md), «Trabajo por fases y en paralelo».
+- **Siguiente fase de la enciclopedia:** la primera sin marcar en `PROGRESO.md` que no esté reservada.
+
 ## Fases pendientes
 
 Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.599 avances revisados (×6,4) y 12.866 importados de Wikidata sin revisar (total ×21); F1 y F1b terminadas. Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
 
 - **F2 · Fichas completas.** Hecho en 0.19.0: imagen de Commons con autor y licencia, fuentes automáticas (Wikipedia y Wikidata), lugar de origen y 25 grupos de inventos independientes. Falta: emparejar los 4.200 avances revisados que aún no tienen elemento de Wikidata, referencias bibliográficas propias por avance y rango de incertidumbre de las fechas.
-- **F3 · Enciclopedia.** Plan en [enciclopedia/PLAN.md](enciclopedia/PLAN.md): 12 bloques y 138 fases de unas 45.000 palabras (una por sesión), 5.560 artículos, ≈ 5,8 millones de palabras. Bloque 0 (infraestructura) terminado; piloto «Percusión con percutor duro» hecho.
-  - Bloque 1 · Temas transversales: E01.
+- **F3 · Enciclopedia.** Plan en [enciclopedia/PLAN.md](enciclopedia/PLAN.md): 12 bloques y 138 fases de unas 45.000 palabras (una por sesión), 5.560 artículos, ≈ 5,8 millones de palabras. Bloques 0 (infraestructura) y 1 (temas transversales, E01) terminados; piloto «Percusión con percutor duro» hecho. Siguiente: E02.
   - Bloque 2 · Paleolítico: E02–E08.
   - Bloque 3 · Neolítico y Calcolítico: E09–E17.
   - Bloque 4 · Edades del Bronce y del Hierro: E18–E26.

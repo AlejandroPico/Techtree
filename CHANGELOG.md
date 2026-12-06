@@ -1,5 +1,12 @@
 # Historial
 
+## 0.22.0 · 6 de diciembre de 2026
+
+- Enciclopedia, fase E01 terminada: nueve temas generales completos (más de 36.000 palabras, 45 figuras entre fotografías de Wikimedia Commons y esquemas propios, y fuentes numeradas): «Cómo leer el árbol tecnológico», «Qué es una tecnología», «Inventos independientes, difusión y transferencia», «Cómo se fecha una tecnología», «Vías muertas, tecnologías superadas y pseudociencias», «Las grandes eras de la técnica», «Las materias primas de la humanidad», «Arqueología experimental y reconstrucción de técnicas» y un glosario general.
+- Los temas generales tienen su propia sección en el índice, se enlazan desde los artículos y aparecen en el buscador.
+- En el índice, las secciones del artículo abierto vienen plegadas tras una flecha junto a su entrada; se despliegan al pulsarla.
+- El progreso de la enciclopedia queda registrado en el repositorio para cualquier persona o agente que continúe el trabajo: `enciclopedia/PROGRESO.md` (estado de cada fase, generado), `enciclopedia/PLAN.md` (artículos de cada fase) y `enciclopedia/EN-CURSO.md` (reservas de fases), con el protocolo de trabajo por fases y en paralelo en `AGENTS.md`.
+
 ## 0.21.0 · 6 de diciembre de 2026
 
 - Ficha rehecha: arriba el icono del tipo junto al ámbito; debajo, el título a todo el ancho, que abre el artículo al pulsarlo; luego una fila con fecha, época y lugar. Siempre que hay foto se muestra (la del avance o, si no tiene, la de su artículo) y se amplía al pulsarla. Solo queda la descripción propia de la ficha (sin entradilla del artículo ni recuentos), los botones «Leer el artículo» y «Ver en el árbol» uno junto al otro y todos los desplegables plegados.

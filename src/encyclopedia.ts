@@ -5,7 +5,7 @@
 import { Marked, type Tokens } from 'marked';
 import { lang, t } from './i18n';
 
-export interface EncEntry { estado: 'borrador' | 'completo'; palabras: number; nivel: string; fase: string; lang: string }
+export interface EncEntry { estado: 'borrador' | 'completo'; palabras: number; nivel: string; fase: string; title: string; lang: string }
 export interface Article { meta: Record<string, unknown>; body: string; lang: string }
 
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
@@ -15,9 +15,9 @@ const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,
 let indexPromise: Promise<Map<string, EncEntry>> | null = null;
 /** Artículos disponibles en el idioma de la interfaz; los que faltan caen al español. */
 export function encIndex(base: string) {
-  return indexPromise ??= fetch(base + 'data/enciclopedia/indice.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then((all: Record<string, Record<string, [EncEntry['estado'], number, string, string]>>) => {
+  return indexPromise ??= fetch(base + 'data/enciclopedia/indice.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then((all: Record<string, Record<string, [EncEntry['estado'], number, string, string, string]>>) => {
     const out = new Map<string, EncEntry>();
-    for (const l of ['es', lang]) for (const [id, [estado, palabras, nivel, fase]] of Object.entries(all[l] ?? {})) out.set(id, { estado, palabras, nivel, fase, lang: l });
+    for (const l of ['es', lang]) for (const [id, [estado, palabras, nivel, fase, title]] of Object.entries(all[l] ?? {})) out.set(id, { estado, palabras, nivel, fase, title: title ?? id, lang: l });
     return out;
   });
 }

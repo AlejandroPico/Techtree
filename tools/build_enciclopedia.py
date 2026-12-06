@@ -19,7 +19,7 @@ Enlaces internos: [[id]] o [[id|texto]]. Figuras: ![alt](commons:Archivo.jpg "Pi
 
 Valida: cabecera, id existente, enlaces internos, extensión mínima y figuras mínimas de los completos según su nivel.
 `python tools/build_enciclopedia.py --palabras` actualiza los recuentos de las cabeceras.
-Escribe public/data/enciclopedia/indice.json ({idioma: {id: [estado, palabras, nivel, fase]}}), copia los .md y los medios.
+Escribe public/data/enciclopedia/indice.json ({idioma: {id: [estado, palabras, nivel, fase, título]}}), copia los .md y los medios.
 """
 import json, re, shutil, sys, unicodedata
 from pathlib import Path
@@ -113,7 +113,8 @@ def build(ids):
                 if figs < need_f: errors.append(f'{where}: completo de nivel {nivel} con {figs} figuras (mínimo {need_f})')
             if str(meta.get('palabras', '')) != str(n): print(f'  aviso: {where} declara {meta.get("palabras")} palabras y tiene {n}')
             if estado == 'completo' and not meta.get('fuentes'): errors.append(f'{where}: un artículo completo necesita fuentes')
-            table[key] = [estado, n, nivel, meta.get('fase', '')]; search += sections(key, body)
+            title = next((plain(l[2:]) for l in body.splitlines() if l.startswith('# ')), key)
+            table[key] = [estado, n, nivel, meta.get('fase', ''), title]; search += sections(key, body)
             dest = OUT / lang / (key + '.md'); dest.parent.mkdir(parents=True, exist_ok=True); dest.write_text(text, encoding='utf-8', newline='\n')
         index[lang] = table
         OUT.mkdir(parents=True, exist_ok=True); (OUT / f'buscar-{lang}.json').write_text(json.dumps(search, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

@@ -88,7 +88,8 @@ class DataTest(unittest.TestCase):
         """Los artículos compilan, enlazan a avances reales y su índice coincide con los archivos."""
         index = json.loads((ROOT / 'public' / 'data' / 'enciclopedia' / 'indice.json').read_text(encoding='utf-8'))
         for lang, table in index.items():
-            for key, (estado, words, nivel, fase) in table.items():
+            for key, (estado, words, nivel, fase, title) in table.items():
+                self.assertTrue(title, key)
                 self.assertTrue(key.startswith('temas/') or key in self.by, key)
                 self.assertIn(estado, ('borrador', 'completo')); self.assertIn(nivel, 'ABCT'); self.assertRegex(fase, r'^E\d\d$')
                 self.assertTrue((ROOT / 'public' / 'data' / 'enciclopedia' / lang / f'{key}.md').exists(), key)

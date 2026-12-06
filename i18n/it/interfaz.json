@@ -298,5 +298,9 @@
   "fontKind.legible": "alta leggibilità",
   "fontKind.system": "Carattere di sistema",
   "fontKind.mono": "monospaziato",
-  "aV0210": "Scheda rifatta: titolo che apre l'articolo, data, epoca e luogo su una riga, foto quando c'è e sezioni chiuse. Nell'enciclopedia: ricerca per pertinenza, sezioni dell'articolo nell'indice, grassetto solo per gli articoli sviluppati, immagini che si ingrandiscono al clic, dimensione del testo e interlinea corrette e 18 caratteri. Piano riorganizzato in 12 blocchi e 138 fasi."
+  "aV0210": "Scheda rifatta: titolo che apre l'articolo, data, epoca e luogo su una riga, foto quando c'è e sezioni chiuse. Nell'enciclopedia: ricerca per pertinenza, sezioni dell'articolo nell'indice, grassetto solo per gli articoli sviluppati, immagini che si ingrandiscono al clic, dimensione del testo e interlinea corrette e 18 caratteri. Piano riorganizzato in 12 blocchi e 138 fasi.",
+  "encThemes": "Temi generali",
+  "encTheme": "Tema generale",
+  "encSectionsToggle": "Sezioni dell'articolo",
+  "aV0220": "Enciclopedia: nove temi generali completi (come leggere l'albero, che cos'è una tecnologia, invenzioni indipendenti, come si data una tecnologia, vicoli ciechi, ere della tecnica, materie prime, archeologia sperimentale e glossario), con una sezione propria nell'indice. Le sezioni di ogni articolo sono chiuse nell'indice. L'avanzamento dell'enciclopedia è registrato nel progetto fase per fase."
 }

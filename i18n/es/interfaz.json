@@ -298,5 +298,9 @@
   "fontKind.legible": "alta legibilidad",
   "fontKind.system": "Letra del sistema",
   "fontKind.mono": "monoespaciada",
-  "aV0210": "Ficha rehecha: título que abre el artículo, fecha, época y lugar en una fila, foto siempre que la hay y desplegables plegados. En la enciclopedia: buscador por relevancia, secciones del artículo en el índice, negrita solo para los artículos desarrollados, imágenes que se amplían al pulsarlas, tamaño de letra e interlineado corregidos y 18 tipos de letra. Plan reorganizado en 12 bloques y 138 fases."
+  "aV0210": "Ficha rehecha: título que abre el artículo, fecha, época y lugar en una fila, foto siempre que la hay y desplegables plegados. En la enciclopedia: buscador por relevancia, secciones del artículo en el índice, negrita solo para los artículos desarrollados, imágenes que se amplían al pulsarlas, tamaño de letra e interlineado corregidos y 18 tipos de letra. Plan reorganizado en 12 bloques y 138 fases.",
+  "encThemes": "Temas generales",
+  "encTheme": "Tema general",
+  "encSectionsToggle": "Secciones del artículo",
+  "aV0220": "Enciclopedia: nueve temas generales completos (cómo leer el árbol, qué es una tecnología, inventos independientes, cómo se fecha una tecnología, vías muertas, eras de la técnica, materias primas, arqueología experimental y glosario), con su propia sección en el índice. Las secciones de cada artículo vienen plegadas en el índice. El progreso de la enciclopedia queda registrado en el proyecto fase a fase."
 }

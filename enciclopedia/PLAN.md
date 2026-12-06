@@ -51,15 +51,15 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E01 · Temas transversales
 
-- [ ] [Cómo leer el árbol tecnológico](es/temas/como-leer-el-arbol.md)
-- [ ] [Qué es una tecnología: descubrimientos, inventos, técnicas y sistemas](es/temas/que-es-una-tecnologia.md)
-- [ ] [Inventos independientes, difusión y transferencia](es/temas/inventos-independientes.md)
-- [ ] [Cómo se fecha una tecnología: métodos y fuentes](es/temas/fechar-la-tecnologia.md)
-- [ ] [Vías muertas, tecnologías superadas y pseudociencias](es/temas/vias-muertas.md)
-- [ ] [Las grandes eras de la técnica](es/temas/eras-de-la-tecnica.md)
-- [ ] [Las materias primas de la humanidad](es/temas/materias-primas.md)
-- [ ] [Arqueología experimental y reconstrucción de técnicas](es/temas/arqueologia-experimental.md)
-- [ ] [Glosario general](es/temas/glosario.md)
+- [x] [Cómo leer el árbol tecnológico](es/temas/como-leer-el-arbol.md) · completo, 4.065 palabras
+- [x] [Qué es una tecnología: descubrimientos, inventos, técnicas y sistemas](es/temas/que-es-una-tecnologia.md) · completo, 4.011 palabras
+- [x] [Inventos independientes, difusión y transferencia](es/temas/inventos-independientes.md) · completo, 4.036 palabras
+- [x] [Cómo se fecha una tecnología: métodos y fuentes](es/temas/fechar-la-tecnologia.md) · completo, 4.002 palabras
+- [x] [Vías muertas, tecnologías superadas y pseudociencias](es/temas/vias-muertas.md) · completo, 4.017 palabras
+- [x] [Las grandes eras de la técnica](es/temas/eras-de-la-tecnica.md) · completo, 4.002 palabras
+- [x] [Las materias primas de la humanidad](es/temas/materias-primas.md) · completo, 4.007 palabras
+- [x] [Arqueología experimental y reconstrucción de técnicas](es/temas/arqueologia-experimental.md) · completo, 4.004 palabras
+- [x] [Glosario general](es/temas/glosario.md) · completo, 4.146 palabras
 
 ## Bloque 2 · Paleolítico
 

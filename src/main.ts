@@ -10,7 +10,7 @@ import { aboutContent } from './about';
 import { AltViews, VIEWS, isView, LAYERS, type ViewId, type LayerId } from './views';
 import { splitPeople } from './views2';
 import { initReview } from './review';
-import { encIndex, loadArticle, renderMarkdown, sourcesHtml, sectionsOf, searchSections, fillCredits, commonsThumb, Reader, Typography } from './encyclopedia';
+import { encIndex, loadArticle, renderMarkdown, sourcesHtml, sectionsOf, searchSections, fillCredits, commonsThumb, Reader, Typography, type EncEntry } from './encyclopedia';
 import { SearchIndex } from './encsearch';
 import { initLightbox } from './lightbox';
 
@@ -650,7 +650,7 @@ initLightbox();
 const encIndexEl = $('#enc-index');
 /** Botón de un avance en el índice: en negrita solo si su artículo está desarrollado (completo). */
 const indexLink = (n: Tech, done: boolean) => `<button class="tech-link${done ? ' done' : ''}" data-article="${n.i}"><strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`;
-let bySub: Tech[][] = [], doneSet = new Set<string>();
+let bySub: Tech[][] = [], doneSet = new Set<string>(), themes: [string, EncEntry][] = [];
 function fillSub(el: HTMLDetailsElement) {
   if (el.dataset.filled) return; el.dataset.filled = '1';
   el.insertAdjacentHTML('beforeend', bySub[Number(el.dataset.sub)].sort((a, b) => a.t - b.t).slice(0, 5000).map(n => indexLink(n, doneSet.has(n.id))).join(''));
@@ -661,20 +661,23 @@ async function openEncyclopedia(i = selected) {
     indexBuilt = true; bySub = tree.subs.map(() => []); for (const n of tree.nodes) bySub[n.subIndex].push(n);
     doneSet = new Set([...written].filter(([, e]) => e.estado === 'completo').map(([id]) => id));
     const done = [...doneSet].map(id => tree.byId.get(id)).filter((n): n is Tech => !!n).sort((a, b) => a.t - b.t), total = tree.nodes.filter(n => !n.unreviewed).length;
+    themes = [...written].filter(([id]) => id.startsWith('temas/'));
     encIndexEl.innerHTML = `<input id="enc-search" class="enc-search" type="search" placeholder="${t('encSearch')}" autocomplete="off" aria-label="${t('encSearch')}"><div id="enc-results" class="enc-results" hidden></div>
-      <div id="enc-tree-index"><details class="enc-written"><summary>${icon('book-text')}${t('encWritten')} <b>${num(done.length)} / ${num(total)}</b></summary>${done.map(n => indexLink(n, true)).join('') || `<p class="empty">${t('none')}</p>`}</details>`
+      <div id="enc-tree-index">${themes.length ? `<details class="enc-themes"><summary>${icon('library')}${t('encThemes')} <b>${themes.length}</b></summary>${themes.map(([key, e]) => `<button class="tech-link${e.estado === 'completo' ? ' done' : ''}" data-theme="${key}"><strong>${esc(e.title)}</strong><span></span></button>`).join('')}</details>` : ''}<details class="enc-written"><summary>${icon('book-text')}${t('encWritten')} <b>${num(done.length)} / ${num(total)}</b></summary>${done.map(n => indexLink(n, true)).join('') || `<p class="empty">${t('none')}</p>`}</details>`
       + tree.domains.map((d, di) => `<details data-domain="${di}"><summary><i class="swatch" style="background:${d.color};width:9px;height:9px"></i>${esc(d.name)}</summary>${tree.subs.map((s, si) => s.domain !== d.id ? '' : `<details data-sub="${si}"><summary>${esc(s.name)} <b>${num(bySub[si].length)}</b></summary></details>`).join('')}</details>`).join('') + '</div>';
     // Los avances de cada subámbito se generan al desplegarlo: el índice no crece con el tamaño del árbol.
     encIndexEl.addEventListener('toggle', e => { const el = e.target as HTMLDetailsElement; if (el.open && el.dataset.sub !== undefined) fillSub(el); }, true);
     encIndexEl.addEventListener('click', e => {
-      const el = e.target as HTMLElement, b = el.closest<HTMLElement>('[data-article]'), sec = el.closest<HTMLElement>('[data-toc]');
+      const el = e.target as HTMLElement, b = el.closest<HTMLElement>('[data-article]'), sec = el.closest<HTMLElement>('[data-toc]'), th = el.closest<HTMLElement>('[data-theme]'), tog = el.closest<HTMLElement>('.enc-art-toggle');
+      if (tog) { const open = tog.getAttribute('aria-expanded') !== 'true'; tog.setAttribute('aria-expanded', String(open)); tog.parentElement!.querySelector<HTMLElement>('.enc-sections')!.hidden = !open; return; }
+      if (th) { void showTheme(th.dataset.theme!, th.dataset.section); dialog.classList.remove('index-open'); return; }
       if (sec) { articleEl.querySelector(`[id="${sec.dataset.toc}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); dialog.classList.remove('index-open'); return; }
       if (b) { void showArticle(Number(b.dataset.article), b.dataset.section); dialog.classList.remove('index-open'); }
     });
     articleEl.addEventListener('click', e => {
       const el = e.target as HTMLElement, b = el.closest<HTMLElement>('[data-article]'), link = el.closest<HTMLElement>('[data-article-id]'), cite = el.closest<HTMLElement>('[data-cite]');
       if (b) { void showArticle(Number(b.dataset.article)); return; }
-      if (link) { e.preventDefault(); const n = tree.byId.get(link.dataset.articleId!); if (n) void showArticle(n.i); return; }
+      if (link) { e.preventDefault(); const id = link.dataset.articleId!, n = tree.byId.get(id); if (n) void showArticle(n.i); else if (id.startsWith('temas/')) void showTheme(id); return; }
       if (cite) { e.preventDefault(); articleEl.querySelector(`[id="fuente-${cite.dataset.cite}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
       reader.jumpTo(el);
     });
@@ -683,15 +686,21 @@ async function openEncyclopedia(i = selected) {
   }
   if (!dialog.open) dialog.showModal(); await showArticle(i);
 }
-/** Despliega el índice hasta el avance abierto y cuelga de él sus secciones (h2 y h3). */
+/** Cuelga de la entrada abierta en el índice sus secciones (h2 y h3), plegadas tras una flecha. */
+function attachSections(btn: HTMLElement) {
+  encIndexEl.querySelectorAll('.enc-art').forEach(w => { const b = w.querySelector<HTMLElement>('.tech-link'); if (b) w.replaceWith(b); });
+  encIndexEl.querySelectorAll('.tech-link.current').forEach(x => x.classList.remove('current'));
+  btn.classList.add('current'); const secs = sectionsOf(articleEl); if (!secs.length) return;
+  const wrap = document.createElement('div'); wrap.className = 'enc-art'; btn.replaceWith(wrap); wrap.append(btn);
+  wrap.insertAdjacentHTML('afterbegin', `<button class="enc-art-toggle" aria-expanded="false" title="${t('encSectionsToggle')}" aria-label="${t('encSectionsToggle')}"></button>`);
+  wrap.insertAdjacentHTML('beforeend', `<ol class="enc-sections" hidden>${secs.map(x => `<li class="${x.sub ? 'sub' : ''}"><button data-toc="${x.id}">${esc(x.text)}</button></li>`).join('')}</ol>`);
+}
+/** Despliega el índice hasta el avance abierto. */
 function revealInIndex(n: Tech) {
-  encIndexEl.querySelectorAll('.enc-sections').forEach(x => x.remove()); encIndexEl.querySelectorAll('.tech-link.current').forEach(x => x.classList.remove('current'));
   const dom = encIndexEl.querySelector<HTMLDetailsElement>(`details[data-domain="${n.domainIndex}"]`), sub = encIndexEl.querySelector<HTMLDetailsElement>(`details[data-sub="${n.subIndex}"]`);
   if (!dom || !sub) return; dom.open = true; fillSub(sub); sub.open = true;
-  const btn = sub.querySelector<HTMLElement>(`[data-article="${n.i}"]`); if (!btn) return; btn.classList.add('current');
-  const secs = sectionsOf(articleEl);
-  if (secs.length) btn.insertAdjacentHTML('afterend', `<ol class="enc-sections">${secs.map(x => `<li class="${x.sub ? 'sub' : ''}"><button data-toc="${x.id}">${esc(x.text)}</button></li>`).join('')}</ol>`);
-  if (!($('#enc-results').hidden === false)) btn.scrollIntoView({ block: 'nearest' });
+  const btn = sub.querySelector<HTMLElement>(`.tech-link[data-article="${n.i}"]`); if (!btn) return; attachSections(btn);
+  if ($('#enc-results').hidden) btn.scrollIntoView({ block: 'nearest' });
 }
 /** Buscador del índice: nombres, personas, ámbitos, resúmenes y texto de los artículos, por relevancia. */
 function initEncSearch() {
@@ -701,18 +710,22 @@ function initEncSearch() {
     results.hidden = false; results.innerHTML = `<p class="empty">${t('encSearchPreparing')}</p>`;
     const [, sections] = await Promise.all([tree.detailAll(), searchSections(base)]); const idx = new SearchIndex();
     for (const n of tree.nodes) idx.add({ node: n.i, section: '', heading: '', text: n.summary, title: n.name }, [[n.name, 6], [n.people, 2], [tree.subs[n.subIndex].name, 1], [n.summary, 2]]);
-    for (const [id, section, heading, text] of sections) { const n = tree.byId.get(id); if (n) idx.add({ node: n.i, section, heading, text, title: n.name }, [[heading, 3], [text, 1]]); }
+    for (const [id, section, heading, text] of sections) {
+      const n = tree.byId.get(id), k = themes.findIndex(([key]) => key === id);
+      if (n) idx.add({ node: n.i, section, heading, text, title: n.name }, [[heading, 3], [text, 1]]);
+      else if (k >= 0) idx.add({ node: -1 - k, section, heading, text, title: themes[k][1].title }, [[themes[k][1].title, 6], [heading, 3], [text, 1]]);
+    }
     idx.seal(); return idx;
   })();
   const run = async () => {
     const q = input.value.trim(); if (!q) { results.hidden = true; treeIdx.hidden = false; return; }
     const idx = await build(); if (input.value.trim() !== q) return;
     lastHits = idx.search(q); results.hidden = false; treeIdx.hidden = true;
-    results.innerHTML = lastHits.length ? `<p class="enc-results-count">${t('resultsCount', { n: num(lastHits.length) })}</p>` + lastHits.map(h => { const n = tree.nodes[h.node]; return `<button class="enc-hit${doneSet.has(n.id) ? ' done' : ''}" data-article="${n.i}"${h.section ? ` data-section="${h.section}"` : ''}><strong>${esc(n.name)}</strong><span>${when(n)}</span>${h.heading ? `<em>${esc(h.heading)}</em>` : ''}<small>${h.snippet}</small></button>`; }).join('') : `<p class="empty">${t('noResults')}</p>`;
+    results.innerHTML = lastHits.length ? `<p class="enc-results-count">${t('resultsCount', { n: num(lastHits.length) })}</p>` + lastHits.map(h => { if (h.node < 0) { const [key, e] = themes[-1 - h.node]; return `<button class="enc-hit${e.estado === 'completo' ? ' done' : ''}" data-theme="${key}"${h.section ? ` data-section="${h.section}"` : ''}><strong>${esc(e.title)}</strong><span>${t('encTheme')}</span>${h.heading ? `<em>${esc(h.heading)}</em>` : ''}<small>${h.snippet}</small></button>`; } const n = tree.nodes[h.node]; return `<button class="enc-hit${doneSet.has(n.id) ? ' done' : ''}" data-article="${n.i}"${h.section ? ` data-section="${h.section}"` : ''}><strong>${esc(n.name)}</strong><span>${when(n)}</span>${h.heading ? `<em>${esc(h.heading)}</em>` : ''}<small>${h.snippet}</small></button>`; }).join('') : `<p class="empty">${t('noResults')}</p>`;
   };
   input.addEventListener('focus', () => void build().then(() => { if (!input.value.trim()) results.hidden = true; }), { once: true });
   input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(() => void run(), 140); });
-  input.addEventListener('keydown', e => { if (e.key === 'Enter' && lastHits[0]) void showArticle(lastHits[0].node, lastHits[0].section || undefined); if (e.key === 'Escape' && input.value) { e.preventDefault(); e.stopPropagation(); input.value = ''; void run(); } });
+  input.addEventListener('keydown', e => { if (e.key === 'Enter' && lastHits[0]) { const h = lastHits[0]; if (h.node < 0) void showTheme(themes[-1 - h.node][0], h.section || undefined); else void showArticle(h.node, h.section || undefined); } if (e.key === 'Escape' && input.value) { e.preventDefault(); e.stopPropagation(); input.value = ''; void run(); } });
 }
 /** Ficha resumen del artículo: imagen, datos del árbol y los pares «ficha_resumen» de la cabecera. */
 function infobox(n: Tech, meta: Record<string, unknown>) {
@@ -730,13 +743,26 @@ async function showArticle(i: number, section?: string) {
   const treeBlock = `<section class="enc-tree" data-no-read><h2 id="s-arbol">${t('encInTree')}</h2><h3>${t('requires')} · ${n.req.length}</h3>${list(n.req)}<h3>${t('enables')} · ${n.enables.length}</h3>${list(n.enables)}${n.twins.length ? `<h3>${t('twinsTitle')} · ${n.twins.length}</h3><p class="twin-note">${esc(n.twinNote)}</p>${list(n.twins)}` : ''}<details><summary>${t('lineage')} <b>${num(anc.length)}</b></summary>${list(anc)}</details></section>`;
   const head = `<span class="eyebrow">${eyebrow(n)}</span><h1>${esc(n.name)}</h1><p class="meta tech-date">${dateLine(n)}${n.people ? ` <span>· ${esc(n.people)}</span>` : ''}</p>`;
   if (art) {
-    const body = renderMarkdown(art.body.replace(/^#\s+[^\n]*\n+/, ''), base, id => tree.byId.has(id));
+    const body = renderMarkdown(art.body.replace(/^#\s+[^\n]*\n+/, ''), base, id => tree.byId.has(id) || written.has(id));
     const draft = entry?.estado === 'borrador' ? `<p class="enc-draft" data-no-read>${icon('pen-tool')}${t('encDraftNote', { fase: entry.fase || '—' })}</p>` : '';
     articleEl.innerHTML = `<div class="article-inner prose">${head}${draft}${infobox(n, art.meta)}${body}${sourcesHtml((art.meta.fuentes ?? []) as string[])}${treeBlock}</div>`;
   } else {
     articleEl.innerHTML = `<div class="article-inner prose">${head}${wikidataNote(n)}${infobox(n, {})}<p class="lead">${esc(n.summary)}</p><p class="enc-pending" data-no-read>${icon('book-open')}${t('encPending')}</p>${sources(n)}${treeBlock}</div>`;
   }
   articleEl.scrollTop = 0; reader.reset(art?.lang ?? lang); refreshIcons(); void fillCredits(articleEl); revealInIndex(n);
+  if (section) articleEl.querySelector(`[id="${section}"]`)?.scrollIntoView({ block: 'start' });
+}
+/** Tema transversal (enciclopedia/<idioma>/temas/): artículo sin avance del árbol. */
+async function showTheme(key: string, section?: string) {
+  reader.stop(); shownArticle = -2; $<HTMLButtonElement>('#enc-go').hidden = true;
+  const art = await loadArticle(base, key), written = await encIndex(base), entry = written.get(key); if (!art || shownArticle !== -2) return;
+  const img = typeof art.meta.imagen === 'string' ? art.meta.imagen.replace(/^commons:/, '') : '', rows = Object.entries((art.meta.ficha_resumen ?? {}) as Record<string, string>);
+  const box = img || rows.length ? `<aside class="enc-ficha" style="--c:var(--gold)">${img ? `<figure class="enc-fig"><img src="${commonsThumb(img, 640)}" alt="${esc(entry?.title ?? '')}" loading="lazy"><figcaption><span class="enc-credit" data-commons="${esc(img)}">${t('imageLoading')}</span></figcaption></figure>` : ''}${rows.length ? `<dl>${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''}</aside>` : '';
+  const body = renderMarkdown(art.body.replace(/^#\s+[^\n]*\n+/, ''), base, id => tree.byId.has(id) || written.has(id));
+  const draft = entry?.estado === 'borrador' ? `<p class="enc-draft" data-no-read>${icon('pen-tool')}${t('encDraftNote', { fase: entry.fase || '—' })}</p>` : '';
+  articleEl.innerHTML = `<div class="article-inner prose"><span class="eyebrow">${t('encTheme')}</span><h1>${esc(entry?.title ?? key)}</h1>${draft}${box}${body}${sourcesHtml((art.meta.fuentes ?? []) as string[])}</div>`;
+  articleEl.scrollTop = 0; reader.reset(art.lang); refreshIcons(); void fillCredits(articleEl);
+  const btn = encIndexEl.querySelector<HTMLElement>(`.enc-themes .tech-link[data-theme="${key}"]`); if (btn) { (btn.closest('details') as HTMLDetailsElement).open = true; attachSections(btn); }
   if (section) articleEl.querySelector(`[id="${section}"]`)?.scrollIntoView({ block: 'start' });
 }
 $('#encyclopedia-button').addEventListener('click', () => void openEncyclopedia());

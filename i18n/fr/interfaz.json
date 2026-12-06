@@ -298,5 +298,9 @@
   "fontKind.legible": "haute lisibilité",
   "fontKind.system": "Police du système",
   "fontKind.mono": "à chasse fixe",
-  "aV0210": "Fiche refaite : un titre qui ouvre l'article, date, époque et lieu sur une ligne, une photo dès qu'il y en a une et des sections repliées. Dans l'encyclopédie : recherche par pertinence, sections de l'article dans l'index, gras réservé aux articles rédigés, images agrandies au clic, taille du texte et interligne corrigés et 18 polices. Plan réorganisé en 12 blocs et 138 phases."
+  "aV0210": "Fiche refaite : un titre qui ouvre l'article, date, époque et lieu sur une ligne, une photo dès qu'il y en a une et des sections repliées. Dans l'encyclopédie : recherche par pertinence, sections de l'article dans l'index, gras réservé aux articles rédigés, images agrandies au clic, taille du texte et interligne corrigés et 18 polices. Plan réorganisé en 12 blocs et 138 phases.",
+  "encThemes": "Thèmes généraux",
+  "encTheme": "Thème général",
+  "encSectionsToggle": "Sections de l'article",
+  "aV0220": "Encyclopédie : neuf thèmes généraux complets (lire l'arbre, qu'est-ce qu'une technologie, inventions indépendantes, dater une technologie, voies sans issue, ères de la technique, matières premières, archéologie expérimentale et glossaire), avec leur propre section dans l'index. Les sections de chaque article sont repliées dans l'index. L'avancement de l'encyclopédie est consigné dans le projet phase par phase."
 }

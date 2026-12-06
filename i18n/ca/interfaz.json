@@ -298,5 +298,9 @@
   "fontKind.legible": "alta llegibilitat",
   "fontKind.system": "Lletra del sistema",
   "fontKind.mono": "monoespaiada",
-  "aV0210": "Fitxa refeta: títol que obre l'article, data, època i lloc en una fila, foto sempre que n'hi ha i desplegables plegats. A l'enciclopèdia: cercador per rellevància, seccions de l'article a l'índex, negreta només per als articles desenvolupats, imatges que s'amplien en prémer-les, mida de lletra i interlineat corregits i 18 tipus de lletra. Pla reorganitzat en 12 blocs i 138 fases."
+  "aV0210": "Fitxa refeta: títol que obre l'article, data, època i lloc en una fila, foto sempre que n'hi ha i desplegables plegats. A l'enciclopèdia: cercador per rellevància, seccions de l'article a l'índex, negreta només per als articles desenvolupats, imatges que s'amplien en prémer-les, mida de lletra i interlineat corregits i 18 tipus de lletra. Pla reorganitzat en 12 blocs i 138 fases.",
+  "encThemes": "Temes generals",
+  "encTheme": "Tema general",
+  "encSectionsToggle": "Seccions de l'article",
+  "aV0220": "Enciclopèdia: nou temes generals complets (com llegir l'arbre, què és una tecnologia, invents independents, com es data una tecnologia, vies mortes, eres de la tècnica, matèries primeres, arqueologia experimental i glossari), amb secció pròpia a l'índex. Les seccions de cada article vénen plegades a l'índex. El progrés de l'enciclopèdia queda registrat al projecte fase a fase."
 }

@@ -298,5 +298,9 @@
   "fontKind.legible": "alta legibilidade",
   "fontKind.system": "Letra do sistema",
   "fontKind.mono": "monoespaçada",
-  "aV0210": "Ficha refeita: título que abre o artigo, data, época e lugar numa linha, foto sempre que existe e secções recolhidas. Na enciclopédia: pesquisa por relevância, secções do artigo no índice, negrito só para os artigos desenvolvidos, imagens que se ampliam ao clicar, tamanho de letra e entrelinhamento corrigidos e 18 tipos de letra. Plano reorganizado em 12 blocos e 138 fases."
+  "aV0210": "Ficha refeita: título que abre o artigo, data, época e lugar numa linha, foto sempre que existe e secções recolhidas. Na enciclopédia: pesquisa por relevância, secções do artigo no índice, negrito só para os artigos desenvolvidos, imagens que se ampliam ao clicar, tamanho de letra e entrelinhamento corrigidos e 18 tipos de letra. Plano reorganizado em 12 blocos e 138 fases.",
+  "encThemes": "Temas gerais",
+  "encTheme": "Tema geral",
+  "encSectionsToggle": "Secções do artigo",
+  "aV0220": "Enciclopédia: nove temas gerais completos (como ler a árvore, o que é uma tecnologia, invenções independentes, como se data uma tecnologia, becos sem saída, eras da técnica, matérias-primas, arqueologia experimental e glossário), com secção própria no índice. As secções de cada artigo vêm recolhidas no índice. O progresso da enciclopédia fica registado no projeto fase a fase."
 }

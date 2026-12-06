@@ -113,6 +113,23 @@ def main():
             out.append(f"- [{'x' if done(st) else ' '}] {t} · [{n['name']}](es/{n['domain']}/{n['id']}.md){extra}")
         if entries: out += ['', f"Entradas (C) pendientes: {', '.join(entries)}."]
     (ENC / 'PLAN.md').write_text('\n'.join(out) + '\n', encoding='utf-8', newline='\n')
+    # PROGRESO.md: una línea por fase con su estado, para saber de un vistazo dónde se está.
+    reserved = {}
+    if (ENC / 'EN-CURSO.md').exists():
+        for line in (ENC / 'EN-CURSO.md').read_text(encoding='utf-8').splitlines():
+            m = re.match(r'^- (E\d+) · (.+)$', line.strip())
+            if m: reserved[m.group(1)] = m.group(2)
+    tema_st = [status(ENC / 'es' / 'temas' / f'{slug}.md') for slug, _ in TEMAS]
+    rows = [(code, label, sum(1 for n in chunk if done(status(ENC / 'es' / n['domain'] / f"{n['id']}.md"))), len(chunk), era) for code, label, chunk, era in phases]
+    prog = ['# Progreso de la enciclopedia', '', 'Generado por `tools/plan_enciclopedia.py`; no editar a mano. Las fases se reservan en `enciclopedia/EN-CURSO.md` (ver `AGENTS.md`, «Trabajo por fases y en paralelo»). La lista de artículos de cada fase está en `PLAN.md`.', '',
+            f"Hechas: {1 + (all(done(x) for x in tema_st)) + sum(1 for r in rows if r[2] == r[3])} de {len(phases) + 2} fases · artículos completos: {sum(r[2] for r in rows) + sum(1 for x in tema_st if done(x))} de {fmt(sum(counts.values()) + len(TEMAS))}.", '',
+            '## Bloque 0 · Infraestructura', '', '- [x] E00 · Infraestructura de la enciclopedia', '', '## Bloque 1 · Temas transversales', '',
+            f"- [{'x' if all(done(x) for x in tema_st) else ' '}] E01 · Temas transversales · {sum(1 for x in tema_st if done(x))}/{len(TEMAS)}{' · en curso: ' + reserved['E01'] if 'E01' in reserved else ''}"]
+    last = -1
+    for code, label, ndone, total, era in rows:
+        if era != last: prog += ['', f'## Bloque {era + 2} · {ERAS[era][2]}', '']; last = era
+        prog.append(f"- [{'x' if ndone == total else ' '}] {code} · {label} · {ndone}/{total}{' · en curso: ' + reserved[code] if code in reserved else ''}")
+    (ENC / 'PROGRESO.md').write_text('\n'.join(prog) + '\n', encoding='utf-8', newline='\n')
     print(f"{len(blocks) + 2} bloques · {len(phases) + 2} fases · A {counts['A']} · B {counts['B']} · C {counts['C']} · T {len(TEMAS)} · ≈ {total_words / 1e6:.1f} M palabras")
 
 

@@ -298,5 +298,9 @@
   "fontKind.legible": "high legibility",
   "fontKind.system": "System font",
   "fontKind.mono": "monospace",
-  "aV0210": "Redesigned card: a title that opens the article, date, period and place in one row, a photo whenever there is one and collapsed sections. In the encyclopedia: relevance search, article sections in the index, bold only for developed articles, images that enlarge on click, fixed font size and line height, and 18 typefaces. Plan reorganised into 12 blocks and 138 phases."
+  "aV0210": "Redesigned card: a title that opens the article, date, period and place in one row, a photo whenever there is one and collapsed sections. In the encyclopedia: relevance search, article sections in the index, bold only for developed articles, images that enlarge on click, fixed font size and line height, and 18 typefaces. Plan reorganised into 12 blocks and 138 phases.",
+  "encThemes": "General topics",
+  "encTheme": "General topic",
+  "encSectionsToggle": "Article sections",
+  "aV0220": "Encyclopedia: nine complete general topics (how to read the tree, what technology is, independent inventions, how technology is dated, dead ends, eras of technology, raw materials, experimental archaeology and a glossary), with their own section in the index. Article sections now come collapsed in the index. Encyclopedia progress is recorded in the project phase by phase."
 }
