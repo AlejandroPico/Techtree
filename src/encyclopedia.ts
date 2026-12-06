@@ -46,10 +46,10 @@ function figureHtml(base: string, href: string, title: string | null, alt: strin
   const caption = title ? esc(title) : '';
   if (href.startsWith('commons:')) {
     const file = href.slice(8).replace(/_/g, ' ');
-    return `<figure class="enc-fig"><a href="${commonsPage(file)}" target="_blank" rel="noopener"><img src="${commonsThumb(file)}" alt="${esc(alt)}" loading="lazy" decoding="async"></a><figcaption>${caption}<span class="enc-credit" data-commons="${esc(file)}">${t('imageLoading')}</span></figcaption></figure>`;
+    return `<figure class="enc-fig"><img src="${commonsThumb(file)}" alt="${esc(alt)}" loading="lazy" decoding="async" data-zoom><figcaption>${caption}<span class="enc-credit" data-commons="${esc(file)}">${t('imageLoading')}</span></figcaption></figure>`;
   }
   const src = /^https?:/.test(href) ? href : base + 'data/enciclopedia/' + href.replace(/^\.?\//, '');
-  return `<figure class="enc-fig${href.endsWith('.svg') ? ' enc-scheme' : ''}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>${caption}<span class="enc-credit">${t('encOwnFigure')}</span></figcaption></figure>`;
+  return `<figure class="enc-fig${href.endsWith('.svg') ? ' enc-scheme' : ''}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" data-zoom><figcaption>${caption}<span class="enc-credit">${t('encOwnFigure')}</span></figcaption></figure>`;
 }
 /** Convierte el cuerpo del artículo. `known` dice si un id tiene artículo o avance al que enlazar. */
 export function renderMarkdown(body: string, base: string, known: (id: string) => boolean) {
@@ -94,11 +94,13 @@ export function sourcesHtml(list: string[]) {
     return `<li id="fuente-${k + 1}">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>` : esc(label)}</li>`;
   }).join('')}</ol>`;
 }
-/** Índice de secciones a partir de los h2 y h3 del artículo. */
-export function tocHtml(root: HTMLElement) {
-  const heads = [...root.querySelectorAll<HTMLElement>('h2[id],h3[id]')];
-  if (heads.length < 3) return '';
-  return `<details class="enc-toc" open><summary>${t('encContents')}</summary><ol>${heads.map(h => `<li class="${h.tagName === 'H3' ? 'sub' : ''}"><a href="#${h.id}" data-toc="${h.id}">${esc(h.textContent ?? '')}</a></li>`).join('')}</ol></details>`;
+/** Secciones (h2 y h3) del artículo mostrado, para el índice lateral. */
+export function sectionsOf(root: HTMLElement) {
+  return [...root.querySelectorAll<HTMLElement>('h2[id],h3[id]')].map(h => ({ id: h.id, text: h.textContent ?? '', sub: h.tagName === 'H3' }));
+}
+/** Secciones de los artículos para la búsqueda: [id, sección, título de la sección, texto]. */
+export function searchSections(base: string): Promise<[string, string, string, string][]> {
+  return fetch(`${base}data/enciclopedia/buscar-${lang}.json`).then(r => r.ok ? r.json() : fetch(`${base}data/enciclopedia/buscar-es.json`).then(x => x.ok ? x.json() : [])).catch(() => []);
 }
 
 // ───────── Créditos de Commons (autor y licencia, en lotes de 50) ─────────
@@ -267,12 +269,38 @@ export class Reader {
 }
 
 // ───────── Ajustes de tipografía (adaptado de Relitree, con familia de letra) ─────────
-const TYPE_KEY = 'techtree-lectura-texto';
+const TYPE_KEY = 'techtree-lectura-texto-2';
 const WIDTHS = { completa: 'none', amplia: '66rem', media: '50rem', estrecha: '38rem' } as const;
-const FONTS = { serif: "'Literata',Georgia,serif", sans: "'DM Sans',system-ui,sans-serif", legible: "'Atkinson Hyperlegible',Verdana,sans-serif", clasica: "Georgia,'Times New Roman',serif" } as const;
+/** Tipos de letra: [nombre, clase, familia CSS, parámetro de Google Fonts (vacío si ya está cargada o es del sistema)]. */
+const FONTS = {
+  literata: ['Literata', 'serif', "'Literata',Georgia,serif", ''],
+  merriweather: ['Merriweather', 'serif', "'Merriweather',Georgia,serif", 'Merriweather:ital,wght@0,400;0,700;1,400'],
+  lora: ['Lora', 'serif', "'Lora',Georgia,serif", 'Lora:ital,wght@0,400;0,600;1,400'],
+  sourceserif: ['Source Serif 4', 'serif', "'Source Serif 4',Georgia,serif", 'Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400'],
+  garamond: ['EB Garamond', 'serif', "'EB Garamond',Garamond,serif", 'EB+Garamond:ital,wght@0,400;0,600;1,400'],
+  crimson: ['Crimson Pro', 'serif', "'Crimson Pro',Georgia,serif", 'Crimson+Pro:ital,wght@0,400;0,600;1,400'],
+  baskerville: ['Libre Baskerville', 'serif', "'Libre Baskerville',Baskerville,serif", 'Libre+Baskerville:ital,wght@0,400;0,700;1,400'],
+  ptserif: ['PT Serif', 'serif', "'PT Serif',Georgia,serif", 'PT+Serif:ital,wght@0,400;0,700;1,400'],
+  notoserif: ['Noto Serif', 'serif', "'Noto Serif',Georgia,serif", 'Noto+Serif:ital,wght@0,400;0,600;1,400'],
+  georgia: ['Georgia', 'serif', "Georgia,'Times New Roman',serif", ''],
+  dmsans: ['DM Sans', 'sans', "'DM Sans',system-ui,sans-serif", ''],
+  inter: ['Inter', 'sans', "'Inter',system-ui,sans-serif", 'Inter:wght@400;600'],
+  sourcesans: ['Source Sans 3', 'sans', "'Source Sans 3',system-ui,sans-serif", 'Source+Sans+3:ital,wght@0,400;0,600;1,400'],
+  nunito: ['Nunito Sans', 'sans', "'Nunito Sans',system-ui,sans-serif", 'Nunito+Sans:ital,wght@0,400;0,700;1,400'],
+  atkinson: ['Atkinson Hyperlegible', 'legible', "'Atkinson Hyperlegible',Verdana,sans-serif", 'Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400'],
+  lexend: ['Lexend', 'legible', "'Lexend',Verdana,sans-serif", 'Lexend:wght@400;600'],
+  sistema: ['—', 'system', "system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", ''],
+  plexmono: ['IBM Plex Mono', 'mono', "'IBM Plex Mono',ui-monospace,monospace", 'IBM+Plex+Mono:ital,wght@0,400;0,600;1,400'],
+} as const;
+const loaded = new Set<string>();
+/** Carga la familia de Google Fonts solo cuando se elige. */
+function loadFont(key: keyof typeof FONTS) {
+  const param = FONTS[key][3]; if (!param || loaded.has(key)) return; loaded.add(key);
+  const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = `https://fonts.googleapis.com/css2?family=${param}&display=swap`; document.head.append(link);
+}
 const RANGES = [['size', 14, 32, 1, 'px'], ['leading', 1.2, 2.3, 0.1, '×'], ['paragraphs', 0, 40, 2, 'px']] as const;
 type TypePrefs = { size: number; leading: number; paragraphs: number; width: keyof typeof WIDTHS; font: keyof typeof FONTS };
-const TYPE_INITIAL: TypePrefs = { size: 18, leading: 1.7, paragraphs: 16, width: 'media', font: 'serif' };
+const TYPE_INITIAL: TypePrefs = { size: 18, leading: 1.7, paragraphs: 16, width: 'completa', font: 'literata' };
 
 export class Typography {
   readonly el: HTMLElement; private prefs: TypePrefs = { ...TYPE_INITIAL };
@@ -286,7 +314,7 @@ export class Typography {
     el.innerHTML = `<button type="button" class="icon-button" data-type-toggle title="${t('typeSettings')}" aria-label="${t('typeSettings')}" aria-expanded="false">${iconHtml}</button>
       <div class="type-panel" role="group" aria-label="${t('typeSettings')}" hidden>
       ${RANGES.map(([k, min, max, step, unit]) => `<label><span>${t('type.' + k)} <output data-out="${k}"></output>${unit === 'px' ? ' px' : ''}</span><input type="range" data-type="${k}" min="${min}" max="${max}" step="${step}"></label>`).join('')}
-      <label><span>${t('type.font')}</span><select data-type="font">${Object.keys(FONTS).map(f => `<option value="${f}" style="font-family:${FONTS[f as keyof typeof FONTS].replace(/"/g, '')}">${t('font.' + f)}</option>`).join('')}</select></label>
+      <label><span>${t('type.font')}</span><select data-type="font">${(Object.keys(FONTS) as (keyof typeof FONTS)[]).map(f => `<option value="${f}">${FONTS[f][0] === '—' ? t('fontKind.system') : `${FONTS[f][0]} · ${t('fontKind.' + FONTS[f][1])}`}</option>`).join('')}</select></label>
       <label><span>${t('type.width')}</span><select data-type="width">${Object.keys(WIDTHS).map(w => `<option value="${w}">${t('width.' + w)}</option>`).join('')}</select></label>
       <button type="button" class="text-button" data-type-reset>${t('typeReset')}</button></div>`;
     const panel = el.querySelector<HTMLElement>('.type-panel')!, toggle = el.querySelector<HTMLElement>('[data-type-toggle]')!;
@@ -301,7 +329,7 @@ export class Typography {
   private set(p: TypePrefs, store = true) {
     this.prefs = p; const s = this.target.style;
     s.setProperty('--read-size', p.size + 'px'); s.setProperty('--read-leading', String(p.leading)); s.setProperty('--read-gap', p.paragraphs + 'px');
-    s.setProperty('--read-width', WIDTHS[p.width]); s.setProperty('--read-font', FONTS[p.font]);
+    s.setProperty('--read-width', WIDTHS[p.width]); s.setProperty('--read-font', FONTS[p.font][2]); loadFont(p.font);
     for (const [k] of RANGES) { this.el.querySelector<HTMLInputElement>(`input[data-type=${k}]`)!.value = String(p[k]); this.el.querySelector(`[data-out=${k}]`)!.textContent = p[k].toLocaleString(lang, { minimumFractionDigits: k === 'leading' ? 1 : 0 }) + (k === 'leading' ? '×' : ''); }
     this.el.querySelector<HTMLSelectElement>('select[data-type=font]')!.value = p.font; this.el.querySelector<HTMLSelectElement>('select[data-type=width]')!.value = p.width;
     if (store) try { localStorage.setItem(TYPE_KEY, JSON.stringify(p)); } catch { /* la sesión conserva los ajustes */ }

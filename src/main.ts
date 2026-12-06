@@ -10,7 +10,9 @@ import { aboutContent } from './about';
 import { AltViews, VIEWS, isView, LAYERS, type ViewId, type LayerId } from './views';
 import { splitPeople } from './views2';
 import { initReview } from './review';
-import { encIndex, loadArticle, renderMarkdown, sourcesHtml, tocHtml, fillCredits, commonsThumb, Reader, Typography, type EncEntry } from './encyclopedia';
+import { encIndex, loadArticle, renderMarkdown, sourcesHtml, sectionsOf, searchSections, fillCredits, commonsThumb, Reader, Typography } from './encyclopedia';
+import { SearchIndex } from './encsearch';
+import { initLightbox } from './lightbox';
 
 declare const __VERSION__: string;
 const icons = { Search, BookOpen, Funnel, Layers, Maximize, Sun, Sunset, Moon, Contrast, Info, X, Spline, CalendarRange, Palette, Tags, Crosshair, Volume2, Download, Eye, ChartGantt, Orbit, Workflow, ChartArea, ChartPie, Grid3x3, CalendarSearch, Database, ExternalLink, Rows3, Clock, Network, Cone, Layers3, ListTree, Shapes, Gauge, PanelLeftOpen, UserRound, Users, Image, PenTool, Sheet, Braces, Link, Waypoints, CircleDot, TrendingUp, Ban, Globe, GitCompare, SlidersHorizontal, Library, ClipboardCheck, Check, ChevronLeft, ChevronRight, Save, Upload, Skull, Sparkles, Lightbulb, Hand, Gem, Wrench, Sigma, ALargeSmall, BookText, Menu, MapPin };
@@ -337,18 +339,20 @@ const dateLine = (n: Tech) => { const p = period(n.year, 1); return `${when(n)}$
 const KIND_ICON: Record<Kind, string> = { descubrimiento: 'sparkles', invento: 'lightbulb', tecnica: 'hand', material: 'gem', herramienta: 'wrench', teoria: 'sigma', sistema: 'network', 'via-muerta': 'ban' };
 // Imagen de Wikimedia Commons, con su autor y licencia (se consultan a Commons al abrir la ficha).
 const commonsFile = (f: string) => 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(f.replace(/ /g, '_'));
-const figure = (n: Tech) => n.image ? `<figure class="tech-image"><a href="${commonsFile(n.image)}" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(n.image)}?width=640" alt="${esc(n.name)}" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption data-credit>${t('imageLoading')}</figcaption></figure>` : '';
+/** Foto de la ficha: la del avance o, si no tiene, la de su artículo. Se amplía al pulsarla. */
+const figure = (file: string, alt: string) => file ? `<figure class="tech-image"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=720" alt="${esc(alt)}" loading="lazy" data-zoom onerror="this.closest('figure').remove()"><figcaption data-credit>${t('imageLoading')}</figcaption></figure>` : '';
 const strip = (h: string) => { const d = document.createElement('div'); d.innerHTML = h; const out = (d.textContent ?? '').trim().replace(/\s+/g, ' '), half = out.slice(0, out.length / 2); return out.length % 2 === 0 && half === out.slice(out.length / 2) ? half : out; };
-async function credit(n: Tech) {
-  const cap = document.querySelector<HTMLElement>('#card [data-credit]'); if (!cap || !n.image) return;
+async function credit(n: Tech, file: string, auto: boolean) {
+  const cap = document.querySelector<HTMLElement>('#card [data-credit]'); if (!cap || !file) return;
   try {
-    const r = await (await fetch(`https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&titles=${encodeURIComponent('File:' + n.image)}`)).json();
+    const r = await (await fetch(`https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&titles=${encodeURIComponent('File:' + file)}`)).json();
     const meta = (Object.values(r.query.pages)[0] as { imageinfo?: { extmetadata: Record<string, { value: string }> }[] }).imageinfo?.[0]?.extmetadata ?? {};
     const author = strip(meta.Artist?.value ?? '') || t('unknownAuthor'), license = strip(meta.LicenseShortName?.value ?? '');
-    if (selected === n.i) cap.innerHTML = `${esc(author.slice(0, 90))}${license ? ' · ' + esc(license) : ''} · <a href="${commonsFile(n.image)}" target="_blank" rel="noopener">Wikimedia Commons</a>${n.unreviewed ? '' : ' · ' + t('imageAuto')}`;
-  } catch { cap.innerHTML = `<a href="${commonsFile(n.image)}" target="_blank" rel="noopener">Wikimedia Commons</a>`; }
+    if (selected === n.i) cap.innerHTML = `${esc(author.slice(0, 90))}${license ? ' · ' + esc(license) : ''} · <a href="${commonsFile(file)}" target="_blank" rel="noopener">Wikimedia Commons</a>${auto ? ' · ' + t('imageAuto') : ''}`;
+  } catch { cap.innerHTML = `<a href="${commonsFile(file)}" target="_blank" rel="noopener">Wikimedia Commons</a>`; }
 }
-const placeLine = (n: Tech) => { if (n.place < 0) return ''; const p = tree.places[n.place]; return `<p class="tech-place"><button class="text-button" data-map="${n.i}">${icon('globe')}${esc(p.name)}</button>${p.guess ? `<span>${t('placeGuess')}</span>` : ''}</p>`; };
+/** Fecha, época y lugar en una sola fila. */
+const factsRow = (n: Tech) => { const p = period(n.year, 1), pl = n.place >= 0 ? tree.places[n.place] : null; return `<div class="card-facts"><span class="tech-date">${when(n)}</span><span>${p ? esc(p.name) : ''}</span>${pl ? `<button class="text-button" data-map="${n.i}" title="${esc(pl.name)}">${icon('map-pin')}<span>${esc(pl.name)}</span></button>` : '<span></span>'}</div>`; };
 /** Fuentes: artículos de Wikipedia y elemento de Wikidata. El emparejamiento de los avances revisados es automático. */
 const sources = (n: Tech) => {
   const links = [n.eswiki && [`https://es.wikipedia.org/wiki/${encodeURIComponent(n.eswiki.replace(/ /g, '_'))}`, `Wikipedia (es): ${n.eswiki}`], n.enwiki && [`https://en.wikipedia.org/wiki/${encodeURIComponent(n.enwiki.replace(/ /g, '_'))}`, `Wikipedia (en): ${n.enwiki}`],
@@ -356,28 +360,21 @@ const sources = (n: Tech) => {
   if (!links.length) return `<details><summary>${t('sources')} <b>0</b></summary><p class="empty">${t('noSources')} <a href="https://${lang}.wikipedia.org/w/index.php?search=${encodeURIComponent(n.name)}" target="_blank" rel="noopener">${t('searchWikipedia')}</a></p></details>`;
   return `<details><summary>${t('sources')} <b>${links.length}</b></summary><ul class="sources">${links.map(([u, l]) => `<li><a href="${u}" target="_blank" rel="noopener">${icon('external-link')}${esc(l)}</a></li>`).join('')}</ul>${n.unreviewed ? '' : `<p class="empty">${t('sourcesAuto')}</p>`}</details>`;
 };
-/** Ficha fija junto al borde: foto o icono del tipo, fecha, lugar, descripción (la entradilla del artículo si existe) y relaciones. */
+/** Ficha fija: tipo y ámbito, título (abre el artículo), fecha · época · lugar, foto, descripción propia de la ficha y relaciones plegadas. */
 async function openCard(n: Tech) {
   await tree.detail(n); const enc = (await encIndex(base)).get(n.id), art = enc ? await loadArticle(base, n.id) : null; if (selected !== n.i) return;
-  const card = $('#card'), anc = ancestors(tree, n.i), color = tree.domains[n.domainIndex].color, lead = art ? articleLead(art.body) : '';
-  const badge = n.image ? '' : `<span class="card-badge" style="--c:${color}" title="${t('k.' + n.kind)}">${icon(KIND_ICON[n.kind])}</span>`;
-  card.innerHTML = `<header>${badge}<div><span class="eyebrow">${eyebrow(n)}</span><h2>${esc(n.name)}</h2><p class="tech-date">${dateLine(n)}</p></div><button class="icon-button" data-close-card aria-label="${t('close')}">${icon('x')}</button></header>
-  <div class="body">${wikidataNote(n)}${figure(n)}${placeLine(n)}
-  <p class="card-summary">${esc(n.summary)}</p>${lead ? `<p class="card-lead">${esc(lead)}</p>` : ''}${n.people ? `<p class="tech-people">${icon('users')}${esc(n.people)}</p>` : ''}
-  <p class="card-reach">${t('cardReach', { a: num(anc.size), b: num(n.enables.length) })}</p>
-  <div class="tech-actions"><button class="text-button primary" data-enc="${n.i}">${icon(enc ? 'book-text' : 'book-open')}${t(enc ? 'readArticle' : 'openEncyclopedia')}${enc ? `<small>${t(enc.estado === 'completo' ? 'encDone' : 'encDraft')} · ${t('encWords', { n: num(enc.palabras) })}</small>` : ''}</button><button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button></div>
+  const card = $('#card'), anc = ancestors(tree, n.i), color = tree.domains[n.domainIndex].color;
+  const photo = n.image || (typeof art?.meta.imagen === 'string' ? art.meta.imagen.replace(/^commons:/, '') : '');
+  card.innerHTML = `<header><span class="card-badge" style="--c:${color}" title="${t('k.' + n.kind)}">${icon(KIND_ICON[n.kind])}</span><span class="eyebrow">${eyebrow(n)}</span><button class="icon-button" data-close-card aria-label="${t('close')}">${icon('x')}</button>
+  <h2><button class="card-title" data-enc="${n.i}" title="${t(enc ? 'readArticle' : 'openEncyclopedia')}">${esc(n.name)}</button></h2>${factsRow(n)}</header>
+  <div class="body">${wikidataNote(n)}${figure(photo, n.name)}<p class="card-summary">${esc(n.summary)}</p>${n.people ? `<p class="tech-people">${icon('users')}${esc(n.people)}</p>` : ''}
+  <div class="tech-actions"><button class="text-button" data-enc="${n.i}">${icon(enc ? 'book-text' : 'book-open')}${t(enc ? 'readArticle' : 'openEncyclopedia')}</button><button class="text-button" data-go="${n.i}">${icon('crosshair')}${t('showInTree')}</button></div>
   ${n.twins.length ? `<details class="twins"><summary>${t('twinsTitle')} <b>${n.twins.length}</b></summary><p class="twin-note">${esc(n.twinNote)}</p>${techList(n.twins)}</details>` : ''}
-  <details ${n.req.length <= 8 ? 'open' : ''}><summary>${t('requires')} <b>${n.req.length}</b></summary>${techList(n.req)}</details>
-  <details ${n.enables.length <= 8 ? 'open' : ''}><summary>${t('enables')} <b>${n.enables.length}</b></summary>${techList(n.enables)}</details>
+  <details><summary>${t('requires')} <b>${n.req.length}</b></summary>${techList(n.req)}</details>
+  <details><summary>${t('enables')} <b>${n.enables.length}</b></summary>${techList(n.enables)}</details>
   <details><summary>${t('lineage')} <b>${num(anc.size)}</b></summary>${techList([...anc])}</details>${sources(n)}</div>`;
   card.hidden = false; card.querySelector('.body')!.scrollTop = 0;
-  refreshIcons(); void credit(n);
-}
-/** Primer párrafo de prosa del artículo, recortado, para la ficha. */
-function articleLead(body: string) {
-  const para = body.split(/\n\s*\n/).map(x => x.trim()).find(x => x && !/^[#!<|:>-]/.test(x)) ?? '';
-  const text = para.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, a, b) => b ?? a).replace(/\[\d+(?:\s*[,;–-]\s*\d+)*\]/g, '').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
-  if (text.length <= 340) return text; const cut = text.slice(0, 340); return cut.slice(0, Math.max(cut.lastIndexOf('. ') + 1, cut.lastIndexOf(' '))) + ' …';
+  refreshIcons(); void credit(n, photo, !!n.image && !n.unreviewed);
 }
 document.addEventListener('click', e => {
   const el = e.target as HTMLElement, go = el.closest<HTMLElement>('[data-go]'), enc = el.closest<HTMLElement>('[data-enc]');
@@ -649,27 +646,73 @@ const articleEl = $('#article');
 const reader = new Reader(() => articleEl); $('#enc-reader').append(reader.el);
 const typography = new Typography(articleEl, icon('a-large-small')); $('#enc-type').replaceWith(typography.el);
 let indexBuilt = false, shownArticle = -1;
-const encBadge = (e?: EncEntry) => e ? `<i class="enc-dot ${e.estado}" title="${t(e.estado === 'completo' ? 'encDone' : 'encDraft')}"></i>` : '';
+initLightbox();
+const encIndexEl = $('#enc-index');
+/** Botón de un avance en el índice: en negrita solo si su artículo está desarrollado (completo). */
+const indexLink = (n: Tech, done: boolean) => `<button class="tech-link${done ? ' done' : ''}" data-article="${n.i}"><strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`;
+let bySub: Tech[][] = [], doneSet = new Set<string>();
+function fillSub(el: HTMLDetailsElement) {
+  if (el.dataset.filled) return; el.dataset.filled = '1';
+  el.insertAdjacentHTML('beforeend', bySub[Number(el.dataset.sub)].sort((a, b) => a.t - b.t).slice(0, 5000).map(n => indexLink(n, doneSet.has(n.id))).join(''));
+}
 async function openEncyclopedia(i = selected) {
   closePopovers(); const dialog = $<HTMLDialogElement>('#encyclopedia'), written = await encIndex(base);
   if (!indexBuilt) {
-    indexBuilt = true; const bySub: Tech[][] = tree.subs.map(() => []); for (const n of tree.nodes) bySub[n.subIndex].push(n);
-    const done = [...written.keys()].map(id => tree.byId.get(id)).filter((n): n is Tech => !!n).sort((a, b) => a.t - b.t);
-    $('#enc-index').innerHTML = `<details class="enc-written" open><summary>${icon('book-text')}${t('encWritten')} <b>${done.length}</b></summary>${done.map(n => `<button class="tech-link" data-article="${n.i}">${encBadge(written.get(n.id))}<strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`).join('') || `<p class="empty">${t('none')}</p>`}</details>`
-      + tree.domains.map(d => `<details><summary><i class="swatch" style="background:${d.color};width:9px;height:9px"></i>${esc(d.name)}</summary>${tree.subs.map((s, si) => s.domain !== d.id ? '' : `<details data-sub="${si}"><summary>${esc(s.name)} <b>${num(bySub[si].length)}</b></summary></details>`).join('')}</details>`).join('');
+    indexBuilt = true; bySub = tree.subs.map(() => []); for (const n of tree.nodes) bySub[n.subIndex].push(n);
+    doneSet = new Set([...written].filter(([, e]) => e.estado === 'completo').map(([id]) => id));
+    const done = [...doneSet].map(id => tree.byId.get(id)).filter((n): n is Tech => !!n).sort((a, b) => a.t - b.t), total = tree.nodes.filter(n => !n.unreviewed).length;
+    encIndexEl.innerHTML = `<input id="enc-search" class="enc-search" type="search" placeholder="${t('encSearch')}" autocomplete="off" aria-label="${t('encSearch')}"><div id="enc-results" class="enc-results" hidden></div>
+      <div id="enc-tree-index"><details class="enc-written"><summary>${icon('book-text')}${t('encWritten')} <b>${num(done.length)} / ${num(total)}</b></summary>${done.map(n => indexLink(n, true)).join('') || `<p class="empty">${t('none')}</p>`}</details>`
+      + tree.domains.map((d, di) => `<details data-domain="${di}"><summary><i class="swatch" style="background:${d.color};width:9px;height:9px"></i>${esc(d.name)}</summary>${tree.subs.map((s, si) => s.domain !== d.id ? '' : `<details data-sub="${si}"><summary>${esc(s.name)} <b>${num(bySub[si].length)}</b></summary></details>`).join('')}</details>`).join('') + '</div>';
     // Los avances de cada subámbito se generan al desplegarlo: el índice no crece con el tamaño del árbol.
-    $('#enc-index').addEventListener('toggle', e => { const el = e.target as HTMLDetailsElement; if (!el.open || el.dataset.sub === undefined || el.dataset.filled) return; el.dataset.filled = '1'; el.insertAdjacentHTML('beforeend', bySub[Number(el.dataset.sub)].sort((a, b) => a.t - b.t).slice(0, 5000).map(n => `<button class="tech-link" data-article="${n.i}">${encBadge(written.get(n.id))}<strong>${esc(n.name)}</strong><span>${when(n)}</span></button>`).join('')); }, true);
-    $('#enc-index').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-article]'); if (b) { void showArticle(Number(b.dataset.article)); dialog.classList.remove('index-open'); } });
+    encIndexEl.addEventListener('toggle', e => { const el = e.target as HTMLDetailsElement; if (el.open && el.dataset.sub !== undefined) fillSub(el); }, true);
+    encIndexEl.addEventListener('click', e => {
+      const el = e.target as HTMLElement, b = el.closest<HTMLElement>('[data-article]'), sec = el.closest<HTMLElement>('[data-toc]');
+      if (sec) { articleEl.querySelector(`[id="${sec.dataset.toc}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); dialog.classList.remove('index-open'); return; }
+      if (b) { void showArticle(Number(b.dataset.article), b.dataset.section); dialog.classList.remove('index-open'); }
+    });
     articleEl.addEventListener('click', e => {
-      const el = e.target as HTMLElement, b = el.closest<HTMLElement>('[data-article]'), link = el.closest<HTMLElement>('[data-article-id]'), toc = el.closest<HTMLElement>('[data-toc],[data-cite]');
+      const el = e.target as HTMLElement, b = el.closest<HTMLElement>('[data-article]'), link = el.closest<HTMLElement>('[data-article-id]'), cite = el.closest<HTMLElement>('[data-cite]');
       if (b) { void showArticle(Number(b.dataset.article)); return; }
       if (link) { e.preventDefault(); const n = tree.byId.get(link.dataset.articleId!); if (n) void showArticle(n.i); return; }
-      if (toc) { e.preventDefault(); const id = toc.dataset.toc ?? 'fuente-' + toc.dataset.cite; articleEl.querySelector(`[id="${id}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+      if (cite) { e.preventDefault(); articleEl.querySelector(`[id="fuente-${cite.dataset.cite}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
       reader.jumpTo(el);
     });
+    initEncSearch();
     $('#enc-index-toggle').addEventListener('click', () => dialog.classList.toggle('index-open'));
   }
   if (!dialog.open) dialog.showModal(); await showArticle(i);
+}
+/** Despliega el índice hasta el avance abierto y cuelga de él sus secciones (h2 y h3). */
+function revealInIndex(n: Tech) {
+  encIndexEl.querySelectorAll('.enc-sections').forEach(x => x.remove()); encIndexEl.querySelectorAll('.tech-link.current').forEach(x => x.classList.remove('current'));
+  const dom = encIndexEl.querySelector<HTMLDetailsElement>(`details[data-domain="${n.domainIndex}"]`), sub = encIndexEl.querySelector<HTMLDetailsElement>(`details[data-sub="${n.subIndex}"]`);
+  if (!dom || !sub) return; dom.open = true; fillSub(sub); sub.open = true;
+  const btn = sub.querySelector<HTMLElement>(`[data-article="${n.i}"]`); if (!btn) return; btn.classList.add('current');
+  const secs = sectionsOf(articleEl);
+  if (secs.length) btn.insertAdjacentHTML('afterend', `<ol class="enc-sections">${secs.map(x => `<li class="${x.sub ? 'sub' : ''}"><button data-toc="${x.id}">${esc(x.text)}</button></li>`).join('')}</ol>`);
+  if (!($('#enc-results').hidden === false)) btn.scrollIntoView({ block: 'nearest' });
+}
+/** Buscador del índice: nombres, personas, ámbitos, resúmenes y texto de los artículos, por relevancia. */
+function initEncSearch() {
+  const input = $<HTMLInputElement>('#enc-search'), results = $('#enc-results'), treeIdx = $('#enc-tree-index');
+  let index: Promise<SearchIndex> | null = null, timer = 0, lastHits: ReturnType<SearchIndex['search']> = [];
+  const build = () => index ??= (async () => {
+    results.hidden = false; results.innerHTML = `<p class="empty">${t('encSearchPreparing')}</p>`;
+    const [, sections] = await Promise.all([tree.detailAll(), searchSections(base)]); const idx = new SearchIndex();
+    for (const n of tree.nodes) idx.add({ node: n.i, section: '', heading: '', text: n.summary, title: n.name }, [[n.name, 6], [n.people, 2], [tree.subs[n.subIndex].name, 1], [n.summary, 2]]);
+    for (const [id, section, heading, text] of sections) { const n = tree.byId.get(id); if (n) idx.add({ node: n.i, section, heading, text, title: n.name }, [[heading, 3], [text, 1]]); }
+    idx.seal(); return idx;
+  })();
+  const run = async () => {
+    const q = input.value.trim(); if (!q) { results.hidden = true; treeIdx.hidden = false; return; }
+    const idx = await build(); if (input.value.trim() !== q) return;
+    lastHits = idx.search(q); results.hidden = false; treeIdx.hidden = true;
+    results.innerHTML = lastHits.length ? `<p class="enc-results-count">${t('resultsCount', { n: num(lastHits.length) })}</p>` + lastHits.map(h => { const n = tree.nodes[h.node]; return `<button class="enc-hit${doneSet.has(n.id) ? ' done' : ''}" data-article="${n.i}"${h.section ? ` data-section="${h.section}"` : ''}><strong>${esc(n.name)}</strong><span>${when(n)}</span>${h.heading ? `<em>${esc(h.heading)}</em>` : ''}<small>${h.snippet}</small></button>`; }).join('') : `<p class="empty">${t('noResults')}</p>`;
+  };
+  input.addEventListener('focus', () => void build().then(() => { if (!input.value.trim()) results.hidden = true; }), { once: true });
+  input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(() => void run(), 140); });
+  input.addEventListener('keydown', e => { if (e.key === 'Enter' && lastHits[0]) void showArticle(lastHits[0].node, lastHits[0].section || undefined); if (e.key === 'Escape' && input.value) { e.preventDefault(); e.stopPropagation(); input.value = ''; void run(); } });
 }
 /** Ficha resumen del artículo: imagen, datos del árbol y los pares «ficha_resumen» de la cabecera. */
 function infobox(n: Tech, meta: Record<string, unknown>) {
@@ -678,24 +721,23 @@ function infobox(n: Tech, meta: Record<string, unknown>) {
   for (const [k, v] of Object.entries((meta.ficha_resumen ?? {}) as Record<string, string>)) rows.push([esc(k), esc(v)]);
   return `<aside class="enc-ficha" style="--c:${tree.domains[n.domainIndex].color}">${img ? `<figure class="enc-fig"><img src="${commonsThumb(img, 640)}" alt="${esc(n.name)}" loading="lazy"><figcaption><span class="enc-credit" data-commons="${esc(img)}">${t('imageLoading')}</span></figcaption></figure>` : `<span class="card-badge big" style="--c:${tree.domains[n.domainIndex].color}">${icon(KIND_ICON[n.kind])}</span>`}<dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></aside>`;
 }
-async function showArticle(i: number) {
+async function showArticle(i: number, section?: string) {
   reader.stop(); shownArticle = i; const enc = $<HTMLButtonElement>('#enc-go'); enc.hidden = i < 0; enc.dataset.go = String(i);
   if (i < 0) { articleEl.innerHTML = `<div class="article-inner"><p class="lead">${t('encIntro')}</p><p>${t('encIntroPlan')}</p></div>`; reader.reset(lang); return; }
   const n = tree.nodes[i]; await tree.detail(n); const art = await loadArticle(base, n.id); if (shownArticle !== i) return;
   const written = await encIndex(base), entry = written.get(n.id), anc = [...ancestors(tree, i)];
-  const list = (ids: number[]) => ids.length ? `<div class="tech-list">${ids.map(k => tree.nodes[k]).sort((a, b) => a.t - b.t).map(m => `<button class="tech-link" data-article="${m.i}">${encBadge(written.get(m.id))}<i style="background:${tree.domains[m.domainIndex].color}"></i><strong>${esc(m.name)}</strong><span>${when(m)}</span></button>`).join('')}</div>` : `<p class="empty">${t('none')}</p>`;
+  const list = (ids: number[]) => ids.length ? `<div class="tech-list">${ids.map(k => tree.nodes[k]).sort((a, b) => a.t - b.t).map(m => `<button class="tech-link" data-article="${m.i}"><i style="background:${tree.domains[m.domainIndex].color}"></i><strong>${esc(m.name)}</strong><span>${when(m)}</span></button>`).join('')}</div>` : `<p class="empty">${t('none')}</p>`;
   const treeBlock = `<section class="enc-tree" data-no-read><h2 id="s-arbol">${t('encInTree')}</h2><h3>${t('requires')} · ${n.req.length}</h3>${list(n.req)}<h3>${t('enables')} · ${n.enables.length}</h3>${list(n.enables)}${n.twins.length ? `<h3>${t('twinsTitle')} · ${n.twins.length}</h3><p class="twin-note">${esc(n.twinNote)}</p>${list(n.twins)}` : ''}<details><summary>${t('lineage')} <b>${num(anc.length)}</b></summary>${list(anc)}</details></section>`;
   const head = `<span class="eyebrow">${eyebrow(n)}</span><h1>${esc(n.name)}</h1><p class="meta tech-date">${dateLine(n)}${n.people ? ` <span>· ${esc(n.people)}</span>` : ''}</p>`;
   if (art) {
     const body = renderMarkdown(art.body.replace(/^#\s+[^\n]*\n+/, ''), base, id => tree.byId.has(id));
     const draft = entry?.estado === 'borrador' ? `<p class="enc-draft" data-no-read>${icon('pen-tool')}${t('encDraftNote', { fase: entry.fase || '—' })}</p>` : '';
     articleEl.innerHTML = `<div class="article-inner prose">${head}${draft}${infobox(n, art.meta)}${body}${sourcesHtml((art.meta.fuentes ?? []) as string[])}${treeBlock}</div>`;
-    const inner = articleEl.querySelector<HTMLElement>('.article-inner')!, firstH2 = inner.querySelector('h2'), toc = tocHtml(inner);
-    if (toc && firstH2) firstH2.insertAdjacentHTML('beforebegin', toc);
   } else {
     articleEl.innerHTML = `<div class="article-inner prose">${head}${wikidataNote(n)}${infobox(n, {})}<p class="lead">${esc(n.summary)}</p><p class="enc-pending" data-no-read>${icon('book-open')}${t('encPending')}</p>${sources(n)}${treeBlock}</div>`;
   }
-  articleEl.scrollTop = 0; reader.reset(art?.lang ?? lang); refreshIcons(); void fillCredits(articleEl);
+  articleEl.scrollTop = 0; reader.reset(art?.lang ?? lang); refreshIcons(); void fillCredits(articleEl); revealInIndex(n);
+  if (section) articleEl.querySelector(`[id="${section}"]`)?.scrollIntoView({ block: 'start' });
 }
 $('#encyclopedia-button').addEventListener('click', () => void openEncyclopedia());
 $('#encyclopedia').addEventListener('close', () => reader.stop());

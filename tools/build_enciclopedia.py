@@ -21,7 +21,7 @@ Valida: cabecera, id existente, enlaces internos, extensión mínima y figuras m
 `python tools/build_enciclopedia.py --palabras` actualiza los recuentos de las cabeceras.
 Escribe public/data/enciclopedia/indice.json ({idioma: {id: [estado, palabras, nivel, fase]}}), copia los .md y los medios.
 """
-import json, re, shutil, sys
+import json, re, shutil, sys, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -62,13 +62,39 @@ def words(body):
     return len(out)
 
 
+def slug(text):
+    """Igual que slug() en src/encyclopedia.ts: id de sección «s-…»."""
+    t = unicodedata.normalize('NFD', text.lower()); t = ''.join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', t))
+
+
+def plain(md):
+    md = LINK.sub(lambda m: m.group(2) or m.group(1), md)
+    md = re.sub(r'!\[[^\]]*\]\([^)]*\)', '', md); md = re.sub(r'\[\d+(?:\s*[,;–-]\s*\d+)*\]', '', md)
+    md = re.sub(r'<[^>]+>|[*_`]|^:::.*$|^\|.*$', '', md, flags=re.M)
+    return re.sub(r'\s+', ' ', md).strip()
+
+
+def sections(key, body):
+    """Secciones para la búsqueda: [id, «s-…», título, texto]; la entradilla va sin título."""
+    out, head, buf = [], ('', ''), []
+    for line in body.splitlines():
+        m = re.match(r'^(#{1,4})\s+(.*)$', line)
+        if m:
+            if buf and plain('\n'.join(buf)): out.append([key, head[0], head[1], plain('\n'.join(buf))])
+            title = plain(m.group(2)); head = ('s-' + slug(title), title) if len(m.group(1)) > 1 else ('', ''); buf = []
+        else: buf.append(line)
+    if buf and plain('\n'.join(buf)): out.append([key, head[0], head[1], plain('\n'.join(buf))])
+    return out
+
+
 def build(ids):
     """ids: conjunto de ids del árbol. Devuelve la lista de errores."""
     errors, index = [], {}
     if OUT.exists(): shutil.rmtree(OUT)
     if not SRC.exists(): return errors
     for lang_dir in sorted(p for p in SRC.iterdir() if p.is_dir() and len(p.name) == 2):
-        lang, table = lang_dir.name, {}
+        lang, table, search = lang_dir.name, {}, []
         for path in sorted(lang_dir.rglob('*.md')):
             rel = path.relative_to(lang_dir); key = path.stem if rel.parts[0] != 'temas' else 'temas/' + path.stem
             text = path.read_text(encoding='utf-8'); meta, body = front(text); where = f'{path.relative_to(ROOT)}'
@@ -87,9 +113,10 @@ def build(ids):
                 if figs < need_f: errors.append(f'{where}: completo de nivel {nivel} con {figs} figuras (mínimo {need_f})')
             if str(meta.get('palabras', '')) != str(n): print(f'  aviso: {where} declara {meta.get("palabras")} palabras y tiene {n}')
             if estado == 'completo' and not meta.get('fuentes'): errors.append(f'{where}: un artículo completo necesita fuentes')
-            table[key] = [estado, n, nivel, meta.get('fase', '')]
+            table[key] = [estado, n, nivel, meta.get('fase', '')]; search += sections(key, body)
             dest = OUT / lang / (key + '.md'); dest.parent.mkdir(parents=True, exist_ok=True); dest.write_text(text, encoding='utf-8', newline='\n')
         index[lang] = table
+        OUT.mkdir(parents=True, exist_ok=True); (OUT / f'buscar-{lang}.json').write_text(json.dumps(search, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     if (SRC / 'medios').exists(): shutil.copytree(SRC / 'medios', OUT / 'medios')
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'indice.json').write_text(json.dumps(index, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

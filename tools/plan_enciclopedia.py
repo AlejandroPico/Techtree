@@ -32,7 +32,7 @@ TEMAS = [('como-leer-el-arbol', 'Cómo leer el árbol tecnológico'), ('que-es-u
          ('vias-muertas', 'Vías muertas, tecnologías superadas y pseudociencias'), ('eras-de-la-tecnica', 'Las grandes eras de la técnica'),
          ('materias-primas', 'Las materias primas de la humanidad'), ('arqueologia-experimental', 'Arqueología experimental y reconstrucción de técnicas'),
          ('glosario', 'Glosario general')]
-MAX_PER_PHASE = 60
+PHASE_WORDS = 45000  # una fase ≈ una sesión de trabajo larga
 fmt = lambda n: f'{n:,}'.replace(',', '.')
 TIER_WORDS = {'A': 6000, 'B': 2500, 'C': 600, 'T': 4000}
 
@@ -55,17 +55,23 @@ def main():
     enables = Counter(r for n in data['nodes'] for r in n['requires'])
     group_of = {d: gi for gi, (_, ds) in enumerate(GROUPS) for d in ds}
     tier = lambda n: 'A' if enables[n['id']] >= 10 else 'B' if enables[n['id']] >= 3 else 'C'
-    buckets = {}
-    for n in nodes:
-        if n['domain'] not in group_of: continue
-        buckets.setdefault((era_of(n['year']), group_of[n['domain']]), []).append(n)
-    phases, k = [], 2
-    for key in sorted(buckets):
-        items = sorted(buckets[key], key=lambda n: ('ABC'.index(tier(n)), n['year'], n['name']))
-        chunks = [items[i:i + MAX_PER_PHASE] for i in range(0, len(items), MAX_PER_PHASE)]
+    # Cada época es un bloque; dentro, los artículos se reparten en fases de unas PHASE_WORDS palabras,
+    # ordenados por grupo de ámbitos, nivel y fecha (una fase puede cerrar un grupo y empezar el siguiente).
+    phases, k, blocks = [], 2, []
+    for e, (_, _, era_name) in enumerate(ERAS):
+        items = sorted((n for n in nodes if era_of(n['year']) == e and n['domain'] in group_of),
+                       key=lambda n: (group_of[n['domain']], 'ABC'.index(tier(n)), n['year'], n['name']))
+        chunks, cur, words = [], [], 0
+        for n in items:
+            w = TIER_WORDS[tier(n)]
+            if cur and words + w > PHASE_WORDS: chunks.append(cur); cur, words = [], 0
+            cur.append(n); words += w
+        if cur: chunks.append(cur)
+        first = k
         for c, chunk in enumerate(chunks):
-            label = f"{ERAS[key[0]][2]} · {GROUPS[key[1]][0]}" + (f' ({c + 1}/{len(chunks)})' if len(chunks) > 1 else '')
-            phases.append((f'E{k:02d}', label, chunk)); k += 1
+            groups = list(dict.fromkeys(GROUPS[group_of[n['domain']]][0] for n in chunk))
+            phases.append((f'E{k:02d}', f"{era_name} {c + 1}/{len(chunks)} · {' · '.join(groups)}", chunk, e)); k += 1
+        blocks.append((era_name, first, k - 1, len(items), sum(TIER_WORDS[tier(n)] for n in items)))
     counts = Counter(tier(n) for p in phases for n in p[2])
     total_words = sum(TIER_WORDS[t] * c for t, c in counts.items()) + TIER_WORDS['T'] * len(TEMAS)
     millions = f'{total_words / 1e6:.1f}'.replace('.', ',')
@@ -73,25 +79,32 @@ def main():
     out = [f'# Plan de la enciclopedia de Techtree', '',
            f'{len(phases) + 2} fases · {fmt(sum(counts.values()) + len(TEMAS))} artículos ({counts["A"]} mayores, {counts["B"]} artículos, {fmt(counts["C"])} entradas y {len(TEMAS)} temas) · objetivo mínimo ≈ {millions} millones de palabras.', '',
            'Generado por `tools/plan_enciclopedia.py` a partir del árbol; no editar a mano. Las normas están en `AGENTS.md`, apartado «Enciclopedia: normas».', '',
-           'Organización: **cronológica y, dentro de cada época, por grupos de ámbitos**. Así cada fase cuenta una época de un mismo oficio (de la talla de la piedra a los semiconductores) y los artículos de una fase se enlazan entre sí. Dentro de cada fase van primero los artículos mayores (A), luego los artículos (B) y al final las entradas (C), por fecha.', '',
+           'Organización: **un bloque por época** (del Paleolítico a la era digital) y, dentro de cada bloque, **fases de unas 45.000 palabras**, que es lo que cabe en una sesión de trabajo larga. Las fases siguen los grupos de ámbitos (piedra y subsistencia, materiales, energía, información, transporte, construcción, ciencia, medicina, guerra y sociedad), de modo que los artículos de una fase se enlazan entre sí. Dentro de cada grupo van primero los artículos mayores (A), luego los artículos (B) y después las entradas (C), por fecha.', '',
            '| Nivel | Qué avances | Extensión mínima | Figuras mínimas |', '|---|---|---|---|',
            '| A · artículo mayor | 10 o más sucesores directos en el árbol | 6.000 palabras | 8 |', '| B · artículo | de 3 a 9 sucesores directos | 2.500 palabras | 4 |',
            '| C · entrada | el resto de avances revisados | 600 palabras | 1 |', '| T · tema transversal | temas generales | 4.000 palabras | 4 |', '',
            'La capa de Wikidata sin revisar no recibe artículos: un avance entra en el plan cuando se revisa y pasa a `tecnologias/*.tt`.', '',
-           '## Fase E00 · Infraestructura', '', '**Fase completada** (versión 0.20.0).', '',
+           '## Bloque 0 · Infraestructura', '', '### Fase E00 · Infraestructura', '', '**Fase completada** (versiones 0.20.0 y 0.21.0).', '',
            '- [x] Artículos en Markdown con cabecera YAML, compilados y validados por `tools/build_enciclopedia.py` (extensión y figuras mínimas por nivel, enlaces internos, fuentes).',
            '- [x] Ficha resumen, índice de secciones, figuras de Wikimedia Commons con autor y licencia, galerías, tablas, citas numeradas y fuentes.',
-           '- [x] Índice lateral con los artículos desarrollados marcados (punto lleno: completo; hueco: borrador).',
+           '- [x] Índice lateral con buscador por relevancia (títulos, personas, resúmenes y texto de los artículos), recuento de artículos desarrollados, negrita solo para los desarrollados y las secciones del artículo abierto desplegadas bajo su entrada.',
+           '- [x] Imágenes de tamaño contenido que se amplían al pulsarlas en un visor limpio con zoom.',
            '- [x] Lector en voz alta en la barra superior (párrafo anterior y siguiente, pausa, detener, voz, velocidad, tono y volumen).',
-           '- [x] Ajustes de tipografía: tamaño, interlineado, espacio entre párrafos, tipo de letra y ancho del texto.', '',
-           '## Fase E01 · Temas transversales', '']
+           '- [x] Ajustes de tipografía: tamaño, interlineado, espacio entre párrafos, 18 tipos de letra y ancho del texto (completo por defecto).', '',
+           '## Bloque 1 · Temas transversales', '', '### Fase E01 · Temas transversales', '']
     for slug, title in TEMAS:
         st = status(ENC / 'es' / 'temas' / f'{slug}.md')
         out.append(f"- [{'x' if done(st) else ' '}] [{title}](es/temas/{slug}.md){f' · {st[0]}, {fmt(st[1])} palabras' if st else ''}")
-    for code, label, chunk in phases:
+    table = ['## Bloques', '', '| Bloque | Época | Fases | Artículos | Palabras (mínimo) |', '|---|---|---|---|---|',
+            '| 0 | Infraestructura | E00 | — | — |', f'| 1 | Temas transversales | E01 | {len(TEMAS)} | {fmt(TIER_WORDS["T"] * len(TEMAS))} |']
+    table += [f'| {b + 2} | {name} | E{a:02d}–E{z:02d} ({z - a + 1}) | {fmt(n)} | {fmt(w)} |' for b, (name, a, z, n, w) in enumerate(blocks)]
+    at = out.index('## Bloque 0 · Infraestructura'); out[at:at] = table + ['', 'Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como completos, se regenera este plan y se dan los comandos de git.', '']
+    last_era = -1
+    for code, label, chunk, era in phases:
+        if era != last_era: out += ['', f'## Bloque {era + 2} · {ERAS[era][2]}']; last_era = era
         sts = {n['id']: status(ENC / 'es' / n['domain'] / f"{n['id']}.md") for n in chunk}
         n_done = sum(1 for s in sts.values() if done(s))
-        out += ['', f'## Fase {code} · {label}', '', f'{n_done} de {len(chunk)} completos.' if n_done else f'{len(chunk)} artículos pendientes.', '']
+        out += ['', f'### Fase {code} · {label}', '', f'{n_done} de {len(chunk)} completos.' if n_done else f'{len(chunk)} artículos pendientes.', '']
         entries = []
         for n in chunk:
             t, st = tier(n), sts[n['id']]
@@ -100,7 +113,7 @@ def main():
             out.append(f"- [{'x' if done(st) else ' '}] {t} · [{n['name']}](es/{n['domain']}/{n['id']}.md){extra}")
         if entries: out += ['', f"Entradas (C) pendientes: {', '.join(entries)}."]
     (ENC / 'PLAN.md').write_text('\n'.join(out) + '\n', encoding='utf-8', newline='\n')
-    print(f"{len(phases) + 2} fases · A {counts['A']} · B {counts['B']} · C {counts['C']} · T {len(TEMAS)} · ≈ {total_words / 1e6:.1f} M palabras")
+    print(f"{len(blocks) + 2} bloques · {len(phases) + 2} fases · A {counts['A']} · B {counts['B']} · C {counts['C']} · T {len(TEMAS)} · ≈ {total_words / 1e6:.1f} M palabras")
 
 
 if __name__ == '__main__': main()

@@ -1,5 +1,16 @@
 # Historial
 
+## 0.21.0 · 6 de diciembre de 2026
+
+- Ficha rehecha: arriba el icono del tipo junto al ámbito; debajo, el título a todo el ancho, que abre el artículo al pulsarlo; luego una fila con fecha, época y lugar. Siempre que hay foto se muestra (la del avance o, si no tiene, la de su artículo) y se amplía al pulsarla. Solo queda la descripción propia de la ficha (sin entradilla del artículo ni recuentos), los botones «Leer el artículo» y «Ver en el árbol» uno junto al otro y todos los desplegables plegados.
+- Enciclopedia:
+  - Buscador en el índice, por relevancia: títulos, personas, ámbitos, resúmenes y el texto de cada sección de los artículos, con coincidencia parcial, sin distinguir acentos, con el fragmento encontrado resaltado y apertura en la sección exacta.
+  - «Artículos desarrollados» muestra cuántos hay del total (1 / 5.551). En el índice solo van en negrita los artículos desarrollados; desaparecen los puntos.
+  - El índice de secciones del artículo abierto pasa al índice lateral, desplegado bajo su entrada.
+  - Las imágenes tienen un tamaño contenido y se amplían al pulsarlas en un visor limpio, sin botones, con zoom con la rueda y desplazamiento arrastrando; se cierra pulsando o con Escape.
+  - Corregidos el tamaño de letra y el interlineado, que no se aplicaban; el ancho del texto viene completo por defecto y hay 18 tipos de letra (con remates, de palo seco, de alta legibilidad, del sistema y monoespaciada), que se descargan solo al elegirlos.
+- Plan de la enciclopedia reorganizado en 12 bloques (infraestructura, temas transversales y una época por bloque) y 138 fases de unas 45.000 palabras, una por sesión.
+
 ## 0.20.0 · 6 de diciembre de 2026
 
 - Enciclopedia nueva (fase E00 del plan).

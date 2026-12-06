@@ -13,7 +13,7 @@ Leer [README.md](README.md) (arquitectura y formato de datos) y [tareas.md](tare
 
 ## Enciclopedia: normas (obligatorias en todas las fases)
 
-El reparto de artículos por fases está en `enciclopedia/PLAN.md`, generado por `tools/plan_enciclopedia.py` (volver a ejecutarlo tras cada entrega). Organización: por épocas y, dentro de cada época, por grupos de ámbitos.
+El reparto de artículos está en `enciclopedia/PLAN.md`, generado por `tools/plan_enciclopedia.py` (volver a ejecutarlo tras cada entrega): 12 bloques (infraestructura, temas transversales y una época por bloque) y fases de unas 45.000 palabras, una por sesión, que siguen los grupos de ámbitos dentro de cada época.
 
 **Archivos.** Un artículo por avance en `enciclopedia/es/<ámbito>/<id>.md` (el nombre del archivo es el id del árbol); temas generales en `enciclopedia/es/temas/`; esquemas propios en `enciclopedia/medios/` (SVG con fondo claro, rótulos en español; las versiones traducidas van en `enciclopedia/medios/<idioma>/`). Las traducciones del artículo van en `enciclopedia/<idioma>/` con la misma ruta.
 

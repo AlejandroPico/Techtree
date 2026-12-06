@@ -13,7 +13,7 @@ Forma parte del mismo ecosistema que [Historicmap](https://github.com/AlejandroP
 | Ámbitos / subámbitos | 30 / 264 |
 | Vistas | cronograma, radial, cono temporal 3D, árbol genealógico, estratos por época 3D, cadena de requisitos, corrientes por época, corte en una fecha, mapa de ámbitos, matriz de dependencias, cuerdas entre ámbitos, red de fuerzas, mapa del mundo de invenciones, línea de vida por persona, ritmo de innovación y vías muertas |
 | Fichas | imagen de Wikimedia Commons con autor y licencia, lugar de origen, fuentes (Wikipedia, Wikidata) e inventos independientes |
-| Enciclopedia | artículos en Markdown con ficha resumen, figuras de Commons, esquemas propios y fuentes; lector en voz alta y ajustes de texto; plan de 152 fases |
+| Enciclopedia | artículos en Markdown con ficha resumen, figuras de Commons, esquemas propios y fuentes; buscador por relevancia, lector en voz alta, ajustes de texto y visor de imágenes; plan de 12 bloques y 138 fases |
 | Exportación | botón derecho: PNG, SVG vectorial, CSV y JSON de lo visible |
 | Filtros y capas | por tipo, ámbito y descendencia; franjas de ámbitos, eje temporal y colores se pueden apagar y el cronograma se reorganiza (hasta quedar como un único árbol) |
 | Motor | probado con 1.000.000 de elementos sintéticos (`?stress=1000000`) |
@@ -72,9 +72,9 @@ El compilador rechaza ids duplicados, requisitos inexistentes, requisitos poster
 
 ### Enciclopedia (`enciclopedia/`)
 
-Un artículo en Markdown por avance, en `enciclopedia/es/<ámbito>/<id>.md`, con cabecera YAML (`estado`, `fase`, `nivel`, `palabras`, `imagen`, `ficha_resumen`, `fuentes`). Enlaces internos `[[id|texto]]`, figuras de Wikimedia Commons `![alt](commons:Archivo.jpg "Pie")` (autor y licencia se leen de Commons), esquemas propios en `enciclopedia/medios/`, galerías `:::galeria … :::` y citas `[n]`. `tools/build_enciclopedia.py` los valida (extensión y figuras mínimas por nivel, enlaces, fuentes) y los copia a `public/data/enciclopedia/`; `--palabras` actualiza los recuentos. El plan de desarrollo (152 fases por época y grupo de ámbitos) está en [enciclopedia/PLAN.md](enciclopedia/PLAN.md) y lo genera `tools/plan_enciclopedia.py`. Normas de redacción: [AGENTS.md](AGENTS.md).
+Un artículo en Markdown por avance, en `enciclopedia/es/<ámbito>/<id>.md`, con cabecera YAML (`estado`, `fase`, `nivel`, `palabras`, `imagen`, `ficha_resumen`, `fuentes`). Enlaces internos `[[id|texto]]`, figuras de Wikimedia Commons `![alt](commons:Archivo.jpg "Pie")` (autor y licencia se leen de Commons), esquemas propios en `enciclopedia/medios/`, galerías `:::galeria … :::` y citas `[n]`. `tools/build_enciclopedia.py` los valida (extensión y figuras mínimas por nivel, enlaces, fuentes) y los copia a `public/data/enciclopedia/`; `--palabras` actualiza los recuentos. El plan de desarrollo (12 bloques y 138 fases de unas 45.000 palabras) está en [enciclopedia/PLAN.md](enciclopedia/PLAN.md) y lo genera `tools/plan_enciclopedia.py`. Normas de redacción: [AGENTS.md](AGENTS.md).
 
-El lector de la enciclopedia lleva en el centro de la barra superior la lectura en voz alta (párrafo anterior y siguiente, pausa, detener, voz, velocidad, tono y volumen) y, junto a cerrar, los ajustes de texto (tamaño, interlineado, espacio entre párrafos, tipo de letra y ancho). Ambos se recuerdan entre visitas.
+El índice lateral tiene un buscador por relevancia (títulos, personas, resúmenes y texto de los artículos) y despliega las secciones del artículo abierto; en negrita solo van los artículos desarrollados. Las imágenes se amplían al pulsarlas. El lector de la enciclopedia lleva en el centro de la barra superior la lectura en voz alta (párrafo anterior y siguiente, pausa, detener, voz, velocidad, tono y volumen) y, junto a cerrar, los ajustes de texto (tamaño, interlineado, espacio entre párrafos, tipo de letra y ancho). Ambos se recuerdan entre visitas.
 
 ### Esquema SQLite
 
