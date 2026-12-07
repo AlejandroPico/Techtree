@@ -77,19 +77,19 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E03 · Paleolítico 2/7 · Piedra, fuego y subsistencia
 
-11 artículos pendientes.
+11 de 11 completos.
 
-- [ ] A · [Cuerda de fibras torcidas](es/litica/cuerda.md)
-- [ ] A · [Talla laminar sistemática (Modo 4)](es/litica/laminas.md)
-- [ ] A · [Vestimenta cosida](es/litica/ropa-cosida.md)
-- [ ] A · [Molienda de granos silvestres](es/subsistencia/molienda.md)
-- [ ] A · [Cestería y tejido de fibras](es/litica/cesteria.md)
-- [ ] B · [Bifaz achelense (Modo 2)](es/litica/achelense.md)
-- [ ] B · [Achelense inferior africano](es/litica/achelense-inferior.md)
-- [ ] B · [Uso del fuego](es/litica/uso-fuego.md)
-- [ ] B · [Percutor blando de asta o hueso](es/litica/percutor-blando.md)
-- [ ] B · [Achelense superior](es/litica/achelense-superior.md)
-- [ ] B · [Caza mayor cooperativa](es/subsistencia/caza-cooperativa.md)
+- [x] A · [Cuerda de fibras torcidas](es/litica/cuerda.md) · completo, 6.003 palabras
+- [x] A · [Talla laminar sistemática (Modo 4)](es/litica/laminas.md) · completo, 6.004 palabras
+- [x] A · [Vestimenta cosida](es/litica/ropa-cosida.md) · completo, 6.001 palabras
+- [x] A · [Molienda de granos silvestres](es/subsistencia/molienda.md) · completo, 6.037 palabras
+- [x] A · [Cestería y tejido de fibras](es/litica/cesteria.md) · completo, 6.010 palabras
+- [x] B · [Bifaz achelense (Modo 2)](es/litica/achelense.md) · completo, 2.519 palabras
+- [x] B · [Achelense inferior africano](es/litica/achelense-inferior.md) · completo, 2.501 palabras
+- [x] B · [Uso del fuego](es/litica/uso-fuego.md) · completo, 2.503 palabras
+- [x] B · [Percutor blando de asta o hueso](es/litica/percutor-blando.md) · completo, 2.515 palabras
+- [x] B · [Achelense superior](es/litica/achelense-superior.md) · completo, 2.513 palabras
+- [x] B · [Caza mayor cooperativa](es/subsistencia/caza-cooperativa.md) · completo, 2.513 palabras
 
 ### Fase E04 · Paleolítico 3/7 · Piedra, fuego y subsistencia
 

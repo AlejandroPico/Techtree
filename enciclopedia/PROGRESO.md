@@ -2,7 +2,7 @@
 
 Generado por `tools/plan_enciclopedia.py`; no editar a mano. Las fases se reservan en `enciclopedia/EN-CURSO.md` (ver `AGENTS.md`, «Trabajo por fases y en paralelo»). La lista de artículos de cada fase está en `PLAN.md`.
 
-Hechas: 3 de 138 fases · artículos completos: 16 de 5.560.
+Hechas: 4 de 138 fases · artículos completos: 27 de 5.560.
 
 ## Bloque 0 · Infraestructura
 
@@ -15,7 +15,7 @@ Hechas: 3 de 138 fases · artículos completos: 16 de 5.560.
 ## Bloque 2 · Paleolítico
 
 - [x] E02 · Paleolítico 1/7 · Piedra, fuego y subsistencia · 7/7
-- [ ] E03 · Paleolítico 2/7 · Piedra, fuego y subsistencia · 0/11
+- [x] E03 · Paleolítico 2/7 · Piedra, fuego y subsistencia · 11/11 · en curso: Claude · desde 2026-12-07
 - [ ] E04 · Paleolítico 3/7 · Piedra, fuego y subsistencia · 0/18
 - [ ] E05 · Paleolítico 4/7 · Piedra, fuego y subsistencia · 0/49
 - [ ] E06 · Paleolítico 5/7 · Piedra, fuego y subsistencia · 0/75

@@ -1,5 +1,17 @@
 # Historial
 
+## 0.24.0 · 7 de diciembre de 2026
+
+- Enciclopedia, fase E03 terminada (Paleolítico 2/7 · Fibras, láminas y subsistencia): once artículos nuevos con fotografías de Wikimedia Commons, esquemas propios y fuentes numeradas.
+  - Cinco artículos mayores, de más de 6.000 palabras y al menos ocho figuras:
+    - «Cuerda»: la cuerda neandertal del Abri du Maras, las fibras de lino de Dzudzuana, el bastón de Hohle Fels, las improntas de Pavlov y Dolní Věstonice, torsión S y Z, fibras, usos y debates.
+    - «Láminas»: núcleos laminares, técnicas de talla, los orígenes en la Edad de Piedra Media y el Levante, Bacho Kiro, el Paleolítico superior y sus útiles.
+    - «Ropa cosida»: los piojos de la ropa, las agujas de hueso de Denisova y del Paleolítico superior, tendones e hilos, los enterramientos de Sungir, capas y aislamiento, y la etnografía ártica.
+    - «Molienda de granos silvestres»: Ngalue, Madjedbebe, la harina de hace 30.000 años de Bilancino, Kostenki y Pavlov, la avena tostada de Paglicci, Ohalo II, el pan de Shubayqa 1 y la cerveza de Raqefet, herramientas, granos de almidón y debates.
+    - «Cestería»: técnicas (espiral, encordado, trenzado y armazón), materiales, las improntas de Pavlov, las Venus vestidas, Guitarrero, Fort Rock, Muraba'at, Albuñol, Higashimyo, Nahal Hemar y El Fayum, usos y la «mayoría desaparecida» de los perecederos.
+  - Seis artículos de más de 2.500 palabras y al menos cuatro figuras: «Achelense», «Achelense inferior», «Uso del fuego», «Percutor blando», «Achelense superior» y «Caza cooperativa» (con la nueva datación de Schöningen de 2025).
+- 32 esquemas propios nuevos en `enciclopedia/medios/`.
+
 ## 0.23.0 · 6 de diciembre de 2026
 
 - Enciclopedia, fase E02 terminada (Paleolítico 1/7 · Piedra, fuego y subsistencia): seis artículos mayores nuevos, cada uno con más de 6.000 palabras, al menos ocho figuras (fotografías de Wikimedia Commons y esquemas propios) y fuentes numeradas:
