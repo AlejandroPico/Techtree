@@ -1,5 +1,17 @@
 # Historial
 
+## 0.25.0 · 7 de diciembre de 2026
+
+- Enciclopedia, fase E04 terminada (Paleolítico 3/7): dieciocho artículos nuevos, cada uno con más de 2.500 palabras, entre cinco y siete figuras (fotografías de Wikimedia Commons y esquemas propios) y fuentes numeradas:
+  - «Edad de Piedra Media africana»: Olorgesailie y Jebel Irhoud, Pinnacle Point, Blombos, Katanda, el Ateriense, Still Bay y Howiesons Poort, Klasies River y Sibudu, y el debate del origen panafricano.
+  - «Enmangue de puntas»: encajar, atar y pegar; adhesivos compuestos de Sibudu y Le Moustier; Kathu Pan, Campitello y Zandmotor.
+  - «Brea de abedul»: química y métodos experimentales, el debate de 2019, Campitello, Königsaue, Zandmotor, Ötzi y los chicles con ADN.
+  - «Musteriense»: herramientas, facies de Bordes y el debate con Binford y Dibble, yacimientos de Europa, el Levante y Asia central, y su final.
+  - «Ligaduras de tendón y fibra», «Cuentas y adornos personales», «Enterramiento intencional», «Arpón de hueso dentado» y «Retoque por presión».
+  - «Grabados y trazos abstractos», «Trampas y lazos», «Microlitos geométricos», «Arco y flecha» y «Pintura rupestre figurativa» (con las pinturas de Sulawesi de hace 51.200 años).
+  - «Aguja de hueso con ojo», «Hacha de filo pulido», «Auriñaciense» y «Hueso con muescas de conteo».
+- 36 esquemas propios nuevos en `enciclopedia/medios/`.
+
 ## 0.24.0 · 7 de diciembre de 2026
 
 - Enciclopedia, fase E03 terminada (Paleolítico 2/7 · Fibras, láminas y subsistencia): once artículos nuevos con fotografías de Wikimedia Commons, esquemas propios y fuentes numeradas.

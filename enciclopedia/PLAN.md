@@ -93,26 +93,26 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E04 · Paleolítico 3/7 · Piedra, fuego y subsistencia
 
-18 artículos pendientes.
+18 de 18 completos.
 
-- [ ] B · [Edad de Piedra Media africana](es/litica/middle-stone-age.md)
-- [ ] B · [Enmangue de puntas](es/litica/enmangue.md)
-- [ ] B · [Brea de abedul](es/litica/brea-abedul.md)
-- [ ] B · [Musteriense](es/litica/musteriense.md)
-- [ ] B · [Ligaduras de tendón y fibra](es/litica/cuerda-primitiva.md)
-- [ ] B · [Cuentas y adornos personales](es/litica/adornos.md)
-- [ ] B · [Enterramiento intencional](es/litica/enterramiento-intencional.md)
-- [ ] B · [Arpón de hueso dentado](es/litica/arpon-hueso.md)
-- [ ] B · [Retoque por presión](es/litica/talla-presion.md)
-- [ ] B · [Grabados y trazos abstractos](es/litica/grabado-abstracto.md)
-- [ ] B · [Trampas y lazos](es/subsistencia/trampas.md)
-- [ ] B · [Microlitos geométricos](es/litica/microlitos.md)
-- [ ] B · [Arco y flecha](es/litica/arco.md)
-- [ ] B · [Pintura rupestre figurativa](es/litica/arte-rupestre.md)
-- [ ] B · [Aguja de hueso con ojo](es/litica/aguja.md)
-- [ ] B · [Hacha de filo pulido](es/litica/hacha-filo-pulido.md)
-- [ ] B · [Auriñaciense](es/litica/aurinaciense.md)
-- [ ] B · [Hueso con muescas de conteo](es/litica/muescas-conteo.md)
+- [x] B · [Edad de Piedra Media africana](es/litica/middle-stone-age.md) · completo, 2.504 palabras
+- [x] B · [Enmangue de puntas](es/litica/enmangue.md) · completo, 2.502 palabras
+- [x] B · [Brea de abedul](es/litica/brea-abedul.md) · completo, 2.514 palabras
+- [x] B · [Musteriense](es/litica/musteriense.md) · completo, 2.505 palabras
+- [x] B · [Ligaduras de tendón y fibra](es/litica/cuerda-primitiva.md) · completo, 2.506 palabras
+- [x] B · [Cuentas y adornos personales](es/litica/adornos.md) · completo, 2.504 palabras
+- [x] B · [Enterramiento intencional](es/litica/enterramiento-intencional.md) · completo, 2.505 palabras
+- [x] B · [Arpón de hueso dentado](es/litica/arpon-hueso.md) · completo, 2.506 palabras
+- [x] B · [Retoque por presión](es/litica/talla-presion.md) · completo, 2.505 palabras
+- [x] B · [Grabados y trazos abstractos](es/litica/grabado-abstracto.md) · completo, 2.505 palabras
+- [x] B · [Trampas y lazos](es/subsistencia/trampas.md) · completo, 2.503 palabras
+- [x] B · [Microlitos geométricos](es/litica/microlitos.md) · completo, 2.501 palabras
+- [x] B · [Arco y flecha](es/litica/arco.md) · completo, 2.502 palabras
+- [x] B · [Pintura rupestre figurativa](es/litica/arte-rupestre.md) · completo, 2.503 palabras
+- [x] B · [Aguja de hueso con ojo](es/litica/aguja.md) · completo, 2.501 palabras
+- [x] B · [Hacha de filo pulido](es/litica/hacha-filo-pulido.md) · completo, 2.501 palabras
+- [x] B · [Auriñaciense](es/litica/aurinaciense.md) · completo, 2.506 palabras
+- [x] B · [Hueso con muescas de conteo](es/litica/muescas-conteo.md) · completo, 2.501 palabras
 
 ### Fase E05 · Paleolítico 4/7 · Piedra, fuego y subsistencia
 
