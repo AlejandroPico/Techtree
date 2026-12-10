@@ -1,5 +1,15 @@
 # Historial
 
+## 0.27.0 · 10 de diciembre de 2026
+
+- Enciclopedia, fase E06 terminada (Paleolítico 5/7): 75 entradas nuevas de más de 600 palabras, cada una con al menos una figura (fotografías de Wikimedia Commons o esquemas propios) y fuentes numeradas.
+  - Edad de Piedra media y África: Ateriense, Stillbay, Howiesons Poort, cadena de calentamiento de Pinnacle Point, producción laminar africana, cuentas de Nassarius, cáscaras de avestruz grabadas, punzón de hueso, segmento lunado y el enterramiento de Panga ya Saidi.
+  - Neandertales: retoque Quina, cuchillo de dorso, enterramientos, pigmento de manganeso, signos pintados, alisador de costilla, plumas y garras como adorno, encendedor de sílex y pirita, caza de focas, Chatelperroniense y punta de Châtelperron.
+  - Paleolítico superior: Emiriense, buril diedro, raspador, perforador, azagaya de base hendida, punta de la Gravette, bastón perforado, lanza de marfil de Sunguir, ajuar funerario, prendas con cuentas, calzado, costura con tendón, hilado, fibras de lino y tintes de Dzudzuana.
+  - Arte: Hombre-león, Venus de Hohle Fels, Venus gravetienses, figuras de barro de Dolní Věstonice, arte mueble, manos en negativo, aerografía con la boca, Altamira, Chauvet y el arte rupestre de Australia.
+  - Fuego, cocina y subsistencia: antorchas, lámparas de grasa, hogares empedrados, hueso como combustible, ocre calentado, quema del paisaje, hervido con piedras, horno de tierra, grasa de hueso, harina de plantas silvestres, mortero, miel, permafrost, caza de aves y de animales pequeños, trampas de foso, redes, bumerán, pesca en alta mar y anzuelo recto.
+- 19 esquemas propios nuevos en `enciclopedia/medios/`.
+
 ## 0.26.0 · 9 de diciembre de 2026
 
 - Enciclopedia, fase E05 terminada (Paleolítico 4/7): ocho artículos B y 41 entradas C, con fotografías de Wikimedia Commons, esquemas propios y fuentes numeradas.

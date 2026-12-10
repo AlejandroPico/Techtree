@@ -12,8 +12,8 @@ Pizarra de trabajo. Las fases terminadas se eliminan de aquí y quedan en [CHANG
 Objetivo declarado por el propietario: entre 80 y 200 veces el tamaño de la 0.1.0 (70.000–180.000 avances). Estado: 5.599 avances revisados (×6,4) y 12.866 importados de Wikidata sin revisar (total ×21); F1 y F1b terminadas. Ritmo realista de redacción revisada: 1.500–2.500 avances por sesión de trabajo.
 
 - **F2 · Fichas completas.** Hecho en 0.19.0: imagen de Commons con autor y licencia, fuentes automáticas (Wikipedia y Wikidata), lugar de origen y 25 grupos de inventos independientes. Falta: emparejar los 4.200 avances revisados que aún no tienen elemento de Wikidata, referencias bibliográficas propias por avance y rango de incertidumbre de las fechas.
-- **F3 · Enciclopedia.** Plan en [enciclopedia/PLAN.md](enciclopedia/PLAN.md): 12 bloques y 138 fases de unas 45.000 palabras (una por sesión), 5.560 artículos, ≈ 5,8 millones de palabras. Bloques 0 (infraestructura) y 1 (temas transversales, E01) terminados; del bloque 2, E02 (0.23.0), E03 (0.24.0), E04 (0.25.0) y E05 (0.26.0) terminadas. Siguiente: E06.
-  - Bloque 2 · Paleolítico: E06–E08 (E02, E03, E04 y E05 hechas).
+- **F3 · Enciclopedia.** Plan en [enciclopedia/PLAN.md](enciclopedia/PLAN.md): 12 bloques y 138 fases de unas 45.000 palabras (una por sesión), 5.560 artículos, ≈ 5,8 millones de palabras. Bloques 0 (infraestructura) y 1 (temas transversales, E01) terminados; del bloque 2, E02 (0.23.0), E03 (0.24.0), E04 (0.25.0), E05 (0.26.0) y E06 (0.27.0) terminadas. Siguiente: E07.
+  - Bloque 2 · Paleolítico: E07–E08 (E02 a E06 hechas).
   - Bloque 3 · Neolítico y Calcolítico: E09–E17.
   - Bloque 4 · Edades del Bronce y del Hierro: E18–E26.
   - Bloque 5 · Antigüedad clásica: E27–E34.

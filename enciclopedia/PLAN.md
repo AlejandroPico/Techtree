@@ -170,10 +170,83 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E06 · Paleolítico 5/7 · Piedra, fuego y subsistencia
 
-75 artículos pendientes.
+75 de 75 completos.
 
-
-Entradas (C) pendientes: Ateriense, Caza por despeñamiento y acorralamiento, Retoque Quina, Cuchillo de dorso, Molido de semillas silvestres, Ocre en los enterramientos, Cuentas de Nassarius, Producción laminar africana, Enterramiento de Panga ya Saidi, Stillbay, Cadena de calentamiento, Punzón de hueso, Howiesons Poort, Segmento lunado, Signos pintados neandertales, Cáscaras de avestruz grabadas, Enterramientos neandertales, Pigmento negro de manganeso, Alisador de costilla, Caza de animales pequeños, Encendedor de sílex y pirita, Iluminación con antorchas, Quema del paisaje, Emiriense y Paleolítico Superior Inicial, Buril diedro, Caza de aves, Colgantes de dientes, Costura con tendón, Perforador y taladro, Proyectiles arrojados a mano, Raspador, Chatelperroniense, Plumas y garras como adorno, Punta de Châtelperron, Pesca en alta mar, Azagaya de base hendida, Aerografía con la boca, Ahumado de pieles, Anzuelo recto (gorja), Calzado, Hogar empedrado, Hombre-león de Hohlenstein-Stadel, Hueso como combustible, Manos en negativo, Ocre amarillo calentado, Recolección de miel, Venus de Hohle Fels, Lámpara de grasa, Cueva de Altamira, Pinturas de Chauvet, Arte mueble, Bastón perforado, Hacha con mango, Ajuar funerario, Lanza de marfil enderezado, Punta de la Gravette, Almacenamiento en permafrost, Bumerán, Espátula de hueso, Fibras de lino teñidas, Harina de plantas silvestres, Hervido con piedras calientes, Hilado a mano, Horno de tierra, Mortero y mano de piedra, Prendas con cuentas cosidas, Tintes vegetales, Trampa de foso, Venus gravetienses, Arte rupestre de Australia, Caza de focas, Extracción de grasa de hueso, Figuras de barro cocido de Dolní Věstonice, Pesca con red, Red de caza.
+- [x] C · [Ateriense](es/litica/aterienses.md) · completo, 735 palabras
+- [x] C · [Caza por despeñamiento y acorralamiento](es/litica/caza-acorralamiento.md) · completo, 780 palabras
+- [x] C · [Retoque Quina](es/litica/quina.md) · completo, 674 palabras
+- [x] C · [Cuchillo de dorso](es/litica/cuchillo-dorso.md) · completo, 707 palabras
+- [x] C · [Molido de semillas silvestres](es/subsistencia/procesado-semillas.md) · completo, 725 palabras
+- [x] C · [Ocre en los enterramientos](es/litica/ocre-funerario.md) · completo, 746 palabras
+- [x] C · [Cuentas de Nassarius](es/litica/cuentas-nassarius.md) · completo, 710 palabras
+- [x] C · [Producción laminar africana](es/litica/debitage-laminar-sapiens.md) · completo, 687 palabras
+- [x] C · [Enterramiento de Panga ya Saidi](es/litica/enterramiento-infantil-africa.md) · completo, 750 palabras
+- [x] C · [Stillbay](es/litica/stillbay.md) · completo, 726 palabras
+- [x] C · [Cadena de calentamiento](es/litica/talla-silcreta-fuego.md) · completo, 673 palabras
+- [x] C · [Punzón de hueso](es/litica/punzon-hueso.md) · completo, 728 palabras
+- [x] C · [Howiesons Poort](es/litica/howiesons-poort.md) · completo, 748 palabras
+- [x] C · [Segmento lunado](es/litica/segmento-lunado.md) · completo, 709 palabras
+- [x] C · [Signos pintados neandertales](es/litica/signos-rojos.md) · completo, 727 palabras
+- [x] C · [Cáscaras de avestruz grabadas](es/litica/huevo-avestruz-grabado.md) · completo, 694 palabras
+- [x] C · [Enterramientos neandertales](es/litica/enterramiento-neandertal.md) · completo, 750 palabras
+- [x] C · [Pigmento negro de manganeso](es/litica/pigmento-manganeso.md) · completo, 713 palabras
+- [x] C · [Alisador de costilla](es/litica/alisador-lissoir.md) · completo, 684 palabras
+- [x] C · [Caza de animales pequeños](es/subsistencia/caza-pequena-presa.md) · completo, 746 palabras
+- [x] C · [Encendedor de sílex y pirita](es/litica/fuego-pirita.md) · completo, 738 palabras
+- [x] C · [Iluminación con antorchas](es/litica/antorcha.md) · completo, 733 palabras
+- [x] C · [Quema del paisaje](es/litica/fuego-paisaje.md) · completo, 768 palabras
+- [x] C · [Emiriense y Paleolítico Superior Inicial](es/litica/emiriense.md) · completo, 752 palabras
+- [x] C · [Buril diedro](es/litica/buril-diedro.md) · completo, 711 palabras
+- [x] C · [Caza de aves](es/litica/caza-aves.md) · completo, 753 palabras
+- [x] C · [Colgantes de dientes](es/litica/colgantes-dientes.md) · completo, 728 palabras
+- [x] C · [Costura con tendón](es/litica/cosido-tendon.md) · completo, 745 palabras
+- [x] C · [Perforador y taladro](es/litica/perforador.md) · completo, 653 palabras
+- [x] C · [Proyectiles arrojados a mano](es/litica/honda-prehistorica.md) · completo, 709 palabras
+- [x] C · [Raspador](es/litica/raspador.md) · completo, 655 palabras
+- [x] C · [Chatelperroniense](es/litica/chatelperroniense.md) · completo, 672 palabras
+- [x] C · [Plumas y garras como adorno](es/litica/plumas-adorno.md) · completo, 716 palabras
+- [x] C · [Punta de Châtelperron](es/litica/punta-chatelperron.md) · completo, 641 palabras
+- [x] C · [Pesca en alta mar](es/litica/pesca-pelagica.md) · completo, 736 palabras
+- [x] C · [Azagaya de base hendida](es/litica/azagaya-base-hendida.md) · completo, 680 palabras
+- [x] C · [Aerografía con la boca](es/litica/pintura-soplada.md) · completo, 731 palabras
+- [x] C · [Ahumado de pieles](es/litica/curtido-humo.md) · completo, 741 palabras
+- [x] C · [Anzuelo recto (gorja)](es/litica/pesca-anzuelo-garganta.md) · completo, 699 palabras
+- [x] C · [Calzado](es/litica/calzado.md) · completo, 737 palabras
+- [x] C · [Hogar empedrado](es/litica/hogar-piedras.md) · completo, 671 palabras
+- [x] C · [Hombre-león de Hohlenstein-Stadel](es/litica/hombre-leon.md) · completo, 686 palabras
+- [x] C · [Hueso como combustible](es/litica/combustible-hueso.md) · completo, 702 palabras
+- [x] C · [Manos en negativo](es/litica/manos-negativo.md) · completo, 759 palabras
+- [x] C · [Ocre amarillo calentado](es/litica/ocre-calentado.md) · completo, 778 palabras
+- [x] C · [Recolección de miel](es/subsistencia/miel-silvestre.md) · completo, 778 palabras
+- [x] C · [Venus de Hohle Fels](es/litica/venus-hohle-fels.md) · completo, 774 palabras
+- [x] C · [Lámpara de grasa](es/litica/lampara-grasa.md) · completo, 719 palabras
+- [x] C · [Cueva de Altamira](es/litica/cueva-altamira.md) · completo, 773 palabras
+- [x] C · [Pinturas de Chauvet](es/litica/chauvet.md) · completo, 783 palabras
+- [x] C · [Arte mueble](es/litica/arte-mueble.md) · completo, 686 palabras
+- [x] C · [Bastón perforado](es/litica/baston-perforado.md) · completo, 670 palabras
+- [x] C · [Hacha con mango](es/litica/hacha-mango.md) · completo, 687 palabras
+- [x] C · [Ajuar funerario](es/litica/ajuar-funerario.md) · completo, 754 palabras
+- [x] C · [Lanza de marfil enderezado](es/litica/lanza-marfil-enderezado.md) · completo, 640 palabras
+- [x] C · [Punta de la Gravette](es/litica/punta-gravette.md) · completo, 658 palabras
+- [x] C · [Almacenamiento en permafrost](es/subsistencia/congelacion-natural.md) · completo, 721 palabras
+- [x] C · [Bumerán](es/litica/bumeran.md) · completo, 724 palabras
+- [x] C · [Espátula de hueso](es/litica/espatula-hueso.md) · completo, 650 palabras
+- [x] C · [Fibras de lino teñidas](es/litica/lino-silvestre.md) · completo, 685 palabras
+- [x] C · [Harina de plantas silvestres](es/subsistencia/harina-ohalo.md) · completo, 656 palabras
+- [x] C · [Hervido con piedras calientes](es/subsistencia/hervido-piedras.md) · completo, 730 palabras
+- [x] C · [Hilado a mano](es/litica/hilado-mano.md) · completo, 798 palabras
+- [x] C · [Horno de tierra](es/subsistencia/horno-tierra.md) · completo, 730 palabras
+- [x] C · [Mortero y mano de piedra](es/litica/mortero-piedra.md) · completo, 697 palabras
+- [x] C · [Prendas con cuentas cosidas](es/litica/botones-cuentas.md) · completo, 701 palabras
+- [x] C · [Tintes vegetales](es/litica/tinte-vegetal.md) · completo, 686 palabras
+- [x] C · [Trampa de foso](es/litica/trampa-foso.md) · completo, 678 palabras
+- [x] C · [Venus gravetienses](es/litica/venus-gravetienses.md) · completo, 743 palabras
+- [x] C · [Arte rupestre de Australia](es/litica/arte-rupestre-australia.md) · completo, 819 palabras
+- [x] C · [Caza de focas](es/litica/caza-focas.md) · completo, 755 palabras
+- [x] C · [Extracción de grasa de hueso](es/subsistencia/grasa-hueso.md) · completo, 721 palabras
+- [x] C · [Figuras de barro cocido de Dolní Věstonice](es/litica/ceramica-figuras-dv.md) · completo, 718 palabras
+- [x] C · [Pesca con red](es/subsistencia/pesca-red.md) · completo, 728 palabras
+- [x] C · [Red de caza](es/litica/red-caza.md) · completo, 718 palabras
 
 ### Fase E07 · Paleolítico 6/7 · Piedra, fuego y subsistencia · Materiales, metales y química
 
