@@ -1,5 +1,20 @@
 # Historial
 
+## 0.26.0 · 9 de diciembre de 2026
+
+- Enciclopedia, fase E05 terminada (Paleolítico 4/7): ocho artículos B y 41 entradas C, con fotografías de Wikimedia Commons, esquemas propios y fuentes numeradas.
+  - Ocho artículos de más de 2.500 palabras y entre cinco y siete figuras:
+    - «Doble ranurado con buril»: el buril, la extracción de varillas de asta, azagayas, agujas y arpones, Star Carr y los experimentos.
+    - «Flauta de hueso»: Geißenklösterle y Hohle Fels, el debate de Divje Babe, Isturitz, Jiahu, la caracola de Marsoulas y la acústica de las cuevas.
+    - «Gravetiense»: puntas de dorso, Venus, Dolní Věstonice y Pavlov, la primera cerámica, Paviland y Arene Candide, Kostenki y el ADN antiguo.
+    - «Solutrense»: hojas de laurel y de sauce, puntas de muesca, el tratamiento térmico, Volgu, Roc-de-Sers, Parpalló y la hipótesis solutrense.
+    - «Propulsor»: la palanca y el dardo, Combe-Saunière, los propulsores magdalenienses decorados, el átlatl y la woomera.
+    - «Perro»: del lobo glacial al perro, el experimento de los zorros, Bonn-Oberkassel, Ain Mallaha, Zhokhov, el dingo y la genética.
+    - «Natufiense»: aldeas de casas semienterradas, hoces y morteros, el pan de Shubayqa, la chamana de Hilazon Tachtit y el umbral de la agricultura.
+    - «Hoz»: Ohalo II, las hoces natufienses, el lustre de cereal, el experimento de Harlan y su papel en la domesticación de los cereales.
+  - 41 entradas breves (más de 600 palabras y al menos una figura cada una) del Paleolítico inferior y medio: del Lomekwiense y el canto tallado al hendedor, la Sima de los Huesos, la cámara Dinaledi, los venablos de Schöningen, el encendido del fuego, las primeras prendas, el marisqueo y el tratamiento térmico de la silcreta.
+- 25 esquemas propios nuevos en `enciclopedia/medios/`.
+
 ## 0.25.0 · 7 de diciembre de 2026
 
 - Enciclopedia, fase E04 terminada (Paleolítico 3/7): dieciocho artículos nuevos, cada uno con más de 2.500 palabras, entre cinco y siete figuras (fotografías de Wikimedia Commons y esquemas propios) y fuentes numeradas:

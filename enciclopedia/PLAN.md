@@ -116,18 +116,57 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E05 · Paleolítico 4/7 · Piedra, fuego y subsistencia
 
-49 artículos pendientes.
+49 de 49 completos.
 
-- [ ] B · [Doble ranurado con buril](es/litica/ranurado-buril.md)
-- [ ] B · [Flauta de hueso](es/litica/flauta.md)
-- [ ] B · [Gravetiense](es/litica/gravetiense.md)
-- [ ] B · [Solutrense](es/litica/solutrense.md)
-- [ ] B · [Propulsor (átlatl)](es/litica/propulsor.md)
-- [ ] B · [Domesticación del perro](es/subsistencia/perro.md)
-- [ ] B · [Natufiense](es/litica/natufiense.md)
-- [ ] B · [Hoz con dientes de sílex](es/subsistencia/hoz.md)
-
-Entradas (C) pendientes: Industria lomekwiense, Acceso a la médula ósea, Canto tallado, Descarnado con lascas, Lasca de filo vivo, Talla bipolar sobre yunque, Selección de materias primas, Huesos para excavar termiteros, Olduvayense desarrollado, Poliedro y esferoide, Hendedor, Pico triedro, Yunque de piedra, Primer Achelense europeo, Cocción de alimentos, Frutos secos cascados, Bifaz amigdaloide, Bifaz de hueso, Grabado en concha de Trinil, Punta de piedra enmangada, Sima de los Huesos, Clactoniense, Achelo-Yabrudiense, Caza de proboscidios, Encendido deliberado del fuego, Retocador de hueso, Cámara Dinaledi, Denticulado y muesca, Lupembiense, Punta Levallois, Raedera, Raspado de pieles, Sangoense, Venablos de Schöningen, Talla discoide, Transporte de obsidiana a larga distancia, Primeras prendas, Tubérculos cocinados, Explotación costera, Marisqueo sistemático, Tratamiento térmico de la silcreta.
+- [x] B · [Doble ranurado con buril](es/litica/ranurado-buril.md) · completo, 2.532 palabras
+- [x] B · [Flauta de hueso](es/litica/flauta.md) · completo, 2.536 palabras
+- [x] B · [Gravetiense](es/litica/gravetiense.md) · completo, 2.540 palabras
+- [x] B · [Solutrense](es/litica/solutrense.md) · completo, 2.506 palabras
+- [x] B · [Propulsor (átlatl)](es/litica/propulsor.md) · completo, 2.502 palabras
+- [x] B · [Domesticación del perro](es/subsistencia/perro.md) · completo, 2.562 palabras
+- [x] B · [Natufiense](es/litica/natufiense.md) · completo, 2.556 palabras
+- [x] B · [Hoz con dientes de sílex](es/subsistencia/hoz.md) · completo, 2.525 palabras
+- [x] C · [Industria lomekwiense](es/litica/lomekwiense.md) · completo, 975 palabras
+- [x] C · [Acceso a la médula ósea](es/subsistencia/carroneo-medula.md) · completo, 877 palabras
+- [x] C · [Canto tallado](es/litica/canto-tallado.md) · completo, 778 palabras
+- [x] C · [Descarnado con lascas](es/subsistencia/descarnado-lascas.md) · completo, 842 palabras
+- [x] C · [Lasca de filo vivo](es/litica/lasca-filo-vivo.md) · completo, 773 palabras
+- [x] C · [Talla bipolar sobre yunque](es/litica/percusion-bipolar.md) · completo, 861 palabras
+- [x] C · [Selección de materias primas](es/litica/seleccion-materia-prima.md) · completo, 751 palabras
+- [x] C · [Huesos para excavar termiteros](es/litica/hueso-termitas.md) · completo, 743 palabras
+- [x] C · [Olduvayense desarrollado](es/litica/olduvayense-desarrollado.md) · completo, 770 palabras
+- [x] C · [Poliedro y esferoide](es/litica/esferoide.md) · completo, 732 palabras
+- [x] C · [Hendedor](es/litica/hendedor.md) · completo, 717 palabras
+- [x] C · [Pico triedro](es/litica/triedro.md) · completo, 725 palabras
+- [x] C · [Yunque de piedra](es/litica/yunque-cazoleta.md) · completo, 784 palabras
+- [x] C · [Primer Achelense europeo](es/litica/achelense-europeo.md) · completo, 805 palabras
+- [x] C · [Cocción de alimentos](es/litica/coccion.md) · completo, 791 palabras
+- [x] C · [Frutos secos cascados](es/subsistencia/recoleccion-frutos-secos.md) · completo, 778 palabras
+- [x] C · [Bifaz amigdaloide](es/litica/bifaz-amigdaloide.md) · completo, 738 palabras
+- [x] C · [Bifaz de hueso](es/litica/bifaz-hueso.md) · completo, 769 palabras
+- [x] C · [Grabado en concha de Trinil](es/litica/grabado-concha-trinil.md) · completo, 759 palabras
+- [x] C · [Punta de piedra enmangada](es/litica/punta-enmangada.md) · completo, 739 palabras
+- [x] C · [Sima de los Huesos](es/litica/sima-huesos.md) · completo, 859 palabras
+- [x] C · [Clactoniense](es/litica/tecnocomplejo-clactoniense.md) · completo, 793 palabras
+- [x] C · [Achelo-Yabrudiense](es/litica/achelense-tardio-levante.md) · completo, 772 palabras
+- [x] C · [Caza de proboscidios](es/litica/caza-mayor-elefante.md) · completo, 822 palabras
+- [x] C · [Encendido deliberado del fuego](es/litica/encendido-fuego.md) · completo, 792 palabras
+- [x] C · [Retocador de hueso](es/litica/retocador-hueso.md) · completo, 737 palabras
+- [x] C · [Cámara Dinaledi](es/litica/rising-star.md) · completo, 854 palabras
+- [x] C · [Denticulado y muesca](es/litica/denticulado.md) · completo, 731 palabras
+- [x] C · [Lupembiense](es/litica/lupembiense.md) · completo, 754 palabras
+- [x] C · [Punta Levallois](es/litica/punta-levallois.md) · completo, 731 palabras
+- [x] C · [Raedera](es/litica/raedera.md) · completo, 690 palabras
+- [x] C · [Raspado de pieles](es/litica/raspado-pieles.md) · completo, 791 palabras
+- [x] C · [Sangoense](es/litica/sangoense.md) · completo, 790 palabras
+- [x] C · [Venablos de Schöningen](es/litica/lanzas-schoningen.md) · completo, 802 palabras
+- [x] C · [Talla discoide](es/litica/discoide.md) · completo, 711 palabras
+- [x] C · [Transporte de obsidiana a larga distancia](es/litica/intercambio-obsidiana.md) · completo, 758 palabras
+- [x] C · [Primeras prendas](es/litica/ropa-piojo.md) · completo, 780 palabras
+- [x] C · [Tubérculos cocinados](es/subsistencia/tuberculos-cocinados.md) · completo, 751 palabras
+- [x] C · [Explotación costera](es/subsistencia/moluscos-costeros.md) · completo, 787 palabras
+- [x] C · [Marisqueo sistemático](es/subsistencia/marisqueo.md) · completo, 742 palabras
+- [x] C · [Tratamiento térmico de la silcreta](es/litica/tratamiento-termico-piedra.md) · completo, 781 palabras
 
 ### Fase E06 · Paleolítico 5/7 · Piedra, fuego y subsistencia
 
