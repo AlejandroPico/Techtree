@@ -250,17 +250,52 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E07 · Paleolítico 6/7 · Piedra, fuego y subsistencia · Materiales, metales y química
 
-44 artículos pendientes.
+44 de 44 completos.
 
-- [ ] A · [Vasijas de cerámica](es/materiales/ceramica-vasijas.md)
-- [ ] B · [Obsidiana](es/materiales/obsidiana.md)
-- [ ] B · [Útiles de hueso](es/materiales/hueso-trabajado.md)
-- [ ] B · [Madera trabajada](es/materiales/madera-trabajada.md)
-- [ ] B · [Pieles raspadas y engrasadas](es/materiales/piel-curtida-grasa.md)
-- [ ] B · [Asta trabajada por ranurado](es/materiales/asta-reno.md)
-- [ ] B · [Betún natural](es/quimica/betun.md)
-
-Entradas (C) pendientes: Aguja magdaleniense estandarizada, Azagaya de bisel simple, Gorros y redecillas, Grabados al aire libre, Microláminas por presión, Epigravetiense, Flecha envenenada, Hoja de laurel, Parka con capucha, Hoabinhiense, Punta de muesca, Anzuelo, Cereales silvestres de Ohalo II, Punta de hueso con filos insertos, Taladro de fuego, Laminita de dorso, Magdaleniense, Técnica del microburil, Venablo con barbas de microlitos, Andamios para pintar en altura, Caza estacional de renos, Cueva de Lascaux, Adornos de azabache, Ahumado de pescado, Arpón magdaleniense, Plaquetas grabadas, Propulsores esculpidos, Yesca de hongo, Caza con perro, Pan ácimo, Arpón plano aziliense, Aziliense, Cantos pintados azilienses, Secado, salazón y ahumado, Arco de olmo de Stellmoor, Cráneos modelados, Fermentación de cereales (cerveza).
+- [x] C · [Aguja magdaleniense estandarizada](es/litica/aguja-ojo-europa.md) · completo, 680 palabras
+- [x] C · [Azagaya de bisel simple](es/litica/azagaya-monobiselada.md) · completo, 670 palabras
+- [x] C · [Gorros y redecillas](es/litica/gorro-trenzado.md) · completo, 647 palabras
+- [x] C · [Grabados al aire libre](es/litica/arte-aire-libre.md) · completo, 657 palabras
+- [x] C · [Microláminas por presión](es/litica/microlaminas-presion.md) · completo, 645 palabras
+- [x] C · [Epigravetiense](es/litica/epigravetiense.md) · completo, 675 palabras
+- [x] C · [Flecha envenenada](es/litica/flecha-envenenada.md) · completo, 634 palabras
+- [x] C · [Hoja de laurel](es/litica/hoja-laurel.md) · completo, 623 palabras
+- [x] C · [Parka con capucha](es/litica/anorak-capucha.md) · completo, 642 palabras
+- [x] C · [Hoabinhiense](es/litica/hoabinhiense.md) · completo, 664 palabras
+- [x] C · [Punta de muesca](es/litica/punta-muesca.md) · completo, 653 palabras
+- [x] C · [Anzuelo](es/litica/anzuelo.md) · completo, 660 palabras
+- [x] C · [Cereales silvestres de Ohalo II](es/subsistencia/ohalo-cereal.md) · completo, 660 palabras
+- [x] C · [Punta de hueso con filos insertos](es/litica/punta-ranurada.md) · completo, 675 palabras
+- [x] C · [Taladro de fuego](es/litica/taladro-fuego.md) · completo, 650 palabras
+- [x] C · [Laminita de dorso](es/litica/laminita-dorso.md) · completo, 673 palabras
+- [x] C · [Magdaleniense](es/litica/magdaleniense.md) · completo, 657 palabras
+- [x] C · [Técnica del microburil](es/litica/microburil.md) · completo, 644 palabras
+- [x] C · [Venablo con barbas de microlitos](es/litica/venablo-barbado.md) · completo, 653 palabras
+- [x] C · [Andamios para pintar en altura](es/litica/andamio-cueva.md) · completo, 660 palabras
+- [x] C · [Caza estacional de renos](es/litica/caza-estacional-reno.md) · completo, 619 palabras
+- [x] C · [Cueva de Lascaux](es/litica/lascaux.md) · completo, 661 palabras
+- [x] C · [Adornos de azabache](es/litica/azabache-adorno.md) · completo, 635 palabras
+- [x] C · [Ahumado de pescado](es/subsistencia/ahumado-pescado.md) · completo, 626 palabras
+- [x] C · [Arpón magdaleniense](es/litica/arpon-magdaleniense.md) · completo, 629 palabras
+- [x] C · [Plaquetas grabadas](es/litica/grabado-plaquetas.md) · completo, 660 palabras
+- [x] C · [Propulsores esculpidos](es/litica/propulsor-decorado.md) · completo, 646 palabras
+- [x] C · [Yesca de hongo](es/litica/yesca-hongo.md) · completo, 621 palabras
+- [x] C · [Caza con perro](es/litica/perro-caza.md) · completo, 610 palabras
+- [x] C · [Pan ácimo](es/subsistencia/pan.md) · completo, 662 palabras
+- [x] C · [Arpón plano aziliense](es/litica/arpon-aziliense.md) · completo, 639 palabras
+- [x] C · [Aziliense](es/litica/aziliense.md) · completo, 662 palabras
+- [x] C · [Cantos pintados azilienses](es/litica/cantos-pintados.md) · completo, 657 palabras
+- [x] C · [Secado, salazón y ahumado](es/subsistencia/secado-salazon.md) · completo, 660 palabras
+- [x] C · [Arco de olmo de Stellmoor](es/litica/arco-hueso-ledo.md) · completo, 634 palabras
+- [x] C · [Cráneos modelados](es/litica/craneo-culto.md) · completo, 610 palabras
+- [x] C · [Fermentación de cereales (cerveza)](es/subsistencia/cerveza.md) · completo, 663 palabras
+- [x] A · [Vasijas de cerámica](es/materiales/ceramica-vasijas.md) · completo, 6.140 palabras
+- [x] B · [Obsidiana](es/materiales/obsidiana.md) · completo, 2.614 palabras
+- [x] B · [Útiles de hueso](es/materiales/hueso-trabajado.md) · completo, 2.610 palabras
+- [x] B · [Madera trabajada](es/materiales/madera-trabajada.md) · completo, 2.549 palabras
+- [x] B · [Pieles raspadas y engrasadas](es/materiales/piel-curtida-grasa.md) · completo, 2.570 palabras
+- [x] B · [Asta trabajada por ranurado](es/materiales/asta-reno.md) · completo, 2.536 palabras
+- [x] B · [Betún natural](es/quimica/betun.md) · completo, 2.525 palabras
 
 ### Fase E08 · Paleolítico 7/7 · Materiales, metales y química · Energía y electricidad · Transporte, exploración y espacio · Construcción · Ciencia y medida · Medicina · Sociedad, cultura y música
 

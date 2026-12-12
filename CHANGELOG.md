@@ -1,5 +1,16 @@
 # Historial
 
+## 0.28.0 · 12 de diciembre de 2026
+
+- Enciclopedia, fase E07 terminada (Paleolítico 6/7): un artículo mayor, seis artículos y 37 entradas, con fotografías de Wikimedia Commons, esquemas propios y fuentes numeradas.
+  - «Vasijas de cerámica» (artículo mayor, más de 6.000 palabras y once figuras): la arcilla y la cocción, las figurillas de Dolní Věstonice, las primeras vasijas de Xianrendong, Yuchanyan, el Jōmon incipiente y el Amur, la cerámica de los cazadores-recolectores, las invenciones independientes del Sahara, la Amazonía, Oriente Próximo y América, los usos, la fabricación a mano, los análisis de residuos y los debates.
+  - Seis artículos de más de 2.500 palabras: obsidiana, útiles de hueso, madera trabajada, pieles raspadas y engrasadas, asta trabajada por ranurado y betún natural.
+  - Armas y herramientas: aguja magdaleniense, azagaya de bisel simple, microláminas por presión, punta de hueso con filos insertos, hoja de laurel, punta de muesca, laminita de dorso, técnica del microburil, venablo con barbas de microlitos, arpones magdaleniense y aziliense, propulsores esculpidos, flecha envenenada, arco de olmo de Stellmoor, anzuelo, taladro de fuego y yesca de hongo.
+  - Culturas y arte: Epigravetiense, Hoabinhiense, Magdaleniense, Aziliense, Lascaux y los andamios para pintar en altura, grabados al aire libre del Côa y Siega Verde, plaquetas grabadas, adornos de azabache, cantos pintados azilienses, gorros y redecillas, parka con capucha y cráneos modelados.
+  - Subsistencia: cereales silvestres de Ohalo II, pan ácimo de Shubayqa, cerveza natufiense, secado, salazón y ahumado, ahumado de pescado, caza estacional de renos y caza con perro.
+- 16 esquemas propios nuevos en `enciclopedia/medios/`.
+- Se corrige el nombre del enlace al arco de Stellmoor en el artículo del arco.
+
 ## 0.27.0 · 10 de diciembre de 2026
 
 - Enciclopedia, fase E06 terminada (Paleolítico 5/7): 75 entradas nuevas de más de 600 palabras, cada una con al menos una figura (fotografías de Wikimedia Commons o esquemas propios) y fuentes numeradas.
