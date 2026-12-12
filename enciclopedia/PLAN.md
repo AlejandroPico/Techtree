@@ -299,14 +299,69 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E08 · Paleolítico 7/7 · Materiales, metales y química · Energía y electricidad · Transporte, exploración y espacio · Construcción · Ciencia y medida · Medicina · Sociedad, cultura y música
 
-61 artículos pendientes.
+61 de 61 completos.
 
-- [ ] B · [Marfil tallado](es/materiales/marfil-tallado.md)
-- [ ] B · [Negro de carbón y manganeso](es/materiales/carbon-pigmento.md)
-- [ ] B · [Embarcaciones para travesías marinas](es/transporte/balsa.md)
-- [ ] B · [Aldea sedentaria](es/construccion/aldea-permanente.md)
-
-Entradas (C) pendientes: Selección de rocas de talla, Conchas como útil y recipiente, Estructura de troncos ensamblados, Tendones y tripas como ligaduras, Óxidos de hierro como pigmento, Conchas pintadas y perforadas, Resinas vegetales, Adhesivos compuestos, Buril, Minería de ocre, Cera de abeja, Arcilla modelada sin cocer, Figurillas de arcilla cocida, Cocción en hoguera abierta, Desgrasantes en la pasta, Cerámica Jōmon, Ámbar tallado, Leña, Primera salida de África, Llegada a Europa occidental, Cruce a Flores, Ocupación de la alta meseta tibetana, Travesía a Sahul, Expansión de Homo sapiens, Llegada a Japón, Navegación a las Ryukyu, Ocupación del Ártico siberiano, Balsas de cañas o juncos, Porteo con mecapal y parihuelas, Poblamiento de América, Ruta costera del Pacífico, Obsidiana de Melos, Ocupación de abrigos rocosos, Refugio de piedras, Cabañas de ramas, Anillos de estalagmitas de Bruniquel, Cabañas de huesos de mamut, Cabañas de huesos de mamut, Muro de la cueva de Theopetra, Suelos preparados, Tienda de pieles, Casa semienterrada, Arrastre y palanqueo de grandes bloques, Hueso de Dolní Věstonice, Hueso de Ishango, Mondadientes, Cuidado de enfermos, Uso de plantas medicinales, Supervivencia de Shanidar 1, Automedicación con plantas, Amputación quirúrgica, Raspado de caries, Silbato de falange, Flauta de marfil de Geißenklösterle, Estalactitas como litófono, Bramadera, Caracola de Marsoulas.
+- [x] B · [Marfil tallado](es/materiales/marfil-tallado.md) · completo, 2.540 palabras
+- [x] B · [Negro de carbón y manganeso](es/materiales/carbon-pigmento.md) · completo, 2.535 palabras
+- [x] C · [Selección de rocas de talla](es/materiales/silex-seleccion.md) · completo, 657 palabras
+- [x] C · [Conchas como útil y recipiente](es/materiales/concha-recipiente.md) · completo, 688 palabras
+- [x] C · [Estructura de troncos ensamblados](es/materiales/estructura-madera-kalambo.md) · completo, 697 palabras
+- [x] C · [Tendones y tripas como ligaduras](es/materiales/tendon-cuerda.md) · completo, 668 palabras
+- [x] C · [Óxidos de hierro como pigmento](es/metalurgia/hematites-pigmento.md) · completo, 706 palabras
+- [x] C · [Conchas pintadas y perforadas](es/materiales/conchas-nacar.md) · completo, 688 palabras
+- [x] C · [Resinas vegetales](es/materiales/resina-pino.md) · completo, 642 palabras
+- [x] C · [Adhesivos compuestos](es/materiales/adhesivo-compuesto.md) · completo, 674 palabras
+- [x] C · [Buril](es/materiales/buril.md) · completo, 692 palabras
+- [x] C · [Minería de ocre](es/metalurgia/mineria-ocre.md) · completo, 636 palabras
+- [x] C · [Cera de abeja](es/materiales/cera-abeja-uso.md) · completo, 649 palabras
+- [x] C · [Arcilla modelada sin cocer](es/materiales/arcilla-cruda.md) · completo, 647 palabras
+- [x] C · [Figurillas de arcilla cocida](es/materiales/ceramica-figuras.md) · completo, 638 palabras
+- [x] C · [Cocción en hoguera abierta](es/materiales/coccion-hoguera.md) · completo, 680 palabras
+- [x] C · [Desgrasantes en la pasta](es/materiales/desgrasante.md) · completo, 646 palabras
+- [x] C · [Cerámica Jōmon](es/materiales/ceramica-jomon.md) · completo, 667 palabras
+- [x] C · [Ámbar tallado](es/materiales/ambar-trabajado.md) · completo, 644 palabras
+- [x] C · [Leña](es/energia/lena.md) · completo, 623 palabras
+- [x] B · [Embarcaciones para travesías marinas](es/transporte/balsa.md) · completo, 2.509 palabras
+- [x] C · [Primera salida de África](es/cartografia/salida-africa-erectus.md) · completo, 699 palabras
+- [x] C · [Llegada a Europa occidental](es/cartografia/llegada-europa.md) · completo, 710 palabras
+- [x] C · [Cruce a Flores](es/transporte/cruce-flores.md) · completo, 640 palabras
+- [x] C · [Ocupación de la alta meseta tibetana](es/cartografia/tibet-altitud.md) · completo, 630 palabras
+- [x] C · [Travesía a Sahul](es/transporte/cruce-sahul.md) · completo, 668 palabras
+- [x] C · [Expansión de Homo sapiens](es/cartografia/dispersion-sapiens.md) · completo, 677 palabras
+- [x] C · [Llegada a Japón](es/cartografia/llegada-japon.md) · completo, 669 palabras
+- [x] C · [Navegación a las Ryukyu](es/transporte/islas-ryukyu.md) · completo, 691 palabras
+- [x] C · [Ocupación del Ártico siberiano](es/cartografia/yana-artico.md) · completo, 627 palabras
+- [x] C · [Balsas de cañas o juncos](es/transporte/balsa-juncos.md) · completo, 686 palabras
+- [x] C · [Porteo con mecapal y parihuelas](es/transporte/porteo.md) · completo, 715 palabras
+- [x] C · [Poblamiento de América](es/cartografia/poblamiento-america.md) · completo, 688 palabras
+- [x] C · [Ruta costera del Pacífico](es/transporte/ruta-costera-pacifico.md) · completo, 610 palabras
+- [x] C · [Obsidiana de Melos](es/transporte/obsidiana-melos.md) · completo, 646 palabras
+- [x] B · [Aldea sedentaria](es/construccion/aldea-permanente.md) · completo, 2.502 palabras
+- [x] C · [Ocupación de abrigos rocosos](es/construccion/abrigo-roca.md) · completo, 686 palabras
+- [x] C · [Refugio de piedras](es/construccion/paraviento.md) · completo, 674 palabras
+- [x] C · [Cabañas de ramas](es/construccion/cabana-terra-amata.md) · completo, 688 palabras
+- [x] C · [Anillos de estalagmitas de Bruniquel](es/construccion/anillos-bruniquel.md) · completo, 659 palabras
+- [x] C · [Cabañas de huesos de mamut](es/construccion/cabana-huesos.md) · completo, 638 palabras
+- [x] C · [Cabañas de huesos de mamut](es/construccion/cabana-mamut.md) · completo, 617 palabras
+- [x] C · [Muro de la cueva de Theopetra](es/construccion/muro-theopetra.md) · completo, 608 palabras
+- [x] C · [Suelos preparados](es/construccion/pavimento-cabana.md) · completo, 659 palabras
+- [x] C · [Tienda de pieles](es/construccion/tienda-pieles.md) · completo, 668 palabras
+- [x] C · [Casa semienterrada](es/construccion/casa-semienterrada.md) · completo, 606 palabras
+- [x] C · [Arrastre y palanqueo de grandes bloques](es/construccion/palanca-primitiva.md) · completo, 646 palabras
+- [x] C · [Hueso de Dolní Věstonice](es/matematicas/lobo-vestonice.md) · completo, 632 palabras
+- [x] C · [Hueso de Ishango](es/matematicas/hueso-ishango.md) · completo, 611 palabras
+- [x] C · [Mondadientes](es/medicina/higiene-dental.md) · completo, 683 palabras
+- [x] C · [Cuidado de enfermos](es/medicina/cuidado-enfermos.md) · completo, 643 palabras
+- [x] C · [Uso de plantas medicinales](es/medicina/plantas-neandertales.md) · completo, 611 palabras
+- [x] C · [Supervivencia de Shanidar 1](es/medicina/shanidar-1.md) · completo, 622 palabras
+- [x] C · [Automedicación con plantas](es/medicina/plantas-sidron.md) · completo, 687 palabras
+- [x] C · [Amputación quirúrgica](es/medicina/amputacion.md) · completo, 672 palabras
+- [x] C · [Raspado de caries](es/medicina/odontologia-villabruna.md) · completo, 625 palabras
+- [x] C · [Silbato de falange](es/musica/silbato-falange.md) · completo, 612 palabras
+- [x] C · [Flauta de marfil de Geißenklösterle](es/musica/flauta-marfil.md) · completo, 671 palabras
+- [x] C · [Estalactitas como litófono](es/musica/litofono-cueva.md) · completo, 601 palabras
+- [x] C · [Bramadera](es/musica/bramadera.md) · completo, 622 palabras
+- [x] C · [Caracola de Marsoulas](es/musica/caracola-marsoulas.md) · completo, 659 palabras
 
 ## Bloque 3 · Neolítico y Calcolítico
 

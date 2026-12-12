@@ -1,5 +1,15 @@
 # Historial
 
+## 0.29.0 · 12 de diciembre de 2026
+
+- Enciclopedia, fase E08 terminada (Paleolítico 7/7, bloque 2 completo): cuatro artículos y 57 entradas, con fotografías de Wikimedia Commons, esquemas propios y fuentes numeradas.
+  - Cuatro artículos de más de 2.500 palabras: marfil tallado, carbón como pigmento, embarcaciones para travesías marinas (Sahul, Jerimalai, Kozushima, el experimento de las Ryukyu, la piragua de Pesse) y aldea sedentaria (el Natufiense, Ain Mallaha, los primeros ratones domésticos, Abu Hureyra, Jericó, Göbekli Tepe y Sannai-Maruyama).
+  - Poblamiento y travesías: salida de África de Homo erectus, llegada a Europa, Tíbet, dispersión de Homo sapiens, Japón, Yana y el Ártico, América, Flores, Sahul, las Ryukyu, balsas de juncos, porteo, ruta costera del Pacífico y obsidiana de Melos.
+  - Construcción: paraviento, abrigo bajo roca, cabaña de Terra Amata, anillos de Bruniquel, cabañas de huesos y de mamut, muro de Theopetra, suelos preparados, tiendas de pieles, casa semienterrada y palanca.
+  - Materiales: selección del sílex, conchas como recipiente y de nácar, estructura de madera de Kalambo, cuerdas de tendón, resina, adhesivos compuestos, buril, cera, arcilla cruda, figuras de cerámica, cocción en hoguera, desgrasante, cerámica Jōmon, ámbar, hematites, minería del ocre y leña.
+  - Medicina, números y música: higiene dental, cuidado de enfermos, plantas medicinales de los neandertales, Shanidar 1, El Sidrón, amputación de Liang Tebo, odontología de Villabruna, hueso de lobo de Dolní Věstonice, hueso de Ishango, silbato de falange, flauta de marfil, litófono, bramadera y caracola de Marsoulas.
+- 18 esquemas propios nuevos en `enciclopedia/medios/`.
+
 ## 0.28.0 · 12 de diciembre de 2026
 
 - Enciclopedia, fase E07 terminada (Paleolítico 6/7): un artículo mayor, seis artículos y 37 entradas, con fotografías de Wikimedia Commons, esquemas propios y fuentes numeradas.
