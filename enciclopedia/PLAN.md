@@ -367,17 +367,17 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E09 · Neolítico y Calcolítico 1/9 · Piedra, fuego y subsistencia
 
-9 artículos pendientes.
+9 de 9 completos.
 
-- [ ] A · [Cultivo de cereales silvestres](es/subsistencia/cultivo-predomestico.md)
-- [ ] A · [Piedra pulimentada](es/litica/piedra-pulimentada.md)
-- [ ] A · [Domesticación de oveja y cabra](es/subsistencia/oveja-cabra.md)
-- [ ] A · [Domesticación de trigo y cebada](es/subsistencia/trigo-cebada.md)
-- [ ] A · [Domesticación del bovino](es/subsistencia/bovino.md)
-- [ ] A · [Regadío por canales](es/subsistencia/regadio.md)
-- [ ] B · [Pico de asta](es/litica/pico-asta.md)
-- [ ] B · [Domesticación de legumbres](es/subsistencia/legumbres.md)
-- [ ] B · [Domesticación del mijo](es/subsistencia/mijo.md)
+- [x] A · [Cultivo de cereales silvestres](es/subsistencia/cultivo-predomestico.md) · completo, 6.032 palabras
+- [x] A · [Piedra pulimentada](es/litica/piedra-pulimentada.md) · completo, 6.002 palabras
+- [x] A · [Domesticación de oveja y cabra](es/subsistencia/oveja-cabra.md) · completo, 6.002 palabras
+- [x] A · [Domesticación de trigo y cebada](es/subsistencia/trigo-cebada.md) · completo, 6.001 palabras
+- [x] A · [Domesticación del bovino](es/subsistencia/bovino.md) · completo, 6.003 palabras
+- [x] A · [Regadío por canales](es/subsistencia/regadio.md) · completo, 6.003 palabras
+- [x] B · [Pico de asta](es/litica/pico-asta.md) · completo, 2.527 palabras
+- [x] B · [Domesticación de legumbres](es/subsistencia/legumbres.md) · completo, 2.502 palabras
+- [x] B · [Domesticación del mijo](es/subsistencia/mijo.md) · completo, 2.530 palabras
 
 ### Fase E10 · Neolítico y Calcolítico 2/9 · Piedra, fuego y subsistencia
 

@@ -2,7 +2,7 @@
 
 Generado por `tools/plan_enciclopedia.py`; no editar a mano. Las fases se reservan en `enciclopedia/EN-CURSO.md` (ver `AGENTS.md`, «Trabajo por fases y en paralelo»). La lista de artículos de cada fase está en `PLAN.md`.
 
-Hechas: 9 de 138 fases · artículos completos: 274 de 5.560.
+Hechas: 10 de 138 fases · artículos completos: 283 de 5.560.
 
 ## Bloque 0 · Infraestructura
 
@@ -24,7 +24,7 @@ Hechas: 9 de 138 fases · artículos completos: 274 de 5.560.
 
 ## Bloque 3 · Neolítico y Calcolítico
 
-- [ ] E09 · Neolítico y Calcolítico 1/9 · Piedra, fuego y subsistencia · 0/9
+- [x] E09 · Neolítico y Calcolítico 1/9 · Piedra, fuego y subsistencia · 9/9
 - [ ] E10 · Neolítico y Calcolítico 2/9 · Piedra, fuego y subsistencia · 0/37
 - [ ] E11 · Neolítico y Calcolítico 3/9 · Piedra, fuego y subsistencia · Materiales, metales y química · 0/52
 - [ ] E12 · Neolítico y Calcolítico 4/9 · Materiales, metales y química · 0/7

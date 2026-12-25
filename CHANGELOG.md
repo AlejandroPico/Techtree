@@ -1,5 +1,13 @@
 # Historial
 
+## 0.30.0 · 25 de diciembre de 2026
+
+- Enciclopedia, fase E09 terminada (Neolítico y Calcolítico 1/9): seis artículos mayores y tres artículos, con fotografías de Wikimedia Commons, mapas y esquemas propios y fuentes numeradas.
+  - Seis artículos mayores, de más de 6.000 palabras cada uno: cultivo de cereales silvestres, domesticación del trigo y la cebada, de la oveja y la cabra y del bovino, piedra pulimentada y regadío por canales.
+  - Tres artículos de más de 2.500 palabras: domesticación de las legumbres, domesticación del mijo y pico de asta.
+  - Incluyen los debates actuales (cultivo predoméstico, origen en mosaico, fecha de las primeras vacas, salinización de Sumer), manuales de oficio, cronologías y glosarios.
+- 39 esquemas propios nuevos en `enciclopedia/medios/`, seis de ellos mapas con costas reales (Natural Earth, dominio público).
+
 ## 0.29.0 · 12 de diciembre de 2026
 
 - Enciclopedia, fase E08 terminada (Paleolítico 7/7, bloque 2 completo): cuatro artículos y 57 entradas, con fotografías de Wikimedia Commons, esquemas propios y fuentes numeradas.
