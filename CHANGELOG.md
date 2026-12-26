@@ -1,5 +1,14 @@
 # Historial
 
+## 0.31.0 · 25 de diciembre de 2026
+
+- Enciclopedia, fase E10 terminada (Neolítico y Calcolítico 2/9): 37 artículos y unas 50.000 palabras, con fotografías de Wikimedia Commons, mapas y esquemas propios y fuentes numeradas.
+  - Doce artículos de más de 2.500 palabras: arroz, maíz, leche y lácteos, sal, vino, patata, asno, arado, olivo y vid, malteado, lana y tracción bovina.
+  - Veinticinco entradas: silos, granero, molino de vaivén, azada, redil y selección de semillas; cabra, oveja, cerdo y gato; cebada, escanda mayor y menor, trigo desnudo, guisante, lenteja, garbanzo, haba, yero y almorta, lino, calabaza, calabaza vinatera e higuera; pescado fermentado y bebida de Jiahu.
+  - Recogen resultados recientes: los surcos alpinos de Sion (2024), los dos teosintes del maíz (2023), los genomas de ovejas (2025), del linaje de la patata (2025) y de los gatos (2025).
+- 74 esquemas propios nuevos en `enciclopedia/medios/`, doce de ellos mapas con costas reales (Natural Earth, dominio público).
+- Referencias de la fase contrastadas con Crossref y OpenAlex cuando figuran en esos catálogos.
+
 ## 0.30.0 · 25 de diciembre de 2026
 
 - Enciclopedia, fase E09 terminada (Neolítico y Calcolítico 1/9): seis artículos mayores y tres artículos, con fotografías de Wikimedia Commons, mapas y esquemas propios y fuentes numeradas.

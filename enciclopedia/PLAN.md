@@ -381,22 +381,45 @@ Cada fase se trabaja en una sesión; al terminarla se marcan sus artículos como
 
 ### Fase E10 · Neolítico y Calcolítico 2/9 · Piedra, fuego y subsistencia
 
-37 artículos pendientes.
+37 de 37 completos.
 
-- [ ] B · [Domesticación del arroz](es/subsistencia/arroz.md)
-- [ ] B · [Domesticación del maíz](es/subsistencia/maiz.md)
-- [ ] B · [Ordeño y consumo de leche](es/subsistencia/lacteos.md)
-- [ ] B · [Obtención de sal por evaporación](es/subsistencia/extraccion-sal.md)
-- [ ] B · [Vino de uva](es/subsistencia/vino.md)
-- [ ] B · [Domesticación de la patata](es/subsistencia/patata.md)
-- [ ] B · [Domesticación del asno](es/subsistencia/asno.md)
-- [ ] B · [Arado de madera (ard)](es/subsistencia/arado.md)
-- [ ] B · [Cultivo del olivo y la vid](es/subsistencia/olivo-vid.md)
-- [ ] B · [Malteado y cerveza de cebada](es/subsistencia/malteado.md)
-- [ ] B · [Oveja lanar](es/subsistencia/lana.md)
-- [ ] B · [Tracción bovina con yugo](es/subsistencia/traccion-bovina.md)
-
-Entradas (C) pendientes: Silos excavados, Higuera cultivada, Granero elevado, Molino de vaivén, Cabra, Cebada de dos y seis carreras, Domesticación del cerdo, Escanda (emmer), Escanda menor (einkorn), Guisante, Lenteja, Oveja, Selección de semilla, Azada, Calabaza, Calabaza vinatera, Garbanzo, Haba, Lino cultivado, Redil y corral, Yero y almorta, Domesticación del gato, Trigo desnudo, Fermentación de pescado, Bebida fermentada de Jiahu.
+- [x] B · [Domesticación del arroz](es/subsistencia/arroz.md) · completo, 2.702 palabras
+- [x] B · [Domesticación del maíz](es/subsistencia/maiz.md) · completo, 2.531 palabras
+- [x] B · [Ordeño y consumo de leche](es/subsistencia/lacteos.md) · completo, 2.518 palabras
+- [x] B · [Obtención de sal por evaporación](es/subsistencia/extraccion-sal.md) · completo, 2.506 palabras
+- [x] B · [Vino de uva](es/subsistencia/vino.md) · completo, 2.500 palabras
+- [x] B · [Domesticación de la patata](es/subsistencia/patata.md) · completo, 2.501 palabras
+- [x] B · [Domesticación del asno](es/subsistencia/asno.md) · completo, 2.526 palabras
+- [x] B · [Arado de madera (ard)](es/subsistencia/arado.md) · completo, 2.501 palabras
+- [x] B · [Cultivo del olivo y la vid](es/subsistencia/olivo-vid.md) · completo, 2.503 palabras
+- [x] B · [Malteado y cerveza de cebada](es/subsistencia/malteado.md) · completo, 2.502 palabras
+- [x] B · [Oveja lanar](es/subsistencia/lana.md) · completo, 2.504 palabras
+- [x] B · [Tracción bovina con yugo](es/subsistencia/traccion-bovina.md) · completo, 2.500 palabras
+- [x] C · [Silos excavados](es/subsistencia/almacen-silos.md) · completo, 680 palabras
+- [x] C · [Higuera cultivada](es/subsistencia/higuera-partenocarpica.md) · completo, 737 palabras
+- [x] C · [Granero elevado](es/subsistencia/granero.md) · completo, 722 palabras
+- [x] C · [Molino de vaivén](es/subsistencia/muela-barquiforme.md) · completo, 695 palabras
+- [x] C · [Cabra](es/subsistencia/cabra.md) · completo, 787 palabras
+- [x] C · [Cebada de dos y seis carreras](es/subsistencia/cebada-vestida.md) · completo, 752 palabras
+- [x] C · [Domesticación del cerdo](es/subsistencia/cerdo.md) · completo, 753 palabras
+- [x] C · [Escanda (emmer)](es/subsistencia/escanda-mayor.md) · completo, 807 palabras
+- [x] C · [Escanda menor (einkorn)](es/subsistencia/escanda-menor.md) · completo, 727 palabras
+- [x] C · [Guisante](es/subsistencia/guisante.md) · completo, 758 palabras
+- [x] C · [Lenteja](es/subsistencia/lenteja.md) · completo, 824 palabras
+- [x] C · [Oveja](es/subsistencia/oveja.md) · completo, 705 palabras
+- [x] C · [Selección de semilla](es/subsistencia/seleccion-semillas.md) · completo, 853 palabras
+- [x] C · [Azada](es/subsistencia/azada.md) · completo, 858 palabras
+- [x] C · [Calabaza](es/subsistencia/calabaza.md) · completo, 747 palabras
+- [x] C · [Calabaza vinatera](es/subsistencia/calabaza-vinatera.md) · completo, 760 palabras
+- [x] C · [Garbanzo](es/subsistencia/garbanzo.md) · completo, 813 palabras
+- [x] C · [Haba](es/subsistencia/haba.md) · completo, 772 palabras
+- [x] C · [Lino cultivado](es/subsistencia/lino-cultivado.md) · completo, 887 palabras
+- [x] C · [Redil y corral](es/subsistencia/redil.md) · completo, 823 palabras
+- [x] C · [Yero y almorta](es/subsistencia/yero-almorta.md) · completo, 800 palabras
+- [x] C · [Domesticación del gato](es/subsistencia/gato.md) · completo, 821 palabras
+- [x] C · [Trigo desnudo](es/subsistencia/trigo-desnudo.md) · completo, 804 palabras
+- [x] C · [Fermentación de pescado](es/subsistencia/fermentacion-pescado.md) · completo, 928 palabras
+- [x] C · [Bebida fermentada de Jiahu](es/subsistencia/bebida-jiahu.md) · completo, 821 palabras
 
 ### Fase E11 · Neolítico y Calcolítico 3/9 · Piedra, fuego y subsistencia · Materiales, metales y química
 
